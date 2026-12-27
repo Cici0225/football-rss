@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>足球中文RSS</title>
+    <dateCreated>Sun, 27 Dec 2026 18:58:17 +0800</dateCreated>
+  </head>
+  <body>
+    <outline text="足球中文RSS" title="足球中文RSS">
+      <outline text="足球 · 全部" title="足球 · 全部" type="rss" xmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/all.xml" htmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/all.xml" description="虎扑 / 懂球帝 / BBC / Sky / Guardian / ESPN 足球新闻汇总（已屏蔽中国足球，英文自动翻译）" />
+      <outline text="足球 · 英超" title="足球 · 英超" type="rss" xmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/premier-league.xml" htmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/premier-league.xml" description="英超联赛新闻" />
+      <outline text="足球 · 西甲" title="足球 · 西甲" type="rss" xmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/la-liga.xml" htmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/la-liga.xml" description="西甲联赛新闻" />
+      <outline text="足球 · 意甲" title="足球 · 意甲" type="rss" xmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/serie-a.xml" htmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/serie-a.xml" description="意甲联赛新闻" />
+      <outline text="足球 · 德甲" title="足球 · 德甲" type="rss" xmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/bundesliga.xml" htmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/bundesliga.xml" description="德甲联赛新闻" />
+      <outline text="足球 · 法甲" title="足球 · 法甲" type="rss" xmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/ligue-1.xml" htmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/ligue-1.xml" description="法甲联赛新闻" />
+      <outline text="足球 · 欧战" title="足球 · 欧战" type="rss" xmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/european.xml" htmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/european.xml" description="欧冠 / 欧联杯 / 欧协联新闻" />
+      <outline text="足球 · 欧洲杯" title="足球 · 欧洲杯" type="rss" xmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/euro.xml" htmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/euro.xml" description="欧洲杯新闻" />
+      <outline text="足球 · 世界杯" title="足球 · 世界杯" type="rss" xmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/world-cup.xml" htmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/world-cup.xml" description="世界杯新闻" />
+      <outline text="足球 · 转会" title="足球 · 转会" type="rss" xmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/transfers.xml" htmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/transfers.xml" description="转会 / 签约 / 租借新闻" />
+      <outline text="足球 · 比赛" title="足球 · 比赛" type="rss" xmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/matches.xml" htmlUrl="https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/matches.xml" description="比赛战报 / 比分 / 阵容新闻" />
+    </outline>
+  </body>
+</opml>
