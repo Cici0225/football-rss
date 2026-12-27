@@ -1,0 +1,447 @@
+{
+ "league": "西甲",
+ "leagueSlug": "la-liga",
+ "leagueCode": "esp.1",
+ "generatedAt": "2026-12-28T00:52:47.998795+08:00",
+ "channelName": "LALIGA西甲联赛（B站官方）",
+ "videos": [
+  {
+   "bvid": "BV1w6UdzPEaj",
+   "title": "全场集锦 | 拉科0-3皇马",
+   "cover": "https://i0.hdslb.com/bfs/archive/3810acfc76126f10816728f8507f42fac0015d8f.jpg",
+   "author": "LALIGA西甲联赛",
+   "duration": "3:15",
+   "publishedAt": "2026-12-20T22:14:40+00:00",
+   "url": "https://www.bilibili.com/video/BV1w6UdzPEaj",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1w6UdzPEaj&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1XGU9zCEny",
+   "title": "全场集锦 | 塞尔塔0-2马竞",
+   "cover": "https://i2.hdslb.com/bfs/archive/03d36400190dfab3cb32a92a8f874efd87146a5b.jpg",
+   "author": "LALIGA西甲联赛",
+   "duration": "2:11",
+   "publishedAt": "2026-12-20T20:00:09+00:00",
+   "url": "https://www.bilibili.com/video/BV1XGU9zCEny",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1XGU9zCEny&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1p3UnzKE5Q",
+   "title": "全场集锦 |十人巴萨3-0完胜皇家社会，提前锁定半程冠军！",
+   "cover": "https://i0.hdslb.com/bfs/archive/02d90897d585e781e12b3f34ede0b91cd8715771.jpg",
+   "author": "LALIGA西甲联赛",
+   "duration": "2:5",
+   "publishedAt": "2026-12-19T23:36:45+00:00",
+   "url": "https://www.bilibili.com/video/BV1p3UnzKE5Q",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1p3UnzKE5Q&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1c2CSzTENK",
+   "title": "全场集锦 | 皇马5-0奥萨苏纳",
+   "cover": "https://i2.hdslb.com/bfs/archive/506d1334abb72a707ab0b83cca85d7dc76dbfd9d.jpg",
+   "author": "LALIGA西甲联赛",
+   "duration": "2:6",
+   "publishedAt": "2026-12-13T22:28:10+00:00",
+   "url": "https://www.bilibili.com/video/BV1c2CSzTENK",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1c2CSzTENK&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1JkC1zWE27",
+   "title": "全场集锦 | 马竞2-2瓦伦",
+   "cover": "https://i1.hdslb.com/bfs/archive/d15b610aec1f2f5e57d31ffa493c3d8a0626532b.jpg",
+   "author": "LALIGA西甲联赛",
+   "duration": "2:5",
+   "publishedAt": "2026-12-13T15:34:13+00:00",
+   "url": "https://www.bilibili.com/video/BV1JkC1zWE27",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1JkC1zWE27&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1gPyuzqEAQ",
+   "title": "全场集锦 |马拉加0-6巴萨",
+   "cover": "https://i0.hdslb.com/bfs/archive/a7e8264c15f43199466d44923d5171a92b01754d.jpg",
+   "author": "LALIGA西甲联赛",
+   "duration": "4:59",
+   "publishedAt": "2026-12-12T22:54:35+00:00",
+   "url": "https://www.bilibili.com/video/BV1gPyuzqEAQ",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1gPyuzqEAQ&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1xMkSzuEer",
+   "title": "全场集锦 ｜毕尔巴鄂竞技 1-1 皇马",
+   "cover": "https://i0.hdslb.com/bfs/archive/bf24dc8ecbbdc296bad8b34962fbdd1bb3d2ea25.jpg",
+   "author": "LALIGA西甲联赛",
+   "duration": "3:0",
+   "publishedAt": "2026-12-07T02:00:00+00:00",
+   "url": "https://www.bilibili.com/video/BV1xMkSzuEer",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1xMkSzuEer&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1beCKzxE5k",
+   "title": "全场集锦 | 拉菲尼亚双响加维戈登破门，巴萨4比1大胜塞尔塔",
+   "cover": "https://i2.hdslb.com/bfs/archive/2c724ad8798ef2401eb9f1eacffbe0ba5722873f.jpg",
+   "author": "LALIGA西甲联赛",
+   "duration": "3:13",
+   "publishedAt": "2026-12-05T22:24:45+00:00",
+   "url": "https://www.bilibili.com/video/BV1beCKzxE5k",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1beCKzxE5k&page=1&autoplay=0&danmaku=0&high_quality=1"
+  }
+ ],
+ "round": {
+  "totalGoals": 29,
+  "matches": [
+   {
+    "eventId": "401882758",
+    "kickoff": "2026-12-19T13:00Z",
+    "state": "post",
+    "homeZh": "塞维利亚",
+    "homeEn": "Sevilla",
+    "awayZh": "桑坦德竞技",
+    "awayEn": "Racing",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "homeScore": 4,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "14'",
+      "scorerZh": "Robbie Ure",
+      "scorerEn": "Robbie Ure",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "34'",
+      "scorerZh": "Rubén Vargas",
+      "scorerEn": "Rubén Vargas",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "83'",
+      "scorerZh": "Giorgi Kochorashvili",
+      "scorerEn": "Giorgi Kochorashvili",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'",
+      "scorerZh": "Marc Scuri",
+      "scorerEn": "Marc Scuri",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401882757",
+    "kickoff": "2026-12-19T15:15Z",
+    "state": "post",
+    "homeZh": "瓦伦西亚",
+    "homeEn": "Valencia",
+    "awayZh": "西班牙人",
+    "awayEn": "Espanyol",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+    "homeScore": 0,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "9'",
+      "scorerZh": "Roberto Fernández",
+      "scorerEn": "Roberto Fernández",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "45'+1'",
+      "scorerZh": "Copete",
+      "scorerEn": "Copete",
+      "side": "away",
+      "kind": "乌龙球"
+     }
+    ]
+   },
+   {
+    "eventId": "401882760",
+    "kickoff": "2026-12-19T17:30Z",
+    "state": "post",
+    "homeZh": "奥萨苏纳",
+    "homeEn": "Osasuna",
+    "awayZh": "比利亚雷亚尔",
+    "awayEn": "Villarreal",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "homeScore": 1,
+    "awayScore": 3,
+    "goals": [
+     {
+      "clock": "5'",
+      "scorerZh": "Aimar Oroz",
+      "scorerEn": "Aimar Oroz",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "8'",
+      "scorerZh": "Carlos Romero",
+      "scorerEn": "Carlos Romero",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "31'",
+      "scorerZh": "Georges Mikautadze",
+      "scorerEn": "Georges Mikautadze",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "35'",
+      "scorerZh": "Georges Mikautadze",
+      "scorerEn": "Georges Mikautadze",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401882762",
+    "kickoff": "2026-12-19T20:00Z",
+    "state": "post",
+    "homeZh": "巴塞罗那",
+    "homeEn": "Barcelona",
+    "awayZh": "皇家社会",
+    "awayEn": "Real Sociedad",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "homeScore": 3,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "1'",
+      "scorerZh": "Raphinha",
+      "scorerEn": "Raphinha",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "5'",
+      "scorerZh": "Raphinha",
+      "scorerEn": "Raphinha",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "51'",
+      "scorerZh": "João Cancelo",
+      "scorerEn": "João Cancelo",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401882759",
+    "kickoff": "2026-12-20T13:00Z",
+    "state": "post",
+    "homeZh": "巴列卡诺",
+    "homeEn": "Rayo",
+    "awayZh": "马拉加",
+    "awayEn": "Málaga",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+    "homeScore": 3,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "3'",
+      "scorerZh": "Adrián Niño",
+      "scorerEn": "Adrián Niño",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "23'",
+      "scorerZh": "Alfonso Herrero",
+      "scorerEn": "Alfonso Herrero",
+      "side": "home",
+      "kind": "乌龙球"
+     },
+     {
+      "clock": "50'",
+      "scorerZh": "Adrià Pedrosa",
+      "scorerEn": "Adrià Pedrosa",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "52'",
+      "scorerZh": "Jorge de Frutos",
+      "scorerEn": "Jorge de Frutos",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "82'",
+      "scorerZh": "Adrián Niño",
+      "scorerEn": "Adrián Niño",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401882764",
+    "kickoff": "2026-12-20T15:15Z",
+    "state": "post",
+    "homeZh": "塞尔塔",
+    "homeEn": "Celta Vigo",
+    "awayZh": "马德里竞技",
+    "awayEn": "Atlético",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "homeScore": 0,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "45'+2'",
+      "scorerZh": "Marcos Llorente",
+      "scorerEn": "Marcos Llorente",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "84'",
+      "scorerZh": "Dávid Hancko",
+      "scorerEn": "Dávid Hancko",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401882766",
+    "kickoff": "2026-12-20T17:30Z",
+    "state": "post",
+    "homeZh": "阿拉维斯",
+    "homeEn": "Alavés",
+    "awayZh": "埃尔切",
+    "awayEn": "Elche",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "homeScore": 2,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "59'",
+      "scorerZh": "Toni Martínez",
+      "scorerEn": "Toni Martínez",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "71'",
+      "scorerZh": "Lucas Boyé",
+      "scorerEn": "Lucas Boyé",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401882761",
+    "kickoff": "2026-12-20T17:30Z",
+    "state": "post",
+    "homeZh": "赫塔费",
+    "homeEn": "Getafe",
+    "awayZh": "莱万特",
+    "awayEn": "Levante",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "homeScore": 1,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "90'+1'",
+      "scorerZh": "Enes Ünal",
+      "scorerEn": "Enes Ünal",
+      "side": "home",
+      "kind": "点球"
+     }
+    ]
+   },
+   {
+    "eventId": "401882763",
+    "kickoff": "2026-12-20T20:00Z",
+    "state": "post",
+    "homeZh": "拉科鲁尼亚",
+    "homeEn": "Deportivo",
+    "awayZh": "皇家马德里",
+    "awayEn": "Real Madrid",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "homeScore": 0,
+    "awayScore": 3,
+    "goals": [
+     {
+      "clock": "20'",
+      "scorerZh": "Kylian Mbappé",
+      "scorerEn": "Kylian Mbappé",
+      "side": "away",
+      "kind": "点球"
+     },
+     {
+      "clock": "65'",
+      "scorerZh": "Kylian Mbappé",
+      "scorerEn": "Kylian Mbappé",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "78'",
+      "scorerZh": "Jude Bellingham",
+      "scorerEn": "Jude Bellingham",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401882765",
+    "kickoff": "2026-12-21T20:00Z",
+    "state": "post",
+    "homeZh": "毕尔巴鄂竞技",
+    "homeEn": "Athletic",
+    "awayZh": "皇家贝蒂斯",
+    "awayEn": "Betis",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "homeScore": 2,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "10'",
+      "scorerZh": "Nelson Deossa",
+      "scorerEn": "Nelson Deossa",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "49'",
+      "scorerZh": "Robert Navarro",
+      "scorerEn": "Robert Navarro",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "66'",
+      "scorerZh": "Nico Williams",
+      "scorerEn": "Nico Williams",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   }
+  ]
+ }
+}

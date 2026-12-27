@@ -1,0 +1,2074 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401878734",
+ "kickoff": "2026-12-26T15:00Z",
+ "state": "post",
+ "statusText": "已结束",
+ "venue": "Craven Cottage",
+ "city": "London · England",
+ "attendance": 0,
+ "home": {
+  "nameZh": "富勒姆",
+  "nameEn": "Fulham",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
+ },
+ "away": {
+  "nameZh": "布莱顿",
+  "nameEn": "Brighton",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+  "score": 4,
+  "linescores": [
+   1,
+   3
+  ]
+ },
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "6'",
+   "type": "进球",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Jack Hinshelwood"
+   ],
+   "playersEn": [
+    "Jack Hinshelwood"
+   ]
+  },
+  {
+   "clock": "33'",
+   "type": "黄牌",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Diego Gómez"
+   ],
+   "playersEn": [
+    "Diego Gómez"
+   ]
+  },
+  {
+   "clock": "35'",
+   "type": "黄牌",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "Rodrigo Muniz"
+   ],
+   "playersEn": [
+    "Rodrigo Muniz"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "Start Delay",
+   "teamZh": "富勒姆",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "Start Delay",
+   "teamZh": "布莱顿",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+1'",
+   "type": "End Delay",
+   "teamZh": "富勒姆",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+1'",
+   "type": "End Delay",
+   "teamZh": "布莱顿",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+3'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "换人",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "Tom Cairney",
+    "Manuel Ángel"
+   ],
+   "playersEn": [
+    "Tom Cairney",
+    "Manuel Ángel"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "换人",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "César Palacios",
+    "Harrison Reed"
+   ],
+   "playersEn": [
+    "César Palacios",
+    "Harrison Reed"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "50'",
+   "type": "Goal - Volley",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Jack Hinshelwood",
+    "Maxim De Cuyper"
+   ],
+   "playersEn": [
+    "Jack Hinshelwood",
+    "Maxim De Cuyper"
+   ]
+  },
+  {
+   "clock": "57'",
+   "type": "Goal - Volley",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Charalambos Kostoulas",
+    "Olivier Boscagli"
+   ],
+   "playersEn": [
+    "Charalambos Kostoulas",
+    "Olivier Boscagli"
+   ]
+  },
+  {
+   "clock": "62'",
+   "type": "换人",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "Gonzalo García",
+    "Macauley Zepa"
+   ],
+   "playersEn": [
+    "Gonzalo García",
+    "Macauley Zepa"
+   ]
+  },
+  {
+   "clock": "63'",
+   "type": "换人",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Jaouen Hadjam",
+    "Olivier Boscagli"
+   ],
+   "playersEn": [
+    "Jaouen Hadjam",
+    "Olivier Boscagli"
+   ]
+  },
+  {
+   "clock": "70'",
+   "type": "黄牌",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Chema Andrés"
+   ],
+   "playersEn": [
+    "Chema Andrés"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "换人",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Yasin Ayari",
+    "Charalambos Kostoulas"
+   ],
+   "playersEn": [
+    "Yasin Ayari",
+    "Charalambos Kostoulas"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "换人",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Costinha",
+    "Diego Gómez"
+   ],
+   "playersEn": [
+    "Costinha",
+    "Diego Gómez"
+   ]
+  },
+  {
+   "clock": "77'",
+   "type": "换人",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "Hugo Larsson",
+    "Alex Iwobi"
+   ],
+   "playersEn": [
+    "Hugo Larsson",
+    "Alex Iwobi"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "换人",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Yankuba Minteh",
+    "Maxim De Cuyper"
+   ],
+   "playersEn": [
+    "Yankuba Minteh",
+    "Maxim De Cuyper"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "换人",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Mats Wieffer",
+    "Chema Andrés"
+   ],
+   "playersEn": [
+    "Mats Wieffer",
+    "Chema Andrés"
+   ]
+  },
+  {
+   "clock": "83'",
+   "type": "黄牌",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Mats Wieffer"
+   ],
+   "playersEn": [
+    "Mats Wieffer"
+   ]
+  },
+  {
+   "clock": "85'",
+   "type": "黄牌",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "Gonzalo García"
+   ],
+   "playersEn": [
+    "Gonzalo García"
+   ]
+  },
+  {
+   "clock": "90'",
+   "type": "进球",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "Yasin Ayari"
+   ],
+   "playersEn": [
+    "Yasin Ayari"
+   ]
+  },
+  {
+   "clock": "90'+3'",
+   "type": "黄牌",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "Calvin Bassey"
+   ],
+   "playersEn": [
+    "Calvin Bassey"
+   ]
+  },
+  {
+   "clock": "90'+5'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "49.9%",
+   "away": "50.1%",
+   "homePct": 50
+  },
+  {
+   "label": "射门",
+   "home": "4",
+   "away": "21",
+   "homePct": 16
+  },
+  {
+   "label": "射正",
+   "home": "3",
+   "away": "8",
+   "homePct": 27
+  },
+  {
+   "label": "射正率",
+   "home": "80%",
+   "away": "40%",
+   "homePct": 67
+  },
+  {
+   "label": "被封堵射门",
+   "home": "1",
+   "away": "7",
+   "homePct": 12
+  },
+  {
+   "label": "角球",
+   "home": "4",
+   "away": "11",
+   "homePct": 27
+  },
+  {
+   "label": "越位",
+   "home": "3",
+   "away": "1",
+   "homePct": 75
+  },
+  {
+   "label": "犯规",
+   "home": "7",
+   "away": "18",
+   "homePct": 28
+  },
+  {
+   "label": "黄牌",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "4",
+   "away": "3",
+   "homePct": 57
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "395",
+   "away": "382",
+   "homePct": 51
+  },
+  {
+   "label": "传球总数",
+   "home": "473",
+   "away": "474",
+   "homePct": 50
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "80%",
+   "homePct": 50
+  },
+  {
+   "label": "成功传中",
+   "home": "2",
+   "away": "6",
+   "homePct": 25
+  },
+  {
+   "label": "传中总数",
+   "home": "17",
+   "away": "19",
+   "homePct": 47
+  },
+  {
+   "label": "传中成功率",
+   "home": "10%",
+   "away": "30%",
+   "homePct": 25
+  },
+  {
+   "label": "成功长传",
+   "home": "23",
+   "away": "23",
+   "homePct": 50
+  },
+  {
+   "label": "长传总数",
+   "home": "65",
+   "away": "52",
+   "homePct": 56
+  },
+  {
+   "label": "长传成功率",
+   "home": "40%",
+   "away": "40%",
+   "homePct": 50
+  },
+  {
+   "label": "成功抢断",
+   "home": "5",
+   "away": "7",
+   "homePct": 42
+  },
+  {
+   "label": "抢断总数",
+   "home": "8",
+   "away": "11",
+   "homePct": 42
+  },
+  {
+   "label": "抢断成功率",
+   "home": "60%",
+   "away": "60%",
+   "homePct": 50
+  },
+  {
+   "label": "拦截",
+   "home": "13",
+   "away": "8",
+   "homePct": 62
+  },
+  {
+   "label": "成功解围",
+   "home": "33",
+   "away": "26",
+   "homePct": 56
+  },
+  {
+   "label": "解围总数",
+   "home": "33",
+   "away": "26",
+   "homePct": 56
+  }
+ ],
+ "best": [
+  {
+   "teamZh": "富勒姆",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Sander Berge",
+     "playerEn": "Sander Berge",
+     "value": "1"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "David Affengruber",
+     "playerEn": "David Affengruber",
+     "value": "48"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Timothy Castagne",
+     "playerEn": "Timothy Castagne",
+     "value": "14"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Bernd Leno",
+     "playerEn": "Bernd Leno",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "teamZh": "布莱顿",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Olivier Boscagli",
+     "playerEn": "Olivier Boscagli",
+     "value": "5"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Pascal Struijk",
+     "playerEn": "Pascal Struijk",
+     "value": "55"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Luka Vuskovic",
+     "playerEn": "Luka Vuskovic",
+     "value": "13"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Bart Verbruggen",
+     "playerEn": "Bart Verbruggen",
+     "value": "3"
+    }
+   ]
+  }
+ ],
+ "rosters": [
+  {
+   "teamZh": "富勒姆",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "nameZh": "Bernd Leno",
+     "nameEn": "Bernd Leno",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 4,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Calvin Bassey",
+     "nameEn": "Calvin Bassey",
+     "jersey": "3",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "David Affengruber",
+     "nameEn": "David Affengruber",
+     "jersey": "22",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Timothy Castagne",
+     "nameEn": "Timothy Castagne",
+     "jersey": "21",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Kenny Tete",
+     "nameEn": "Kenny Tete",
+     "jersey": "2",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Sander Berge",
+     "nameEn": "Sander Berge",
+     "jersey": "16",
+     "position": "中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Harrison Reed",
+     "nameEn": "Harrison Reed",
+     "jersey": "6",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "César Palacios",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Manuel Ángel",
+     "nameEn": "Manuel Ángel",
+     "jersey": "20",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Tom Cairney",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Rodrigo Muniz",
+     "nameEn": "Rodrigo Muniz",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 5,
+     "offsides": 3,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alex Iwobi",
+     "nameEn": "Alex Iwobi",
+     "jersey": "17",
+     "position": "左前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Hugo Larsson",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Macauley Zepa",
+     "nameEn": "Macauley Zepa",
+     "jersey": "35",
+     "position": "右前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Gonzalo García",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Kevin",
+     "nameEn": "Kevin",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Dino Kaiser",
+     "nameEn": "Dino Kaiser",
+     "jersey": "37",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Tom Cairney",
+     "nameEn": "Tom Cairney",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Hugo Larsson",
+     "nameEn": "Hugo Larsson",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Gonzalo García",
+     "nameEn": "Gonzalo García",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Joachim Andersen",
+     "nameEn": "Joachim Andersen",
+     "jersey": "5",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Emile Smith Rowe",
+     "nameEn": "Emile Smith Rowe",
+     "jersey": "32",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Jorge Cuenca",
+     "nameEn": "Jorge Cuenca",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "César Palacios",
+     "nameEn": "César Palacios",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "布莱顿",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "Bart Verbruggen",
+     "nameEn": "Bart Verbruggen",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pascal Struijk",
+     "nameEn": "Pascal Struijk",
+     "jersey": "4",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Luka Vuskovic",
+     "nameEn": "Luka Vuskovic",
+     "jersey": "44",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Olivier Boscagli",
+     "nameEn": "Olivier Boscagli",
+     "jersey": "21",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Jaouen Hadjam",
+     "goals": 0,
+     "assists": 1,
+     "shots": 5,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ferdi Kadioglu",
+     "nameEn": "Ferdi Kadioglu",
+     "jersey": "24",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jack Hinshelwood",
+     "nameEn": "Jack Hinshelwood",
+     "jersey": "8",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 2,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pascal Gross",
+     "nameEn": "Pascal Gross",
+     "jersey": "13",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Chema Andrés",
+     "nameEn": "Chema Andrés",
+     "jersey": "14",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Mats Wieffer",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Charalambos Kostoulas",
+     "nameEn": "Charalambos Kostoulas",
+     "jersey": "19",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Yasin Ayari",
+     "goals": 1,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 2,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Maxim De Cuyper",
+     "nameEn": "Maxim De Cuyper",
+     "jersey": "29",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Yankuba Minteh",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Diego Gómez",
+     "nameEn": "Diego Gómez",
+     "jersey": "25",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Costinha",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Georginio Rutter",
+     "nameEn": "Georginio Rutter",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Yasin Ayari",
+     "nameEn": "Yasin Ayari",
+     "jersey": "26",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Yankuba Minteh",
+     "nameEn": "Yankuba Minteh",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jaouen Hadjam",
+     "nameEn": "Jaouen Hadjam",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jason Steele",
+     "nameEn": "Jason Steele",
+     "jersey": "23",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Ibrahim Osman",
+     "nameEn": "Ibrahim Osman",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Mats Wieffer",
+     "nameEn": "Mats Wieffer",
+     "jersey": "27",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Costinha",
+     "nameEn": "Costinha",
+     "jersey": "20",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Michael Svoboda",
+     "nameEn": "Michael Svoboda",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
+ "form": [
+  {
+   "teamZh": "富勒姆",
+   "games": [
+    {
+     "date": "2026-11-29T14:05Z",
+     "opponentZh": "AFC Bournemouth",
+     "score": "2-1",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-03T20:00Z",
+     "opponentZh": "热刺",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-06T14:00Z",
+     "opponentZh": "埃弗顿",
+     "score": "2-2",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-12T15:00Z",
+     "opponentZh": "布伦特福德",
+     "score": "2-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T15:00Z",
+     "opponentZh": "利兹联",
+     "score": "3-0",
+     "result": "负",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "布莱顿",
+   "games": [
+    {
+     "date": "2026-12-05T17:30Z",
+     "opponentZh": "诺丁汉森林",
+     "score": "0-0",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-10T20:00Z",
+     "opponentZh": "摩纳哥",
+     "score": "2-2",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T14:00Z",
+     "opponentZh": "埃弗顿",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-17T20:00Z",
+     "opponentZh": "帕纳辛奈科斯",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T14:00Z",
+     "opponentZh": "伊普斯维奇",
+     "score": "4-0",
+     "result": "胜",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-01-24T15:00:00Z",
+   "homeZh": "富勒姆",
+   "awayZh": "布莱顿",
+   "homeScore": "2",
+   "awayScore": "1"
+  },
+  {
+   "date": "2025-08-16T14:00:00Z",
+   "homeZh": "布莱顿",
+   "awayZh": "富勒姆",
+   "homeScore": "1",
+   "awayScore": "1"
+  },
+  {
+   "date": "2025-03-08T15:00:00Z",
+   "homeZh": "布莱顿",
+   "awayZh": "富勒姆",
+   "homeScore": "2",
+   "awayScore": "1"
+  },
+  {
+   "date": "2024-12-05T19:30:00Z",
+   "homeZh": "富勒姆",
+   "awayZh": "布莱顿",
+   "homeScore": "3",
+   "awayScore": "1"
+  },
+  {
+   "date": "2024-03-02T15:00:00Z",
+   "homeZh": "富勒姆",
+   "awayZh": "布莱顿",
+   "homeScore": "3",
+   "awayScore": "0"
+  }
+ ],
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "3'",
+   "text": "Corner, Fulham. Conceded by Luka Vuskovic."
+  },
+  {
+   "clock": "5'",
+   "text": "Foul by David Affengruber (Fulham)."
+  },
+  {
+   "clock": "5'",
+   "text": "Olivier Boscagli (Brighton and Hove Albion) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "6'",
+   "text": "Goal! Fulham 0, Brighton and Hove Albion 1. Jack Hinshelwood (Brighton and Hove Albion) right footed shot from the centre of the box to the bottom left corner."
+  },
+  {
+   "clock": "8'",
+   "text": "Manuel Ángel (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "8'",
+   "text": "Foul by Pascal Struijk (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "10'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Calvin Bassey."
+  },
+  {
+   "clock": "10'",
+   "text": "Attempt saved. Charalampos Kostoulas (Brighton and Hove Albion) header from the right side of the six yard box is saved in the top right corner by Bernd Leno (Fulham). Assisted by Maxim De Cuyper with a cross."
+  },
+  {
+   "clock": "10'",
+   "text": "Attempt saved. Olivier Boscagli (Brighton and Hove Albion) header from the centre of the box is saved in the bottom left corner by Bernd Leno (Fulham)."
+  },
+  {
+   "clock": "13'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Sander Berge."
+  },
+  {
+   "clock": "14'",
+   "text": "Rodrigo Muniz (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "14'",
+   "text": "Foul by Diego Gómez (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "14'",
+   "text": "Offside, Fulham. Rodrigo Muniz is caught offside."
+  },
+  {
+   "clock": "16'",
+   "text": "Foul by Sander Berge (Fulham)."
+  },
+  {
+   "clock": "16'",
+   "text": "Olivier Boscagli (Brighton and Hove Albion) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "17'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Kenny Tete."
+  },
+  {
+   "clock": "17'",
+   "text": "Attempt blocked. Chema Andrés (Brighton and Hove Albion) header from the centre of the box is blocked."
+  },
+  {
+   "clock": "18'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by David Affengruber."
+  },
+  {
+   "clock": "18'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Kenny Tete."
+  },
+  {
+   "clock": "19'",
+   "text": "Attempt blocked. Pascal Struijk (Brighton and Hove Albion) header from very close range is blocked. Assisted by Maxim De Cuyper with a cross."
+  },
+  {
+   "clock": "19'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Sander Berge."
+  },
+  {
+   "clock": "19'",
+   "text": "Attempt missed. Charalampos Kostoulas (Brighton and Hove Albion) header from the right side of the six yard box misses to the left. Assisted by Maxim De Cuyper with a cross following a corner."
+  },
+  {
+   "clock": "21'",
+   "text": "Timothy Castagne (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "21'",
+   "text": "Foul by Charalampos Kostoulas (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "24'",
+   "text": "Rodrigo Muniz (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "24'",
+   "text": "Foul by Pascal Struijk (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "26'",
+   "text": "Attempt blocked. Olivier Boscagli (Brighton and Hove Albion) right footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "28'",
+   "text": "Corner, Fulham. Conceded by Pascal Struijk."
+  },
+  {
+   "clock": "31'",
+   "text": "Rodrigo Muniz (Fulham) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "31'",
+   "text": "Foul by Luka Vuskovic (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "32'",
+   "text": "Attempt blocked. Charalampos Kostoulas (Brighton and Hove Albion) right footed shot from outside the box is blocked. Assisted by Pascal Groß."
+  },
+  {
+   "clock": "32'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Kenny Tete."
+  },
+  {
+   "clock": "33'",
+   "text": "Attempt missed. Olivier Boscagli (Brighton and Hove Albion) left footed shot from the centre of the box misses to the right following a corner."
+  },
+  {
+   "clock": "33'",
+   "text": "Attempt blocked. Ferdi Kadıoğlu (Brighton and Hove Albion) right footed shot from outside the box is blocked. Assisted by Diego Gómez."
+  },
+  {
+   "clock": "33'",
+   "text": "Rodrigo Muniz (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "33'",
+   "text": "Foul by Ferdi Kadıoğlu (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "33'",
+   "text": "Diego Gómez (Brighton and Hove Albion) is shown the yellow card."
+  },
+  {
+   "clock": "34'",
+   "text": "Attempt blocked. Pascal Struijk (Brighton and Hove Albion) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "34'",
+   "text": "Foul by Manuel Ángel (Fulham)."
+  },
+  {
+   "clock": "34'",
+   "text": "Chema Andrés (Brighton and Hove Albion) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "35'",
+   "text": "Rodrigo Muniz (Fulham) is shown the yellow card."
+  },
+  {
+   "clock": "36'",
+   "text": "David Affengruber (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "36'",
+   "text": "Foul by Charalampos Kostoulas (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "40'",
+   "text": "Attempt missed. Olivier Boscagli (Brighton and Hove Albion) left footed shot from the centre of the box misses to the right. Assisted by Diego Gómez."
+  },
+  {
+   "clock": "43'",
+   "text": "Kenny Tete (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "43'",
+   "text": "Foul by Jack Hinshelwood (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "43'",
+   "text": "Rodrigo Muniz (Fulham) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "43'",
+   "text": "Foul by Luka Vuskovic (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "44'",
+   "text": "Calvin Bassey (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "44'",
+   "text": "Foul by Charalampos Kostoulas (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "45'",
+   "text": "Delay in match because of an injury Calvin Bassey (Fulham)."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Fourth official has announced 2 minutes of added time."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "First Half ends, Fulham 0, Brighton and Hove Albion 1."
+  },
+  {
+   "clock": "45'",
+   "text": "Substitution, Fulham. Tom Cairney replaces Manuel Ángel."
+  },
+  {
+   "clock": "45'",
+   "text": "Substitution, Fulham. César Palacios replaces Harrison Reed."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Fulham 0, Brighton and Hove Albion 1."
+  },
+  {
+   "clock": "50'",
+   "text": "Goal! Fulham 0, Brighton and Hove Albion 2. Jack Hinshelwood (Brighton and Hove Albion) right footed shot from the centre of the box to the high centre of the goal. Assisted by Maxim De Cuyper."
+  },
+  {
+   "clock": "51'",
+   "text": "Calvin Bassey (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "51'",
+   "text": "Foul by Diego Gómez (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "52'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Timothy Castagne."
+  },
+  {
+   "clock": "53'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Bernd Leno."
+  },
+  {
+   "clock": "54'",
+   "text": "Attempt blocked. Olivier Boscagli (Brighton and Hove Albion) left footed shot from the centre of the box is blocked. Assisted by Pascal Groß."
+  },
+  {
+   "clock": "54'",
+   "text": "Offside, Brighton and Hove Albion. Pascal Struijk is caught offside."
+  },
+  {
+   "clock": "56'",
+   "text": "Attempt blocked. Alex Iwobi (Fulham) right footed shot from the right side of the box is blocked. Assisted by César Palacios."
+  },
+  {
+   "clock": "56'",
+   "text": "Attempt saved. Tom Cairney (Fulham) left footed shot from outside the box is saved in the centre of the goal by Bart Verbruggen (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "57'",
+   "text": "Goal! Fulham 0, Brighton and Hove Albion 3. Charalampos Kostoulas (Brighton and Hove Albion) right footed shot from the right side of the six yard box to the centre of the goal. Assisted by Olivier Boscagli with a cross following a fast break."
+  },
+  {
+   "clock": "62'",
+   "text": "Foul by César Palacios (Fulham)."
+  },
+  {
+   "clock": "62'",
+   "text": "Luka Vuskovic (Brighton and Hove Albion) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "62'",
+   "text": "Substitution, Fulham. Gonzalo García replaces Macaulay Zepa."
+  },
+  {
+   "clock": "63'",
+   "text": "Sander Berge (Fulham) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "63'",
+   "text": "Foul by Ferdi Kadıoğlu (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "63'",
+   "text": "Substitution, Brighton and Hove Albion. Jaouen Hadjam replaces Olivier Boscagli."
+  },
+  {
+   "clock": "65'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by David Affengruber."
+  },
+  {
+   "clock": "66'",
+   "text": "Attempt missed. Luka Vuskovic (Brighton and Hove Albion) header from the centre of the box misses to the left. Assisted by Maxim De Cuyper with a cross following a corner."
+  },
+  {
+   "clock": "66'",
+   "text": "Attempt saved. Chema Andrés (Brighton and Hove Albion) right footed shot from very close range is saved in the bottom left corner by Bernd Leno (Fulham)."
+  },
+  {
+   "clock": "66'",
+   "text": "Tom Cairney (Fulham) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "66'",
+   "text": "Foul by Pascal Groß (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "69'",
+   "text": "Attempt saved. Pascal Groß (Brighton and Hove Albion) right footed shot from the centre of the box is saved in the centre of the goal by Bernd Leno (Fulham). Assisted by Charalampos Kostoulas with a through ball."
+  },
+  {
+   "clock": "70'",
+   "text": "César Palacios (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "70'",
+   "text": "Foul by Chema Andrés (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "70'",
+   "text": "Chema Andrés (Brighton and Hove Albion) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "71'",
+   "text": "Substitution, Brighton and Hove Albion. Yasin Ayari replaces Charalampos Kostoulas."
+  },
+  {
+   "clock": "71'",
+   "text": "Substitution, Brighton and Hove Albion. Costinha replaces Diego Gómez."
+  },
+  {
+   "clock": "73'",
+   "text": "Handball by Yasin Ayari (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "74'",
+   "text": "Corner, Fulham. Conceded by Maxim De Cuyper."
+  },
+  {
+   "clock": "75'",
+   "text": "Foul by Ferdi Kadıoğlu (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "75'",
+   "text": "Alex Iwobi (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "77'",
+   "text": "Substitution, Fulham. Hugo Larsson replaces Alex Iwobi."
+  },
+  {
+   "clock": "77'",
+   "text": "Offside, Fulham. Rodrigo Muniz is caught offside."
+  },
+  {
+   "clock": "78'",
+   "text": "Jack Hinshelwood (Brighton and Hove Albion) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "78'",
+   "text": "Foul by David Affengruber (Fulham)."
+  },
+  {
+   "clock": "79'",
+   "text": "Offside, Fulham. Rodrigo Muniz is caught offside."
+  },
+  {
+   "clock": "80'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Calvin Bassey."
+  },
+  {
+   "clock": "81'",
+   "text": "Substitution, Brighton and Hove Albion. Yankuba Minteh replaces Maxim De Cuyper."
+  },
+  {
+   "clock": "81'",
+   "text": "Substitution, Brighton and Hove Albion. Mats Wieffer replaces Chema Andrés."
+  },
+  {
+   "clock": "83'",
+   "text": "Tom Cairney (Fulham) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "83'",
+   "text": "Foul by Mats Wieffer (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "83'",
+   "text": "Mats Wieffer (Brighton and Hove Albion) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "84'",
+   "text": "Foul by Gonzalo García (Fulham)."
+  },
+  {
+   "clock": "84'",
+   "text": "Jaouen Hadjam (Brighton and Hove Albion) wins a free kick on the left wing."
+  },
+  {
+   "clock": "85'",
+   "text": "Gonzalo García (Fulham) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "86'",
+   "text": "Attempt missed. Jack Hinshelwood (Brighton and Hove Albion) right footed shot from the right side of the box is high and wide to the right. Assisted by Yankuba Minteh."
+  },
+  {
+   "clock": "87'",
+   "text": "Handball by Mats Wieffer (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "88'",
+   "text": "Attempt saved. Sander Berge (Fulham) right footed shot from outside the box is saved in the centre of the goal by Bart Verbruggen (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "90'",
+   "text": "Attempt missed. Yasin Ayari (Brighton and Hove Albion) right footed shot from the centre of the box misses to the left. Assisted by Ferdi Kadıoğlu with a headed pass."
+  },
+  {
+   "clock": "90'",
+   "text": "Goal! Fulham 0, Brighton and Hove Albion 4. Yasin Ayari (Brighton and Hove Albion) right footed shot from very close range to the top right corner."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Fourth official has announced 4 minutes of added time."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Foul by Calvin Bassey (Fulham)."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Yasin Ayari (Brighton and Hove Albion) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Calvin Bassey (Fulham) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Attempt saved. Hugo Larsson (Fulham) left footed shot from the left side of the six yard box is saved in the centre of the goal by Bart Verbruggen (Brighton and Hove Albion). Assisted by César Palacios."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Corner, Fulham. Conceded by Luka Vuskovic."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Second Half ends, Fulham 0, Brighton and Hove Albion 4."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Fulham 0, Brighton and Hove Albion 4."
+  }
+ ],
+ "generatedAt": "2026-12-28T00:52:47.998795+08:00"
+}

@@ -1,0 +1,1958 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401878737",
+ "kickoff": "2026-12-26T12:30Z",
+ "state": "post",
+ "statusText": "已结束",
+ "venue": "Villa Park",
+ "city": "Birmingham · England",
+ "attendance": 36701,
+ "home": {
+  "nameZh": "阿斯顿维拉",
+  "nameEn": "Aston Villa",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "score": 2,
+  "linescores": [
+   2,
+   0
+  ]
+ },
+ "away": {
+  "nameZh": "利兹联",
+  "nameEn": "Leeds",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
+ },
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "16'",
+   "type": "进球",
+   "teamZh": "阿斯顿维拉",
+   "playersZh": [
+    "Nicolas Jackson",
+    "Johan Manzambi"
+   ],
+   "playersEn": [
+    "Nicolas Jackson",
+    "Johan Manzambi"
+   ]
+  },
+  {
+   "clock": "23'",
+   "type": "黄牌",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "Melvin Bard"
+   ],
+   "playersEn": [
+    "Melvin Bard"
+   ]
+  },
+  {
+   "clock": "28'",
+   "type": "乌龙球",
+   "teamZh": "阿斯顿维拉",
+   "playersZh": [
+    "Ilia Gruev"
+   ],
+   "playersEn": [
+    "Ilia Gruev"
+   ]
+  },
+  {
+   "clock": "31'",
+   "type": "黄牌",
+   "teamZh": "阿斯顿维拉",
+   "playersZh": [
+    "Matty Cash"
+   ],
+   "playersEn": [
+    "Matty Cash"
+   ]
+  },
+  {
+   "clock": "45'+1'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "59'",
+   "type": "黄牌",
+   "teamZh": "阿斯顿维拉",
+   "playersZh": [
+    "Boubacar Kamara"
+   ],
+   "playersEn": [
+    "Boubacar Kamara"
+   ]
+  },
+  {
+   "clock": "62'",
+   "type": "换人",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "Noah Okafor",
+    "Ilia Gruev"
+   ],
+   "playersEn": [
+    "Noah Okafor",
+    "Ilia Gruev"
+   ]
+  },
+  {
+   "clock": "62'",
+   "type": "换人",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "Daniel James",
+    "Melvin Bard"
+   ],
+   "playersEn": [
+    "Daniel James",
+    "Melvin Bard"
+   ]
+  },
+  {
+   "clock": "66'",
+   "type": "换人",
+   "teamZh": "阿斯顿维拉",
+   "playersZh": [
+    "Aaron Wan-Bissaka",
+    "Matty Cash"
+   ],
+   "playersEn": [
+    "Aaron Wan-Bissaka",
+    "Matty Cash"
+   ]
+  },
+  {
+   "clock": "66'",
+   "type": "换人",
+   "teamZh": "阿斯顿维拉",
+   "playersZh": [
+    "Ibrahim Mbaye",
+    "Emiliano Buendía"
+   ],
+   "playersEn": [
+    "Ibrahim Mbaye",
+    "Emiliano Buendía"
+   ]
+  },
+  {
+   "clock": "74'",
+   "type": "换人",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "Lukas Nmecha",
+    "Harry Wilson"
+   ],
+   "playersEn": [
+    "Lukas Nmecha",
+    "Harry Wilson"
+   ]
+  },
+  {
+   "clock": "75'",
+   "type": "黄牌",
+   "teamZh": "阿斯顿维拉",
+   "playersZh": [
+    "Ross Barkley"
+   ],
+   "playersEn": [
+    "Ross Barkley"
+   ]
+  },
+  {
+   "clock": "77'",
+   "type": "换人",
+   "teamZh": "阿斯顿维拉",
+   "playersZh": [
+    "Brian Madjo",
+    "Nicolas Jackson"
+   ],
+   "playersEn": [
+    "Brian Madjo",
+    "Nicolas Jackson"
+   ]
+  },
+  {
+   "clock": "78'",
+   "type": "黄牌",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "Noah Okafor"
+   ],
+   "playersEn": [
+    "Noah Okafor"
+   ]
+  },
+  {
+   "clock": "90'+2'",
+   "type": "换人",
+   "teamZh": "阿斯顿维拉",
+   "playersZh": [
+    "Matteo Ruggeri",
+    "Ian Maatsen"
+   ],
+   "playersEn": [
+    "Matteo Ruggeri",
+    "Ian Maatsen"
+   ]
+  },
+  {
+   "clock": "90'+2'",
+   "type": "换人",
+   "teamZh": "阿斯顿维拉",
+   "playersZh": [
+    "George Hemmings",
+    "John McGinn"
+   ],
+   "playersEn": [
+    "George Hemmings",
+    "John McGinn"
+   ]
+  },
+  {
+   "clock": "90'+4'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "58.9%",
+   "away": "41.1%",
+   "homePct": 59
+  },
+  {
+   "label": "射门",
+   "home": "19",
+   "away": "9",
+   "homePct": 68
+  },
+  {
+   "label": "射正",
+   "home": "6",
+   "away": "4",
+   "homePct": 60
+  },
+  {
+   "label": "射正率",
+   "home": "30%",
+   "away": "40%",
+   "homePct": 43
+  },
+  {
+   "label": "被封堵射门",
+   "home": "7",
+   "away": "1",
+   "homePct": 88
+  },
+  {
+   "label": "角球",
+   "home": "5",
+   "away": "5",
+   "homePct": 50
+  },
+  {
+   "label": "越位",
+   "home": "1",
+   "away": "2",
+   "homePct": 33
+  },
+  {
+   "label": "犯规",
+   "home": "9",
+   "away": "13",
+   "homePct": 41
+  },
+  {
+   "label": "黄牌",
+   "home": "3",
+   "away": "2",
+   "homePct": 60
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "4",
+   "away": "5",
+   "homePct": 44
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "499",
+   "away": "330",
+   "homePct": 60
+  },
+  {
+   "label": "传球总数",
+   "home": "570",
+   "away": "394",
+   "homePct": 59
+  },
+  {
+   "label": "传球成功率",
+   "home": "90%",
+   "away": "80%",
+   "homePct": 53
+  },
+  {
+   "label": "成功传中",
+   "home": "2",
+   "away": "1",
+   "homePct": 67
+  },
+  {
+   "label": "传中总数",
+   "home": "15",
+   "away": "18",
+   "homePct": 45
+  },
+  {
+   "label": "传中成功率",
+   "home": "10%",
+   "away": "10%",
+   "homePct": 50
+  },
+  {
+   "label": "成功长传",
+   "home": "31",
+   "away": "17",
+   "homePct": 65
+  },
+  {
+   "label": "长传总数",
+   "home": "60",
+   "away": "41",
+   "homePct": 59
+  },
+  {
+   "label": "长传成功率",
+   "home": "50%",
+   "away": "40%",
+   "homePct": 56
+  },
+  {
+   "label": "成功抢断",
+   "home": "7",
+   "away": "12",
+   "homePct": 37
+  },
+  {
+   "label": "抢断总数",
+   "home": "12",
+   "away": "19",
+   "homePct": 39
+  },
+  {
+   "label": "抢断成功率",
+   "home": "60%",
+   "away": "60%",
+   "homePct": 50
+  },
+  {
+   "label": "拦截",
+   "home": "6",
+   "away": "12",
+   "homePct": 33
+  },
+  {
+   "label": "成功解围",
+   "home": "12",
+   "away": "19",
+   "homePct": 39
+  },
+  {
+   "label": "解围总数",
+   "home": "12",
+   "away": "19",
+   "homePct": 39
+  }
+ ],
+ "best": [
+  {
+   "teamZh": "阿斯顿维拉",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Johan Manzambi",
+     "playerEn": "Johan Manzambi",
+     "value": "5"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Ross Barkley",
+     "playerEn": "Ross Barkley",
+     "value": "89"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Tyrone Mings",
+     "playerEn": "Tyrone Mings",
+     "value": "14"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Zion Suzuki",
+     "playerEn": "Zion Suzuki",
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "teamZh": "利兹联",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Jayden Bogle",
+     "playerEn": "Jayden Bogle",
+     "value": "3"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Tarik Muharemovic",
+     "playerEn": "Tarik Muharemovic",
+     "value": "60"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Jayden Bogle",
+     "playerEn": "Jayden Bogle",
+     "value": "14"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "James Trafford",
+     "playerEn": "James Trafford",
+     "value": "5"
+    }
+   ]
+  }
+ ],
+ "rosters": [
+  {
+   "teamZh": "阿斯顿维拉",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "Zion Suzuki",
+     "nameEn": "Zion Suzuki",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 4,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Tyrone Mings",
+     "nameEn": "Tyrone Mings",
+     "jersey": "5",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Taylor Harwood-Bellis",
+     "nameEn": "Taylor Harwood-Bellis",
+     "jersey": "4",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ian Maatsen",
+     "nameEn": "Ian Maatsen",
+     "jersey": "22",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Matteo Ruggeri",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Matty Cash",
+     "nameEn": "Matty Cash",
+     "jersey": "2",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Aaron Wan-Bissaka",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Emiliano Buendía",
+     "nameEn": "Emiliano Buendía",
+     "jersey": "10",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Ibrahim Mbaye",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ross Barkley",
+     "nameEn": "Ross Barkley",
+     "jersey": "6",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Boubacar Kamara",
+     "nameEn": "Boubacar Kamara",
+     "jersey": "8",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Nicolas Jackson",
+     "nameEn": "Nicolas Jackson",
+     "jersey": "11",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Brian Madjo",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Johan Manzambi",
+     "nameEn": "Johan Manzambi",
+     "jersey": "44",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 5,
+     "shotsOnTarget": 2,
+     "fouls": 1,
+     "foulsSuffered": 4,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "John McGinn",
+     "nameEn": "John McGinn",
+     "jersey": "7",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "George Hemmings",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 4,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "George Hemmings",
+     "nameEn": "George Hemmings",
+     "jersey": "53",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Brian Madjo",
+     "nameEn": "Brian Madjo",
+     "jersey": "39",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Aaron Wan-Bissaka",
+     "nameEn": "Aaron Wan-Bissaka",
+     "jersey": "29",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Marco Bizot",
+     "nameEn": "Marco Bizot",
+     "jersey": "40",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Pau Torres",
+     "nameEn": "Pau Torres",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Lamare Bogarde",
+     "nameEn": "Lamare Bogarde",
+     "jersey": "26",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Modou Cissé",
+     "nameEn": "Modou Cissé",
+     "jersey": "48",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Matteo Ruggeri",
+     "nameEn": "Matteo Ruggeri",
+     "jersey": "13",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ibrahim Mbaye",
+     "nameEn": "Ibrahim Mbaye",
+     "jersey": "19",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "利兹联",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "nameZh": "James Trafford",
+     "nameEn": "James Trafford",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 5,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Nico Elvedi",
+     "nameEn": "Nico Elvedi",
+     "jersey": "30",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Tarik Muharemovic",
+     "nameEn": "Tarik Muharemovic",
+     "jersey": "5",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "James Justin",
+     "nameEn": "James Justin",
+     "jersey": "24",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ao Tanaka",
+     "nameEn": "Ao Tanaka",
+     "jersey": "22",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ilia Gruev",
+     "nameEn": "Ilia Gruev",
+     "jersey": "44",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Noah Okafor",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 1,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Melvin Bard",
+     "nameEn": "Melvin Bard",
+     "jersey": "26",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Daniel James",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jayden Bogle",
+     "nameEn": "Jayden Bogle",
+     "jersey": "2",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 3,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dominic Calvert-Lewin",
+     "nameEn": "Dominic Calvert-Lewin",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Harry Wilson",
+     "nameEn": "Harry Wilson",
+     "jersey": "10",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Lukas Nmecha",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Sean Longstaff",
+     "nameEn": "Sean Longstaff",
+     "jersey": "8",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Daniel James",
+     "nameEn": "Daniel James",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Callum Mills",
+     "nameEn": "Callum Mills",
+     "jersey": "72",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Michael Zetterer",
+     "nameEn": "Michael Zetterer",
+     "jersey": "16",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Jaka Bijol",
+     "nameEn": "Jaka Bijol",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Lukas Nmecha",
+     "nameEn": "Lukas Nmecha",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Joe Rodon",
+     "nameEn": "Joe Rodon",
+     "jersey": "6",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Alfie Cresswell",
+     "nameEn": "Alfie Cresswell",
+     "jersey": "50",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Jean-Mattéo Bahoya",
+     "nameEn": "Jean-Mattéo Bahoya",
+     "jersey": "23",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Noah Okafor",
+     "nameEn": "Noah Okafor",
+     "jersey": "19",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  }
+ ],
+ "form": [
+  {
+   "teamZh": "阿斯顿维拉",
+   "games": [
+    {
+     "date": "2026-12-02T20:15Z",
+     "opponentZh": "埃弗顿",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-05T15:00Z",
+     "opponentZh": "水晶宫",
+     "score": "3-3",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-08T20:00Z",
+     "opponentZh": "巴黎圣日耳曼",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T16:30Z",
+     "opponentZh": "考文垂",
+     "score": "6-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-21T20:00Z",
+     "opponentZh": "切尔西",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "利兹联",
+   "games": [
+    {
+     "date": "2026-11-28T15:00Z",
+     "opponentZh": "考文垂",
+     "score": "3-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-02T19:30Z",
+     "opponentZh": "曼城",
+     "score": "2-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-05T15:00Z",
+     "opponentZh": "伊普斯维奇",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T15:00Z",
+     "opponentZh": "利物浦",
+     "score": "0-0",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-19T15:00Z",
+     "opponentZh": "富勒姆",
+     "score": "3-0",
+     "result": "胜",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-02-21T15:00:00Z",
+   "homeZh": "阿斯顿维拉",
+   "awayZh": "利兹联",
+   "homeScore": "1",
+   "awayScore": "1"
+  },
+  {
+   "date": "2025-11-23T14:00:00Z",
+   "homeZh": "利兹联",
+   "awayZh": "阿斯顿维拉",
+   "homeScore": "1",
+   "awayScore": "2"
+  },
+  {
+   "date": "2023-01-13T20:00:00Z",
+   "homeZh": "阿斯顿维拉",
+   "awayZh": "利兹联",
+   "homeScore": "2",
+   "awayScore": "1"
+  },
+  {
+   "date": "2022-10-02T15:30:00Z",
+   "homeZh": "利兹联",
+   "awayZh": "阿斯顿维拉",
+   "homeScore": "0",
+   "awayScore": "0"
+  },
+  {
+   "date": "2022-07-17T04:30:00Z",
+   "homeZh": "阿斯顿维拉",
+   "awayZh": "利兹联",
+   "homeScore": "1",
+   "awayScore": "0"
+  }
+ ],
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "1'",
+   "text": "Corner, Leeds United. Conceded by Tyrone Mings."
+  },
+  {
+   "clock": "2'",
+   "text": "Johan Manzambi (Aston Villa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "2'",
+   "text": "Foul by James Justin (Leeds United)."
+  },
+  {
+   "clock": "3'",
+   "text": "Foul by James Justin (Leeds United)."
+  },
+  {
+   "clock": "3'",
+   "text": "Johan Manzambi (Aston Villa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "4'",
+   "text": "Foul by Tarik Muharemovic (Leeds United)."
+  },
+  {
+   "clock": "4'",
+   "text": "John McGinn (Aston Villa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "10'",
+   "text": "Attempt missed. Matty Cash (Aston Villa) right footed shot from the centre of the box misses to the right. Assisted by Emiliano Buendía."
+  },
+  {
+   "clock": "16'",
+   "text": "Goal! Aston Villa 1, Leeds United 0. Nicolas Jackson (Aston Villa) left footed shot from the centre of the box to the bottom left corner. Assisted by Johan Manzambi following a fast break."
+  },
+  {
+   "clock": "19'",
+   "text": "Foul by Melvin Bard (Leeds United)."
+  },
+  {
+   "clock": "19'",
+   "text": "John McGinn (Aston Villa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "19'",
+   "text": "Foul by Harry Wilson (Leeds United)."
+  },
+  {
+   "clock": "19'",
+   "text": "John McGinn (Aston Villa) wins a free kick on the right wing."
+  },
+  {
+   "clock": "23'",
+   "text": "Foul by Melvin Bard (Leeds United)."
+  },
+  {
+   "clock": "23'",
+   "text": "John McGinn (Aston Villa) wins a free kick on the right wing."
+  },
+  {
+   "clock": "23'",
+   "text": "Melvin Bard (Leeds United) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "25'",
+   "text": "Offside, Leeds United. Dominic Calvert-Lewin is caught offside."
+  },
+  {
+   "clock": "26'",
+   "text": "Attempt missed. Johan Manzambi (Aston Villa) right footed shot from outside the box is too high. Assisted by Emiliano Buendía."
+  },
+  {
+   "clock": "28'",
+   "text": "Own Goal by Ilia Gruev, Leeds United. Aston Villa 2, Leeds United 0."
+  },
+  {
+   "clock": "29'",
+   "text": "Tarik Muharemovic (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "29'",
+   "text": "Foul by John McGinn (Aston Villa)."
+  },
+  {
+   "clock": "30'",
+   "text": "Attempt missed. Ian Maatsen (Aston Villa) left footed shot from the left side of the box misses to the right. Assisted by Ross Barkley."
+  },
+  {
+   "clock": "31'",
+   "text": "Harry Wilson (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "31'",
+   "text": "Foul by Matty Cash (Aston Villa)."
+  },
+  {
+   "clock": "31'",
+   "text": "Matty Cash (Aston Villa) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "34'",
+   "text": "Offside, Leeds United. James Justin is caught offside."
+  },
+  {
+   "clock": "40'",
+   "text": "Attempt saved. Harry Wilson (Leeds United) left footed shot from outside the box is saved in the centre of the goal by Zion Suzuki (Aston Villa). Assisted by Ao Tanaka."
+  },
+  {
+   "clock": "41'",
+   "text": "Foul by Jayden Bogle (Leeds United)."
+  },
+  {
+   "clock": "41'",
+   "text": "Ian Maatsen (Aston Villa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "43'",
+   "text": "Corner, Aston Villa. Conceded by Melvin Bard."
+  },
+  {
+   "clock": "44'",
+   "text": "Attempt blocked. John McGinn (Aston Villa) left footed shot from outside the box is blocked. Assisted by Emiliano Buendía."
+  },
+  {
+   "clock": "44'",
+   "text": "Corner, Aston Villa. Conceded by Melvin Bard."
+  },
+  {
+   "clock": "44'",
+   "text": "Attempt blocked. Emiliano Buendía (Aston Villa) left footed shot from the right side of the box is blocked. Assisted by Ian Maatsen."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt blocked. John McGinn (Aston Villa) left footed shot from outside the box is blocked. Assisted by Matty Cash."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt blocked. John McGinn (Aston Villa) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "First Half ends, Aston Villa 2, Leeds United 0."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Aston Villa 2, Leeds United 0."
+  },
+  {
+   "clock": "47'",
+   "text": "Corner, Leeds United. Conceded by Matty Cash."
+  },
+  {
+   "clock": "48'",
+   "text": "Attempt saved. Jayden Bogle (Leeds United) right footed shot from outside the box is saved in the centre of the goal by Zion Suzuki (Aston Villa)."
+  },
+  {
+   "clock": "50'",
+   "text": "Foul by Jayden Bogle (Leeds United)."
+  },
+  {
+   "clock": "50'",
+   "text": "Johan Manzambi (Aston Villa) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "51'",
+   "text": "Corner, Aston Villa. Conceded by James Justin."
+  },
+  {
+   "clock": "52'",
+   "text": "Attempt saved. Taylor Harwood-Bellis (Aston Villa) header from the centre of the box is saved in the bottom right corner by James Trafford (Leeds United). Assisted by Emiliano Buendía with a cross."
+  },
+  {
+   "clock": "55'",
+   "text": "Attempt missed. Tarik Muharemovic (Leeds United) header from the centre of the box is close, but misses to the left. Assisted by Jayden Bogle."
+  },
+  {
+   "clock": "59'",
+   "text": "Attempt blocked. Ross Barkley (Aston Villa) right footed shot from outside the box is blocked. Assisted by Ian Maatsen."
+  },
+  {
+   "clock": "59'",
+   "text": "Harry Wilson (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "59'",
+   "text": "Foul by Boubacar Kamara (Aston Villa)."
+  },
+  {
+   "clock": "59'",
+   "text": "Boubacar Kamara (Aston Villa) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "61'",
+   "text": "Attempt blocked. Harry Wilson (Leeds United) left footed shot from the centre of the box is blocked. Assisted by Dominic Calvert-Lewin."
+  },
+  {
+   "clock": "61'",
+   "text": "Corner, Leeds United. Conceded by Tyrone Mings."
+  },
+  {
+   "clock": "62'",
+   "text": "Substitution, Leeds United. Noah Okafor replaces Ilia Gruev."
+  },
+  {
+   "clock": "62'",
+   "text": "Substitution, Leeds United. Daniel James replaces Melvin Bard."
+  },
+  {
+   "clock": "63'",
+   "text": "Attempt missed. Dominic Calvert-Lewin (Leeds United) header from the centre of the box is too high. Assisted by Noah Okafor with a cross."
+  },
+  {
+   "clock": "64'",
+   "text": "Attempt saved. Johan Manzambi (Aston Villa) right footed shot from outside the box is saved in the top centre of the goal by James Trafford (Leeds United). Assisted by Emiliano Buendía."
+  },
+  {
+   "clock": "65'",
+   "text": "Foul by James Justin (Leeds United)."
+  },
+  {
+   "clock": "65'",
+   "text": "Matty Cash (Aston Villa) wins a free kick on the right wing."
+  },
+  {
+   "clock": "66'",
+   "text": "Attempt missed. Ian Maatsen (Aston Villa) left footed shot from the centre of the box is too high following a set piece situation."
+  },
+  {
+   "clock": "66'",
+   "text": "Substitution, Aston Villa. Aaron Wan-Bissaka replaces Matty Cash."
+  },
+  {
+   "clock": "66'",
+   "text": "Substitution, Aston Villa. Ibrahim Mbaye replaces Emiliano Buendía."
+  },
+  {
+   "clock": "67'",
+   "text": "Daniel James (Leeds United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "67'",
+   "text": "Foul by Ross Barkley (Aston Villa)."
+  },
+  {
+   "clock": "71'",
+   "text": "Attempt saved. Johan Manzambi (Aston Villa) right footed shot from the left side of the box is saved in the bottom left corner by James Trafford (Leeds United). Assisted by Nicolas Jackson."
+  },
+  {
+   "clock": "72'",
+   "text": "Ao Tanaka (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "72'",
+   "text": "Foul by Nicolas Jackson (Aston Villa)."
+  },
+  {
+   "clock": "72'",
+   "text": "Attempt missed. Noah Okafor (Leeds United) right footed shot from the centre of the box is too high. Assisted by James Justin."
+  },
+  {
+   "clock": "73'",
+   "text": "Corner, Leeds United. Conceded by Ian Maatsen."
+  },
+  {
+   "clock": "74'",
+   "text": "Attempt saved. Jayden Bogle (Leeds United) right footed shot from outside the box is saved in the bottom left corner by Zion Suzuki (Aston Villa). Assisted by Sean Longstaff."
+  },
+  {
+   "clock": "74'",
+   "text": "Substitution, Leeds United. Lukas Nmecha replaces Harry Wilson."
+  },
+  {
+   "clock": "75'",
+   "text": "Dominic Calvert-Lewin (Leeds United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "75'",
+   "text": "Foul by Ross Barkley (Aston Villa)."
+  },
+  {
+   "clock": "75'",
+   "text": "Ross Barkley (Aston Villa) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "76'",
+   "text": "Attempt missed. Lukas Nmecha (Leeds United) left footed shot from the centre of the box is close, but misses to the right. Assisted by Noah Okafor following a fast break."
+  },
+  {
+   "clock": "77'",
+   "text": "Substitution, Aston Villa. Brian Madjo replaces Nicolas Jackson."
+  },
+  {
+   "clock": "78'",
+   "text": "Foul by Noah Okafor (Leeds United)."
+  },
+  {
+   "clock": "78'",
+   "text": "Ibrahim Mbaye (Aston Villa) wins a free kick on the right wing."
+  },
+  {
+   "clock": "78'",
+   "text": "Noah Okafor (Leeds United) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "79'",
+   "text": "Corner, Aston Villa. Conceded by Nico Elvedi."
+  },
+  {
+   "clock": "81'",
+   "text": "Foul by Tarik Muharemovic (Leeds United)."
+  },
+  {
+   "clock": "81'",
+   "text": "Brian Madjo (Aston Villa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "81'",
+   "text": "James Justin (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "81'",
+   "text": "Foul by Johan Manzambi (Aston Villa)."
+  },
+  {
+   "clock": "82'",
+   "text": "Corner, Leeds United. Conceded by Ian Maatsen."
+  },
+  {
+   "clock": "83'",
+   "text": "Foul by Nico Elvedi (Leeds United)."
+  },
+  {
+   "clock": "83'",
+   "text": "Johan Manzambi (Aston Villa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "84'",
+   "text": "Foul by Noah Okafor (Leeds United)."
+  },
+  {
+   "clock": "84'",
+   "text": "Boubacar Kamara (Aston Villa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "84'",
+   "text": "Noah Okafor (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "84'",
+   "text": "Foul by Aaron Wan-Bissaka (Aston Villa)."
+  },
+  {
+   "clock": "86'",
+   "text": "Attempt saved. Ibrahim Mbaye (Aston Villa) left footed shot from the left side of the box is saved in the bottom left corner by James Trafford (Leeds United). Assisted by Johan Manzambi."
+  },
+  {
+   "clock": "86'",
+   "text": "Attempt missed. Ibrahim Mbaye (Aston Villa) right footed shot from outside the box is high and wide to the right. Assisted by Ian Maatsen."
+  },
+  {
+   "clock": "87'",
+   "text": "Attempt saved. Ibrahim Mbaye (Aston Villa) right footed shot from outside the box is saved in the centre of the goal by James Trafford (Leeds United). Assisted by Johan Manzambi."
+  },
+  {
+   "clock": "87'",
+   "text": "Attempt blocked. Brian Madjo (Aston Villa) left footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "87'",
+   "text": "Attempt missed. Johan Manzambi (Aston Villa) right footed shot from outside the box misses to the right."
+  },
+  {
+   "clock": "89'",
+   "text": "Attempt saved. Jayden Bogle (Leeds United) left footed shot from the centre of the box is saved in the bottom right corner by Zion Suzuki (Aston Villa)."
+  },
+  {
+   "clock": "90'",
+   "text": "Offside, Aston Villa. Brian Madjo is caught offside."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Fourth official has announced 3 minutes of added time."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Attempt blocked. Johan Manzambi (Aston Villa) right footed shot from the centre of the box is blocked. Assisted by Brian Madjo with a through ball."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Corner, Aston Villa. Conceded by Jayden Bogle."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Substitution, Aston Villa. Matteo Ruggeri replaces Ian Maatsen."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Substitution, Aston Villa. George Hemmings replaces John McGinn."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Ao Tanaka (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Foul by Aaron Wan-Bissaka (Aston Villa)."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Second Half ends, Aston Villa 2, Leeds United 0."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Aston Villa 2, Leeds United 0."
+  }
+ ],
+ "generatedAt": "2026-12-28T00:52:47.998795+08:00"
+}

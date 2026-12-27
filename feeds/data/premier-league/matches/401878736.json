@@ -1,0 +1,2088 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401878736",
+ "kickoff": "2026-12-27T14:00Z",
+ "state": "post",
+ "statusText": "已结束",
+ "venue": "Coventry Building Society Arena",
+ "city": "Coventry · England",
+ "attendance": 31729,
+ "home": {
+  "nameZh": "考文垂",
+  "nameEn": "Coventry",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "score": 1,
+  "linescores": [
+   0,
+   1
+  ]
+ },
+ "away": {
+  "nameZh": "切尔西",
+  "nameEn": "Chelsea",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+  "score": 3,
+  "linescores": [
+   1,
+   2
+  ]
+ },
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "4'",
+   "type": "Start Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "4'",
+   "type": "Start Delay",
+   "teamZh": "考文垂",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "4'",
+   "type": "End Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "4'",
+   "type": "End Delay",
+   "teamZh": "考文垂",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "7'",
+   "type": "进球",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "João Pedro",
+    "Malo Gusto"
+   ],
+   "playersEn": [
+    "João Pedro",
+    "Malo Gusto"
+   ]
+  },
+  {
+   "clock": "37'",
+   "type": "Start Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "38'",
+   "type": "End Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+2'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "50'",
+   "type": "黄牌",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "Malo Gusto"
+   ],
+   "playersEn": [
+    "Malo Gusto"
+   ]
+  },
+  {
+   "clock": "56'",
+   "type": "进球",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "João Pedro",
+    "Cole Palmer"
+   ],
+   "playersEn": [
+    "João Pedro",
+    "Cole Palmer"
+   ]
+  },
+  {
+   "clock": "57'",
+   "type": "换人",
+   "teamZh": "考文垂",
+   "playersZh": [
+    "Brandon Thomas-Asante",
+    "Sidiki Cherif"
+   ],
+   "playersEn": [
+    "Brandon Thomas-Asante",
+    "Sidiki Cherif"
+   ]
+  },
+  {
+   "clock": "59'",
+   "type": "Start Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "59'",
+   "type": "End Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "62'",
+   "type": "进球",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "João Pedro",
+    "Morgan Rogers"
+   ],
+   "playersEn": [
+    "João Pedro",
+    "Morgan Rogers"
+   ]
+  },
+  {
+   "clock": "64'",
+   "type": "Start Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "64'",
+   "type": "Start Delay",
+   "teamZh": "考文垂",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "66'",
+   "type": "End Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "66'",
+   "type": "End Delay",
+   "teamZh": "考文垂",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "66'",
+   "type": "换人",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "Danny Welbeck",
+    "João Pedro"
+   ],
+   "playersEn": [
+    "Danny Welbeck",
+    "João Pedro"
+   ]
+  },
+  {
+   "clock": "74'",
+   "type": "换人",
+   "teamZh": "考文垂",
+   "playersZh": [
+    "Caleb Yirenkyi",
+    "Victor Torp"
+   ],
+   "playersEn": [
+    "Caleb Yirenkyi",
+    "Victor Torp"
+   ]
+  },
+  {
+   "clock": "74'",
+   "type": "换人",
+   "teamZh": "考文垂",
+   "playersZh": [
+    "Jay Da Silva",
+    "Aurèle Amenda"
+   ],
+   "playersEn": [
+    "Jay Da Silva",
+    "Aurèle Amenda"
+   ]
+  },
+  {
+   "clock": "75'",
+   "type": "换人",
+   "teamZh": "考文垂",
+   "playersZh": [
+    "Ephron Mason-Clark",
+    "Yann Gboho"
+   ],
+   "playersEn": [
+    "Ephron Mason-Clark",
+    "Yann Gboho"
+   ]
+  },
+  {
+   "clock": "75'",
+   "type": "换人",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "Wesley Fofana",
+    "Malo Gusto"
+   ],
+   "playersEn": [
+    "Wesley Fofana",
+    "Malo Gusto"
+   ]
+  },
+  {
+   "clock": "75'",
+   "type": "换人",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "Romeo Lavia",
+    "Moisés Caicedo"
+   ],
+   "playersEn": [
+    "Romeo Lavia",
+    "Moisés Caicedo"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "进球",
+   "teamZh": "考文垂",
+   "playersZh": [
+    "Ephron Mason-Clark",
+    "Brandon Thomas-Asante"
+   ],
+   "playersEn": [
+    "Ephron Mason-Clark",
+    "Brandon Thomas-Asante"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "Start Delay",
+   "teamZh": "考文垂",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "79'",
+   "type": "End Delay",
+   "teamZh": "考文垂",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "81'",
+   "type": "黄牌",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "Maxence Lacroix"
+   ],
+   "playersEn": [
+    "Maxence Lacroix"
+   ]
+  },
+  {
+   "clock": "82'",
+   "type": "黄牌",
+   "teamZh": "考文垂",
+   "playersZh": [
+    "Gustavo Hamer"
+   ],
+   "playersEn": [
+    "Gustavo Hamer"
+   ]
+  },
+  {
+   "clock": "90'+1'",
+   "type": "黄牌",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "Romeo Lavia"
+   ],
+   "playersEn": [
+    "Romeo Lavia"
+   ]
+  },
+  {
+   "clock": "90'+3'",
+   "type": "换人",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "Valentín Barco",
+    "Jordan Henderson"
+   ],
+   "playersEn": [
+    "Valentín Barco",
+    "Jordan Henderson"
+   ]
+  },
+  {
+   "clock": "90'+3'",
+   "type": "换人",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "Geovany Quenda",
+    "Cole Palmer"
+   ],
+   "playersEn": [
+    "Geovany Quenda",
+    "Cole Palmer"
+   ]
+  },
+  {
+   "clock": "90'+7'",
+   "type": "黄牌",
+   "teamZh": "考文垂",
+   "playersZh": [
+    "Caleb Yirenkyi"
+   ],
+   "playersEn": [
+    "Caleb Yirenkyi"
+   ]
+  },
+  {
+   "clock": "90'+8'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "28.1%",
+   "away": "71.9%",
+   "homePct": 28
+  },
+  {
+   "label": "射门",
+   "home": "11",
+   "away": "13",
+   "homePct": 46
+  },
+  {
+   "label": "射正",
+   "home": "4",
+   "away": "4",
+   "homePct": 50
+  },
+  {
+   "label": "射正率",
+   "home": "40%",
+   "away": "30%",
+   "homePct": 57
+  },
+  {
+   "label": "被封堵射门",
+   "home": "2",
+   "away": "6",
+   "homePct": 25
+  },
+  {
+   "label": "角球",
+   "home": "5",
+   "away": "1",
+   "homePct": 83
+  },
+  {
+   "label": "越位",
+   "home": "2",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "犯规",
+   "home": "15",
+   "away": "11",
+   "homePct": 58
+  },
+  {
+   "label": "黄牌",
+   "home": "2",
+   "away": "3",
+   "homePct": 40
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "1",
+   "away": "4",
+   "homePct": 20
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "195",
+   "away": "638",
+   "homePct": 23
+  },
+  {
+   "label": "传球总数",
+   "home": "270",
+   "away": "714",
+   "homePct": 27
+  },
+  {
+   "label": "传球成功率",
+   "home": "70%",
+   "away": "90%",
+   "homePct": 44
+  },
+  {
+   "label": "成功传中",
+   "home": "3",
+   "away": "2",
+   "homePct": 60
+  },
+  {
+   "label": "传中总数",
+   "home": "10",
+   "away": "5",
+   "homePct": 67
+  },
+  {
+   "label": "传中成功率",
+   "home": "30%",
+   "away": "40%",
+   "homePct": 43
+  },
+  {
+   "label": "成功长传",
+   "home": "13",
+   "away": "12",
+   "homePct": 52
+  },
+  {
+   "label": "长传总数",
+   "home": "47",
+   "away": "37",
+   "homePct": 56
+  },
+  {
+   "label": "长传成功率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "成功抢断",
+   "home": "8",
+   "away": "9",
+   "homePct": 47
+  },
+  {
+   "label": "抢断总数",
+   "home": "15",
+   "away": "11",
+   "homePct": 58
+  },
+  {
+   "label": "抢断成功率",
+   "home": "50%",
+   "away": "80%",
+   "homePct": 38
+  },
+  {
+   "label": "拦截",
+   "home": "15",
+   "away": "6",
+   "homePct": 71
+  },
+  {
+   "label": "成功解围",
+   "home": "13",
+   "away": "21",
+   "homePct": 38
+  },
+  {
+   "label": "解围总数",
+   "home": "13",
+   "away": "21",
+   "homePct": 38
+  }
+ ],
+ "best": [
+  {
+   "teamZh": "考文垂",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Aurèle Amenda",
+     "playerEn": "Aurèle Amenda",
+     "value": "3"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Gustavo Hamer",
+     "playerEn": "Gustavo Hamer",
+     "value": "36"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Bobby Thomas",
+     "playerEn": "Bobby Thomas",
+     "value": "13"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Carl Rushworth",
+     "playerEn": "Carl Rushworth",
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "teamZh": "切尔西",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Pedro Neto",
+     "playerEn": "Pedro Neto",
+     "value": "4"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Maxence Lacroix",
+     "playerEn": "Maxence Lacroix",
+     "value": "87"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Pep Chavarría",
+     "playerEn": "Pep Chavarría",
+     "value": "12"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Emiliano Martínez",
+     "playerEn": "Emiliano Martínez",
+     "value": "4"
+    }
+   ]
+  }
+ ],
+ "rosters": [
+  {
+   "teamZh": "考文垂",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "nameZh": "Carl Rushworth",
+     "nameEn": "Carl Rushworth",
+     "jersey": "19",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 1,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Bobby Thomas",
+     "nameEn": "Bobby Thomas",
+     "jersey": "4",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ethan Pinnock",
+     "nameEn": "Ethan Pinnock",
+     "jersey": "2",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Aurèle Amenda",
+     "nameEn": "Aurèle Amenda",
+     "jersey": "24",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Jay Da Silva",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Gustavo Hamer",
+     "nameEn": "Gustavo Hamer",
+     "jersey": "38",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Victor Torp",
+     "nameEn": "Victor Torp",
+     "jersey": "29",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Caleb Yirenkyi",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Stephen Mfuni",
+     "nameEn": "Stephen Mfuni",
+     "jersey": "12",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Milan van Ewijk",
+     "nameEn": "Milan van Ewijk",
+     "jersey": "27",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Sidiki Cherif",
+     "nameEn": "Sidiki Cherif",
+     "jersey": "49",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Brandon Thomas-Asante",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Yann Gboho",
+     "nameEn": "Yann Gboho",
+     "jersey": "34",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Ephron Mason-Clark",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 2,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Tatsuhiro Sakamoto",
+     "nameEn": "Tatsuhiro Sakamoto",
+     "jersey": "7",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Brandon Thomas-Asante",
+     "nameEn": "Brandon Thomas-Asante",
+     "jersey": "23",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jack Rudoni",
+     "nameEn": "Jack Rudoni",
+     "jersey": "5",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Joel Latibeaudiere",
+     "nameEn": "Joel Latibeaudiere",
+     "jersey": "22",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Frank Onyeka",
+     "nameEn": "Frank Onyeka",
+     "jersey": "16",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Matt Grimes",
+     "nameEn": "Matt Grimes",
+     "jersey": "6",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Daniel Bentley",
+     "nameEn": "Daniel Bentley",
+     "jersey": "25",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Ephron Mason-Clark",
+     "nameEn": "Ephron Mason-Clark",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jay Da Silva",
+     "nameEn": "Jay Da Silva",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Caleb Yirenkyi",
+     "nameEn": "Caleb Yirenkyi",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "切尔西",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "Emiliano Martínez",
+     "nameEn": "Emiliano Martínez",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 4,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Maxence Lacroix",
+     "nameEn": "Maxence Lacroix",
+     "jersey": "5",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Josh Acheampong",
+     "nameEn": "Josh Acheampong",
+     "jersey": "34",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pep Chavarría",
+     "nameEn": "Pep Chavarría",
+     "jersey": "29",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Malo Gusto",
+     "nameEn": "Malo Gusto",
+     "jersey": "27",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Wesley Fofana",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Morgan Rogers",
+     "nameEn": "Morgan Rogers",
+     "jersey": "17",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Moisés Caicedo",
+     "nameEn": "Moisés Caicedo",
+     "jersey": "25",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Romeo Lavia",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jordan Henderson",
+     "nameEn": "Jordan Henderson",
+     "jersey": "14",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Valentín Barco",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "João Pedro",
+     "nameEn": "João Pedro",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Danny Welbeck",
+     "goals": 3,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 3,
+     "fouls": 0,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pedro Neto",
+     "nameEn": "Pedro Neto",
+     "jersey": "7",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Cole Palmer",
+     "nameEn": "Cole Palmer",
+     "jersey": "10",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Geovany Quenda",
+     "goals": 0,
+     "assists": 1,
+     "shots": 3,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Geovany Quenda",
+     "nameEn": "Geovany Quenda",
+     "jersey": "23",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Danny Welbeck",
+     "nameEn": "Danny Welbeck",
+     "jersey": "18",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Estêvão",
+     "nameEn": "Estêvão",
+     "jersey": "41",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Jamie Gittens",
+     "nameEn": "Jamie Gittens",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Valentín Barco",
+     "nameEn": "Valentín Barco",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Romeo Lavia",
+     "nameEn": "Romeo Lavia",
+     "jersey": "45",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Reggie Watson",
+     "nameEn": "Reggie Watson",
+     "jersey": "31",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Mike Penders",
+     "nameEn": "Mike Penders",
+     "jersey": "39",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Wesley Fofana",
+     "nameEn": "Wesley Fofana",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  }
+ ],
+ "form": [
+  {
+   "teamZh": "考文垂",
+   "games": [
+    {
+     "date": "2026-11-28T15:00Z",
+     "opponentZh": "利兹联",
+     "score": "3-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-01T20:00Z",
+     "opponentZh": "伊普斯维奇",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-05T16:35Z",
+     "opponentZh": "曼联",
+     "score": "3-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-13T16:30Z",
+     "opponentZh": "阿斯顿维拉",
+     "score": "6-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T15:00Z",
+     "opponentZh": "AFC Bournemouth",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "切尔西",
+   "games": [
+    {
+     "date": "2026-11-27T20:00Z",
+     "opponentZh": "诺丁汉森林",
+     "score": "3-2",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-02T19:30Z",
+     "opponentZh": "水晶宫",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-05T12:30Z",
+     "opponentZh": "利物浦",
+     "score": "3-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T17:30Z",
+     "opponentZh": "曼城",
+     "score": "3-3",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-21T20:00Z",
+     "opponentZh": "阿斯顿维拉",
+     "score": "2-0",
+     "result": "负",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2009-03-07T12:30:00Z",
+   "homeZh": "考文垂",
+   "awayZh": "切尔西",
+   "homeScore": "0",
+   "awayScore": "2"
+  },
+  {
+   "date": "2001-10-09T18:45:00Z",
+   "homeZh": "考文垂",
+   "awayZh": "切尔西",
+   "homeScore": "0",
+   "awayScore": "2"
+  }
+ ],
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "4'",
+   "text": "Delay in match (Chelsea)."
+  },
+  {
+   "clock": "4'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "5'",
+   "text": "Attempt saved. Yann Gboho (Coventry City) right footed shot from outside the box is saved in the centre of the goal by Emiliano Martínez (Chelsea)."
+  },
+  {
+   "clock": "5'",
+   "text": "Foul by Gustavo Hamer (Coventry City)."
+  },
+  {
+   "clock": "5'",
+   "text": "Cole Palmer (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "7'",
+   "text": "Goal! Coventry City 0, Chelsea 1. João Pedro (Chelsea) left footed shot from the centre of the box to the centre of the goal. Assisted by Malo Gusto with a cross."
+  },
+  {
+   "clock": "8'",
+   "text": "Attempt missed. Victor Torp (Coventry City) right footed shot from long range on the right is close, but misses to the right. Assisted by Tatsuhiro Sakamoto."
+  },
+  {
+   "clock": "11'",
+   "text": "Victor Torp (Coventry City) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "11'",
+   "text": "Foul by Moisés Caicedo (Chelsea)."
+  },
+  {
+   "clock": "12'",
+   "text": "Corner, Coventry City. Conceded by Moisés Caicedo."
+  },
+  {
+   "clock": "12'",
+   "text": "Attempt missed. Aurèle Amenda (Coventry City) header from the centre of the box misses to the left. Assisted by Gustavo Hamer with a cross following a corner."
+  },
+  {
+   "clock": "17'",
+   "text": "Attempt blocked. Cole Palmer (Chelsea) left footed shot from the centre of the box is blocked. Assisted by Jordan Henderson."
+  },
+  {
+   "clock": "17'",
+   "text": "Attempt blocked. Morgan Rogers (Chelsea) right footed shot from the centre of the box is blocked. Assisted by Pedro Neto."
+  },
+  {
+   "clock": "17'",
+   "text": "Tatsuhiro Sakamoto (Coventry City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "17'",
+   "text": "Foul by Pep Chavarría (Chelsea)."
+  },
+  {
+   "clock": "20'",
+   "text": "Attempt blocked. Pedro Neto (Chelsea) right footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "22'",
+   "text": "Foul by Yann Gboho (Coventry City)."
+  },
+  {
+   "clock": "22'",
+   "text": "Malo Gusto (Chelsea) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "24'",
+   "text": "Attempt blocked. Cole Palmer (Chelsea) left footed shot from outside the box is blocked. Assisted by Jordan Henderson."
+  },
+  {
+   "clock": "25'",
+   "text": "Yann Gboho (Coventry City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "25'",
+   "text": "Foul by Malo Gusto (Chelsea)."
+  },
+  {
+   "clock": "26'",
+   "text": "Foul by Aurèle Amenda (Coventry City)."
+  },
+  {
+   "clock": "26'",
+   "text": "João Pedro (Chelsea) wins a free kick on the left wing."
+  },
+  {
+   "clock": "26'",
+   "text": "Attempt missed. Pedro Neto (Chelsea) left footed shot from long range on the left is close, but misses the top right corner from a direct free kick."
+  },
+  {
+   "clock": "28'",
+   "text": "Attempt missed. Bobby Thomas (Coventry City) header from the centre of the box is close, but misses to the left. Assisted by Milan van Ewijk."
+  },
+  {
+   "clock": "28'",
+   "text": "Offside, Coventry City. Sidiki Cherif is caught offside."
+  },
+  {
+   "clock": "29'",
+   "text": "Corner, Coventry City. Conceded by Maxence Lacroix."
+  },
+  {
+   "clock": "30'",
+   "text": "Attempt missed. Aurèle Amenda (Coventry City) header from the centre of the box is too high. Assisted by Gustavo Hamer with a cross following a corner."
+  },
+  {
+   "clock": "34'",
+   "text": "Foul by Stephen Mfuni (Coventry City)."
+  },
+  {
+   "clock": "34'",
+   "text": "Malo Gusto (Chelsea) wins a free kick on the right wing."
+  },
+  {
+   "clock": "36'",
+   "text": "Foul by Ethan Pinnock (Coventry City)."
+  },
+  {
+   "clock": "36'",
+   "text": "Moisés Caicedo (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "37'",
+   "text": "Foul by Yann Gboho (Coventry City)."
+  },
+  {
+   "clock": "37'",
+   "text": "Cole Palmer (Chelsea) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "42'",
+   "text": "Foul by Aurèle Amenda (Coventry City)."
+  },
+  {
+   "clock": "42'",
+   "text": "Cole Palmer (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Attempt blocked. Cole Palmer (Chelsea) left footed shot from outside the box is blocked. Assisted by Malo Gusto."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "First Half ends, Coventry City 0, Chelsea 1."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Coventry City 0, Chelsea 1."
+  },
+  {
+   "clock": "46'",
+   "text": "Yann Gboho (Coventry City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "46'",
+   "text": "Foul by Morgan Rogers (Chelsea)."
+  },
+  {
+   "clock": "47'",
+   "text": "Attempt saved. Ethan Pinnock (Coventry City) header from very close range is saved in the top right corner by Emiliano Martínez (Chelsea). Assisted by Stephen Mfuni."
+  },
+  {
+   "clock": "48'",
+   "text": "Foul by Bobby Thomas (Coventry City)."
+  },
+  {
+   "clock": "48'",
+   "text": "João Pedro (Chelsea) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "49'",
+   "text": "Tatsuhiro Sakamoto (Coventry City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "49'",
+   "text": "Foul by Pep Chavarría (Chelsea)."
+  },
+  {
+   "clock": "50'",
+   "text": "Attempt blocked. João Pedro (Chelsea) right footed shot from outside the box is blocked. Assisted by Malo Gusto."
+  },
+  {
+   "clock": "50'",
+   "text": "Malo Gusto (Chelsea) has gone down, but the referee deems it simulation."
+  },
+  {
+   "clock": "50'",
+   "text": "Malo Gusto (Chelsea) is shown the yellow card."
+  },
+  {
+   "clock": "52'",
+   "text": "Victor Torp (Coventry City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "52'",
+   "text": "Foul by Jordan Henderson (Chelsea)."
+  },
+  {
+   "clock": "54'",
+   "text": "Attempt blocked. Victor Torp (Coventry City) left footed shot from the centre of the box is blocked. Assisted by Gustavo Hamer."
+  },
+  {
+   "clock": "55'",
+   "text": "Foul by Bobby Thomas (Coventry City)."
+  },
+  {
+   "clock": "55'",
+   "text": "João Pedro (Chelsea) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "56'",
+   "text": "Goal! Coventry City 0, Chelsea 2. João Pedro (Chelsea) right footed shot from very close range to the centre of the goal. Assisted by Cole Palmer with a through ball."
+  },
+  {
+   "clock": "57'",
+   "text": "Substitution, Coventry City. Brandon Thomas-Asante replaces Sidiki Cherif."
+  },
+  {
+   "clock": "59'",
+   "text": "Corner, Chelsea. Conceded by Milan van Ewijk."
+  },
+  {
+   "clock": "62'",
+   "text": "Goal! Coventry City 0, Chelsea 3. João Pedro (Chelsea) right footed shot from the centre of the box to the bottom left corner. Assisted by Morgan Rogers with a through ball."
+  },
+  {
+   "clock": "64'",
+   "text": "Delay in match because of an injury João Pedro (Chelsea)."
+  },
+  {
+   "clock": "66'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "66'",
+   "text": "Substitution, Chelsea. Danny Welbeck replaces João Pedro because of an injury."
+  },
+  {
+   "clock": "67'",
+   "text": "Foul by Aurèle Amenda (Coventry City)."
+  },
+  {
+   "clock": "67'",
+   "text": "Morgan Rogers (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "67'",
+   "text": "Attempt saved. Danny Welbeck (Chelsea) right footed shot from the right side of the box is saved in the bottom right corner by Carl Rushworth (Coventry City). Assisted by Cole Palmer with a through ball."
+  },
+  {
+   "clock": "67'",
+   "text": "Victor Torp (Coventry City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "67'",
+   "text": "Foul by Danny Welbeck (Chelsea)."
+  },
+  {
+   "clock": "70'",
+   "text": "Yann Gboho (Coventry City) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "70'",
+   "text": "Foul by Moisés Caicedo (Chelsea)."
+  },
+  {
+   "clock": "71'",
+   "text": "Attempt blocked. Victor Torp (Coventry City) right footed shot from outside the box is blocked. Assisted by Aurèle Amenda."
+  },
+  {
+   "clock": "73'",
+   "text": "Attempt saved. Aurèle Amenda (Coventry City) right footed shot from outside the box is saved in the top left corner by Emiliano Martínez (Chelsea). Assisted by Gustavo Hamer."
+  },
+  {
+   "clock": "74'",
+   "text": "Substitution, Coventry City. Caleb Yirenkyi replaces Victor Torp."
+  },
+  {
+   "clock": "74'",
+   "text": "Substitution, Coventry City. Jay Dasilva replaces Aurèle Amenda."
+  },
+  {
+   "clock": "75'",
+   "text": "Substitution, Coventry City. Ephron Mason-Clark replaces Yann Gboho."
+  },
+  {
+   "clock": "75'",
+   "text": "Substitution, Chelsea. Wesley Fofana replaces Malo Gusto."
+  },
+  {
+   "clock": "75'",
+   "text": "Substitution, Chelsea. Roméo Lavia replaces Moisés Caicedo."
+  },
+  {
+   "clock": "76'",
+   "text": "Goal! Coventry City 1, Chelsea 3. Ephron Mason-Clark (Coventry City) right footed shot from the centre of the box to the centre of the goal. Assisted by Brandon Thomas-Asante following a fast break.Goal awarded following VAR Review."
+  },
+  {
+   "clock": "76'",
+   "text": "VAR Decision: Goal Coventry City 1-3 Chelsea (Brandon Thomas-Asante)."
+  },
+  {
+   "clock": "80'",
+   "text": "Brandon Thomas-Asante (Coventry City)."
+  },
+  {
+   "clock": "80'",
+   "text": "Maxence Lacroix (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "81'",
+   "text": "Maxence Lacroix (Chelsea) is shown the yellow card."
+  },
+  {
+   "clock": "82'",
+   "text": "Foul by Gustavo Hamer (Coventry City)."
+  },
+  {
+   "clock": "82'",
+   "text": "Pep Chavarría (Chelsea) wins a free kick on the left wing."
+  },
+  {
+   "clock": "82'",
+   "text": "Gustavo Hamer (Coventry City) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "83'",
+   "text": "Offside, Coventry City. Brandon Thomas-Asante is caught offside."
+  },
+  {
+   "clock": "85'",
+   "text": "Attempt missed. Pedro Neto (Chelsea) right footed shot from the centre of the box is too high. Assisted by Jordan Henderson with a through ball."
+  },
+  {
+   "clock": "86'",
+   "text": "Corner, Coventry City. Conceded by Wesley Fofana."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 7 minutes of added time."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Caleb Yirenkyi (Coventry City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Foul by Roméo Lavia (Chelsea)."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Roméo Lavia (Chelsea) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Bobby Thomas (Coventry City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Foul by Morgan Rogers (Chelsea)."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Substitution, Chelsea. Valentín Barco replaces Jordan Henderson."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Substitution, Chelsea. Geovany Quenda replaces Cole Palmer."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Corner, Coventry City. Conceded by Maxence Lacroix."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Attempt missed. Gustavo Hamer (Coventry City) right footed shot from a difficult angle and long range on the left is high and wide to the right. Assisted by Jay Dasilva following a corner."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Corner, Coventry City. Conceded by Valentín Barco."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Foul by Brandon Thomas-Asante (Coventry City)."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Emiliano Martínez (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+6'",
+   "text": "Foul by Milan van Ewijk (Coventry City)."
+  },
+  {
+   "clock": "90'+6'",
+   "text": "Pedro Neto (Chelsea) wins a free kick on the left wing."
+  },
+  {
+   "clock": "90'+7'",
+   "text": "Attempt missed. Pedro Neto (Chelsea) right footed shot from outside the box misses to the left following a set piece situation."
+  },
+  {
+   "clock": "90'+7'",
+   "text": "Foul by Caleb Yirenkyi (Coventry City)."
+  },
+  {
+   "clock": "90'+7'",
+   "text": "Geovany Quenda (Chelsea) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "90'+7'",
+   "text": "Caleb Yirenkyi (Coventry City) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "90'+8'",
+   "text": "Second Half ends, Coventry City 1, Chelsea 3."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Coventry City 1, Chelsea 3."
+  }
+ ],
+ "generatedAt": "2026-12-28T00:52:47.998795+08:00"
+}

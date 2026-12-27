@@ -1,0 +1,2091 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401878732",
+ "kickoff": "2026-12-26T20:00Z",
+ "state": "post",
+ "statusText": "已结束",
+ "venue": "St. James' Park",
+ "city": "Newcastle-upon-Tyne · England",
+ "attendance": 52473,
+ "home": {
+  "nameZh": "纽卡斯尔",
+  "nameEn": "Newcastle",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+  "score": 1,
+  "linescores": [
+   1,
+   0
+  ]
+ },
+ "away": {
+  "nameZh": "曼城",
+  "nameEn": "Man City",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+  "score": 2,
+  "linescores": [
+   2,
+   0
+  ]
+ },
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "17'",
+   "type": "进球",
+   "teamZh": "曼城",
+   "playersZh": [
+    "Erling Haaland",
+    "Josko Gvardiol"
+   ],
+   "playersEn": [
+    "Erling Haaland",
+    "Josko Gvardiol"
+   ]
+  },
+  {
+   "clock": "25'",
+   "type": "Start Delay",
+   "teamZh": "曼城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "25'",
+   "type": "Start Delay",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "25'",
+   "type": "End Delay",
+   "teamZh": "曼城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "25'",
+   "type": "End Delay",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "41'",
+   "type": "进球",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [
+    "Jacob Murphy"
+   ],
+   "playersEn": [
+    "Jacob Murphy"
+   ]
+  },
+  {
+   "clock": "44'",
+   "type": "进球",
+   "teamZh": "曼城",
+   "playersZh": [
+    "Jérémy Doku",
+    "Erling Haaland"
+   ],
+   "playersEn": [
+    "Jérémy Doku",
+    "Erling Haaland"
+   ]
+  },
+  {
+   "clock": "45'+4'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "59'",
+   "type": "Start Delay",
+   "teamZh": "曼城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "59'",
+   "type": "Start Delay",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "61'",
+   "type": "End Delay",
+   "teamZh": "曼城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "61'",
+   "type": "End Delay",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "63'",
+   "type": "换人",
+   "teamZh": "曼城",
+   "playersZh": [
+    "Iliman Ndiaye",
+    "Antoine Semenyo"
+   ],
+   "playersEn": [
+    "Iliman Ndiaye",
+    "Antoine Semenyo"
+   ]
+  },
+  {
+   "clock": "64'",
+   "type": "换人",
+   "teamZh": "曼城",
+   "playersZh": [
+    "Nico O'Reilly",
+    "Enzo Fernández"
+   ],
+   "playersEn": [
+    "Nico O'Reilly",
+    "Enzo Fernández"
+   ]
+  },
+  {
+   "clock": "69'",
+   "type": "Start Delay",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "69'",
+   "type": "Start Delay",
+   "teamZh": "曼城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "72'",
+   "type": "End Delay",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "72'",
+   "type": "End Delay",
+   "teamZh": "曼城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "72'",
+   "type": "换人",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [
+    "Fabian Schär",
+    "Malick Thiaw"
+   ],
+   "playersEn": [
+    "Fabian Schär",
+    "Malick Thiaw"
+   ]
+  },
+  {
+   "clock": "73'",
+   "type": "换人",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [
+    "Anthony Elanga",
+    "Jacob Murphy"
+   ],
+   "playersEn": [
+    "Anthony Elanga",
+    "Jacob Murphy"
+   ]
+  },
+  {
+   "clock": "73'",
+   "type": "换人",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [
+    "Amar Dedic",
+    "Nico González"
+   ],
+   "playersEn": [
+    "Amar Dedic",
+    "Nico González"
+   ]
+  },
+  {
+   "clock": "73'",
+   "type": "换人",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [
+    "Joe Willock",
+    "Joelinton"
+   ],
+   "playersEn": [
+    "Joe Willock",
+    "Joelinton"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "换人",
+   "teamZh": "曼城",
+   "playersZh": [
+    "Rayan Cherki",
+    "Jérémy Doku"
+   ],
+   "playersEn": [
+    "Rayan Cherki",
+    "Jérémy Doku"
+   ]
+  },
+  {
+   "clock": "85'",
+   "type": "换人",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [
+    "William Osula",
+    "Harvey Barnes"
+   ],
+   "playersEn": [
+    "William Osula",
+    "Harvey Barnes"
+   ]
+  },
+  {
+   "clock": "90'",
+   "type": "Start Delay",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "90'",
+   "type": "Start Delay",
+   "teamZh": "曼城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "90'",
+   "type": "End Delay",
+   "teamZh": "纽卡斯尔",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "90'",
+   "type": "End Delay",
+   "teamZh": "曼城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "90'+8'",
+   "type": "黄牌",
+   "teamZh": "曼城",
+   "playersZh": [
+    "Rayan Cherki"
+   ],
+   "playersEn": [
+    "Rayan Cherki"
+   ]
+  },
+  {
+   "clock": "90'+9'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "50.3%",
+   "away": "49.7%",
+   "homePct": 50
+  },
+  {
+   "label": "射门",
+   "home": "12",
+   "away": "12",
+   "homePct": 50
+  },
+  {
+   "label": "射正",
+   "home": "5",
+   "away": "6",
+   "homePct": 45
+  },
+  {
+   "label": "射正率",
+   "home": "40%",
+   "away": "50%",
+   "homePct": 44
+  },
+  {
+   "label": "被封堵射门",
+   "home": "2",
+   "away": "4",
+   "homePct": 33
+  },
+  {
+   "label": "角球",
+   "home": "6",
+   "away": "4",
+   "homePct": 60
+  },
+  {
+   "label": "越位",
+   "home": "5",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "犯规",
+   "home": "14",
+   "away": "15",
+   "homePct": 48
+  },
+  {
+   "label": "黄牌",
+   "home": "0",
+   "away": "1",
+   "homePct": 0
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "3",
+   "away": "4",
+   "homePct": 43
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "351",
+   "away": "358",
+   "homePct": 50
+  },
+  {
+   "label": "传球总数",
+   "home": "435",
+   "away": "444",
+   "homePct": 49
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "80%",
+   "homePct": 50
+  },
+  {
+   "label": "成功传中",
+   "home": "6",
+   "away": "2",
+   "homePct": 75
+  },
+  {
+   "label": "传中总数",
+   "home": "20",
+   "away": "6",
+   "homePct": 77
+  },
+  {
+   "label": "传中成功率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "成功长传",
+   "home": "7",
+   "away": "28",
+   "homePct": 20
+  },
+  {
+   "label": "长传总数",
+   "home": "32",
+   "away": "59",
+   "homePct": 35
+  },
+  {
+   "label": "长传成功率",
+   "home": "20%",
+   "away": "50%",
+   "homePct": 29
+  },
+  {
+   "label": "成功抢断",
+   "home": "14",
+   "away": "7",
+   "homePct": 67
+  },
+  {
+   "label": "抢断总数",
+   "home": "20",
+   "away": "14",
+   "homePct": 59
+  },
+  {
+   "label": "抢断成功率",
+   "home": "70%",
+   "away": "50%",
+   "homePct": 58
+  },
+  {
+   "label": "拦截",
+   "home": "11",
+   "away": "7",
+   "homePct": 61
+  },
+  {
+   "label": "成功解围",
+   "home": "15",
+   "away": "15",
+   "homePct": 50
+  },
+  {
+   "label": "解围总数",
+   "home": "15",
+   "away": "15",
+   "homePct": 50
+  }
+ ],
+ "best": [
+  {
+   "teamZh": "纽卡斯尔",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Matias Fernandez-Pardo",
+     "playerEn": "Matias Fernandez-Pardo",
+     "value": "4"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Jacob Ramsey",
+     "playerEn": "Jacob Ramsey",
+     "value": "55"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Dan Burn",
+     "playerEn": "Dan Burn",
+     "value": "14"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Lukás Hornícek",
+     "playerEn": "Lukás Hornícek",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "teamZh": "曼城",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Erling Haaland",
+     "playerEn": "Erling Haaland",
+     "value": "3"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Elliot Anderson",
+     "playerEn": "Elliot Anderson",
+     "value": "43"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Abdukodir Khusanov",
+     "playerEn": "Abdukodir Khusanov",
+     "value": "13"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Gianluigi Donnarumma",
+     "playerEn": "Gianluigi Donnarumma",
+     "value": "4"
+    }
+   ]
+  }
+ ],
+ "rosters": [
+  {
+   "teamZh": "纽卡斯尔",
+   "formation": "4-1-4-1",
+   "players": [
+    {
+     "nameZh": "Lukás Hornícek",
+     "nameEn": "Lukás Hornícek",
+     "jersey": "21",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dan Burn",
+     "nameEn": "Dan Burn",
+     "jersey": "33",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Malick Thiaw",
+     "nameEn": "Malick Thiaw",
+     "jersey": "12",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Fabian Schär",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Nico González",
+     "nameEn": "Nico González",
+     "jersey": "6",
+     "position": "后腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Amar Dedic",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lewis Hall",
+     "nameEn": "Lewis Hall",
+     "jersey": "3",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lewis Miley",
+     "nameEn": "Lewis Miley",
+     "jersey": "67",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jacob Ramsey",
+     "nameEn": "Jacob Ramsey",
+     "jersey": "41",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Joelinton",
+     "nameEn": "Joelinton",
+     "jersey": "7",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Joe Willock",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Harvey Barnes",
+     "nameEn": "Harvey Barnes",
+     "jersey": "11",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "William Osula",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jacob Murphy",
+     "nameEn": "Jacob Murphy",
+     "jersey": "23",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Anthony Elanga",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 2,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Matias Fernandez-Pardo",
+     "nameEn": "Matias Fernandez-Pardo",
+     "jersey": "20",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 2,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Anthony Elanga",
+     "nameEn": "Anthony Elanga",
+     "jersey": "19",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Sven Botman",
+     "nameEn": "Sven Botman",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Joe Willock",
+     "nameEn": "Joe Willock",
+     "jersey": "28",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Nick Pope",
+     "nameEn": "Nick Pope",
+     "jersey": "1",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "William Osula",
+     "nameEn": "William Osula",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Bazoumana Touré",
+     "nameEn": "Bazoumana Touré",
+     "jersey": "17",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Fabian Schär",
+     "nameEn": "Fabian Schär",
+     "jersey": "5",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Aladji Bamba",
+     "nameEn": "Aladji Bamba",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Amar Dedic",
+     "nameEn": "Amar Dedic",
+     "jersey": "37",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "曼城",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "Gianluigi Donnarumma",
+     "nameEn": "Gianluigi Donnarumma",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 4,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Marc Guéhi",
+     "nameEn": "Marc Guéhi",
+     "jersey": "6",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Rúben Dias",
+     "nameEn": "Rúben Dias",
+     "jersey": "3",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Josko Gvardiol",
+     "nameEn": "Josko Gvardiol",
+     "jersey": "24",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 4,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Abdukodir Khusanov",
+     "nameEn": "Abdukodir Khusanov",
+     "jersey": "45",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Enzo Fernández",
+     "nameEn": "Enzo Fernández",
+     "jersey": "17",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Nico O'Reilly",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Elliot Anderson",
+     "nameEn": "Elliot Anderson",
+     "jersey": "5",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ayyoub Bouaddi",
+     "nameEn": "Ayyoub Bouaddi",
+     "jersey": "32",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Erling Haaland",
+     "nameEn": "Erling Haaland",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 1,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jérémy Doku",
+     "nameEn": "Jérémy Doku",
+     "jersey": "11",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Rayan Cherki",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Antoine Semenyo",
+     "nameEn": "Antoine Semenyo",
+     "jersey": "42",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Iliman Ndiaye",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Rayan Cherki",
+     "nameEn": "Rayan Cherki",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Phil Foden",
+     "nameEn": "Phil Foden",
+     "jersey": "47",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Allan Elias",
+     "nameEn": "Allan Elias",
+     "jersey": "37",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Nico O'Reilly",
+     "nameEn": "Nico O'Reilly",
+     "jersey": "33",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Rico Lewis",
+     "nameEn": "Rico Lewis",
+     "jersey": "82",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Vitor Reis",
+     "nameEn": "Vitor Reis",
+     "jersey": "22",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Iliman Ndiaye",
+     "nameEn": "Iliman Ndiaye",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Gerónimo Rulli",
+     "nameEn": "Gerónimo Rulli",
+     "jersey": "28",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Matheus Nunes",
+     "nameEn": "Matheus Nunes",
+     "jersey": "27",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
+ "form": [
+  {
+   "teamZh": "纽卡斯尔",
+   "games": [
+    {
+     "date": "2026-11-29T14:05Z",
+     "opponentZh": "布莱顿",
+     "score": "1-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-02T20:15Z",
+     "opponentZh": "曼联",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-06T14:00Z",
+     "opponentZh": "桑德兰",
+     "score": "1-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T15:00Z",
+     "opponentZh": "伊普斯维奇",
+     "score": "3-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-19T12:30Z",
+     "opponentZh": "布伦特福德",
+     "score": "4-1",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "曼城",
+   "games": [
+    {
+     "date": "2026-12-05T20:00Z",
+     "opponentZh": "布伦特福德",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-08T20:00Z",
+     "opponentZh": "巴塞罗那",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-12T17:30Z",
+     "opponentZh": "切尔西",
+     "score": "3-3",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-15T20:00Z",
+     "opponentZh": "Bradford City",
+     "score": "5-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T15:00Z",
+     "opponentZh": "赫尔城",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-03-07T20:00:00Z",
+   "homeZh": "纽卡斯尔",
+   "awayZh": "曼城",
+   "homeScore": "1",
+   "awayScore": "3"
+  },
+  {
+   "date": "2026-02-21T20:00:00Z",
+   "homeZh": "曼城",
+   "awayZh": "纽卡斯尔",
+   "homeScore": "2",
+   "awayScore": "1"
+  },
+  {
+   "date": "2026-02-04T20:00:00Z",
+   "homeZh": "曼城",
+   "awayZh": "纽卡斯尔",
+   "homeScore": "3",
+   "awayScore": "1"
+  },
+  {
+   "date": "2026-01-13T20:00:00Z",
+   "homeZh": "纽卡斯尔",
+   "awayZh": "曼城",
+   "homeScore": "0",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-11-22T17:30:00Z",
+   "homeZh": "纽卡斯尔",
+   "awayZh": "曼城",
+   "homeScore": "2",
+   "awayScore": "1"
+  }
+ ],
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "2'",
+   "text": "Josko Gvardiol (Manchester City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "2'",
+   "text": "Foul by Jacob Murphy (Newcastle United)."
+  },
+  {
+   "clock": "4'",
+   "text": "Foul by Joelinton (Newcastle United)."
+  },
+  {
+   "clock": "4'",
+   "text": "Rúben Dias (Manchester City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "4'",
+   "text": "Nico González (Newcastle United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "4'",
+   "text": "Foul by Enzo Fernández (Manchester City)."
+  },
+  {
+   "clock": "5'",
+   "text": "Offside, Newcastle United. Matias Fernandez-Pardo is caught offside."
+  },
+  {
+   "clock": "7'",
+   "text": "Attempt missed. Matias Fernandez-Pardo (Newcastle United) header from the centre of the box is too high. Assisted by Jacob Murphy with a cross."
+  },
+  {
+   "clock": "12'",
+   "text": "Nico González (Newcastle United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "12'",
+   "text": "Foul by Josko Gvardiol (Manchester City)."
+  },
+  {
+   "clock": "13'",
+   "text": "Corner, Manchester City. Conceded by Dan Burn."
+  },
+  {
+   "clock": "13'",
+   "text": "Attempt saved. Erling Haaland (Manchester City) header from the centre of the box is saved in the top right corner by Lukás Hornícek (Newcastle United). Assisted by Elliot Anderson with a cross."
+  },
+  {
+   "clock": "14'",
+   "text": "Foul by Nico González (Newcastle United)."
+  },
+  {
+   "clock": "14'",
+   "text": "Enzo Fernández (Manchester City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "15'",
+   "text": "Harvey Barnes (Newcastle United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "15'",
+   "text": "Foul by Ayyoub Bouaddi (Manchester City)."
+  },
+  {
+   "clock": "16'",
+   "text": "Offside, Newcastle United. Dan Burn is caught offside."
+  },
+  {
+   "clock": "17'",
+   "text": "Goal! Newcastle United 0, Manchester City 1. Erling Haaland (Manchester City) left footed shot from the centre of the box to the centre of the goal. Assisted by Josko Gvardiol with a through ball."
+  },
+  {
+   "clock": "19'",
+   "text": "Foul by Lewis Miley (Newcastle United)."
+  },
+  {
+   "clock": "19'",
+   "text": "Jérémy Doku (Manchester City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "19'",
+   "text": "Lewis Miley (Newcastle United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "19'",
+   "text": "Foul by Josko Gvardiol (Manchester City)."
+  },
+  {
+   "clock": "20'",
+   "text": "Foul by Dan Burn (Newcastle United)."
+  },
+  {
+   "clock": "20'",
+   "text": "Rúben Dias (Manchester City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "23'",
+   "text": "Attempt blocked. Ayyoub Bouaddi (Manchester City) left footed shot from outside the box is blocked. Assisted by Antoine Semenyo."
+  },
+  {
+   "clock": "24'",
+   "text": "Attempt saved. Harvey Barnes (Newcastle United) right footed shot from outside the box is saved in the bottom left corner by Gianluigi Donnarumma (Manchester City)."
+  },
+  {
+   "clock": "25'",
+   "text": "Delay in match because of an injury Enzo Fernández (Manchester City)."
+  },
+  {
+   "clock": "25'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "26'",
+   "text": "Jacob Murphy (Newcastle United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "26'",
+   "text": "Foul by Josko Gvardiol (Manchester City)."
+  },
+  {
+   "clock": "26'",
+   "text": "Attempt missed. Matias Fernandez-Pardo (Newcastle United) right footed shot from very close range is close, but misses to the left. Assisted by Harvey Barnes."
+  },
+  {
+   "clock": "27'",
+   "text": "Foul by Jacob Ramsey (Newcastle United)."
+  },
+  {
+   "clock": "27'",
+   "text": "Jérémy Doku (Manchester City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "28'",
+   "text": "Lewis Hall (Newcastle United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "28'",
+   "text": "Foul by Antoine Semenyo (Manchester City)."
+  },
+  {
+   "clock": "29'",
+   "text": "Foul by Joelinton (Newcastle United)."
+  },
+  {
+   "clock": "29'",
+   "text": "Ayyoub Bouaddi (Manchester City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "31'",
+   "text": "Joelinton (Newcastle United) wins a free kick on the right wing."
+  },
+  {
+   "clock": "31'",
+   "text": "Foul by Josko Gvardiol (Manchester City)."
+  },
+  {
+   "clock": "34'",
+   "text": "Attempt saved. Antoine Semenyo (Manchester City) left footed shot from the centre of the box is saved in the centre of the goal by Lukás Hornícek (Newcastle United). Assisted by Enzo Fernández."
+  },
+  {
+   "clock": "35'",
+   "text": "Corner, Newcastle United. Conceded by Ayyoub Bouaddi."
+  },
+  {
+   "clock": "36'",
+   "text": "Offside, Newcastle United. Malick Thiaw is caught offside."
+  },
+  {
+   "clock": "41'",
+   "text": "Dan Burn (Newcastle United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "41'",
+   "text": "Foul by Elliot Anderson (Manchester City)."
+  },
+  {
+   "clock": "41'",
+   "text": "Goal! Newcastle United 1, Manchester City 1. Jacob Murphy (Newcastle United) right footed shot from outside the box to the centre of the goal."
+  },
+  {
+   "clock": "44'",
+   "text": "Goal! Newcastle United 1, Manchester City 2. Jérémy Doku (Manchester City) right footed shot from the left side of the box to the top right corner. Assisted by Erling Haaland."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Fourth official has announced 3 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt saved. Jacob Murphy (Newcastle United) right footed shot from the right side of the box is saved in the top right corner by Gianluigi Donnarumma (Manchester City). Assisted by Harvey Barnes."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Corner, Newcastle United. Conceded by Gianluigi Donnarumma."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Corner, Newcastle United. Conceded by Josko Gvardiol."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "Foul by Nico González (Newcastle United)."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "Enzo Fernández (Manchester City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+4'",
+   "text": "First Half ends, Newcastle United 1, Manchester City 2."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Newcastle United 1, Manchester City 2."
+  },
+  {
+   "clock": "49'",
+   "text": "Corner, Manchester City. Conceded by Lewis Hall."
+  },
+  {
+   "clock": "49'",
+   "text": "Attempt blocked. Antoine Semenyo (Manchester City) right footed shot from the right side of the six yard box is blocked. Assisted by Erling Haaland with a headed pass."
+  },
+  {
+   "clock": "50'",
+   "text": "Foul by Jacob Murphy (Newcastle United)."
+  },
+  {
+   "clock": "50'",
+   "text": "Ayyoub Bouaddi (Manchester City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "51'",
+   "text": "Corner, Newcastle United. Conceded by Rúben Dias."
+  },
+  {
+   "clock": "51'",
+   "text": "Attempt blocked. Joelinton (Newcastle United) header from the left side of the six yard box is blocked. Assisted by Jacob Murphy with a cross."
+  },
+  {
+   "clock": "53'",
+   "text": "Foul by Jacob Ramsey (Newcastle United)."
+  },
+  {
+   "clock": "53'",
+   "text": "Enzo Fernández (Manchester City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "54'",
+   "text": "Jacob Murphy (Newcastle United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "54'",
+   "text": "Foul by Ayyoub Bouaddi (Manchester City)."
+  },
+  {
+   "clock": "55'",
+   "text": "Offside, Newcastle United. Matias Fernandez-Pardo is caught offside."
+  },
+  {
+   "clock": "57'",
+   "text": "Attempt missed. Antoine Semenyo (Manchester City) left footed shot from the centre of the box misses to the left. Assisted by Rúben Dias."
+  },
+  {
+   "clock": "58'",
+   "text": "Matias Fernandez-Pardo (Newcastle United) wins a free kick on the left wing."
+  },
+  {
+   "clock": "58'",
+   "text": "Foul by Abdukodir Khusanov (Manchester City)."
+  },
+  {
+   "clock": "58'",
+   "text": "Attempt missed. Harvey Barnes (Newcastle United) header from the centre of the box misses to the left. Assisted by Jacob Murphy with a cross."
+  },
+  {
+   "clock": "59'",
+   "text": "Delay in match because of an injury Erling Haaland (Manchester City)."
+  },
+  {
+   "clock": "61'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "61'",
+   "text": "Attempt missed. Joelinton (Newcastle United) header from the centre of the box misses to the left. Assisted by Harvey Barnes with a cross."
+  },
+  {
+   "clock": "62'",
+   "text": "Attempt blocked. Matias Fernandez-Pardo (Newcastle United) right footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "62'",
+   "text": "Corner, Newcastle United. Conceded by Abdukodir Khusanov."
+  },
+  {
+   "clock": "62'",
+   "text": "Attempt saved. Joelinton (Newcastle United) header from the left side of the six yard box is saved in the top left corner by Gianluigi Donnarumma (Manchester City). Assisted by Lewis Hall with a cross."
+  },
+  {
+   "clock": "63'",
+   "text": "Substitution, Manchester City. Iliman Ndiaye replaces Antoine Semenyo."
+  },
+  {
+   "clock": "64'",
+   "text": "Substitution, Manchester City. Nico O'Reilly replaces Enzo Fernández."
+  },
+  {
+   "clock": "65'",
+   "text": "Attempt missed. Nico O'Reilly (Manchester City) left footed shot from very close range misses to the left."
+  },
+  {
+   "clock": "66'",
+   "text": "Nico González (Newcastle United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "66'",
+   "text": "Foul by Iliman Ndiaye (Manchester City)."
+  },
+  {
+   "clock": "69'",
+   "text": "Delay in match because of an injury Malick Thiaw (Newcastle United)."
+  },
+  {
+   "clock": "72'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "72'",
+   "text": "Substitution, Newcastle United. Fabian Schär replaces Malick Thiaw because of an injury."
+  },
+  {
+   "clock": "73'",
+   "text": "Substitution, Newcastle United. Anthony Elanga replaces Jacob Murphy."
+  },
+  {
+   "clock": "73'",
+   "text": "Substitution, Newcastle United. Amar Dedic replaces Nico González."
+  },
+  {
+   "clock": "73'",
+   "text": "Substitution, Newcastle United. Joe Willock replaces Joelinton."
+  },
+  {
+   "clock": "75'",
+   "text": "Attempt missed. Joe Willock (Newcastle United) right footed shot from the centre of the box is close, but misses the top right corner. Assisted by Lewis Miley."
+  },
+  {
+   "clock": "75'",
+   "text": "Foul by Rúben Dias (Manchester City)."
+  },
+  {
+   "clock": "75'",
+   "text": "Matias Fernandez-Pardo (Newcastle United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "77'",
+   "text": "Attempt saved. Matias Fernandez-Pardo (Newcastle United) right footed shot from the right side of the box is saved in the top left corner by Gianluigi Donnarumma (Manchester City). Assisted by Amar Dedic."
+  },
+  {
+   "clock": "78'",
+   "text": "Foul by Elliot Anderson (Manchester City)."
+  },
+  {
+   "clock": "78'",
+   "text": "Lewis Hall (Newcastle United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "80'",
+   "text": "Corner, Newcastle United. Conceded by Abdukodir Khusanov."
+  },
+  {
+   "clock": "81'",
+   "text": "Substitution, Manchester City. Rayan Cherki replaces Jérémy Doku."
+  },
+  {
+   "clock": "81'",
+   "text": "Offside, Newcastle United. Harvey Barnes is caught offside."
+  },
+  {
+   "clock": "82'",
+   "text": "Handball by Nico O'Reilly (Manchester City)."
+  },
+  {
+   "clock": "83'",
+   "text": "Elliot Anderson (Manchester City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "83'",
+   "text": "Foul by Anthony Elanga (Newcastle United)."
+  },
+  {
+   "clock": "85'",
+   "text": "Substitution, Newcastle United. William Osula replaces Harvey Barnes."
+  },
+  {
+   "clock": "87'",
+   "text": "Iliman Ndiaye (Manchester City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "87'",
+   "text": "Foul by Lewis Hall (Newcastle United)."
+  },
+  {
+   "clock": "88'",
+   "text": "Attempt blocked. Rayan Cherki (Manchester City) left footed shot from the right side of the box is blocked. Assisted by Iliman Ndiaye."
+  },
+  {
+   "clock": "89'",
+   "text": "Attempt blocked. Erling Haaland (Manchester City) left footed shot from the centre of the box is blocked. Assisted by Elliot Anderson."
+  },
+  {
+   "clock": "90'",
+   "text": "Delay in match because of an injury Matias Fernandez-Pardo (Newcastle United)."
+  },
+  {
+   "clock": "90'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Fourth official has announced 8 minutes of added time."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Attempt blocked. Rayan Cherki (Manchester City) left footed shot from the centre of the box is blocked. Assisted by Iliman Ndiaye."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Handball by Amar Dedic (Newcastle United)."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Attempt saved. Rayan Cherki (Manchester City) right footed shot from the right side of the box is saved in the bottom left corner by Lukás Hornícek (Newcastle United)."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Corner, Manchester City. Conceded by Lukás Hornícek."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Corner, Manchester City. Conceded by William Osula."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Foul by Lewis Hall (Newcastle United)."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Josko Gvardiol (Manchester City) wins a free kick on the left wing."
+  },
+  {
+   "clock": "90'+8'",
+   "text": "Foul by Rayan Cherki (Manchester City)."
+  },
+  {
+   "clock": "90'+8'",
+   "text": "Jacob Ramsey (Newcastle United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+8'",
+   "text": "Rayan Cherki (Manchester City) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "90'+9'",
+   "text": "Second Half ends, Newcastle United 1, Manchester City 2."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Newcastle United 1, Manchester City 2."
+  }
+ ],
+ "generatedAt": "2026-12-28T00:52:47.998795+08:00"
+}

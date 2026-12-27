@@ -1,51 +1,37 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>足球中文RSS · 世界杯</title>
     <link>https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/world-cup.xml</link>
     <description>世界杯新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:03:01 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:52:47 +0800</lastBuildDate>
     <generator>football-rss (generate.py)</generator>
     <item>
-      <title>马卡：亚马尔弟弟成迪拜广告主角，广告牌是蕾哈娜的5倍大</title>
-      <link>https://m.hupu.com/bbs/644964317</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644964317</guid>
-      <pubDate>Sun, 27 Dec 2026 12:40:32 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/faaf47f0e6d04a83a562367ce29ca60c_w_750_h_562_.png?x-oss-process=image/format,png" alt="马卡：亚马尔弟弟成迪拜广告主角，广告牌是蕾哈娜的5倍大"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 据《马卡报》报道，亚马尔年仅4岁的弟弟凯恩已经成为迪拜的小明星，为阿联酋最大的电信运营商之一Etisalat拍摄了一系列广告。 《马卡报》记者在迪拜街头发现，凯恩的其中一块广告牌，尺寸竟然是国际知名歌手蕾哈娜广告牌的5倍。 考虑到足球在阿联酋的影响力，以及亚马尔弟弟在社交媒体上的超高人气，Etisalat选择了年仅4岁的凯恩担任此次广告宣传活动的主角。 这家电信公司将超级英雄的冒险故事、足球和电子游戏等元素结合起来，借此展示其网络性能和速度。在其中一块广告屏幕上，凯恩身穿西班牙国家队球衣，身边被众多足球环绕。 无论是亚马尔本人还是他们的母亲在社交媒体上发布的视频，凯恩出镜的相关内容累计播放量已达数亿次。今年世界杯期间，凯恩更是俘获了无数西班牙球迷的心。尽管没有上场踢球，他却成为了本届世界杯多个令人难忘的名场面的主角。 来源：马卡报&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <title>🎖️USWNT球员排名：2027年世界杯美国球员名单中前50名</title>
+      <link>https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup</guid>
+      <pubDate>Sun, 27 Dec 2026 11:08:50 -0500</pubDate>
+      <description>&lt;p&gt;随着女足世界杯的临近，我们深入研究了 USWNT 的球员阵容，并对美国前 50 名球员进行了排名。&lt;/p&gt;
+&lt;p&gt;原标题：🎖️Ranking USWNT players: Top 50 Americans in the player pool for 2027 World Cup&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;随着女足世界杯的临近，我们深入研究了 USWNT 的球员阵容，并对美国前 50 名球员进行了排名。&lt;/p&gt;
+&lt;p&gt;原标题：🎖️Ranking USWNT players: Top 50 Americans in the player pool for 2027 World Cup&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
       <category>世界杯</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/faaf47f0e6d04a83a562367ce29ca60c_w_750_h_562_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/faaf47f0e6d04a83a562367ce29ca60c_w_750_h_562_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/faaf47f0e6d04a83a562367ce29ca60c_w_750_h_562_.png?x-oss-process=image/format,png" type="image/png" length="0" />
     </item>
     <item>
-      <title>梅西进入2026年美洲足球先生候选，此前从未获得这一奖项</title>
-      <link>https://m.hupu.com/bbs/644963364</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644963364</guid>
-      <pubDate>Sun, 27 Dec 2026 12:16:16 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/3945bd95a86f467f8e66d740f348f567_w_1200_h_675_.webp?x-oss-process=image/format,png" alt="梅西进入2026年美洲足球先生候选，此前从未获得这一奖项"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 在梅西那座近乎完美的奖杯陈列室里，几乎收集了足球世界所有的至高荣誉。然而，在39岁这一年，这位阿根廷巨星正准备向一项他职业生涯从未染指过的重量级个人大奖发起最后冲击。 据乌拉圭权威媒体《国家报》公布的年度评选名单，梅西已正式入选2026年度“美洲足球先生”的最终四人候选名单。尽管已是39岁高龄，但梅西在这一年展现出的竞技状态依然让他成为了这一奖项的有力竞争者。 四强争霸：梅西面临强力挑战 今年的“美洲足球先生”竞争异常激烈。最终入围的四位球员分别是： 梅西（阿根廷/迈阿密国际） 帕雷德斯（阿根廷 / 博卡青年） 何塞-洛佩斯（阿根廷 / 帕尔梅拉斯） 古斯塔沃-戈麦斯（巴拉圭 / 帕尔梅拉斯） 最终的获奖结果将于当地时间12月31日正式揭晓。 为何梅西从未获得此奖？ 对于很多球迷来说，或许会感到疑惑：为何拿奖拿到手软的梅西从未当选过“美洲足球先生”？ 这主要是因为该奖项的评选规则： 它旨在表彰在该年度效力于美洲联赛表现最出色的球员。 梅西职业生涯的大部分时间都在欧洲度过，直到近年来转战美洲赛场，才正式进入该奖项的评价体系。2026年，梅西率领阿根廷国家队一路杀入世界杯决赛（最终0-1惜败西班牙），凭借这一表现，他再次成为了全美洲的焦点。 三大劲敌：荣誉满载的竞争者 梅西此次的竞争对手个个实力不俗，且在俱乐部荣誉上占据优势： 帕雷德斯： 作为梅西在国家队的战友，帕…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <title>USMNT 的麦克格林如何在“我一生中最糟糕的一天”世界杯冷落后恢复元气</title>
+      <link>https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship</guid>
+      <pubDate>Sun, 27 Dec 2026 04:43:35 -0500</pubDate>
+      <description>&lt;p&gt;中场球员杰克·麦克格林错过了美国国家队 2026 年世界杯的阵容，但他告诉 ESPN，转会斯托克城如何重振了他的职业生涯。&lt;/p&gt;
+&lt;p&gt;原标题：How USMNT&amp;#x27;s McGlynn bounced back after &amp;#x27;worst day of my life&amp;#x27; World Cup snub&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;中场球员杰克·麦克格林错过了美国国家队 2026 年世界杯的阵容，但他告诉 ESPN，转会斯托克城如何重振了他的职业生涯。&lt;/p&gt;
+&lt;p&gt;原标题：How USMNT&amp;#x27;s McGlynn bounced back after &amp;#x27;worst day of my life&amp;#x27; World Cup snub&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
       <category>世界杯</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/3945bd95a86f467f8e66d740f348f567_w_1200_h_675_.webp?x-oss-process=image/format,png" medium="image" type="image/webp" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/3945bd95a86f467f8e66d740f348f567_w_1200_h_675_.webp?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/3945bd95a86f467f8e66d740f348f567_w_1200_h_675_.webp?x-oss-process=image/format,png" type="image/webp" length="0" />
-    </item>
-    <item>
-      <title>因梅西不去现场，所以主办方把年度最佳运动员颁给帕雷德斯</title>
-      <link>https://m.hupu.com/bbs/644962703</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644962703</guid>
-      <pubDate>Sun, 27 Dec 2026 11:59:57 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/84d37cc4d471479b956ad4a2bd8b4b14_w_720_h_480_.jpg?x-oss-process=image/format,png" alt="因梅西不去现场，所以主办方把年度最佳运动员颁给帕雷德斯"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 阿根廷《号角报》最近披露了梅西未能获得年度奥林匹克金奖（阿根廷年度最佳运动员）的内幕。 阿根廷，真是一个奇特的国家。 在这里，一个在世界杯上狂轰8球、只身带领国家队杀入决赛的民族英雄，竟然会被自己国家的体育最高奖项拒之门外。 荒诞的“缺席即出局” 2026年阿根廷体育界的逻辑本该非常简单：将年度最佳运动员（奥林匹亚金奖）颁给梅西。这不仅是顺理成章，更是唯一的公正。无论是帕雷德斯、国际象棋神童法斯蒂诺-奥罗，还是游泳新星阿戈斯蒂娜-海因，在梅西那史诗级的2026年表现面前，任何讨论都显得苍白无力。在这样一个足球至上的国度，当梅西交出那样的答卷时，其他项目的运动员注定只能角逐“第二名”。 然而，闹剧在周一晚上的颁奖典礼上开演了。 因为梅西决定留在罗萨里奥陪伴家人，不出席在布宜诺斯艾利斯举行的颁奖礼，主办方阿根廷体育记者协会（CPD）便触发了一种陈旧且狭隘的“条件反射”： 如果不来现场拍照，就不给你颁奖。 这种为了“合影留念”而强行更改获奖者的行为，不仅是对体育精神的亵渎，更是对奖项严肃性的毁灭。 帕雷德斯的“尴尬”金奖 当周二早晨，外界得知帕雷德斯被评为2026年阿根廷年度最佳运动员时，无数外国观察家感到错愕。 梅西在哪？更讽刺的是，为什么偏偏是帕雷德斯？这位中场大将因为世界杯决赛后的违规行为，正处于国际足联（FIFA）10场禁赛的处罚期。一个正处于禁赛期的球员，取…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>世界杯</category>
-      <media:content url="https://i3.hoopchina.com.cn//newsPost/84d37cc4d471479b956ad4a2bd8b4b14_w_720_h_480_.jpg?x-oss-process=image/format,png" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://i3.hoopchina.com.cn//newsPost/84d37cc4d471479b956ad4a2bd8b4b14_w_720_h_480_.jpg?x-oss-process=image/format,png" />
-      <enclosure url="https://i3.hoopchina.com.cn//newsPost/84d37cc4d471479b956ad4a2bd8b4b14_w_720_h_480_.jpg?x-oss-process=image/format,png" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>英超联赛比以往任何时候都更加紧张，但瓜迪奥拉的永恒革命被错过了乔纳森·威尔逊</title>
@@ -53,14 +39,31 @@
       <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football</guid>
       <pubDate>Sat, 26 Dec 2026 20:00:30 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=94496c857c8dda5930a557b91ab58d51" alt="英超联赛比以往任何时候都更加紧张，但瓜迪奥拉的永恒革命被错过了乔纳森·威尔逊"&gt;&lt;/p&gt;
-&lt;p&gt;由微弱优势决定的分区竞争非常有趣，但我们仍在等待足球界的下一个伟大想法。人们越来越抱怨英超联赛中没有一支球队踢得特别好。只有赫尔城在上周末的前两场比赛中获胜；进入十二月的第一个周末，只有纽卡斯尔有这样的表现。如果没有人能把任何形式的跑动放在一起，那听起来确实像是一个没人能找到状态的赛季。解释 ar&lt;/p&gt;
+&lt;p&gt;A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going into the weekend; going into the first weekend of December, only Newcastle had. If nobody can put any sort of run together, that does sound like a season in which nobody can find form. Explanations are easy to find. The first few months after a major tournament, particularly a World Cup, always feel slightly anticlimact…&lt;/p&gt;
 &lt;p&gt;原标题：Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=94496c857c8dda5930a557b91ab58d51" alt="英超联赛比以往任何时候都更加紧张，但瓜迪奥拉的永恒革命被错过了乔纳森·威尔逊"&gt;&lt;/p&gt;
+&lt;p&gt;A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going into the weekend; going into the first weekend of December, only Newcastle had. If nobody can put any sort of run together, that does sound like a season in which nobody can find form. Explanations are easy to find. The first few months after a major tournament, particularly a World Cup, always feel slightly anticlimact…&lt;/p&gt;
+&lt;p&gt;原标题：Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>英超</category>
       <category>世界杯</category>
       <media:content url="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=94496c857c8dda5930a557b91ab58d51" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=94496c857c8dda5930a557b91ab58d51" />
       <enclosure url="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=94496c857c8dda5930a557b91ab58d51" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>2026年全球50名最佳女足运动员排名！</title>
+      <link>https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026</guid>
+      <pubDate>Fri, 25 Dec 2026 03:37:17 -0500</pubDate>
+      <description>&lt;p&gt;距离女足世界杯仅剩六个月，我们在由著名教练、体育总监和分析师组成的专家投票小组的帮助下对世界上最好的球员进行了排名。&lt;/p&gt;
+&lt;p&gt;原标题：The 50 best women&amp;#x27;s soccer players in the world for 2026, ranked!&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;距离女足世界杯仅剩六个月，我们在由著名教练、体育总监和分析师组成的专家投票小组的帮助下对世界上最好的球员进行了排名。&lt;/p&gt;
+&lt;p&gt;原标题：The 50 best women&amp;#x27;s soccer players in the world for 2026, ranked!&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
+      <category>世界杯</category>
     </item>
     <item>
       <title>谁将成为 2027 年足球的赢家和输家？ BBC体育预测</title>
@@ -71,6 +74,10 @@
 &lt;p&gt;BBC体育预测谁将成为本赛季英超、WSL、欧洲和女足世界杯的大赢家和大输家。&lt;/p&gt;
 &lt;p&gt;原标题：Who will be football&amp;#x27;s winners and losers in 2027? BBC Sport predictions&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png" alt="谁将成为 2027 年足球的赢家和输家？ BBC体育预测"&gt;&lt;/p&gt;
+&lt;p&gt;BBC体育预测谁将成为本赛季英超、WSL、欧洲和女足世界杯的大赢家和大输家。&lt;/p&gt;
+&lt;p&gt;原标题：Who will be football&amp;#x27;s winners and losers in 2027? BBC Sport predictions&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>英超</category>
       <category>世界杯</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png" medium="image" type="image/png" />
@@ -86,6 +93,10 @@
 &lt;p&gt;巴黎圣日耳曼和西班牙队领先，世界杯崇拜英雄晋级——英超联赛是否开始失去统治地位？哈里·凯恩是《卫报》世界上最好的男足球运动员。忘掉金球奖或斯波蒂吧，这肯定是最重要的……就像英超联赛中的阿森纳一样，这位拜仁慕尼黑前锋在过去三年中每年都稍稍落后，最终在 2026 年获得了第一名。英超联赛仍然在积分榜上占据主导地位，但在前十名中所占的份额&lt;/p&gt;
 &lt;p&gt;原标题：The 100 best male footballers 2026: what we learned from the data&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/a5c61ed6d05c3aa62c774a6397294b5624f28310/0_0_5000_4000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=15be6a607a3105fc3643f070184465f4" alt="2026 年 100 名最佳男足球运动员：我们从数据中学到了什么"&gt;&lt;/p&gt;
+&lt;p&gt;巴黎圣日耳曼和西班牙队领先，世界杯崇拜英雄晋级——英超联赛是否开始失去统治地位？哈里·凯恩是《卫报》世界上最好的男足球运动员。忘掉金球奖或斯波蒂吧，这肯定是最重要的……就像英超联赛中的阿森纳一样，这位拜仁慕尼黑前锋在过去三年中每年都稍稍落后，最终在 2026 年获得了第一名。英超联赛仍然在积分榜上占据主导地位，但在前十名中所占的份额&lt;/p&gt;
+&lt;p&gt;原标题：The 100 best male footballers 2026: what we learned from the data&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>德甲</category>
       <category>法甲</category>
       <category>英超</category>
@@ -103,6 +114,10 @@
 &lt;p&gt;鲁维亚莱斯因在 2023 年世界杯决赛后未经队长珍妮·埃尔莫索同意而亲吻队长而被定罪。&lt;/p&gt;
 &lt;p&gt;原标题：Spain&amp;#x27;s Supreme Court upholds Luis Rubiales conviction over World Cup kiss&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg" alt="西班牙最高法院维持路易斯·鲁维亚莱斯因世界杯接吻罪被定罪"&gt;&lt;/p&gt;
+&lt;p&gt;鲁维亚莱斯因在 2023 年世界杯决赛后未经队长珍妮·埃尔莫索同意而亲吻队长而被定罪。&lt;/p&gt;
+&lt;p&gt;原标题：Spain&amp;#x27;s Supreme Court upholds Luis Rubiales conviction over World Cup kiss&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>世界杯</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg" />
@@ -117,6 +132,10 @@
 &lt;p&gt;西班牙最高法院维持 2025 年 2 月的裁决“她决定接触的自由受到损害”。西班牙最高法院维持了路易斯·鲁维亚莱斯 (Luis Rubiales) 因在 2023 年 8 月世界杯决赛后未经西班牙前锋詹妮弗·埃尔莫索 (Jennifer Hermoso) 允许而亲吻西班牙前锋詹妮弗·埃尔莫索 (Jennifer Hermoso) 的性侵犯定罪。这位西班牙足协 (RFEF) 前主席对 2025 年 2 月的法院裁决提出上诉，该裁决中他被判犯有性侵犯罪，但最终被无罪释放。&lt;/p&gt;
 &lt;p&gt;原标题：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/412f016a4cc1a7b137505ed94b0e7444f903e371/696_297_4625_3702/master/4625.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=61247f24ab66d22e412c2c41a7432fb3" alt="路易斯·鲁维亚莱斯因亲吻詹妮弗·赫莫索而对性侵犯定罪上诉失败"&gt;&lt;/p&gt;
+&lt;p&gt;西班牙最高法院维持 2025 年 2 月的裁决“她决定接触的自由受到损害”。西班牙最高法院维持了路易斯·鲁维亚莱斯 (Luis Rubiales) 因在 2023 年 8 月世界杯决赛后未经西班牙前锋詹妮弗·埃尔莫索 (Jennifer Hermoso) 允许而亲吻西班牙前锋詹妮弗·埃尔莫索 (Jennifer Hermoso) 的性侵犯定罪。这位西班牙足协 (RFEF) 前主席对 2025 年 2 月的法院裁决提出上诉，该裁决中他被判犯有性侵犯罪，但最终被无罪释放。&lt;/p&gt;
+&lt;p&gt;原标题：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>世界杯</category>
       <media:content url="https://i.guim.co.uk/img/media/412f016a4cc1a7b137505ed94b0e7444f903e371/696_297_4625_3702/master/4625.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=61247f24ab66d22e412c2c41a7432fb3" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://i.guim.co.uk/img/media/412f016a4cc1a7b137505ed94b0e7444f903e371/696_297_4625_3702/master/4625.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=61247f24ab66d22e412c2c41a7432fb3" />
@@ -131,6 +150,10 @@
 &lt;p&gt;2022 年世界杯与之前的世界杯有所不同 - 但 2034 年我们能期待什么呢？&lt;/p&gt;
 &lt;p&gt;原标题：It&amp;#x27;s four years since a winter World Cup in Qatar - what will Saudi Arabia be like?&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg" alt="卡塔尔冬季世界杯已经过去四年了，沙特阿拉伯将会是什么样子？"&gt;&lt;/p&gt;
+&lt;p&gt;2022 年世界杯与之前的世界杯有所不同 - 但 2034 年我们能期待什么呢？&lt;/p&gt;
+&lt;p&gt;原标题：It&amp;#x27;s four years since a winter World Cup in Qatar - what will Saudi Arabia be like?&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>世界杯</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg" />
@@ -145,6 +168,10 @@
 &lt;p&gt;我们的“Ask Me Anything”团队会告诉您在女足世界杯抽签前需要了解的所有信息。&lt;/p&gt;
 &lt;p&gt;原标题：When is the Women&amp;#x27;s World Cup draw and how does it work?&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg" alt="女足世界杯抽签何时进行以及如何进行？"&gt;&lt;/p&gt;
+&lt;p&gt;我们的“Ask Me Anything”团队会告诉您在女足世界杯抽签前需要了解的所有信息。&lt;/p&gt;
+&lt;p&gt;原标题：When is the Women&amp;#x27;s World Cup draw and how does it work?&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>世界杯</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg" medium="image" type="image/jpeg" />
@@ -158,6 +185,8 @@
       <pubDate>Sat, 05 Dec 2026 09:35:00 +0000</pubDate>
       <description>&lt;p&gt;原标题：Roger Milla in World Cup&lt;/p&gt;
 &lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;原标题：Roger Milla in World Cup&lt;/p&gt;
+&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</content:encoded>
       <category>世界杯</category>
     </item>
     <item>
@@ -167,6 +196,8 @@
       <pubDate>Sat, 07 Nov 2026 13:59:00 +0000</pubDate>
       <description>&lt;p&gt;这段模拟生涯留下877次出场、544球、319次助攻。球队荣誉：世界杯×1、意甲冠军×1、德国杯×2、德甲冠军×9、欧冠×4、西甲冠军×3。个人成就：欧洲金童×1、英超金靴×1、联赛年度最佳球员×13、德甲金靴×9、金球奖×8、西甲金靴×2。以上为游戏模拟结果。&lt;/p&gt;
 &lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这段模拟生涯留下877次出场、544球、319次助攻。球队荣誉：世界杯×1、意甲冠军×1、德国杯×2、德甲冠军×9、欧冠×4、西甲冠军×3。个人成就：欧洲金童×1、英超金靴×1、联赛年度最佳球员×13、德甲金靴×9、金球奖×8、西甲金靴×2。以上为游戏模拟结果。&lt;/p&gt;
+&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</content:encoded>
       <category>德甲</category>
       <category>欧战</category>
       <category>西甲</category>
@@ -181,6 +212,7 @@
       <guid isPermaLink="true">https://m.hupu.com/bbs/641056692.html</guid>
       <pubDate>Sun, 19 Jul 2026 23:40:00 +0000</pubDate>
       <description>&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</content:encoded>
       <category>世界杯</category>
     </item>
     <item>
@@ -189,6 +221,7 @@
       <guid isPermaLink="true">https://m.hupu.com/bbs/641053897.html</guid>
       <pubDate>Sun, 19 Jul 2026 22:11:00 +0000</pubDate>
       <description>&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</content:encoded>
       <category>世界杯</category>
     </item>
   </channel>

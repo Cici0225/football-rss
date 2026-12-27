@@ -1,0 +1,2030 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401878731",
+ "kickoff": "2026-12-26T15:00Z",
+ "state": "post",
+ "statusText": "已结束",
+ "venue": "Tottenham Hotspur Stadium",
+ "city": "London · England",
+ "attendance": 0,
+ "home": {
+  "nameZh": "热刺",
+  "nameEn": "Spurs",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+  "score": 1,
+  "linescores": [
+   1,
+   0
+  ]
+ },
+ "away": {
+  "nameZh": "伯恩茅斯",
+  "nameEn": "Bournemouth",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
+ },
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "12'",
+   "type": "进球",
+   "teamZh": "热刺",
+   "playersZh": [
+    "James Maddison"
+   ],
+   "playersEn": [
+    "James Maddison"
+   ]
+  },
+  {
+   "clock": "35'",
+   "type": "黄牌",
+   "teamZh": "热刺",
+   "playersZh": [
+    "Sandro Tonali"
+   ],
+   "playersEn": [
+    "Sandro Tonali"
+   ]
+  },
+  {
+   "clock": "45'+2'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "53'",
+   "type": "Start Delay",
+   "teamZh": "热刺",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "54'",
+   "type": "End Delay",
+   "teamZh": "热刺",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "61'",
+   "type": "黄牌",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "Adrien Truffert"
+   ],
+   "playersEn": [
+    "Adrien Truffert"
+   ]
+  },
+  {
+   "clock": "62'",
+   "type": "换人",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "Amine Adli",
+    "Justin Kluivert"
+   ],
+   "playersEn": [
+    "Amine Adli",
+    "Justin Kluivert"
+   ]
+  },
+  {
+   "clock": "63'",
+   "type": "换人",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "Evanilson",
+    "Junior Kroupi"
+   ],
+   "playersEn": [
+    "Evanilson",
+    "Junior Kroupi"
+   ]
+  },
+  {
+   "clock": "74'",
+   "type": "换人",
+   "teamZh": "热刺",
+   "playersZh": [
+    "Mathys Tel",
+    "Luca Williams-Barnett"
+   ],
+   "playersEn": [
+    "Mathys Tel",
+    "Luca Williams-Barnett"
+   ]
+  },
+  {
+   "clock": "74'",
+   "type": "换人",
+   "teamZh": "热刺",
+   "playersZh": [
+    "Lucas Bergvall",
+    "James Maddison"
+   ],
+   "playersEn": [
+    "Lucas Bergvall",
+    "James Maddison"
+   ]
+  },
+  {
+   "clock": "77'",
+   "type": "黄牌",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "Amine Adli"
+   ],
+   "playersEn": [
+    "Amine Adli"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "换人",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "Ryan Christie",
+    "Alex Scott"
+   ],
+   "playersEn": [
+    "Ryan Christie",
+    "Alex Scott"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "换人",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "Julio Soler",
+    "Adrien Truffert"
+   ],
+   "playersEn": [
+    "Julio Soler",
+    "Adrien Truffert"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "换人",
+   "teamZh": "热刺",
+   "playersZh": [
+    "Dejan Kulusevski",
+    "Mohammed Kudus"
+   ],
+   "playersEn": [
+    "Dejan Kulusevski",
+    "Mohammed Kudus"
+   ]
+  },
+  {
+   "clock": "83'",
+   "type": "黄牌",
+   "teamZh": "热刺",
+   "playersZh": [
+    "Pedro Porro"
+   ],
+   "playersEn": [
+    "Pedro Porro"
+   ]
+  },
+  {
+   "clock": "86'",
+   "type": "换人",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "Álvaro Rodríguez",
+    "Adam Smith"
+   ],
+   "playersEn": [
+    "Álvaro Rodríguez",
+    "Adam Smith"
+   ]
+  },
+  {
+   "clock": "90'+3'",
+   "type": "换人",
+   "teamZh": "热刺",
+   "playersZh": [
+    "Conor Gallagher",
+    "Sandro Tonali"
+   ],
+   "playersEn": [
+    "Conor Gallagher",
+    "Sandro Tonali"
+   ]
+  },
+  {
+   "clock": "90'+3'",
+   "type": "换人",
+   "teamZh": "热刺",
+   "playersZh": [
+    "Archie Gray",
+    "Pedro Porro"
+   ],
+   "playersEn": [
+    "Archie Gray",
+    "Pedro Porro"
+   ]
+  },
+  {
+   "clock": "90'+6'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "48.9%",
+   "away": "51.1%",
+   "homePct": 49
+  },
+  {
+   "label": "射门",
+   "home": "14",
+   "away": "11",
+   "homePct": 56
+  },
+  {
+   "label": "射正",
+   "home": "4",
+   "away": "3",
+   "homePct": 57
+  },
+  {
+   "label": "射正率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "被封堵射门",
+   "home": "7",
+   "away": "5",
+   "homePct": 58
+  },
+  {
+   "label": "角球",
+   "home": "5",
+   "away": "4",
+   "homePct": 56
+  },
+  {
+   "label": "越位",
+   "home": "2",
+   "away": "3",
+   "homePct": 40
+  },
+  {
+   "label": "犯规",
+   "home": "18",
+   "away": "12",
+   "homePct": 60
+  },
+  {
+   "label": "黄牌",
+   "home": "2",
+   "away": "2",
+   "homePct": 50
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "377",
+   "away": "366",
+   "homePct": 51
+  },
+  {
+   "label": "传球总数",
+   "home": "437",
+   "away": "451",
+   "homePct": 49
+  },
+  {
+   "label": "传球成功率",
+   "home": "90%",
+   "away": "80%",
+   "homePct": 53
+  },
+  {
+   "label": "成功传中",
+   "home": "2",
+   "away": "4",
+   "homePct": 33
+  },
+  {
+   "label": "传中总数",
+   "home": "13",
+   "away": "19",
+   "homePct": 41
+  },
+  {
+   "label": "传中成功率",
+   "home": "20%",
+   "away": "20%",
+   "homePct": 50
+  },
+  {
+   "label": "成功长传",
+   "home": "23",
+   "away": "25",
+   "homePct": 48
+  },
+  {
+   "label": "长传总数",
+   "home": "46",
+   "away": "55",
+   "homePct": 46
+  },
+  {
+   "label": "长传成功率",
+   "home": "50%",
+   "away": "50%",
+   "homePct": 50
+  },
+  {
+   "label": "成功抢断",
+   "home": "10",
+   "away": "8",
+   "homePct": 56
+  },
+  {
+   "label": "抢断总数",
+   "home": "23",
+   "away": "14",
+   "homePct": 62
+  },
+  {
+   "label": "抢断成功率",
+   "home": "40%",
+   "away": "60%",
+   "homePct": 40
+  },
+  {
+   "label": "拦截",
+   "home": "10",
+   "away": "7",
+   "homePct": 59
+  },
+  {
+   "label": "成功解围",
+   "home": "31",
+   "away": "18",
+   "homePct": 63
+  },
+  {
+   "label": "解围总数",
+   "home": "31",
+   "away": "18",
+   "homePct": 63
+  }
+ ],
+ "best": [
+  {
+   "teamZh": "热刺",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Mohammed Kudus",
+     "playerEn": "Mohammed Kudus",
+     "value": "3"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Jan Paul van Hecke",
+     "playerEn": "Jan Paul van Hecke",
+     "value": "56"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Jan Paul van Hecke",
+     "playerEn": "Jan Paul van Hecke",
+     "value": "17"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Antonín Kinsky",
+     "playerEn": "Antonín Kinsky",
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "teamZh": "AFC Bournemouth",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Evanilson",
+     "playerEn": "Evanilson",
+     "value": "3"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "António Silva",
+     "playerEn": "António Silva",
+     "value": "58"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "James Hill",
+     "playerEn": "James Hill",
+     "value": "13"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Djordje Petrovic",
+     "playerEn": "Djordje Petrovic",
+     "value": "3"
+    }
+   ]
+  }
+ ],
+ "rosters": [
+  {
+   "teamZh": "热刺",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "Antonín Kinsky",
+     "nameEn": "Antonín Kinsky",
+     "jersey": "31",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Micky van de Ven",
+     "nameEn": "Micky van de Ven",
+     "jersey": "37",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jan Paul van Hecke",
+     "nameEn": "Jan Paul van Hecke",
+     "jersey": "6",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Destiny Udogie",
+     "nameEn": "Destiny Udogie",
+     "jersey": "13",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pedro Porro",
+     "nameEn": "Pedro Porro",
+     "jersey": "23",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Archie Gray",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "James Maddison",
+     "nameEn": "James Maddison",
+     "jersey": "10",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Lucas Bergvall",
+     "goals": 1,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Mateus Fernandes",
+     "nameEn": "Mateus Fernandes",
+     "jersey": "18",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Sandro Tonali",
+     "nameEn": "Sandro Tonali",
+     "jersey": "16",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Conor Gallagher",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dominic Solanke",
+     "nameEn": "Dominic Solanke",
+     "jersey": "19",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Luca Williams-Barnett",
+     "nameEn": "Luca Williams-Barnett",
+     "jersey": "68",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Mathys Tel",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Mohammed Kudus",
+     "nameEn": "Mohammed Kudus",
+     "jersey": "20",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Dejan Kulusevski",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Conor Gallagher",
+     "nameEn": "Conor Gallagher",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Andy Robertson",
+     "nameEn": "Andy Robertson",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Archie Gray",
+     "nameEn": "Archie Gray",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lucas Bergvall",
+     "nameEn": "Lucas Bergvall",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Mathys Tel",
+     "nameEn": "Mathys Tel",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dejan Kulusevski",
+     "nameEn": "Dejan Kulusevski",
+     "jersey": "21",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Marcos Senesi",
+     "nameEn": "Marcos Senesi",
+     "jersey": "5",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Rodrigo Bentancur",
+     "nameEn": "Rodrigo Bentancur",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Jacob Knightbridge",
+     "nameEn": "Jacob Knightbridge",
+     "jersey": "51",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  },
+  {
+   "teamZh": "AFC Bournemouth",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "Djordje Petrovic",
+     "nameEn": "Djordje Petrovic",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "António Silva",
+     "nameEn": "António Silva",
+     "jersey": "14",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "James Hill",
+     "nameEn": "James Hill",
+     "jersey": "5",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Adrien Truffert",
+     "nameEn": "Adrien Truffert",
+     "jersey": "3",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Julio Soler",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Adam Smith",
+     "nameEn": "Adam Smith",
+     "jersey": "15",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Álvaro Rodríguez",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Rayan",
+     "nameEn": "Rayan",
+     "jersey": "37",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alex Scott",
+     "nameEn": "Alex Scott",
+     "jersey": "8",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Ryan Christie",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Tyler Adams",
+     "nameEn": "Tyler Adams",
+     "jersey": "12",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Junior Kroupi",
+     "nameEn": "Junior Kroupi",
+     "jersey": "22",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Evanilson",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 2,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Justin Kluivert",
+     "nameEn": "Justin Kluivert",
+     "jersey": "19",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Amine Adli",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Marcus Tavernier",
+     "nameEn": "Marcus Tavernier",
+     "jersey": "16",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lewis Cook",
+     "nameEn": "Lewis Cook",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Álvaro Rodríguez",
+     "nameEn": "Álvaro Rodríguez",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Michele Di Gregorio",
+     "nameEn": "Michele Di Gregorio",
+     "jersey": "20",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "David Brooks",
+     "nameEn": "David Brooks",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Evanilson",
+     "nameEn": "Evanilson",
+     "jersey": "9",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ryan Christie",
+     "nameEn": "Ryan Christie",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Julio Soler",
+     "nameEn": "Julio Soler",
+     "jersey": "6",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Amine Adli",
+     "nameEn": "Amine Adli",
+     "jersey": "21",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Bafodé Diakité",
+     "nameEn": "Bafodé Diakité",
+     "jersey": "18",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
+ "form": [
+  {
+   "teamZh": "热刺",
+   "games": [
+    {
+     "date": "2026-11-29T14:05Z",
+     "opponentZh": "桑德兰",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-03T20:00Z",
+     "opponentZh": "富勒姆",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-06T16:30Z",
+     "opponentZh": "阿森纳",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-14T20:00Z",
+     "opponentZh": "赫尔城",
+     "score": "2-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-19T17:30Z",
+     "opponentZh": "利物浦",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "AFC Bournemouth",
+   "games": [
+    {
+     "date": "2026-12-05T15:00Z",
+     "opponentZh": "赫尔城",
+     "score": "2-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-10T20:00Z",
+     "opponentZh": "比尔森胜利",
+     "score": "3-2",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T14:00Z",
+     "opponentZh": "阿森纳",
+     "score": "4-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-16T20:00Z",
+     "opponentZh": "利物浦",
+     "score": "4-2",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-19T15:00Z",
+     "opponentZh": "考文垂",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-01-07T19:30:00Z",
+   "homeZh": "AFC Bournemouth",
+   "awayZh": "热刺",
+   "homeScore": "3",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-08-30T14:00:00Z",
+   "homeZh": "热刺",
+   "awayZh": "AFC Bournemouth",
+   "homeScore": "0",
+   "awayScore": "1"
+  },
+  {
+   "date": "2025-03-09T14:00:00Z",
+   "homeZh": "热刺",
+   "awayZh": "AFC Bournemouth",
+   "homeScore": "2",
+   "awayScore": "2"
+  },
+  {
+   "date": "2024-12-05T20:15:00Z",
+   "homeZh": "AFC Bournemouth",
+   "awayZh": "热刺",
+   "homeScore": "1",
+   "awayScore": "0"
+  },
+  {
+   "date": "2023-12-31T14:00:00Z",
+   "homeZh": "热刺",
+   "awayZh": "AFC Bournemouth",
+   "homeScore": "3",
+   "awayScore": "1"
+  }
+ ],
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "1'",
+   "text": "Pedro Porro (Tottenham Hotspur) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "1'",
+   "text": "Foul by Justin Kluivert (Bournemouth)."
+  },
+  {
+   "clock": "1'",
+   "text": "Rayan (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "1'",
+   "text": "Foul by Jan Paul van Hecke (Tottenham Hotspur)."
+  },
+  {
+   "clock": "2'",
+   "text": "Attempt saved. Justin Kluivert (Bournemouth) right footed shot from outside the box is saved in the top left corner by Antonín Kinsky (Tottenham Hotspur)."
+  },
+  {
+   "clock": "4'",
+   "text": "Foul by Dominic Solanke (Tottenham Hotspur)."
+  },
+  {
+   "clock": "4'",
+   "text": "Adam Smith (Bournemouth) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "5'",
+   "text": "Attempt blocked. Mohammed Kudus (Tottenham Hotspur) left footed shot from the right side of the box is blocked. Assisted by Pedro Porro."
+  },
+  {
+   "clock": "9'",
+   "text": "Attempt blocked. Luca Williams-Barnett (Tottenham Hotspur) right footed shot from the left side of the box is blocked. Assisted by Antonín Kinsky."
+  },
+  {
+   "clock": "9'",
+   "text": "Corner, Tottenham Hotspur. Conceded by James Hill."
+  },
+  {
+   "clock": "10'",
+   "text": "Alex Scott (Bournemouth) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "10'",
+   "text": "Foul by Mateus Fernandes (Tottenham Hotspur)."
+  },
+  {
+   "clock": "11'",
+   "text": "Corner, Bournemouth. Conceded by Pedro Porro."
+  },
+  {
+   "clock": "12'",
+   "text": "Attempt blocked. Mohammed Kudus (Tottenham Hotspur) left footed shot from outside the box is blocked. Assisted by Jan Paul van Hecke."
+  },
+  {
+   "clock": "12'",
+   "text": "Attempt blocked. Dominic Solanke (Tottenham Hotspur) right footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "12'",
+   "text": "Attempt saved. James Maddison (Tottenham Hotspur) right footed shot from the centre of the box is saved in the bottom right corner by Djordje Petrovic (Bournemouth). Assisted by Dominic Solanke."
+  },
+  {
+   "clock": "12'",
+   "text": "Goal! Tottenham Hotspur 1, Bournemouth 0. James Maddison (Tottenham Hotspur) right footed shot from the centre of the box to the bottom right corner."
+  },
+  {
+   "clock": "14'",
+   "text": "Adam Smith (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "14'",
+   "text": "Foul by Luca Williams-Barnett (Tottenham Hotspur)."
+  },
+  {
+   "clock": "17'",
+   "text": "Offside, Bournemouth. Junior Kroupi is caught offside."
+  },
+  {
+   "clock": "18'",
+   "text": "Offside, Bournemouth. Adrien Truffert is caught offside."
+  },
+  {
+   "clock": "23'",
+   "text": "Foul by James Hill (Bournemouth)."
+  },
+  {
+   "clock": "23'",
+   "text": "Dominic Solanke (Tottenham Hotspur) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "24'",
+   "text": "Tyler Adams (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "24'",
+   "text": "Foul by Dominic Solanke (Tottenham Hotspur)."
+  },
+  {
+   "clock": "25'",
+   "text": "Attempt blocked. Sandro Tonali (Tottenham Hotspur) left footed shot from the centre of the box is blocked. Assisted by Mohammed Kudus."
+  },
+  {
+   "clock": "26'",
+   "text": "Corner, Tottenham Hotspur. Conceded by Tyler Adams."
+  },
+  {
+   "clock": "27'",
+   "text": "Alex Scott (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "27'",
+   "text": "Foul by James Maddison (Tottenham Hotspur)."
+  },
+  {
+   "clock": "32'",
+   "text": "James Hill (Bournemouth) wins a free kick on the right wing."
+  },
+  {
+   "clock": "32'",
+   "text": "Foul by Dominic Solanke (Tottenham Hotspur)."
+  },
+  {
+   "clock": "35'",
+   "text": "Justin Kluivert (Bournemouth) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "35'",
+   "text": "Foul by Sandro Tonali (Tottenham Hotspur)."
+  },
+  {
+   "clock": "35'",
+   "text": "Sandro Tonali (Tottenham Hotspur) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "37'",
+   "text": "Attempt saved. Mohammed Kudus (Tottenham Hotspur) left footed shot from the right side of the box is saved in the centre of the goal by Djordje Petrovic (Bournemouth). Assisted by Sandro Tonali."
+  },
+  {
+   "clock": "41'",
+   "text": "Foul by António Silva (Bournemouth)."
+  },
+  {
+   "clock": "41'",
+   "text": "Dominic Solanke (Tottenham Hotspur) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "43'",
+   "text": "Attempt saved. Pedro Porro (Tottenham Hotspur) right footed shot from outside the box is saved in the bottom right corner by Djordje Petrovic (Bournemouth). Assisted by James Maddison."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt saved. Junior Kroupi (Bournemouth) right footed shot from the centre of the box is saved in the centre of the goal by Antonín Kinsky (Tottenham Hotspur). Assisted by Marcus Tavernier with a through ball."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Marcus Tavernier (Bournemouth) wins a free kick on the right wing."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Foul by Destiny Udogie (Tottenham Hotspur)."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "First Half ends, Tottenham Hotspur 1, Bournemouth 0."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Tottenham Hotspur 1, Bournemouth 0."
+  },
+  {
+   "clock": "48'",
+   "text": "Attempt missed. Adam Smith (Bournemouth) right footed shot from the centre of the box misses to the left. Assisted by Justin Kluivert with a cross."
+  },
+  {
+   "clock": "49'",
+   "text": "Attempt blocked. Rayan (Bournemouth) left footed shot from the left side of the six yard box is blocked. Assisted by Adrien Truffert."
+  },
+  {
+   "clock": "49'",
+   "text": "Corner, Bournemouth. Conceded by Mateus Fernandes."
+  },
+  {
+   "clock": "52'",
+   "text": "Attempt missed. James Maddison (Tottenham Hotspur) right footed shot from the centre of the box misses to the left. Assisted by Dominic Solanke."
+  },
+  {
+   "clock": "54'",
+   "text": "Offside, Bournemouth. Junior Kroupi is caught offside."
+  },
+  {
+   "clock": "55'",
+   "text": "Attempt missed. Sandro Tonali (Tottenham Hotspur) right footed shot from outside the box is too high."
+  },
+  {
+   "clock": "55'",
+   "text": "Attempt blocked. Pedro Porro (Tottenham Hotspur) right footed shot from outside the box is blocked. Assisted by Mateus Fernandes."
+  },
+  {
+   "clock": "56'",
+   "text": "Corner, Tottenham Hotspur. Conceded by António Silva."
+  },
+  {
+   "clock": "57'",
+   "text": "Corner, Tottenham Hotspur. Conceded by Tyler Adams."
+  },
+  {
+   "clock": "58'",
+   "text": "Foul by Alex Scott (Bournemouth)."
+  },
+  {
+   "clock": "58'",
+   "text": "Sandro Tonali (Tottenham Hotspur) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "58'",
+   "text": "Foul by Rayan (Bournemouth)."
+  },
+  {
+   "clock": "58'",
+   "text": "Sandro Tonali (Tottenham Hotspur) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "60'",
+   "text": "Offside, Tottenham Hotspur. Destiny Udogie is caught offside."
+  },
+  {
+   "clock": "61'",
+   "text": "Foul by Adrien Truffert (Bournemouth)."
+  },
+  {
+   "clock": "61'",
+   "text": "Mohammed Kudus (Tottenham Hotspur) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "61'",
+   "text": "Adrien Truffert (Bournemouth) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "62'",
+   "text": "Marcus Tavernier (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "62'",
+   "text": "Foul by Destiny Udogie (Tottenham Hotspur)."
+  },
+  {
+   "clock": "62'",
+   "text": "Substitution, Bournemouth. Amine Adli replaces Justin Kluivert."
+  },
+  {
+   "clock": "63'",
+   "text": "Substitution, Bournemouth. Evanilson replaces Junior Kroupi."
+  },
+  {
+   "clock": "63'",
+   "text": "Foul by Amine Adli (Bournemouth)."
+  },
+  {
+   "clock": "63'",
+   "text": "Pedro Porro (Tottenham Hotspur) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "64'",
+   "text": "Foul by Adrien Truffert (Bournemouth)."
+  },
+  {
+   "clock": "64'",
+   "text": "Mohammed Kudus (Tottenham Hotspur) wins a free kick on the right wing."
+  },
+  {
+   "clock": "67'",
+   "text": "Corner, Bournemouth. Conceded by Mateus Fernandes."
+  },
+  {
+   "clock": "68'",
+   "text": "Foul by Marcus Tavernier (Bournemouth)."
+  },
+  {
+   "clock": "68'",
+   "text": "Destiny Udogie (Tottenham Hotspur) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "69'",
+   "text": "Adrien Truffert (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "69'",
+   "text": "Foul by Mohammed Kudus (Tottenham Hotspur)."
+  },
+  {
+   "clock": "70'",
+   "text": "Attempt blocked. Evanilson (Bournemouth) right footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "70'",
+   "text": "Attempt saved. Evanilson (Bournemouth) left footed shot from the centre of the box is saved in the bottom left corner by Antonín Kinsky (Tottenham Hotspur)."
+  },
+  {
+   "clock": "72'",
+   "text": "Offside, Tottenham Hotspur. Luca Williams-Barnett is caught offside."
+  },
+  {
+   "clock": "73'",
+   "text": "Attempt missed. Adrien Truffert (Bournemouth) right footed shot from the left side of the box misses to the right. Assisted by Amine Adli."
+  },
+  {
+   "clock": "74'",
+   "text": "Substitution, Tottenham Hotspur. Mathys Tel replaces Luca Williams-Barnett."
+  },
+  {
+   "clock": "74'",
+   "text": "Substitution, Tottenham Hotspur. Lucas Bergvall replaces James Maddison."
+  },
+  {
+   "clock": "74'",
+   "text": "Amine Adli (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "74'",
+   "text": "Foul by Mohammed Kudus (Tottenham Hotspur)."
+  },
+  {
+   "clock": "76'",
+   "text": "Foul by Rayan (Bournemouth)."
+  },
+  {
+   "clock": "76'",
+   "text": "Mateus Fernandes (Tottenham Hotspur) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "77'",
+   "text": "Amine Adli (Bournemouth) is shown the yellow card."
+  },
+  {
+   "clock": "77'",
+   "text": "Alex Scott (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "77'",
+   "text": "Foul by Sandro Tonali (Tottenham Hotspur)."
+  },
+  {
+   "clock": "78'",
+   "text": "Foul by Alex Scott (Bournemouth)."
+  },
+  {
+   "clock": "78'",
+   "text": "Dominic Solanke (Tottenham Hotspur) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "80'",
+   "text": "James Hill (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "80'",
+   "text": "Foul by Mathys Tel (Tottenham Hotspur)."
+  },
+  {
+   "clock": "81'",
+   "text": "Substitution, Bournemouth. Ryan Christie replaces Alex Scott."
+  },
+  {
+   "clock": "81'",
+   "text": "Substitution, Bournemouth. Julio Soler replaces Adrien Truffert."
+  },
+  {
+   "clock": "81'",
+   "text": "Substitution, Tottenham Hotspur. Dejan Kulusevski replaces Mohammed Kudus."
+  },
+  {
+   "clock": "83'",
+   "text": "Amine Adli (Bournemouth) wins a free kick on the left wing."
+  },
+  {
+   "clock": "83'",
+   "text": "Foul by Pedro Porro (Tottenham Hotspur)."
+  },
+  {
+   "clock": "83'",
+   "text": "Pedro Porro (Tottenham Hotspur) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "84'",
+   "text": "Attempt missed. Evanilson (Bournemouth) header from the left side of the six yard box is high and wide to the left. Assisted by Tyler Adams with a cross following a set piece situation."
+  },
+  {
+   "clock": "84'",
+   "text": "Foul by James Hill (Bournemouth)."
+  },
+  {
+   "clock": "84'",
+   "text": "Mathys Tel (Tottenham Hotspur) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "86'",
+   "text": "Substitution, Bournemouth. Álvaro Rodríguez replaces Adam Smith."
+  },
+  {
+   "clock": "87'",
+   "text": "Attempt blocked. Amine Adli (Bournemouth) left footed shot from the left side of the box is blocked. Assisted by Evanilson."
+  },
+  {
+   "clock": "88'",
+   "text": "Attempt blocked. Ryan Christie (Bournemouth) right footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "90'",
+   "text": "Attempt blocked. Álvaro Rodríguez (Bournemouth) left footed shot from the left side of the six yard box is blocked."
+  },
+  {
+   "clock": "90'",
+   "text": "Corner, Bournemouth. Conceded by Micky van de Ven."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 5 minutes of added time."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Julio Soler (Bournemouth) wins a free kick on the left wing."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Foul by Dejan Kulusevski (Tottenham Hotspur)."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Attempt blocked. Mathys Tel (Tottenham Hotspur) right footed shot from the centre of the box is blocked. Assisted by Sandro Tonali."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Corner, Tottenham Hotspur. Conceded by Julio Soler."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Substitution, Tottenham Hotspur. Conor Gallagher replaces Sandro Tonali."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Substitution, Tottenham Hotspur. Archie Gray replaces Pedro Porro."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Dominic Solanke (Tottenham Hotspur) hits the left post with a left footed shot from the centre of the box."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Amine Adli (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Foul by Conor Gallagher (Tottenham Hotspur)."
+  },
+  {
+   "clock": "90'+6'",
+   "text": "Marcus Tavernier (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+6'",
+   "text": "Foul by Lucas Bergvall (Tottenham Hotspur)."
+  },
+  {
+   "clock": "90'+6'",
+   "text": "Second Half ends, Tottenham Hotspur 1, Bournemouth 0."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Tottenham Hotspur 1, Bournemouth 0."
+  }
+ ],
+ "generatedAt": "2026-12-28T00:52:47.998795+08:00"
+}

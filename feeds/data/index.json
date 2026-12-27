@@ -1,0 +1,191 @@
+{
+ "generatedAt": "2026-12-28T00:52:47.998795+08:00",
+ "timezone": "Asia/Shanghai",
+ "updateCadence": "每3小时（北京时间 07/10/13/16/19/22/01/04 点）",
+ "baseUrl": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds",
+ "news": {
+  "description": "新闻 RSS（完整中文正文）",
+  "feeds": [
+   {
+    "slug": "all",
+    "name": "全部",
+    "path": "all.xml",
+    "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/all.xml"
+   },
+   {
+    "slug": "premier-league",
+    "name": "英超",
+    "path": "premier-league.xml",
+    "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/premier-league.xml"
+   },
+   {
+    "slug": "la-liga",
+    "name": "西甲",
+    "path": "la-liga.xml",
+    "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/la-liga.xml"
+   },
+   {
+    "slug": "serie-a",
+    "name": "意甲",
+    "path": "serie-a.xml",
+    "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/serie-a.xml"
+   },
+   {
+    "slug": "bundesliga",
+    "name": "德甲",
+    "path": "bundesliga.xml",
+    "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/bundesliga.xml"
+   },
+   {
+    "slug": "ligue-1",
+    "name": "法甲",
+    "path": "ligue-1.xml",
+    "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/ligue-1.xml"
+   },
+   {
+    "slug": "european",
+    "name": "欧战",
+    "path": "european.xml",
+    "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/european.xml"
+   },
+   {
+    "slug": "euro",
+    "name": "欧洲杯",
+    "path": "euro.xml",
+    "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/euro.xml"
+   },
+   {
+    "slug": "world-cup",
+    "name": "世界杯",
+    "path": "world-cup.xml",
+    "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/world-cup.xml"
+   },
+   {
+    "slug": "transfers",
+    "name": "转会",
+    "path": "transfers.xml",
+    "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/transfers.xml"
+   },
+   {
+    "slug": "matches",
+    "name": "比赛",
+    "path": "matches.xml",
+    "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/matches.xml"
+   }
+  ],
+  "opml": {
+   "path": "football.opml",
+   "url": "https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/football.opml"
+  }
+ },
+ "leagues": [
+  {
+   "slug": "premier-league",
+   "name": "英超",
+   "code": "eng.1",
+   "files": {
+    "fixtures": "data/premier-league/fixtures.json",
+    "standings": "data/premier-league/standings.json",
+    "players": "data/premier-league/players.json",
+    "highlights": "data/premier-league/highlights.json",
+    "matchDetailPattern": "data/premier-league/matches/{eventId}.json"
+   }
+  },
+  {
+   "slug": "la-liga",
+   "name": "西甲",
+   "code": "esp.1",
+   "files": {
+    "fixtures": "data/la-liga/fixtures.json",
+    "standings": "data/la-liga/standings.json",
+    "players": "data/la-liga/players.json",
+    "highlights": "data/la-liga/highlights.json",
+    "matchDetailPattern": "data/la-liga/matches/{eventId}.json"
+   }
+  },
+  {
+   "slug": "serie-a",
+   "name": "意甲",
+   "code": "ita.1",
+   "files": {
+    "fixtures": "data/serie-a/fixtures.json",
+    "standings": "data/serie-a/standings.json",
+    "players": "data/serie-a/players.json",
+    "highlights": "data/serie-a/highlights.json",
+    "matchDetailPattern": "data/serie-a/matches/{eventId}.json"
+   }
+  },
+  {
+   "slug": "bundesliga",
+   "name": "德甲",
+   "code": "ger.1",
+   "files": {
+    "fixtures": "data/bundesliga/fixtures.json",
+    "standings": "data/bundesliga/standings.json",
+    "players": "data/bundesliga/players.json",
+    "highlights": "data/bundesliga/highlights.json",
+    "matchDetailPattern": "data/bundesliga/matches/{eventId}.json"
+   }
+  },
+  {
+   "slug": "ligue-1",
+   "name": "法甲",
+   "code": "fra.1",
+   "files": {
+    "fixtures": "data/ligue-1/fixtures.json",
+    "standings": "data/ligue-1/standings.json",
+    "players": "data/ligue-1/players.json",
+    "highlights": "data/ligue-1/highlights.json",
+    "matchDetailPattern": "data/ligue-1/matches/{eventId}.json"
+   }
+  },
+  {
+   "slug": "champions-league",
+   "name": "欧冠",
+   "code": "uefa.champions",
+   "files": {
+    "fixtures": "data/champions-league/fixtures.json",
+    "standings": "data/champions-league/standings.json",
+    "players": "data/champions-league/players.json",
+    "highlights": "data/champions-league/highlights.json",
+    "matchDetailPattern": "data/champions-league/matches/{eventId}.json"
+   }
+  },
+  {
+   "slug": "europa-league",
+   "name": "欧联",
+   "code": "uefa.europa",
+   "files": {
+    "fixtures": "data/europa-league/fixtures.json",
+    "standings": "data/europa-league/standings.json",
+    "players": "data/europa-league/players.json",
+    "highlights": "data/europa-league/highlights.json",
+    "matchDetailPattern": "data/europa-league/matches/{eventId}.json"
+   }
+  },
+  {
+   "slug": "euro",
+   "name": "欧洲杯",
+   "code": "uefa.euro",
+   "files": {
+    "fixtures": "data/euro/fixtures.json",
+    "standings": "data/euro/standings.json",
+    "players": "data/euro/players.json",
+    "highlights": "data/euro/highlights.json",
+    "matchDetailPattern": "data/euro/matches/{eventId}.json"
+   }
+  },
+  {
+   "slug": "world-cup",
+   "name": "世界杯",
+   "code": "fifa.world",
+   "files": {
+    "fixtures": "data/world-cup/fixtures.json",
+    "standings": "data/world-cup/standings.json",
+    "players": "data/world-cup/players.json",
+    "highlights": "data/world-cup/highlights.json",
+    "matchDetailPattern": "data/world-cup/matches/{eventId}.json"
+   }
+  }
+ ]
+}

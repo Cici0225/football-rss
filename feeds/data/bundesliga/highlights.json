@@ -1,0 +1,453 @@
+{
+ "league": "德甲",
+ "leagueSlug": "bundesliga",
+ "leagueCode": "ger.1",
+ "generatedAt": "2026-12-28T00:52:47.998795+08:00",
+ "channelName": "德国足球甲级联赛（B站官方）",
+ "videos": [
+  {
+   "bvid": "BV1ytU9zYEER",
+   "title": "【4分钟精华集锦】11轮不胜！谁能拯救现在的柏林联？",
+   "cover": "https://i1.hdslb.com/bfs/archive/2d4cc6ca93b5b48abee3aad5adbdf838b81b6af5.jpg",
+   "author": "德国足球甲级联赛",
+   "duration": "4:0",
+   "publishedAt": "2026-12-20T19:00:58+00:00",
+   "url": "https://www.bilibili.com/video/BV1ytU9zYEER",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1ytU9zYEER&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1NCUEziE9a",
+   "title": "【4分钟精华集锦】大胜登顶，药厂收获圣诞冠军！",
+   "cover": "https://i1.hdslb.com/bfs/archive/1bc3f76968a2f2a4a3d9c72fe80a1a2d31148f6c.jpg",
+   "author": "德国足球甲级联赛",
+   "duration": "3:59",
+   "publishedAt": "2026-12-19T19:40:13+00:00",
+   "url": "https://www.bilibili.com/video/BV1NCUEziE9a",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1NCUEziE9a&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV19uUJzmE4M",
+   "title": "【3分钟精华集锦】一场胜利告别队长，奥堡逆转帕德博恩！",
+   "cover": "https://i0.hdslb.com/bfs/archive/a487e9b562c09d336a91c5be610c9cc289980554.jpg",
+   "author": "德国足球甲级联赛",
+   "duration": "2:56",
+   "publishedAt": "2026-12-19T18:27:20+00:00",
+   "url": "https://www.bilibili.com/video/BV19uUJzmE4M",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV19uUJzmE4M&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1BbCUzfENA",
+   "title": "【4分钟精华集锦】你说你第一分钟就动手干什么？",
+   "cover": "https://i0.hdslb.com/bfs/archive/6d47b3983783d85df3dd75415ba0375ef50f69b6.jpg",
+   "author": "德国足球甲级联赛",
+   "duration": "4:9",
+   "publishedAt": "2026-12-13T16:35:57+00:00",
+   "url": "https://www.bilibili.com/video/BV1BbCUzfENA",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1BbCUzfENA&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1AGyTzWE4z",
+   "title": "【4分钟精华集锦】奥涅卡超远距离吊射，升班马客场大胜",
+   "cover": "https://i0.hdslb.com/bfs/archive/02eb50661b5db96a852b2f84c7a4cab2a42c3adb.jpg",
+   "author": "德国足球甲级联赛",
+   "duration": "4:10",
+   "publishedAt": "2026-12-12T17:30:43+00:00",
+   "url": "https://www.bilibili.com/video/BV1AGyTzWE4z",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1AGyTzWE4z&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1fJyTzmEkU",
+   "title": "【4分钟精华集锦】穆尔梅开二度，科隆主场获大胜！",
+   "cover": "https://i2.hdslb.com/bfs/archive/ae0d24cfe07ce0452082286f0aa0ec4d79bf26a7.jpg",
+   "author": "德国足球甲级联赛",
+   "duration": "4:9",
+   "publishedAt": "2026-12-12T17:26:23+00:00",
+   "url": "https://www.bilibili.com/video/BV1fJyTzmEkU",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1fJyTzmEkU&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1cjyTzDETD",
+   "title": "【4分钟精华集锦】多点开花，多特主场拿下奥格斯堡",
+   "cover": "https://i2.hdslb.com/bfs/archive/812a9b330918fb00fb7e67c9c300341e4a67f445.jpg",
+   "author": "德国足球甲级联赛",
+   "duration": "4:8",
+   "publishedAt": "2026-12-12T17:18:16+00:00",
+   "url": "https://www.bilibili.com/video/BV1cjyTzDETD",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1cjyTzDETD&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
+  {
+   "bvid": "BV1XfCVzHEzL",
+   "title": "【4分钟精华集锦】进球盛宴，埃尔沃斯贝格大胜斯图加特",
+   "cover": "https://i0.hdslb.com/bfs/archive/0dd79ec295eb16dee93995ad47cd04123a8c3879.jpg",
+   "author": "德国足球甲级联赛",
+   "duration": "4:10",
+   "publishedAt": "2026-12-06T22:58:52+00:00",
+   "url": "https://www.bilibili.com/video/BV1XfCVzHEzL",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1XfCVzHEzL&page=1&autoplay=0&danmaku=0&high_quality=1"
+  }
+ ],
+ "round": {
+  "totalGoals": 32,
+  "matches": [
+   {
+    "eventId": "401884700",
+    "kickoff": "2026-12-18T19:30Z",
+    "state": "post",
+    "homeZh": "拜仁慕尼黑",
+    "homeEn": "Bayern",
+    "awayZh": "云达不来梅",
+    "awayEn": "Bremen",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/137.png",
+    "homeScore": 2,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "13'",
+      "scorerZh": "Luis Díaz",
+      "scorerEn": "Luis Díaz",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "66'",
+      "scorerZh": "Dayot Upamecano",
+      "scorerEn": "Dayot Upamecano",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401884698",
+    "kickoff": "2026-12-19T14:30Z",
+    "state": "post",
+    "homeZh": "勒沃库森",
+    "homeEn": "Leverkusen",
+    "awayZh": "法兰克福",
+    "awayEn": "Frankfurt",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/125.png",
+    "homeScore": 4,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "11'",
+      "scorerZh": "Afonso Moreira",
+      "scorerEn": "Afonso Moreira",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "83'",
+      "scorerZh": "Patrik Schick",
+      "scorerEn": "Patrik Schick",
+      "side": "home",
+      "kind": "点球"
+     },
+     {
+      "clock": "88'",
+      "scorerZh": "Afonso Moreira",
+      "scorerEn": "Afonso Moreira",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'",
+      "scorerZh": "Malik Pimpong",
+      "scorerEn": "Malik Pimpong",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'+2'",
+      "scorerZh": "Nathan Tella",
+      "scorerEn": "Nathan Tella",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401884696",
+    "kickoff": "2026-12-19T14:30Z",
+    "state": "post",
+    "homeZh": "奥格斯堡",
+    "homeEn": "Augsburg",
+    "awayZh": "帕德博恩",
+    "awayEn": "Paderborn",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3841.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+    "homeScore": 3,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "20'",
+      "scorerZh": "Steffen Tigges",
+      "scorerEn": "Steffen Tigges",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "62'",
+      "scorerZh": "Michael Gregoritsch",
+      "scorerEn": "Michael Gregoritsch",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "71'",
+      "scorerZh": "Jano Ter Horst",
+      "scorerEn": "Jano Ter Horst",
+      "side": "home",
+      "kind": "乌龙球"
+     },
+     {
+      "clock": "75'",
+      "scorerZh": "Alexis Claude-Maurice",
+      "scorerEn": "Alexis Claude-Maurice",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "82'",
+      "scorerZh": "Marvin Pieringer",
+      "scorerEn": "Marvin Pieringer",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401884695",
+    "kickoff": "2026-12-19T14:30Z",
+    "state": "post",
+    "homeZh": "美因茨",
+    "homeEn": "Mainz",
+    "awayZh": "科隆",
+    "awayEn": "Cologne",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+    "homeScore": 2,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "4'",
+      "scorerZh": "Phillip Tietz",
+      "scorerEn": "Phillip Tietz",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "11'",
+      "scorerZh": "Stefan Posch",
+      "scorerEn": "Stefan Posch",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "21'",
+      "scorerZh": "Said El Mala",
+      "scorerEn": "Said El Mala",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "65'",
+      "scorerZh": "Sebastian Sebulonsen",
+      "scorerEn": "Sebastian Sebulonsen",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401884692",
+    "kickoff": "2026-12-19T14:30Z",
+    "state": "post",
+    "homeZh": "埃尔弗斯贝格",
+    "homeEn": "Elversberg",
+    "awayZh": "汉堡",
+    "awayEn": "Hamburg",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
+    "homeScore": 1,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "49'",
+      "scorerZh": "Albert Grønbaek",
+      "scorerEn": "Albert Grønbaek",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "52'",
+      "scorerZh": "Francis-Ikechukwu Onyeka",
+      "scorerEn": "Francis-Ikechukwu Onyeka",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401884699",
+    "kickoff": "2026-12-19T17:30Z",
+    "state": "post",
+    "homeZh": "莱比锡红牛",
+    "homeEn": "RB Leipzig",
+    "awayZh": "多特蒙德",
+    "awayEn": "Dortmund",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
+    "homeScore": 2,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "10'",
+      "scorerZh": "Christopher Nkunku",
+      "scorerEn": "Christopher Nkunku",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "81'",
+      "scorerZh": "Christopher Nkunku",
+      "scorerEn": "Christopher Nkunku",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401884697",
+    "kickoff": "2026-12-20T14:30Z",
+    "state": "post",
+    "homeZh": "弗赖堡",
+    "homeEn": "Freiburg",
+    "awayZh": "斯图加特",
+    "awayEn": "Stuttgart",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/134.png",
+    "homeScore": 2,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "16'",
+      "scorerZh": "Yuito Suzuki",
+      "scorerEn": "Yuito Suzuki",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "48'",
+      "scorerZh": "Maximilian Mittelstädt",
+      "scorerEn": "Maximilian Mittelstädt",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'+4'",
+      "scorerZh": "Keisuke Goto",
+      "scorerEn": "Keisuke Goto",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401884694",
+    "kickoff": "2026-12-20T16:30Z",
+    "state": "post",
+    "homeZh": "柏林联合",
+    "homeEn": "Union Berlin",
+    "awayZh": "霍芬海姆",
+    "awayEn": "Hoffenheim",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "homeScore": 1,
+    "awayScore": 5,
+    "goals": [
+     {
+      "clock": "6'",
+      "scorerZh": "Adam Daghim",
+      "scorerEn": "Adam Daghim",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "14'",
+      "scorerZh": "Adam Hlozek",
+      "scorerEn": "Adam Hlozek",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "43'",
+      "scorerZh": "Adam Daghim",
+      "scorerEn": "Adam Daghim",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "64'",
+      "scorerZh": "Vladimír Coufal",
+      "scorerEn": "Vladimír Coufal",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "79'",
+      "scorerZh": "Leopold Querfeld",
+      "scorerEn": "Leopold Querfeld",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'",
+      "scorerZh": "Valentin Lässig",
+      "scorerEn": "Valentin Lässig",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401884693",
+    "kickoff": "2026-12-20T18:30Z",
+    "state": "post",
+    "homeZh": "沙尔克04",
+    "homeEn": "Schalke",
+    "awayZh": "门兴格拉德巴赫",
+    "awayEn": "Gladbach",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+    "homeScore": 2,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "30'",
+      "scorerZh": "Hwang Hee-Chan",
+      "scorerEn": "Hwang Hee-Chan",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "50'",
+      "scorerZh": "Tim Kleindienst",
+      "scorerEn": "Tim Kleindienst",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'+4'",
+      "scorerZh": "Mert Can Ayhan",
+      "scorerEn": "Mert Can Ayhan",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   }
+  ]
+ }
+}

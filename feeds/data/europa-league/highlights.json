@@ -1,0 +1,636 @@
+{
+ "league": "欧联",
+ "leagueSlug": "europa-league",
+ "leagueCode": "uefa.europa",
+ "generatedAt": "2026-12-28T00:52:47.998795+08:00",
+ "channelName": "爱奇艺体育 / 哔哩哔哩足球赛事（B站）",
+ "videos": [],
+ "round": {
+  "totalGoals": 59,
+  "matches": [
+   {
+    "eventId": "401915511",
+    "kickoff": "2026-12-10T17:45Z",
+    "state": "post",
+    "homeZh": "安德莱赫特",
+    "homeEn": "Anderlecht",
+    "awayZh": "霍芬海姆",
+    "awayEn": "Hoffenheim",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "homeScore": 1,
+    "awayScore": 4,
+    "goals": [
+     {
+      "clock": "22'",
+      "scorerZh": "Adam Hlozek",
+      "scorerEn": "Adam Hlozek",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "29'",
+      "scorerZh": "Fisnik Asllani",
+      "scorerEn": "Fisnik Asllani",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "43'",
+      "scorerZh": "Fisnik Asllani",
+      "scorerEn": "Fisnik Asllani",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "55'",
+      "scorerZh": "Fisnik Asllani",
+      "scorerEn": "Fisnik Asllani",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'+2'",
+      "scorerZh": "Ali Maamar",
+      "scorerEn": "Ali Maamar",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915500",
+    "kickoff": "2026-12-10T17:45Z",
+    "state": "post",
+    "homeZh": "阿拉拉特-亚美尼亚",
+    "homeEn": "Ararat-Armenia",
+    "awayZh": "奈梅亨",
+    "awayEn": "NEC",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/20024.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+    "homeScore": 2,
+    "awayScore": 3,
+    "goals": [
+     {
+      "clock": "6'",
+      "scorerZh": "Carlos França",
+      "scorerEn": "Carlos França",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "32'",
+      "scorerZh": "Noé Lebreton",
+      "scorerEn": "Noé Lebreton",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "35'",
+      "scorerZh": "Carlos França",
+      "scorerEn": "Carlos França",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "72'",
+      "scorerZh": "Kaj Sierhuis",
+      "scorerEn": "Kaj Sierhuis",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "89'",
+      "scorerZh": "Bryan Linssen",
+      "scorerEn": "Bryan Linssen",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915494",
+    "kickoff": "2026-12-10T17:45Z",
+    "state": "post",
+    "homeZh": "阿尔克马尔",
+    "homeEn": "AZ Alkmaar",
+    "awayZh": "格拉茨风暴",
+    "awayEn": "Sturm Graz",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
+    "homeScore": 1,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "82'",
+      "scorerZh": "Bendegúz Kovács",
+      "scorerEn": "Bendegúz Kovács",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915499",
+    "kickoff": "2026-12-10T17:45Z",
+    "state": "post",
+    "homeZh": "贝尔谢巴夏普尔",
+    "homeEn": "Hapoel Be'er",
+    "awayZh": "尤文图斯",
+    "awayEn": "Juventus",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/13083.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+    "homeScore": 1,
+    "awayScore": 5,
+    "goals": [
+     {
+      "clock": "1'",
+      "scorerZh": "Jeff Ekhator",
+      "scorerEn": "Jeff Ekhator",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "7'",
+      "scorerZh": "Nico González",
+      "scorerEn": "Nico González",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "32'",
+      "scorerZh": "Randal Kolo Muani",
+      "scorerEn": "Randal Kolo Muani",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "53'",
+      "scorerZh": "Jeff Ekhator",
+      "scorerEn": "Jeff Ekhator",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "80'",
+      "scorerZh": "Randal Kolo Muani",
+      "scorerEn": "Randal Kolo Muani",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "87'",
+      "scorerZh": "João Victor",
+      "scorerEn": "João Victor",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915496",
+    "kickoff": "2026-12-10T17:45Z",
+    "state": "post",
+    "homeZh": "雅盖隆",
+    "homeEn": "Jagiellonia ",
+    "awayZh": "水晶宫",
+    "awayEn": "C Palace",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11505.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "homeScore": 2,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "16'",
+      "scorerZh": "Jørgen Strand Larsen",
+      "scorerEn": "Jørgen Strand Larsen",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "22'",
+      "scorerZh": "Ousmane Sow",
+      "scorerEn": "Ousmane Sow",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "45'+5'",
+      "scorerZh": "Kajetan Szmyt",
+      "scorerEn": "Kajetan Szmyt",
+      "side": "home",
+      "kind": "点球"
+     },
+     {
+      "clock": "64'",
+      "scorerZh": "Eddie Nketiah",
+      "scorerEn": "Eddie Nketiah",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915493",
+    "kickoff": "2026-12-10T20:00Z",
+    "state": "post",
+    "homeZh": "AC米兰",
+    "homeEn": "Milan",
+    "awayZh": "桑德兰",
+    "awayEn": "Sunderland",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "homeScore": 3,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "12'",
+      "scorerZh": "Gonçalo Ramos",
+      "scorerEn": "Gonçalo Ramos",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "34'",
+      "scorerZh": "Ardon Jashari",
+      "scorerEn": "Ardon Jashari",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "38'",
+      "scorerZh": "Francesco Camarda",
+      "scorerEn": "Francesco Camarda",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915488",
+    "kickoff": "2026-12-10T20:00Z",
+    "state": "post",
+    "homeZh": "伯恩茅斯",
+    "homeEn": "Bournemouth",
+    "awayZh": "比尔森胜利",
+    "awayEn": "Viktoria Plzen",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/11706.png",
+    "homeScore": 2,
+    "awayScore": 3,
+    "goals": [
+     {
+      "clock": "7'",
+      "scorerZh": "Junior Kroupi",
+      "scorerEn": "Junior Kroupi",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "17'",
+      "scorerZh": "Christophe Kabongo",
+      "scorerEn": "Christophe Kabongo",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "40'",
+      "scorerZh": "Amine Adli",
+      "scorerEn": "Amine Adli",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "46'",
+      "scorerZh": "Filip Prebsl",
+      "scorerEn": "Filip Prebsl",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "66'",
+      "scorerZh": "Tobiás Paliscák",
+      "scorerEn": "Tobiás Paliscák",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915492",
+    "kickoff": "2026-12-10T20:00Z",
+    "state": "post",
+    "homeZh": "勒沃库森",
+    "homeEn": "Leverkusen",
+    "awayZh": "贝西克塔斯",
+    "awayEn": "Besiktas",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+    "homeScore": 4,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "18'",
+      "scorerZh": "Afonso Moreira",
+      "scorerEn": "Afonso Moreira",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "55'",
+      "scorerZh": "Christian Kofane",
+      "scorerEn": "Christian Kofane",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "86'",
+      "scorerZh": "Jarell Quansah",
+      "scorerEn": "Jarell Quansah",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'+1'",
+      "scorerZh": "Jarell Quansah",
+      "scorerEn": "Jarell Quansah",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915491",
+    "kickoff": "2026-12-10T20:00Z",
+    "state": "post",
+    "homeZh": "本菲卡",
+    "homeEn": "Benfica",
+    "awayZh": "克里特OFI",
+    "awayEn": "OFI Crete",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+    "homeScore": 6,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "6'",
+      "scorerZh": "Vangelis Pavlidis",
+      "scorerEn": "Vangelis Pavlidis",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "12'",
+      "scorerZh": "Claudio Echeverri",
+      "scorerEn": "Claudio Echeverri",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "29'",
+      "scorerZh": "Alexander Bah",
+      "scorerEn": "Alexander Bah",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "49'",
+      "scorerZh": "Fredrik Aursnes",
+      "scorerEn": "Fredrik Aursnes",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "52'",
+      "scorerZh": "Andreas Schjelderup",
+      "scorerEn": "Andreas Schjelderup",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "66'",
+      "scorerZh": "Taxiarchis Fountas",
+      "scorerEn": "Taxiarchis Fountas",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "82'",
+      "scorerZh": "Dodi Lukébakio",
+      "scorerEn": "Dodi Lukébakio",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915486",
+    "kickoff": "2026-12-10T20:00Z",
+    "state": "post",
+    "homeZh": "波兹南莱赫",
+    "homeEn": "Lech Poznan",
+    "awayZh": "费伦茨瓦罗斯",
+    "awayEn": "Ferencvaros",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2990.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/622.png",
+    "homeScore": 2,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "5'",
+      "scorerZh": "Nathan Zohoré",
+      "scorerEn": "Nathan Zohoré",
+      "side": "home",
+      "kind": "乌龙球"
+     },
+     {
+      "clock": "37'",
+      "scorerZh": "Lenny Joseph",
+      "scorerEn": "Lenny Joseph",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "56'",
+      "scorerZh": "Toon Raemaekers",
+      "scorerEn": "Toon Raemaekers",
+      "side": "home",
+      "kind": "乌龙球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915510",
+    "kickoff": "2026-12-10T20:00Z",
+    "state": "post",
+    "homeZh": "索非亚列夫斯基",
+    "homeEn": "Levski Sofia",
+    "awayZh": "利勒斯特罗姆",
+    "awayEn": "Lillestrom",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/490.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/987.png",
+    "homeScore": 3,
+    "awayScore": 3,
+    "goals": [
+     {
+      "clock": "7'",
+      "scorerZh": "Serginho",
+      "scorerEn": "Serginho",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "21'",
+      "scorerZh": "Thomas Lehne Olsen",
+      "scorerEn": "Thomas Lehne Olsen",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "49'",
+      "scorerZh": "El Mehdi El Moubarik",
+      "scorerEn": "El Mehdi El Moubarik",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "71'",
+      "scorerZh": "Ylldren Ibrahimaj",
+      "scorerEn": "Ylldren Ibrahimaj",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "76'",
+      "scorerZh": "Gustav Nyheim",
+      "scorerEn": "Gustav Nyheim",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "89'",
+      "scorerZh": "Kristian Dimitrov",
+      "scorerEn": "Kristian Dimitrov",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915485",
+    "kickoff": "2026-12-10T20:00Z",
+    "state": "post",
+    "homeZh": "里昂",
+    "homeEn": "Lyon",
+    "awayZh": "圣吉罗斯联合",
+    "awayEn": "Union SG",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+    "homeScore": 2,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "22'",
+      "scorerZh": "Guilherme Smith",
+      "scorerEn": "Guilherme Smith",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "33'",
+      "scorerZh": "Kail Boudache",
+      "scorerEn": "Kail Boudache",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "62'",
+      "scorerZh": "Corentin Tolisso",
+      "scorerEn": "Corentin Tolisso",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "83'",
+      "scorerZh": "Massiré Sylla",
+      "scorerEn": "Massiré Sylla",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915489",
+    "kickoff": "2026-12-10T20:00Z",
+    "state": "post",
+    "homeZh": "萨尔茨堡红牛",
+    "homeEn": "RB Salzburg",
+    "awayZh": "布拉格斯巴达",
+    "awayEn": "Sparta",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2790.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/433.png",
+    "homeScore": 1,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "43'",
+      "scorerZh": "Nikolas Veratschnig",
+      "scorerEn": "Nikolas Veratschnig",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401915490",
+    "kickoff": "2026-12-10T20:00Z",
+    "state": "post",
+    "homeZh": "皇家社会",
+    "homeEn": "Real Sociedad",
+    "awayZh": "托雷恩塞",
+    "awayEn": "Torreense",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21615.png",
+    "homeScore": 3,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "43'",
+      "scorerZh": "Jorge Aguirre",
+      "scorerEn": "Jorge Aguirre",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "67'",
+      "scorerZh": "Malik Abubakari",
+      "scorerEn": "Malik Abubakari",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "73'",
+      "scorerZh": "Lucas Paes",
+      "scorerEn": "Lucas Paes",
+      "side": "home",
+      "kind": "乌龙球"
+     },
+     {
+      "clock": "75'",
+      "scorerZh": "Takefusa Kubo",
+      "scorerEn": "Takefusa Kubo",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "86'",
+      "scorerZh": "Orri Óskarsson",
+      "scorerEn": "Orri Óskarsson",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   }
+  ]
+ }
+}

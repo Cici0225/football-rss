@@ -1,32 +1,362 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>足球中文RSS · 转会</title>
     <link>https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/transfers.xml</link>
     <description>转会 / 签约 / 租借新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:03:01 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:52:47 +0800</lastBuildDate>
     <generator>football-rss (generate.py)</generator>
     <item>
-      <title>晚旗报：阿森纳不急卖苏比门迪，前切尔西后卫推荐他加盟</title>
-      <link>https://www.dongqiudi.com/articles/6788038.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788038.html</guid>
-      <pubDate>Sun, 27 Dec 2026 21:49:19 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF1qAPcMlAAJrOxpPgEk697.jpg" alt="晚旗报：阿森纳不急卖苏比门迪，前切尔西后卫推荐他加盟"&gt;&lt;/p&gt;
+      <title>巴媒：圣保罗接近租借瓦斯科达伽马前锋阿德松，含买断选项</title>
+      <link>https://www.dongqiudi.com/articles/6788431.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788431.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:52:19 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/D3/280x210/crop/-/rBUBsmsxQjyAGjB5AAQO5tUgFaM842.jpg" alt="巴媒：圣保罗接近租借瓦斯科达伽马前锋阿德松，含买断选项"&gt;&lt;/p&gt;
+&lt;p&gt;据巴西媒体环球体育报道，瓦斯科达伽马即将敲定前锋阿德松租借至圣保罗的交易。这名26岁的攻击手将被外租至圣保罗，租期至2027年底。&lt;/p&gt;
+&lt;p&gt;合同到期后，圣保罗将拥有250万欧元（按当前汇率约合1510万雷亚尔）的买断选项。租借期间，两家俱乐部将共同分担阿德松的薪水。&lt;/p&gt;
+&lt;p&gt;阿德松自2024年起效力于瓦斯科达伽马，加盟首年表现出色。但此后接连的伤病打断了他的比赛连续性。本赛季，他入选了南美杯最佳阵容，合计出战39场，打进5球并送出4次助攻。&lt;/p&gt;
+&lt;p&gt;瓦斯科达伽马希望引进不同特点的攻击手来补强锋线，因此有意商谈阿德松的转会。除他之外，葡萄牙球员努诺-莫雷拉也接近离队。这一消息由记者韦内-卡萨格兰德率先披露，并得到了环球体育的证实。&lt;/p&gt;
+&lt;p&gt;在圣保罗，阿德松将填补阿图尔留下的空缺。阿图尔此前的租借合同将于年底到期，他不会继续留队。&lt;/p&gt;
+&lt;p&gt;圣保罗曾试图与博塔弗戈协商留住阿图尔，但博塔弗戈坚持要求按照此前租借时约定的600万欧元（约合3600万雷亚尔）买断费交易。&lt;/p&gt;
+&lt;p&gt;目前，圣保罗在边锋位置上拥有费雷里尼亚、若昂-维克托、卢卡和泰特。如果卢卡斯-莫拉完成续约，他也可能成为这一位置的选择，不过他近期并未踢过边锋。&lt;/p&gt;
 &lt;p&gt;来源：懂球帝头条&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/D3/280x210/crop/-/rBUBsmsxQjyAGjB5AAQO5tUgFaM842.jpg" alt="巴媒：圣保罗接近租借瓦斯科达伽马前锋阿德松，含买断选项"&gt;&lt;/p&gt;
+&lt;p&gt;据巴西媒体环球体育报道，瓦斯科达伽马即将敲定前锋阿德松租借至圣保罗的交易。这名26岁的攻击手将被外租至圣保罗，租期至2027年底。&lt;/p&gt;
+&lt;p&gt;合同到期后，圣保罗将拥有250万欧元（按当前汇率约合1510万雷亚尔）的买断选项。租借期间，两家俱乐部将共同分担阿德松的薪水。&lt;/p&gt;
+&lt;p&gt;阿德松自2024年起效力于瓦斯科达伽马，加盟首年表现出色。但此后接连的伤病打断了他的比赛连续性。本赛季，他入选了南美杯最佳阵容，合计出战39场，打进5球并送出4次助攻。&lt;/p&gt;
+&lt;p&gt;瓦斯科达伽马希望引进不同特点的攻击手来补强锋线，因此有意商谈阿德松的转会。除他之外，葡萄牙球员努诺-莫雷拉也接近离队。这一消息由记者韦内-卡萨格兰德率先披露，并得到了环球体育的证实。&lt;/p&gt;
+&lt;p&gt;在圣保罗，阿德松将填补阿图尔留下的空缺。阿图尔此前的租借合同将于年底到期，他不会继续留队。&lt;/p&gt;
+&lt;p&gt;圣保罗曾试图与博塔弗戈协商留住阿图尔，但博塔弗戈坚持要求按照此前租借时约定的600万欧元（约合3600万雷亚尔）买断费交易。&lt;/p&gt;
+&lt;p&gt;目前，圣保罗在边锋位置上拥有费雷里尼亚、若昂-维克托、卢卡和泰特。如果卢卡斯-莫拉完成续约，他也可能成为这一位置的选择，不过他近期并未踢过边锋。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝头条&lt;/p&gt;</content:encoded>
+      <category>转会</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/D3/280x210/crop/-/rBUBsmsxQjyAGjB5AAQO5tUgFaM842.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/D3/280x210/crop/-/rBUBsmsxQjyAGjB5AAQO5tUgFaM842.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/D3/280x210/crop/-/rBUBsmsxQjyAGjB5AAQO5tUgFaM842.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>英媒：克鲁皮复出后状态低迷，热刺或重新考虑引进</title>
+      <link>https://www.dongqiudi.com/articles/6788399.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788399.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:40:46 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F4/0D/280x210/crop/-/rBUC6GsxP4qAQWtKAAGdLBSRkWU207.jpg" alt="英媒：克鲁皮复出后状态低迷，热刺或重新考虑引进"&gt;&lt;/p&gt;
+&lt;p&gt;ⓘ 该来源置信度较低，请注意甄别。&lt;/p&gt;
+&lt;p&gt;据英国媒体Football Insider报道，伯恩茅斯前锋克鲁皮未来离队时预计转会费将高达约1亿英镑。这位20岁的年轻球员在英超处子赛季打入13球，被视为当下与未来的双料新星。&lt;/p&gt;
+&lt;p&gt;本赛季初，克鲁皮因脚伤缺席了两个月。复出后他虽然获得了稳定的出场时间，但始终未能找回上赛季的出色状态。&lt;/p&gt;
+&lt;p&gt;阿森纳、托特纳姆热刺以及巴黎圣日耳曼等俱乐部均被曝对克鲁皮有意，他与伯恩茅斯的合同将持续至2030年。不过，在当地时间12月26日伯恩茅斯0-1负于热刺的比赛中，关注这位法国国脚的人如今或许会三思而后行。&lt;/p&gt;
+&lt;p&gt;那场比赛中，麦迪逊的进球足以让热刺带走胜利，伯恩茅斯也在各项赛事中连续七场未尝胜绩。&lt;/p&gt;
+&lt;p&gt;克鲁皮上赛季真正的爆发出现在赛季末段，他在最后八场英超联赛中攻入五球，其中包括对阵阿森纳和曼城的进球。此前甚至有人预计他在今年夏天就会转会，但脚伤让一切可能化为泡影。&lt;/p&gt;
+&lt;p&gt;然而自伤愈复出以来，克鲁皮上赛季那些令人惊艳的特质似乎大多消失不见。对阵热刺的比赛就是典型例子：他在场上的63分钟几乎隐身，随后被主帅马尔科-罗泽换下。&lt;/p&gt;
+&lt;p&gt;数据显示，克鲁皮在这63分钟里传球失误5次，对方禁区内仅触球1次，且没有完成一次成功过人。他仅完成1次进攻三区传球、2次穿透防线传球，长传尝试全部失误。更令人担忧的是他的对抗能力：他两次被断球，全场5次对抗全部落败，胜率为零。&lt;/p&gt;
+&lt;p&gt;尽管近期表现令人失望，伯恩茅斯方面依然坚信，随着体能的恢复，克鲁皮能够重新回到最佳状态。&lt;/p&gt;
+&lt;p&gt;今年10月克鲁皮刚复出时，主帅马尔科-罗泽曾表示：“我们还需要逐步增加他的比赛时间。我很高兴看到他回归，也很高兴拥有他这样的实力，但他也知道在这种时候必须保持耐心，以免再次受伤陷入困境。我们需要在高质量的训练之间给他越来越多的比赛时间，帮助他恢复状态、找到好的节奏。”&lt;/p&gt;
+&lt;p&gt;来源：懂球帝英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F4/0D/280x210/crop/-/rBUC6GsxP4qAQWtKAAGdLBSRkWU207.jpg" alt="英媒：克鲁皮复出后状态低迷，热刺或重新考虑引进"&gt;&lt;/p&gt;
+&lt;p&gt;ⓘ 该来源置信度较低，请注意甄别。&lt;/p&gt;
+&lt;p&gt;据英国媒体Football Insider报道，伯恩茅斯前锋克鲁皮未来离队时预计转会费将高达约1亿英镑。这位20岁的年轻球员在英超处子赛季打入13球，被视为当下与未来的双料新星。&lt;/p&gt;
+&lt;p&gt;本赛季初，克鲁皮因脚伤缺席了两个月。复出后他虽然获得了稳定的出场时间，但始终未能找回上赛季的出色状态。&lt;/p&gt;
+&lt;p&gt;阿森纳、托特纳姆热刺以及巴黎圣日耳曼等俱乐部均被曝对克鲁皮有意，他与伯恩茅斯的合同将持续至2030年。不过，在当地时间12月26日伯恩茅斯0-1负于热刺的比赛中，关注这位法国国脚的人如今或许会三思而后行。&lt;/p&gt;
+&lt;p&gt;那场比赛中，麦迪逊的进球足以让热刺带走胜利，伯恩茅斯也在各项赛事中连续七场未尝胜绩。&lt;/p&gt;
+&lt;p&gt;克鲁皮上赛季真正的爆发出现在赛季末段，他在最后八场英超联赛中攻入五球，其中包括对阵阿森纳和曼城的进球。此前甚至有人预计他在今年夏天就会转会，但脚伤让一切可能化为泡影。&lt;/p&gt;
+&lt;p&gt;然而自伤愈复出以来，克鲁皮上赛季那些令人惊艳的特质似乎大多消失不见。对阵热刺的比赛就是典型例子：他在场上的63分钟几乎隐身，随后被主帅马尔科-罗泽换下。&lt;/p&gt;
+&lt;p&gt;数据显示，克鲁皮在这63分钟里传球失误5次，对方禁区内仅触球1次，且没有完成一次成功过人。他仅完成1次进攻三区传球、2次穿透防线传球，长传尝试全部失误。更令人担忧的是他的对抗能力：他两次被断球，全场5次对抗全部落败，胜率为零。&lt;/p&gt;
+&lt;p&gt;尽管近期表现令人失望，伯恩茅斯方面依然坚信，随着体能的恢复，克鲁皮能够重新回到最佳状态。&lt;/p&gt;
+&lt;p&gt;今年10月克鲁皮刚复出时，主帅马尔科-罗泽曾表示：“我们还需要逐步增加他的比赛时间。我很高兴看到他回归，也很高兴拥有他这样的实力，但他也知道在这种时候必须保持耐心，以免再次受伤陷入困境。我们需要在高质量的训练之间给他越来越多的比赛时间，帮助他恢复状态、找到好的节奏。”&lt;/p&gt;
+&lt;p&gt;来源：懂球帝英超&lt;/p&gt;</content:encoded>
       <category>英超</category>
       <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF1qAPcMlAAJrOxpPgEk697.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF1qAPcMlAAJrOxpPgEk697.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF1qAPcMlAAJrOxpPgEk697.jpg" type="image/jpeg" length="0" />
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/0D/280x210/crop/-/rBUC6GsxP4qAQWtKAAGdLBSRkWU207.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/0D/280x210/crop/-/rBUC6GsxP4qAQWtKAAGdLBSRkWU207.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/0D/280x210/crop/-/rBUC6GsxP4qAQWtKAAGdLBSRkWU207.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>记者：波利塔诺愿加盟贝西克塔斯，那不勒斯要价500万欧</title>
+      <link>https://www.dongqiudi.com/articles/6788390.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788390.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:38:38 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs8/M00/53/36/280x210/crop/-/rBXRDGsxP5SAYDpJAANswe1Xzc8406.jpg" alt="记者：波利塔诺愿加盟贝西克塔斯，那不勒斯要价500万欧"&gt;&lt;/p&gt;
+&lt;p&gt;据记者斯基拉独家报道，马泰奥-波利塔诺已向贝西克塔斯表示愿意接受一份有效期至2029年的合同，年薪400万欧元。&lt;/p&gt;
+&lt;p&gt;那不勒斯准备进行谈判，并要求以500万欧元出售这名边锋。贝西克塔斯主帅意大利诺此前已提出引进请求。尽管近期有传闻，但那不勒斯并未与门兴格拉德巴赫进行谈判。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝意甲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs8/M00/53/36/280x210/crop/-/rBXRDGsxP5SAYDpJAANswe1Xzc8406.jpg" alt="记者：波利塔诺愿加盟贝西克塔斯，那不勒斯要价500万欧"&gt;&lt;/p&gt;
+&lt;p&gt;据记者斯基拉独家报道，马泰奥-波利塔诺已向贝西克塔斯表示愿意接受一份有效期至2029年的合同，年薪400万欧元。&lt;/p&gt;
+&lt;p&gt;那不勒斯准备进行谈判，并要求以500万欧元出售这名边锋。贝西克塔斯主帅意大利诺此前已提出引进请求。尽管近期有传闻，但那不勒斯并未与门兴格拉德巴赫进行谈判。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝意甲&lt;/p&gt;</content:encoded>
+      <category>意甲</category>
+      <category>转会</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs8/M00/53/36/280x210/crop/-/rBXRDGsxP5SAYDpJAANswe1Xzc8406.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs8/M00/53/36/280x210/crop/-/rBXRDGsxP5SAYDpJAANswe1Xzc8406.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs8/M00/53/36/280x210/crop/-/rBXRDGsxP5SAYDpJAANswe1Xzc8406.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>斯基拉：阿莱格里想留人，那不勒斯拒绝对两中卫的报价</title>
+      <link>https://www.dongqiudi.com/articles/6788307.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788307.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:10:18 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/5B/48/280x210/crop/-/rBUBsmsg8QeAfj96AAEPaelDPrw802.jpg" alt="斯基拉：阿莱格里想留人，那不勒斯拒绝对两中卫的报价"&gt;&lt;/p&gt;
+&lt;p&gt;据意大利媒体TuttoNapoli援引记者尼科洛-斯基拉的消息报道，尽管那不勒斯预计会在明年1月的冬窗进行阵容调整，但俱乐部似乎并不打算放走中后卫比克马和马里亚努奇。&lt;/p&gt;
+&lt;p&gt;这两名中卫吸引了多家俱乐部的兴趣，但那不勒斯管理层已经拒绝了收到的相关报价。皇家社会有意引进荷兰中卫比克马，而两家意甲俱乐部则接触了那不勒斯，希望以租借至本赛季结束的方式签下马里亚努奇。&lt;/p&gt;
+&lt;p&gt;转会记者尼科洛-斯基拉在个人社交媒体上写道：“那不勒斯已经拒绝了皇家社会对中卫比克马的报价，以及两家意甲俱乐部希望租借马里亚努奇6个月的请求。阿莱格里想要同时留住这两名球员。”&lt;/p&gt;
+&lt;p&gt;这一决定释放了主帅阿莱格里在转会市场上的明确信号，他计划在下半赛季继续重用比克马和马里亚努奇。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝意甲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/5B/48/280x210/crop/-/rBUBsmsg8QeAfj96AAEPaelDPrw802.jpg" alt="斯基拉：阿莱格里想留人，那不勒斯拒绝对两中卫的报价"&gt;&lt;/p&gt;
+&lt;p&gt;据意大利媒体TuttoNapoli援引记者尼科洛-斯基拉的消息报道，尽管那不勒斯预计会在明年1月的冬窗进行阵容调整，但俱乐部似乎并不打算放走中后卫比克马和马里亚努奇。&lt;/p&gt;
+&lt;p&gt;这两名中卫吸引了多家俱乐部的兴趣，但那不勒斯管理层已经拒绝了收到的相关报价。皇家社会有意引进荷兰中卫比克马，而两家意甲俱乐部则接触了那不勒斯，希望以租借至本赛季结束的方式签下马里亚努奇。&lt;/p&gt;
+&lt;p&gt;转会记者尼科洛-斯基拉在个人社交媒体上写道：“那不勒斯已经拒绝了皇家社会对中卫比克马的报价，以及两家意甲俱乐部希望租借马里亚努奇6个月的请求。阿莱格里想要同时留住这两名球员。”&lt;/p&gt;
+&lt;p&gt;这一决定释放了主帅阿莱格里在转会市场上的明确信号，他计划在下半赛季继续重用比克马和马里亚努奇。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝意甲&lt;/p&gt;</content:encoded>
+      <category>意甲</category>
+      <category>转会</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/5B/48/280x210/crop/-/rBUBsmsg8QeAfj96AAEPaelDPrw802.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/5B/48/280x210/crop/-/rBUBsmsg8QeAfj96AAEPaelDPrw802.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/5B/48/280x210/crop/-/rBUBsmsg8QeAfj96AAEPaelDPrw802.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>图片报：勒沃库森拟清理五名球员，为签下穆赫亚腾出空间</title>
+      <link>https://www.dongqiudi.com/articles/6788253.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788253.html</guid>
+      <pubDate>Sun, 27 Dec 2026 23:49:17 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/CB/280x210/crop/-/rBUBsmsxMuWAJDnCAAFvO0fjnOU666.jpg" alt="图片报：勒沃库森拟清理五名球员，为签下穆赫亚腾出空间"&gt;&lt;/p&gt;
+&lt;p&gt;据德国媒体《图片报》报道，门兴格拉德巴赫17岁进攻手瓦伊勒-穆赫亚被视为德甲最具潜力的新星，目前拜仁慕尼黑和RB莱比锡都在关注他。勒沃库森则更进一步，已经与穆赫亚的经纪团队就2027年夏天转会的框架条件（包括薪资要求等）进行了讨论。&lt;/p&gt;
+&lt;p&gt;在勒沃库森与这名小将及其家人展开具体谈判之前，球队必须先在阵容中腾出空间。只有在能够获得稳定出场时间的情况下，签下穆赫亚才有意义。目前勒沃库森在前腰及攻击型中场位置上人员储备十分充足，《图片报》梳理了哪些球员将在2027年夏天离队，以及哪些球星处于待定名单中。&lt;/p&gt;
+&lt;p&gt;合同即将到期的霍夫曼（34岁）将不会获得续约。对于波库（22岁），俱乐部的目标是将其出售；这名荷兰球员目前租借效力于贝西克塔斯，将在7月回归。泰里耶（29岁）则属于未来不确定的球员，这名法国前锋2024年加盟，但伤病反复拖累了他的发挥，他始终未能成为球队主力。&lt;/p&gt;
+&lt;p&gt;内森-特拉（27岁）也面临抉择，他在右路顺位排在穆萨-迪亚比（27岁）之后，只是第二选择。如果这名尼日利亚国脚不满足于替补角色，转会将是他唯一的出路。而在左路，2026年夏天加盟的阿丰索-莫雷拉（21岁）已经站稳脚跟，贡献了6个进球和4次助攻。&lt;/p&gt;
+&lt;p&gt;穆赫亚也可以踢中路，不过在勒沃库森的前腰位置上，易卜拉欣-马扎（21岁）是绝对主力，替补选择则是马里克-蒂尔曼（24岁）。这名2025年以3500万欧元引进的美国国脚，在勒沃库森始终未能发挥出预期的核心作用。&lt;/p&gt;
+&lt;p&gt;勒沃库森体育总监罗尔费斯（44岁）已经排除了蒂尔曼冬窗离队的可能，但并未排除2027年夏天转会的可能性。届时，19岁的青训组织核心弗朗西斯-奥涅卡也将在埃尔沃斯贝格结束为期一年的租借后归队。&lt;/p&gt;
+&lt;p&gt;总而言之，在俱乐部高层全力推进引进穆赫亚之前，勒沃库森必须先处理好上述五名球员的去留问题。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/CB/280x210/crop/-/rBUBsmsxMuWAJDnCAAFvO0fjnOU666.jpg" alt="图片报：勒沃库森拟清理五名球员，为签下穆赫亚腾出空间"&gt;&lt;/p&gt;
+&lt;p&gt;据德国媒体《图片报》报道，门兴格拉德巴赫17岁进攻手瓦伊勒-穆赫亚被视为德甲最具潜力的新星，目前拜仁慕尼黑和RB莱比锡都在关注他。勒沃库森则更进一步，已经与穆赫亚的经纪团队就2027年夏天转会的框架条件（包括薪资要求等）进行了讨论。&lt;/p&gt;
+&lt;p&gt;在勒沃库森与这名小将及其家人展开具体谈判之前，球队必须先在阵容中腾出空间。只有在能够获得稳定出场时间的情况下，签下穆赫亚才有意义。目前勒沃库森在前腰及攻击型中场位置上人员储备十分充足，《图片报》梳理了哪些球员将在2027年夏天离队，以及哪些球星处于待定名单中。&lt;/p&gt;
+&lt;p&gt;合同即将到期的霍夫曼（34岁）将不会获得续约。对于波库（22岁），俱乐部的目标是将其出售；这名荷兰球员目前租借效力于贝西克塔斯，将在7月回归。泰里耶（29岁）则属于未来不确定的球员，这名法国前锋2024年加盟，但伤病反复拖累了他的发挥，他始终未能成为球队主力。&lt;/p&gt;
+&lt;p&gt;内森-特拉（27岁）也面临抉择，他在右路顺位排在穆萨-迪亚比（27岁）之后，只是第二选择。如果这名尼日利亚国脚不满足于替补角色，转会将是他唯一的出路。而在左路，2026年夏天加盟的阿丰索-莫雷拉（21岁）已经站稳脚跟，贡献了6个进球和4次助攻。&lt;/p&gt;
+&lt;p&gt;穆赫亚也可以踢中路，不过在勒沃库森的前腰位置上，易卜拉欣-马扎（21岁）是绝对主力，替补选择则是马里克-蒂尔曼（24岁）。这名2025年以3500万欧元引进的美国国脚，在勒沃库森始终未能发挥出预期的核心作用。&lt;/p&gt;
+&lt;p&gt;勒沃库森体育总监罗尔费斯（44岁）已经排除了蒂尔曼冬窗离队的可能，但并未排除2027年夏天转会的可能性。届时，19岁的青训组织核心弗朗西斯-奥涅卡也将在埃尔沃斯贝格结束为期一年的租借后归队。&lt;/p&gt;
+&lt;p&gt;总而言之，在俱乐部高层全力推进引进穆赫亚之前，勒沃库森必须先处理好上述五名球员的去留问题。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</content:encoded>
+      <category>德甲</category>
+      <category>转会</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/CB/280x210/crop/-/rBUBsmsxMuWAJDnCAAFvO0fjnOU666.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/CB/280x210/crop/-/rBUBsmsxMuWAJDnCAAFvO0fjnOU666.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/CB/280x210/crop/-/rBUBsmsxMuWAJDnCAAFvO0fjnOU666.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>德天空：科隆主席拒绝冬窗出售埃尔-马拉</title>
+      <link>https://www.dongqiudi.com/articles/6788244.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788244.html</guid>
+      <pubDate>Sun, 27 Dec 2026 23:43:51 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs8/M00/53/1F/280x210/crop/-/rBXRDGsxMlaAcauhAAkL8BxBw7k367.png" alt="德天空：科隆主席拒绝冬窗出售埃尔-马拉"&gt;&lt;/p&gt;
+&lt;p&gt;德国天空体育报道，科隆主席约恩-施托贝明确表示，俱乐部不会在冬窗出售20岁的进攻球员赛义德-埃尔-马拉。&lt;/p&gt;
+&lt;p&gt;施托贝表示，长期留队也是可以想象的。他解释道：“赛义德已经与我们长期续约，而且必须凑齐很多条件，我们才会有一天与他及其家人共同得出结论，认为下一步是合理的。”&lt;/p&gt;
+&lt;p&gt;因此，夏季离队并非完全不可能。不过，科隆方面认为自己处于强势地位，并希望自己决定这位超级天才的未来。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs8/M00/53/1F/280x210/crop/-/rBXRDGsxMlaAcauhAAkL8BxBw7k367.png" alt="德天空：科隆主席拒绝冬窗出售埃尔-马拉"&gt;&lt;/p&gt;
+&lt;p&gt;德国天空体育报道，科隆主席约恩-施托贝明确表示，俱乐部不会在冬窗出售20岁的进攻球员赛义德-埃尔-马拉。&lt;/p&gt;
+&lt;p&gt;施托贝表示，长期留队也是可以想象的。他解释道：“赛义德已经与我们长期续约，而且必须凑齐很多条件，我们才会有一天与他及其家人共同得出结论，认为下一步是合理的。”&lt;/p&gt;
+&lt;p&gt;因此，夏季离队并非完全不可能。不过，科隆方面认为自己处于强势地位，并希望自己决定这位超级天才的未来。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</content:encoded>
+      <category>德甲</category>
+      <category>转会</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs8/M00/53/1F/280x210/crop/-/rBXRDGsxMlaAcauhAAkL8BxBw7k367.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs8/M00/53/1F/280x210/crop/-/rBXRDGsxMlaAcauhAAkL8BxBw7k367.png" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs8/M00/53/1F/280x210/crop/-/rBXRDGsxMlaAcauhAAkL8BxBw7k367.png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>本赛季仅出场1次，勒沃库森考虑冬窗送走本-萨吉尔</title>
+      <link>https://www.dongqiudi.com/articles/6788227.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788227.html</guid>
+      <pubDate>Sun, 27 Dec 2026 23:34:25 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F4/05/280x210/crop/-/rBUC6GsxL_SAfkn9AAHagaTn7Ac842.jpg" alt="本赛季仅出场1次，勒沃库森考虑冬窗送走本-萨吉尔"&gt;&lt;/p&gt;
+&lt;p&gt;据德国媒体《科隆城市报》报道，勒沃库森体育总监罗尔费斯确认，俱乐部正在为摩洛哥国脚本-萨吉尔寻找从明年1月开始的新机会。&lt;/p&gt;
+&lt;p&gt;勒沃库森正在考虑与这名21岁的前锋分道扬镳。本-萨吉尔在2025年以3200万欧元的转会费从摩纳哥加盟勒沃库森。&lt;/p&gt;
+&lt;p&gt;当被问及本-萨吉尔的情况时，罗尔费斯向《科隆城市报》表示：“我们正在进行讨论，评估这是否可行。”&lt;/p&gt;
+&lt;p&gt;本-萨吉尔至今未能在这支德甲球队站稳脚跟。他原本希望在主帅卡莱斯-马丁内斯麾下重新出发，但季前训练期间遭遇的肌肉伤病进一步打乱了他的计划。&lt;/p&gt;
+&lt;p&gt;谈到本-萨吉尔的现状时，罗尔费斯表示：“这对本-萨吉尔来说处境非常严峻。今年夏天对他而言本是一个全新的开始。”&lt;/p&gt;
+&lt;p&gt;这位已为摩洛哥国家队出场20次的球员在11月伤愈复出，但此后获得的出场时间寥寥无几。&lt;/p&gt;
+&lt;p&gt;本赛季他仅在欧联短暂出场过1次，队内其他球员已在竞争中排在他前面。在德甲联赛中，本-萨吉尔本赛季两次入选比赛日大名单，但均未能登场。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F4/05/280x210/crop/-/rBUC6GsxL_SAfkn9AAHagaTn7Ac842.jpg" alt="本赛季仅出场1次，勒沃库森考虑冬窗送走本-萨吉尔"&gt;&lt;/p&gt;
+&lt;p&gt;据德国媒体《科隆城市报》报道，勒沃库森体育总监罗尔费斯确认，俱乐部正在为摩洛哥国脚本-萨吉尔寻找从明年1月开始的新机会。&lt;/p&gt;
+&lt;p&gt;勒沃库森正在考虑与这名21岁的前锋分道扬镳。本-萨吉尔在2025年以3200万欧元的转会费从摩纳哥加盟勒沃库森。&lt;/p&gt;
+&lt;p&gt;当被问及本-萨吉尔的情况时，罗尔费斯向《科隆城市报》表示：“我们正在进行讨论，评估这是否可行。”&lt;/p&gt;
+&lt;p&gt;本-萨吉尔至今未能在这支德甲球队站稳脚跟。他原本希望在主帅卡莱斯-马丁内斯麾下重新出发，但季前训练期间遭遇的肌肉伤病进一步打乱了他的计划。&lt;/p&gt;
+&lt;p&gt;谈到本-萨吉尔的现状时，罗尔费斯表示：“这对本-萨吉尔来说处境非常严峻。今年夏天对他而言本是一个全新的开始。”&lt;/p&gt;
+&lt;p&gt;这位已为摩洛哥国家队出场20次的球员在11月伤愈复出，但此后获得的出场时间寥寥无几。&lt;/p&gt;
+&lt;p&gt;本赛季他仅在欧联短暂出场过1次，队内其他球员已在竞争中排在他前面。在德甲联赛中，本-萨吉尔本赛季两次入选比赛日大名单，但均未能登场。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</content:encoded>
+      <category>德甲</category>
+      <category>转会</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/05/280x210/crop/-/rBUC6GsxL_SAfkn9AAHagaTn7Ac842.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/05/280x210/crop/-/rBUC6GsxL_SAfkn9AAHagaTn7Ac842.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/05/280x210/crop/-/rBUC6GsxL_SAfkn9AAHagaTn7Ac842.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>阿斯报：敲定阿基耶梅后，马拉加冬窗优先寻找后防与后腰领袖</title>
+      <link>https://www.dongqiudi.com/articles/6788162.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788162.html</guid>
+      <pubDate>Sun, 27 Dec 2026 22:54:33 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F4/00/280x210/crop/-/rBUC6GsxJpiAYOkvAAgBJ2poKVw667.jpg" alt="阿斯报：敲定阿基耶梅后，马拉加冬窗优先寻找后防与后腰领袖"&gt;&lt;/p&gt;
+&lt;p&gt;据西班牙媒体《阿斯报》报道，科罗纳在出任马拉加体育总监后迎来首个冬窗，他已经将多个位置列为重点补强目标。&lt;/p&gt;
+&lt;p&gt;在敲定左后卫阿基耶梅的签约后，马拉加目前的引援优先事项是引进一名中卫、一名后腰，同时对边锋位置进行调整。&lt;/p&gt;
+&lt;p&gt;在寻找中卫和后腰人选的过程中，马拉加方面尤其看重一项特质——球队在玫瑰园球场需要一名能够扛起责任的“领袖”。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F4/00/280x210/crop/-/rBUC6GsxJpiAYOkvAAgBJ2poKVw667.jpg" alt="阿斯报：敲定阿基耶梅后，马拉加冬窗优先寻找后防与后腰领袖"&gt;&lt;/p&gt;
+&lt;p&gt;据西班牙媒体《阿斯报》报道，科罗纳在出任马拉加体育总监后迎来首个冬窗，他已经将多个位置列为重点补强目标。&lt;/p&gt;
+&lt;p&gt;在敲定左后卫阿基耶梅的签约后，马拉加目前的引援优先事项是引进一名中卫、一名后腰，同时对边锋位置进行调整。&lt;/p&gt;
+&lt;p&gt;在寻找中卫和后腰人选的过程中，马拉加方面尤其看重一项特质——球队在玫瑰园球场需要一名能够扛起责任的“领袖”。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</content:encoded>
+      <category>西甲</category>
+      <category>转会</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/00/280x210/crop/-/rBUC6GsxJpiAYOkvAAgBJ2poKVw667.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/00/280x210/crop/-/rBUC6GsxJpiAYOkvAAgBJ2poKVw667.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/00/280x210/crop/-/rBUC6GsxJpiAYOkvAAgBJ2poKVw667.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>阿斯报：塞尔塔正式报价卢卡库，但经济条件是关键</title>
+      <link>https://www.dongqiudi.com/articles/6788157.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788157.html</guid>
+      <pubDate>Sun, 27 Dec 2026 22:54:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/C5/280x210/crop/-/rBUBsmsxJoKAN6G5AAokq2ZlUiE351.jpg" alt="阿斯报：塞尔塔正式报价卢卡库，但经济条件是关键"&gt;&lt;/p&gt;
+&lt;p&gt;据西班牙媒体《阿斯报》报道，当地时间12月18日，曾有中间人联系塞尔塔办公室，向其推荐引进罗梅卢-卢卡库。但塞尔塔方面起初并未考虑签下这位比利时国脚，因为他在费内巴切高达900万欧元的年薪让俱乐部认为这笔交易在经济上遥不可及。&lt;/p&gt;
+&lt;p&gt;然而，仅仅十天后，这笔可能成为冬窗重磅炸弹的转会剧情出现了彻底且出人意料的反转。尽管塞尔塔在每笔操作中都保持谨慎，但俱乐部确实已经向费内巴切提交了首份正式报价，同时就相关条件与卢卡库方面接触，以试探双方是否愿意接受。&lt;/p&gt;
+&lt;p&gt;目前谈判已经启动，接下来将等待费内巴切对报价的答复，以及卢卡库本人对个人条件的回复。球员本人希望离开土耳其，费内巴切方面也不会为其离队设置任何障碍，但经济条件将是决定这笔交易走向的关键因素。&lt;/p&gt;
+&lt;p&gt;签下卢卡库不仅能为塞尔塔带来巨大的媒体关注度，还将补强球队目前最薄弱的锋线位置。这位比利时国脚拥有辉煌的职业生涯，但近期状态并不理想。在今年世界杯上，他贡献了3球1助攻，随比利时队被最终的冠军西班牙队淘汰；随后他以600万欧元的转会费加盟费内巴切，但在23场比赛中仅打入1球。&lt;/p&gt;
+&lt;p&gt;卢卡库并非塞尔塔名单上唯一的引援人选。在经历了上半赛季严重的进球荒后，补强中锋已成为塞尔塔的首要任务，俱乐部体育总监团队目前也在同步推进其他选项。关于卢卡库的谈判只是目前唯一曝光的进展，并非俱乐部正在进行的唯一谈判。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/C5/280x210/crop/-/rBUBsmsxJoKAN6G5AAokq2ZlUiE351.jpg" alt="阿斯报：塞尔塔正式报价卢卡库，但经济条件是关键"&gt;&lt;/p&gt;
+&lt;p&gt;据西班牙媒体《阿斯报》报道，当地时间12月18日，曾有中间人联系塞尔塔办公室，向其推荐引进罗梅卢-卢卡库。但塞尔塔方面起初并未考虑签下这位比利时国脚，因为他在费内巴切高达900万欧元的年薪让俱乐部认为这笔交易在经济上遥不可及。&lt;/p&gt;
+&lt;p&gt;然而，仅仅十天后，这笔可能成为冬窗重磅炸弹的转会剧情出现了彻底且出人意料的反转。尽管塞尔塔在每笔操作中都保持谨慎，但俱乐部确实已经向费内巴切提交了首份正式报价，同时就相关条件与卢卡库方面接触，以试探双方是否愿意接受。&lt;/p&gt;
+&lt;p&gt;目前谈判已经启动，接下来将等待费内巴切对报价的答复，以及卢卡库本人对个人条件的回复。球员本人希望离开土耳其，费内巴切方面也不会为其离队设置任何障碍，但经济条件将是决定这笔交易走向的关键因素。&lt;/p&gt;
+&lt;p&gt;签下卢卡库不仅能为塞尔塔带来巨大的媒体关注度，还将补强球队目前最薄弱的锋线位置。这位比利时国脚拥有辉煌的职业生涯，但近期状态并不理想。在今年世界杯上，他贡献了3球1助攻，随比利时队被最终的冠军西班牙队淘汰；随后他以600万欧元的转会费加盟费内巴切，但在23场比赛中仅打入1球。&lt;/p&gt;
+&lt;p&gt;卢卡库并非塞尔塔名单上唯一的引援人选。在经历了上半赛季严重的进球荒后，补强中锋已成为塞尔塔的首要任务，俱乐部体育总监团队目前也在同步推进其他选项。关于卢卡库的谈判只是目前唯一曝光的进展，并非俱乐部正在进行的唯一谈判。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</content:encoded>
+      <category>西甲</category>
+      <category>转会</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/C5/280x210/crop/-/rBUBsmsxJoKAN6G5AAokq2ZlUiE351.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/C5/280x210/crop/-/rBUBsmsxJoKAN6G5AAokq2ZlUiE351.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/C5/280x210/crop/-/rBUBsmsxJoKAN6G5AAokq2ZlUiE351.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>科隆主席：赛义德-马拉冬窗绝对不卖，保级高于一切</title>
+      <link>https://www.dongqiudi.com/articles/6788127.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788127.html</guid>
+      <pubDate>Sun, 27 Dec 2026 22:41:49 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FE/280x210/crop/-/rBUC6GsxIxGAHG6JAAD8SmUhpxg973.jpg" alt="科隆主席：赛义德-马拉冬窗绝对不卖，保级高于一切"&gt;&lt;/p&gt;
+&lt;p&gt;据德国天空体育报道，科隆俱乐部已对赛义德-马拉的未来作出明确决定，管理层绝不会考虑在即将到来的冬窗放走这名备受追捧的进攻球员。&lt;/p&gt;
+&lt;p&gt;科隆主席约恩-施托贝在接受Geissblog采访时斩钉截铁地表示：“冬窗转会绝对没有任何可能，因为我们的保级任务高于一切。”&lt;/p&gt;
+&lt;p&gt;这名20岁的球员是科隆最重要的核心之一。本赛季至今，他在13场德甲联赛中打进7球并送出3次助攻，为球队拿到17个积分立下汗马功劳。&lt;/p&gt;
+&lt;p&gt;施托贝认为留队可能存在&lt;/p&gt;
+&lt;p&gt;科隆不仅将赛义德-马拉纳入下半赛季的计划，施托贝还认为他在2027年夏天之后继续留队也是有可能的。&lt;/p&gt;
+&lt;p&gt;这位61岁的主席解释道：“赛义德-马拉已经和我们续下长约。除非很多情况都凑到一起，否则我们不会在某一天与他和他的家人共同得出‘迈出下一步是明智选择’的结论。”&lt;/p&gt;
+&lt;p&gt;因此，2027年夏窗离队并非完全没有可能。但科隆认为自己处于强势地位，希望共同参与决定这名年轻天才的未来。&lt;/p&gt;
+&lt;p&gt;施托贝表示，科隆在经济上同样没有出售赛义德-马拉的压力。&lt;/p&gt;
+&lt;p&gt;这家德甲俱乐部正计划对基础设施进行大规模投资，其中包括新建一座青训中心，预计耗资5000万至6000万欧元。&lt;/p&gt;
+&lt;p&gt;但施托贝指出，俱乐部并不需要通过出售这名进攻球员来为这些项目筹资。目前资金已经落实，未来的转会收入并未被纳入建设预算之中。&lt;/p&gt;
+&lt;p&gt;这样一来，科隆在阵容规划上可以先专注于竞技层面的挑战，德甲保级依然是俱乐部的头等大事。&lt;/p&gt;
+&lt;p&gt;科隆正在评估冬窗引援&lt;/p&gt;
+&lt;p&gt;在排除了赛义德-马拉离队的可能性之后，科隆自己反而可能在冬窗的转会市场上有所动作。&lt;/p&gt;
+&lt;p&gt;背景是前锋达林加和阿赫遭遇伤病：达林加十字韧带撕裂缺阵，阿赫则因肌肉受伤需要休战。因此，俱乐部管理层正在考察进攻端的潜在补强人选。&lt;/p&gt;
+&lt;p&gt;施托贝在接受Geissblog采访时表示：“凯斯勒和他的团队正在非常仔细地考察市场，看看我们能否找到一名能立刻在竞技层面帮到球队、符合薪资结构，且机会与风险达到平衡的球员。”&lt;/p&gt;
+&lt;p&gt;不过，科隆最终是否会签下一名新前锋目前仍是未知数，关键在于能否找到符合俱乐部竞技和财务预期的合适人选。&lt;/p&gt;
+&lt;p&gt;而对赛义德-马拉来说，一切都已经确定：他将在下半赛季继续在科隆的德甲保级战中扮演关键角色。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FE/280x210/crop/-/rBUC6GsxIxGAHG6JAAD8SmUhpxg973.jpg" alt="科隆主席：赛义德-马拉冬窗绝对不卖，保级高于一切"&gt;&lt;/p&gt;
+&lt;p&gt;据德国天空体育报道，科隆俱乐部已对赛义德-马拉的未来作出明确决定，管理层绝不会考虑在即将到来的冬窗放走这名备受追捧的进攻球员。&lt;/p&gt;
+&lt;p&gt;科隆主席约恩-施托贝在接受Geissblog采访时斩钉截铁地表示：“冬窗转会绝对没有任何可能，因为我们的保级任务高于一切。”&lt;/p&gt;
+&lt;p&gt;这名20岁的球员是科隆最重要的核心之一。本赛季至今，他在13场德甲联赛中打进7球并送出3次助攻，为球队拿到17个积分立下汗马功劳。&lt;/p&gt;
+&lt;p&gt;施托贝认为留队可能存在&lt;/p&gt;
+&lt;p&gt;科隆不仅将赛义德-马拉纳入下半赛季的计划，施托贝还认为他在2027年夏天之后继续留队也是有可能的。&lt;/p&gt;
+&lt;p&gt;这位61岁的主席解释道：“赛义德-马拉已经和我们续下长约。除非很多情况都凑到一起，否则我们不会在某一天与他和他的家人共同得出‘迈出下一步是明智选择’的结论。”&lt;/p&gt;
+&lt;p&gt;因此，2027年夏窗离队并非完全没有可能。但科隆认为自己处于强势地位，希望共同参与决定这名年轻天才的未来。&lt;/p&gt;
+&lt;p&gt;施托贝表示，科隆在经济上同样没有出售赛义德-马拉的压力。&lt;/p&gt;
+&lt;p&gt;这家德甲俱乐部正计划对基础设施进行大规模投资，其中包括新建一座青训中心，预计耗资5000万至6000万欧元。&lt;/p&gt;
+&lt;p&gt;但施托贝指出，俱乐部并不需要通过出售这名进攻球员来为这些项目筹资。目前资金已经落实，未来的转会收入并未被纳入建设预算之中。&lt;/p&gt;
+&lt;p&gt;这样一来，科隆在阵容规划上可以先专注于竞技层面的挑战，德甲保级依然是俱乐部的头等大事。&lt;/p&gt;
+&lt;p&gt;科隆正在评估冬窗引援&lt;/p&gt;
+&lt;p&gt;在排除了赛义德-马拉离队的可能性之后，科隆自己反而可能在冬窗的转会市场上有所动作。&lt;/p&gt;
+&lt;p&gt;背景是前锋达林加和阿赫遭遇伤病：达林加十字韧带撕裂缺阵，阿赫则因肌肉受伤需要休战。因此，俱乐部管理层正在考察进攻端的潜在补强人选。&lt;/p&gt;
+&lt;p&gt;施托贝在接受Geissblog采访时表示：“凯斯勒和他的团队正在非常仔细地考察市场，看看我们能否找到一名能立刻在竞技层面帮到球队、符合薪资结构，且机会与风险达到平衡的球员。”&lt;/p&gt;
+&lt;p&gt;不过，科隆最终是否会签下一名新前锋目前仍是未知数，关键在于能否找到符合俱乐部竞技和财务预期的合适人选。&lt;/p&gt;
+&lt;p&gt;而对赛义德-马拉来说，一切都已经确定：他将在下半赛季继续在科隆的德甲保级战中扮演关键角色。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</content:encoded>
+      <category>德甲</category>
+      <category>转会</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FE/280x210/crop/-/rBUC6GsxIxGAHG6JAAD8SmUhpxg973.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FE/280x210/crop/-/rBUC6GsxIxGAHG6JAAD8SmUhpxg973.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FE/280x210/crop/-/rBUC6GsxIxGAHG6JAAD8SmUhpxg973.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>法媒：瓦伦西亚接近签下阿霍马克，有望三四天内敲定</title>
+      <link>https://www.dongqiudi.com/articles/6788123.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788123.html</guid>
+      <pubDate>Sun, 27 Dec 2026 22:39:49 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FE/280x210/crop/-/rBUC6GsxIy-ABPd9AAJ9xVbN5p4804.jpg" alt="法媒：瓦伦西亚接近签下阿霍马克，有望三四天内敲定"&gt;&lt;/p&gt;
+&lt;p&gt;据法国媒体Foot Mercato报道，比利亚雷亚尔的22岁摩洛哥国脚阿霍马克可能在冬窗开启初期离队，瓦伦西亚目前正接近与比利亚雷亚尔就他的转会达成协议。两家西班牙俱乐部之间的谈判已经非常深入，不过这名前巴萨球员尚未对收到的报价点头同意。&lt;/p&gt;
+&lt;p&gt;瓦伦西亚管理层仍希望在未来三到四天内敲定这笔交易，以便尽快拥有这名进攻端新援。他们的目标是让阿霍马克赶上当地时间1月2日对阵莱万特的德比战，或者最迟在当地时间1月7日对阵阿拉维斯的比赛中出战。&lt;/p&gt;
+&lt;p&gt;目前这笔交易仅剩下获得阿霍马克本人的首肯，以及两家俱乐部敲定最后的细节。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FE/280x210/crop/-/rBUC6GsxIy-ABPd9AAJ9xVbN5p4804.jpg" alt="法媒：瓦伦西亚接近签下阿霍马克，有望三四天内敲定"&gt;&lt;/p&gt;
+&lt;p&gt;据法国媒体Foot Mercato报道，比利亚雷亚尔的22岁摩洛哥国脚阿霍马克可能在冬窗开启初期离队，瓦伦西亚目前正接近与比利亚雷亚尔就他的转会达成协议。两家西班牙俱乐部之间的谈判已经非常深入，不过这名前巴萨球员尚未对收到的报价点头同意。&lt;/p&gt;
+&lt;p&gt;瓦伦西亚管理层仍希望在未来三到四天内敲定这笔交易，以便尽快拥有这名进攻端新援。他们的目标是让阿霍马克赶上当地时间1月2日对阵莱万特的德比战，或者最迟在当地时间1月7日对阵阿拉维斯的比赛中出战。&lt;/p&gt;
+&lt;p&gt;目前这笔交易仅剩下获得阿霍马克本人的首肯，以及两家俱乐部敲定最后的细节。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</content:encoded>
+      <category>西甲</category>
+      <category>转会</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FE/280x210/crop/-/rBUC6GsxIy-ABPd9AAJ9xVbN5p4804.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FE/280x210/crop/-/rBUC6GsxIy-ABPd9AAJ9xVbN5p4804.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FE/280x210/crop/-/rBUC6GsxIy-ABPd9AAJ9xVbN5p4804.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>世体：弗里克转变对巴尔德态度，力挺其冬窗留队</title>
+      <link>https://www.dongqiudi.com/articles/6788110.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788110.html</guid>
+      <pubDate>Sun, 27 Dec 2026 22:27:29 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FD/280x210/crop/-/rBUC6GsxIFGAFcDVAAL-23KaImg113.jpg" alt="世体：弗里克转变对巴尔德态度，力挺其冬窗留队"&gt;&lt;/p&gt;
+&lt;p&gt;据世界体育报报道，巴塞罗那主帅弗里克已明确要求23岁左后卫巴尔德在冬窗不离队，主席拉波尔塔持相同立场，巴尔德因此感到比此前更加安心。&lt;/p&gt;
+&lt;p&gt;据《世界体育报》记者费尔南多-波罗报道，弗里克已向俱乐部传达指令，要求巴尔德在本个冬季转会窗口不离开阵容。这一立场与主席胡安-拉波尔塔一致，也让这名青训球员如今比不久前感到更加舒适。事实上，弗里克在圣诞假期前出席的最后几次新闻发布会，已经就这名左脚后卫释放出明显的态度转变信号。&lt;/p&gt;
+&lt;p&gt;赛季初，每当被问及巴尔德时，弗里克的语气与现在截然不同。如今他的话语流露出共情，读起来像是一种邀请球员加入战斗的召唤；而几个月前，他的态度明显更加疏远，甚至近乎责备。8月24日，巴萨在埃尔切5比0取胜后，弗里克提到了巴尔德落选大名单一事，当时巴尔德也与可能离队的传闻联系在一起。弗里克当时表示：“他脑子里装了很多事情，最好先理清楚。”他透露：“我不是在要求他离开。我感觉有些不对劲。我和他谈过，告诉他我觉得他最好先理清思路，明天再谈更好。他脑子里有很多事。他告诉我他同意。”&lt;/p&gt;
+&lt;p&gt;在埃尔切对阵巴萨的赛前，弗里克在Movistar的场边采访中对当时关于巴尔德的立场说得相当清楚：“我今天早上（当地时间）和巴尔德谈过，我告诉他我认为他不在百分之百的状态，让他理清思路，我们再谈。”同样在那场2026-27赛季西甲首秀的赛前发布会上，弗里克被问及巴尔德时表示：“重要的是要知道一名球员是否确信自己能够为位置而战。”他说：“这是个困难的问题，因为巴尔德拥有巨大的天赋。”随后他对全队发出笼统警告，但同样针对巴尔德：“我需要所有球员都处于百分之百的状态。我每天观察球员们的表现，看他们是否向我证明自己具备出场比赛的水平。”弗里克甚至在没有点名但明显在思考巴尔德去留的情况下提前透露：“需要等到转会窗口关闭，因为可能会有变化。”&lt;/p&gt;
+&lt;p&gt;10月30日，巴萨对阵阿拉维斯的前一天，在连续输给巴黎圣日耳曼和皇家马德里之后，弗里克再次提到巴尔德：“此刻他缺乏比赛通常需要的信心，也缺乏对我们踢法——高位逼抢——的信念：他需要那种信心才能踢出最佳水平。”当时已有消息称巴尔德开始考虑在冬窗换换环境。&lt;/p&gt;
+&lt;p&gt;11月2日，巴萨对阵阿斯顿维拉的欧冠比赛前一天，弗里克对这名边后卫使用了非常慈父般的语气：“我和他谈过，他遇到的情况很正常；当你不能经常上场时就会缺乏信心。我看到他训练得很好，但我们必须为球队做出最好的决定，而坎塞洛正处于很高的水平。当我说他信心不足时，我知道这可能会影响他，所以我在上次新闻发布会后和他谈了。我非常尊重他，他很年轻，但是个很好的人，也非常勤奋。我试图帮助他找回信心。他正在努力回到之前的水平。”&lt;/p&gt;
+&lt;p&gt;12月14日，萨拉戈萨对阵巴萨的国王杯比赛前一天，弗里克以同样的口吻表达了对巴尔德的接纳，强调他日常训练中的态度。弗里克在赛前被问及这名球员时表示：“他踢得不错，我很满意。”他解释道：“我在最近一次新闻发布会上说过，他总是很专注，很积极。对他来说这是困难的处境，但他非常职业。”他坚持说：“他训练很好，这是他的工作，他做得真的很好。”&lt;/p&gt;
+&lt;p&gt;弗里克对巴尔德表态的演变，如今具体体现在他明确不愿让这名边后卫在冬窗离队的立场上。赛季最重要的阶段即将到来，弗里克希望巴尔德身穿红蓝球衣参与其中。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FD/280x210/crop/-/rBUC6GsxIFGAFcDVAAL-23KaImg113.jpg" alt="世体：弗里克转变对巴尔德态度，力挺其冬窗留队"&gt;&lt;/p&gt;
+&lt;p&gt;据世界体育报报道，巴塞罗那主帅弗里克已明确要求23岁左后卫巴尔德在冬窗不离队，主席拉波尔塔持相同立场，巴尔德因此感到比此前更加安心。&lt;/p&gt;
+&lt;p&gt;据《世界体育报》记者费尔南多-波罗报道，弗里克已向俱乐部传达指令，要求巴尔德在本个冬季转会窗口不离开阵容。这一立场与主席胡安-拉波尔塔一致，也让这名青训球员如今比不久前感到更加舒适。事实上，弗里克在圣诞假期前出席的最后几次新闻发布会，已经就这名左脚后卫释放出明显的态度转变信号。&lt;/p&gt;
+&lt;p&gt;赛季初，每当被问及巴尔德时，弗里克的语气与现在截然不同。如今他的话语流露出共情，读起来像是一种邀请球员加入战斗的召唤；而几个月前，他的态度明显更加疏远，甚至近乎责备。8月24日，巴萨在埃尔切5比0取胜后，弗里克提到了巴尔德落选大名单一事，当时巴尔德也与可能离队的传闻联系在一起。弗里克当时表示：“他脑子里装了很多事情，最好先理清楚。”他透露：“我不是在要求他离开。我感觉有些不对劲。我和他谈过，告诉他我觉得他最好先理清思路，明天再谈更好。他脑子里有很多事。他告诉我他同意。”&lt;/p&gt;
+&lt;p&gt;在埃尔切对阵巴萨的赛前，弗里克在Movistar的场边采访中对当时关于巴尔德的立场说得相当清楚：“我今天早上（当地时间）和巴尔德谈过，我告诉他我认为他不在百分之百的状态，让他理清思路，我们再谈。”同样在那场2026-27赛季西甲首秀的赛前发布会上，弗里克被问及巴尔德时表示：“重要的是要知道一名球员是否确信自己能够为位置而战。”他说：“这是个困难的问题，因为巴尔德拥有巨大的天赋。”随后他对全队发出笼统警告，但同样针对巴尔德：“我需要所有球员都处于百分之百的状态。我每天观察球员们的表现，看他们是否向我证明自己具备出场比赛的水平。”弗里克甚至在没有点名但明显在思考巴尔德去留的情况下提前透露：“需要等到转会窗口关闭，因为可能会有变化。”&lt;/p&gt;
+&lt;p&gt;10月30日，巴萨对阵阿拉维斯的前一天，在连续输给巴黎圣日耳曼和皇家马德里之后，弗里克再次提到巴尔德：“此刻他缺乏比赛通常需要的信心，也缺乏对我们踢法——高位逼抢——的信念：他需要那种信心才能踢出最佳水平。”当时已有消息称巴尔德开始考虑在冬窗换换环境。&lt;/p&gt;
+&lt;p&gt;11月2日，巴萨对阵阿斯顿维拉的欧冠比赛前一天，弗里克对这名边后卫使用了非常慈父般的语气：“我和他谈过，他遇到的情况很正常；当你不能经常上场时就会缺乏信心。我看到他训练得很好，但我们必须为球队做出最好的决定，而坎塞洛正处于很高的水平。当我说他信心不足时，我知道这可能会影响他，所以我在上次新闻发布会后和他谈了。我非常尊重他，他很年轻，但是个很好的人，也非常勤奋。我试图帮助他找回信心。他正在努力回到之前的水平。”&lt;/p&gt;
+&lt;p&gt;12月14日，萨拉戈萨对阵巴萨的国王杯比赛前一天，弗里克以同样的口吻表达了对巴尔德的接纳，强调他日常训练中的态度。弗里克在赛前被问及这名球员时表示：“他踢得不错，我很满意。”他解释道：“我在最近一次新闻发布会上说过，他总是很专注，很积极。对他来说这是困难的处境，但他非常职业。”他坚持说：“他训练很好，这是他的工作，他做得真的很好。”&lt;/p&gt;
+&lt;p&gt;弗里克对巴尔德表态的演变，如今具体体现在他明确不愿让这名边后卫在冬窗离队的立场上。赛季最重要的阶段即将到来，弗里克希望巴尔德身穿红蓝球衣参与其中。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</content:encoded>
+      <category>西甲</category>
+      <category>转会</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FD/280x210/crop/-/rBUC6GsxIFGAFcDVAAL-23KaImg113.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FD/280x210/crop/-/rBUC6GsxIFGAFcDVAAL-23KaImg113.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FD/280x210/crop/-/rBUC6GsxIFGAFcDVAAL-23KaImg113.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>萨利：在拜仁，转会事宜必须让鲁梅尼格、赫内斯掌握最新情况</title>
       <link>https://www.dongqiudi.com/articles/6788037.html</link>
       <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788037.html</guid>
-      <pubDate>Sun, 27 Dec 2026 21:49:05 +0800</pubDate>
+      <pubDate>Sun, 27 Dec 2026 21:49:05 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF0uANtxVAAD0TXdLoyQ550.jpg" alt="萨利：在拜仁，转会事宜必须让鲁梅尼格、赫内斯掌握最新情况"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝头条&lt;/p&gt;</description>
+&lt;p&gt;哈桑-萨利哈米季奇在TOMorrow商业播客中详细介绍了拜仁慕尼黑识别转会目标的流程，强调球探部门与内部沟通的重要性。&lt;/p&gt;
+&lt;p&gt;“我们有球探部门。我对这个领域特别感兴趣。我想了解球市的动态，哪些球员可能可供我们引进，哪些球员在这里表现不佳，以及我们未来可以采取什么行动。你需要了解整个欧洲有哪些球员可供引进，谁是最优秀的年轻才俊，谁的合同即将到期，以及谁能增强我们的球队。对于拜仁慕尼黑来说，仅仅维持现状或拥有一些表现平平的球员是不够的。你必须始终追求最优秀的球员，并尽可能接近签下他们。这意味着要付出努力，在14岁、15岁或16岁的球员还没有被别人发现之前，就率先发掘他们的天赋。这就是为什么你需要最优秀的球探，那些每天与你交流、交换信息、不断搜寻最优秀球员的人。他们会观看比赛，无论是通过录像还是亲临现场。所有这些都必须有条不紊地组织起来。”&lt;/p&gt;
+&lt;p&gt;“当然，你也必须让相关人员随时了解情况。当时，需要知情的人包括担任首席执行官的鲁梅尼格、担任首席财务官的德雷森，最重要的是赫内斯，他也希望随时掌握最新情况。”&lt;/p&gt;
+&lt;p&gt;“我与马尔科-内佩合作得非常紧密。球探部门就在我们办公室往前走三扇门的地方，有三、四、五或六名球探在那里工作。我们的团队不大，但非常出色。我们会讨论可以采取什么行动。我们每两周开一次球探会议，讨论潜在目标的候选名单。”&lt;/p&gt;
+&lt;p&gt;“首先，我们会分析自己的球员。因为如果你不了解自己的球员，就无法组建一支球队。你必须对每一名球员了如指掌。我会花上几个小时观看训练，然后讨论谁擅长什么，以及我们如何改进球队。这些都是细微之处、微妙的差别。但如果你想赢得欧冠，一切最终都取决于这些小细节。”&lt;/p&gt;
+&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF0uANtxVAAD0TXdLoyQ550.jpg" alt="萨利：在拜仁，转会事宜必须让鲁梅尼格、赫内斯掌握最新情况"&gt;&lt;/p&gt;
+&lt;p&gt;哈桑-萨利哈米季奇在TOMorrow商业播客中详细介绍了拜仁慕尼黑识别转会目标的流程，强调球探部门与内部沟通的重要性。&lt;/p&gt;
+&lt;p&gt;“我们有球探部门。我对这个领域特别感兴趣。我想了解球市的动态，哪些球员可能可供我们引进，哪些球员在这里表现不佳，以及我们未来可以采取什么行动。你需要了解整个欧洲有哪些球员可供引进，谁是最优秀的年轻才俊，谁的合同即将到期，以及谁能增强我们的球队。对于拜仁慕尼黑来说，仅仅维持现状或拥有一些表现平平的球员是不够的。你必须始终追求最优秀的球员，并尽可能接近签下他们。这意味着要付出努力，在14岁、15岁或16岁的球员还没有被别人发现之前，就率先发掘他们的天赋。这就是为什么你需要最优秀的球探，那些每天与你交流、交换信息、不断搜寻最优秀球员的人。他们会观看比赛，无论是通过录像还是亲临现场。所有这些都必须有条不紊地组织起来。”&lt;/p&gt;
+&lt;p&gt;“当然，你也必须让相关人员随时了解情况。当时，需要知情的人包括担任首席执行官的鲁梅尼格、担任首席财务官的德雷森，最重要的是赫内斯，他也希望随时掌握最新情况。”&lt;/p&gt;
+&lt;p&gt;“我与马尔科-内佩合作得非常紧密。球探部门就在我们办公室往前走三扇门的地方，有三、四、五或六名球探在那里工作。我们的团队不大，但非常出色。我们会讨论可以采取什么行动。我们每两周开一次球探会议，讨论潜在目标的候选名单。”&lt;/p&gt;
+&lt;p&gt;“首先，我们会分析自己的球员。因为如果你不了解自己的球员，就无法组建一支球队。你必须对每一名球员了如指掌。我会花上几个小时观看训练，然后讨论谁擅长什么，以及我们如何改进球队。这些都是细微之处、微妙的差别。但如果你想赢得欧冠，一切最终都取决于这些小细节。”&lt;/p&gt;
+&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</content:encoded>
       <category>德甲</category>
       <category>转会</category>
       <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF0uANtxVAAD0TXdLoyQ550.jpg" medium="image" type="image/jpeg" />
@@ -34,319 +364,313 @@
       <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF0uANtxVAAD0TXdLoyQ550.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>图片报：纽伦堡三名新星更换经纪人，均在酝酿离队</title>
-      <link>https://www.dongqiudi.com/articles/6788034.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788034.html</guid>
-      <pubDate>Sun, 27 Dec 2026 21:46:54 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/BE/280x210/crop/-/rBUBsmsxFsSAUB0SAAHvzfmid1A144.jpg" alt="图片报：纽伦堡三名新星更换经纪人，均在酝酿离队"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝头条&lt;/p&gt;</description>
-      <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BE/280x210/crop/-/rBUBsmsxFsSAUB0SAAHvzfmid1A144.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BE/280x210/crop/-/rBUBsmsxFsSAUB0SAAHvzfmid1A144.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BE/280x210/crop/-/rBUBsmsxFsSAUB0SAAHvzfmid1A144.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>辛克莱尔：切尔西可从曼联引进哪些球员？我第一个想到B费</title>
-      <link>https://m.hupu.com/bbs/644967542</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644967542</guid>
-      <pubDate>Sun, 27 Dec 2026 13:38:48 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/a7ad4b7426c84b4481faa393467a97d0_w_1024_h_746_.png?x-oss-process=image/format,png" alt="辛克莱尔：切尔西可从曼联引进哪些球员？我第一个想到B费"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 日前，前切尔西球星辛克莱尔在接受采访时表示，如果曼联遭遇降级，切尔西有望签下布鲁诺-费尔南德斯。 曼联本赛季战绩惨淡，深陷英超积分榜榜尾区域，距离安全区仅有2分差距。倘若最坏的情况发生，曼联不幸降级，队内多名球星很可能会申请离队。 32岁的布鲁诺-费尔南德斯或许就会是其中一员。本赛季他表现亮眼，被很多人视作红魔队内最佳球员，还入选了PFA年度最佳球员候选。辛克莱尔在接受采访时表示，他建议老东家蓝军抓住曼联可能降级的机会，引进这位组织型中场：“ 切尔西可以从曼联引进哪些球员？第一个映入脑海的就是布鲁诺-费尔南德斯。在我看来，他是曼联队内实力最强、天赋最高的球员，签下他会非常令人期待 。” “布鲁诺-费尔南德斯不会去英冠联赛踢球，如果出现那种情况，我会感到十分意外。还会有其他不少球员想要离队，这会进一步削弱曼联的实力，让球队处境雪上加霜。” “曼联从英超降级之后，很难立刻重返顶级联赛，这绝非偶然，因为你会流失队内的优秀球员。留下来的球员，大多是俱乐部不想要的人。而这些球员本身也并不想留队，因为他们自认具备英超参赛水准，于是整个更衣室氛围就会变得乌烟瘴气。这种时候，就需要有特质出众的球员，用另一种方式带动球队前行。” “我经历过英超降级，随后球队又直接升回英超，当时我们保住了整套队伍班底，队内没有多少球员出走。莱斯特城留住了核心阵容，也正是依靠这一点，我们直接完成升级…&lt;/p&gt;
+      <title>马卡：续约让维尼修斯离队更难，皇马已掌握他未来的主动权</title>
+      <link>https://m.hupu.com/bbs/644971737</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971737</guid>
+      <pubDate>Sun, 27 Dec 2026 16:45:52 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/24d5180f685c404fa876746fe26ee32c_w_750_h_500_.png?x-oss-process=image/format,png" alt="马卡：续约让维尼修斯离队更难，皇马已掌握他未来的主动权"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 据《马卡报》记者Pablo Polo报道，尽管维尼修斯在穆里尼奥麾下逐渐失去主力位置，但今夏的续约让皇马在他的未来问题上占据了主动权，也让巴西人想要离队变得更加困难。&lt;/p&gt;
+&lt;p&gt;皇马预计不会有球员在明年1月离队，穆里尼奥此前在谈到恩德里克时已经明确表达了这一立场。尽管英国方面再度传出有球队可能对维尼修斯展开追求的消息，但这应该不会改变目前的局面。&lt;/p&gt;
+&lt;p&gt;如果维尼修斯与皇马的合同只剩半年，情况就完全不同了，毕竟他从1月1日起就可以自由地与其他俱乐部展开谈判。但如今，续约带来的影响已经开始显现。&lt;/p&gt;
+&lt;p&gt;维尼修斯与皇马的新合同将持续至2032年，薪资待遇也几乎与姆巴佩持平，这让任何潜在的转会交易都变得极为复杂。皇马是这次续约最大的赢家，无论维尼修斯能否重返巅峰，还是状态停滞不前、最终寻求离队，皇马都能从中获益。如果是后一种情况，考虑到他的合同年限和薪资水平，皇马也有望通过出售他获得一笔巨额转会费。&lt;/p&gt;
+&lt;p&gt;维尼修斯可能低估了迪奥曼德加盟的影响&lt;/p&gt;
+&lt;p&gt;皇马很清楚，维尼修斯已经成长为一名球星，在距离原合同到期还有两年时，俱乐部就意识到不能继续让他履行一份与其身价不相符的旧合同。&lt;/p&gt;
+&lt;p&gt;维尼修斯确实听到过一些建议他换个环境的声音，当时阿森纳对他非常感兴趣。尽管姆巴佩的到来已经让他意识到自己的队内地位受到威胁，部分皇马球迷对他的批评也始终没有消退，但他最终还是选择了留队。&lt;/p&gt;
+&lt;p&gt;维尼修斯或许没有充分预料到的是，扬-迪奥曼德的加盟会给自己带来多大的影响。皇马再次掌握了主动权，既为维尼修斯找到了替代人选，又成功与巴西人完成续约。巧合的是，皇马在今年8月6日当天先后官宣了这两笔交易。&lt;/p&gt;
+&lt;p&gt;维尼修斯选择留下，是因为他相信穆里尼奥的到来不会改变自己的处境。然而，安切洛蒂和哈维-阿隆索执教时，队内都没有迪奥曼德这样的选择，而穆里尼奥如今还得到了俱乐部的全力支持。&lt;/p&gt;
+&lt;p&gt;当然，也很难说穆里尼奥对维尼修斯存有偏见，毕竟直到最近，他几乎一直都让巴西人首发。真正引发外界担忧的是，维尼修斯在对阵阿森纳的欧冠比赛以及上一轮客场对阵拉科鲁尼亚的西甲比赛中接连替补待命。在此之前，自结束四场禁赛回归以来，他仅在复出首战对阵塞尔塔时担任过替补。&lt;/p&gt;
+&lt;p&gt;巴黎暂无意引进，阿森纳面临薪资难题&lt;/p&gt;
+&lt;p&gt;皇马向来不热衷于冬窗引援，尽管过去也曾多次在这一转会窗口买卖球员，但鲜有重磅交易。虽然维尼修斯的名字已经在巴黎被提及，但巴黎圣日耳曼至少目前并未考虑引进他。英格兰方面，阿森纳则再次与他联系在一起。维尼修斯续约前，双方确实有过接触，阿尔特塔也希望将他招致麾下，但如今枪手若想完成这笔交易，需要付出高昂得多的代价。&lt;/p&gt;
+&lt;p&gt;除了需要向皇马支付巨额转会费之外，维尼修斯目前的薪资也已经完全超出了阿森纳现有的薪资体系。&lt;/p&gt;
+&lt;p&gt;维尼修斯、恩德里克和迪奥曼德同属一家经纪公司&lt;/p&gt;
+&lt;p&gt;穆里尼奥此前曾公开严厉批评恩德里克的经纪人，后者正在积极推动球员冬窗离队。即便恩德里克最终如愿离开，他也将是皇马冬窗唯一离队的球员，因为皇马不会再放走另一名能够出任边锋的球员，更何况是维尼修斯。&lt;/p&gt;
+&lt;p&gt;值得一提的是，负责恩德里克事务的经纪公司Roc Nation Sports，同时也代理着维尼修斯和迪奥曼德。考虑到近期双方完成的几笔交易，这家经纪公司与皇马之间的关系似乎并未受到影响。&lt;/p&gt;
+&lt;p&gt;因此，明年1月显然不是维尼修斯离队的理想时机，现在就考虑转会也过于仓促。不过，如果他的处境没有改善，2026年末这段时间的趋势继续延续下去，维尼修斯或许会改变想法，届时皇马也有可能愿意听取报价。&lt;/p&gt;
 &lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>英超</category>
-      <category>转会</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/a7ad4b7426c84b4481faa393467a97d0_w_1024_h_746_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/a7ad4b7426c84b4481faa393467a97d0_w_1024_h_746_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/a7ad4b7426c84b4481faa393467a97d0_w_1024_h_746_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>盖杰米经纪人：目前没有收到埃弗顿或摩纳哥的任何报价</title>
-      <link>https://www.dongqiudi.com/articles/6788011.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788011.html</guid>
-      <pubDate>Sun, 27 Dec 2026 21:35:51 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F2/DA/280x210/crop/-/rBUC6GstcwqAReb5AAHGr8smkos541.jpg" alt="盖杰米经纪人：目前没有收到埃弗顿或摩纳哥的任何报价"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝英超&lt;/p&gt;</description>
-      <category>法甲</category>
-      <category>英超</category>
-      <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F2/DA/280x210/crop/-/rBUC6GstcwqAReb5AAHGr8smkos541.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F2/DA/280x210/crop/-/rBUC6GstcwqAReb5AAHGr8smkos541.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F2/DA/280x210/crop/-/rBUC6GstcwqAReb5AAHGr8smkos541.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>塞尔独家被罗马诺确认：曼城1000万欧元签下吉罗纳17岁中卫</title>
-      <link>https://m.hupu.com/bbs/644967365</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644967365</guid>
-      <pubDate>Sun, 27 Dec 2026 13:34:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/98216da4c9ee4078a0cc02a5705e7aa5_w_3072_h_4096_.png?x-oss-process=image/format,png" alt="塞尔独家被罗马诺确认：曼城1000万欧元签下吉罗纳17岁中卫"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 塞尔电台吉罗纳跟队记者 Nil Solà独家，罗马诺“所谓确认”，曼城已达成口头协议，将从吉罗纳签下17岁中后卫朱尼尔-霍姆斯-萨莫拉诺。 曼城将在2027年（即朱尼尔年满18岁时）向其所属俱乐部支付1000万欧元的解约金。 关于他下赛季的去向，后续将做出决定。 来源：X&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>英超</category>
-      <category>意甲</category>
-      <category>转会</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/98216da4c9ee4078a0cc02a5705e7aa5_w_3072_h_4096_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/98216da4c9ee4078a0cc02a5705e7aa5_w_3072_h_4096_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/98216da4c9ee4078a0cc02a5705e7aa5_w_3072_h_4096_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>HWG！罗马诺：曼城将付1000万欧解约金，签赫罗纳小将萨莫拉诺</title>
-      <link>https://www.dongqiudi.com/articles/6788004.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788004.html</guid>
-      <pubDate>Sun, 27 Dec 2026 21:30:32 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs8/M00/52/DF/280x210/crop/-/rBXRn2sxE2OAOrxgABLWh1x_U-A500.png" alt="HWG！罗马诺：曼城将付1000万欧解约金，签赫罗纳小将萨莫拉诺"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/24d5180f685c404fa876746fe26ee32c_w_750_h_500_.png?x-oss-process=image/format,png" alt="马卡：续约让维尼修斯离队更难，皇马已掌握他未来的主动权"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 据《马卡报》记者Pablo Polo报道，尽管维尼修斯在穆里尼奥麾下逐渐失去主力位置，但今夏的续约让皇马在他的未来问题上占据了主动权，也让巴西人想要离队变得更加困难。&lt;/p&gt;
+&lt;p&gt;皇马预计不会有球员在明年1月离队，穆里尼奥此前在谈到恩德里克时已经明确表达了这一立场。尽管英国方面再度传出有球队可能对维尼修斯展开追求的消息，但这应该不会改变目前的局面。&lt;/p&gt;
+&lt;p&gt;如果维尼修斯与皇马的合同只剩半年，情况就完全不同了，毕竟他从1月1日起就可以自由地与其他俱乐部展开谈判。但如今，续约带来的影响已经开始显现。&lt;/p&gt;
+&lt;p&gt;维尼修斯与皇马的新合同将持续至2032年，薪资待遇也几乎与姆巴佩持平，这让任何潜在的转会交易都变得极为复杂。皇马是这次续约最大的赢家，无论维尼修斯能否重返巅峰，还是状态停滞不前、最终寻求离队，皇马都能从中获益。如果是后一种情况，考虑到他的合同年限和薪资水平，皇马也有望通过出售他获得一笔巨额转会费。&lt;/p&gt;
+&lt;p&gt;维尼修斯可能低估了迪奥曼德加盟的影响&lt;/p&gt;
+&lt;p&gt;皇马很清楚，维尼修斯已经成长为一名球星，在距离原合同到期还有两年时，俱乐部就意识到不能继续让他履行一份与其身价不相符的旧合同。&lt;/p&gt;
+&lt;p&gt;维尼修斯确实听到过一些建议他换个环境的声音，当时阿森纳对他非常感兴趣。尽管姆巴佩的到来已经让他意识到自己的队内地位受到威胁，部分皇马球迷对他的批评也始终没有消退，但他最终还是选择了留队。&lt;/p&gt;
+&lt;p&gt;维尼修斯或许没有充分预料到的是，扬-迪奥曼德的加盟会给自己带来多大的影响。皇马再次掌握了主动权，既为维尼修斯找到了替代人选，又成功与巴西人完成续约。巧合的是，皇马在今年8月6日当天先后官宣了这两笔交易。&lt;/p&gt;
+&lt;p&gt;维尼修斯选择留下，是因为他相信穆里尼奥的到来不会改变自己的处境。然而，安切洛蒂和哈维-阿隆索执教时，队内都没有迪奥曼德这样的选择，而穆里尼奥如今还得到了俱乐部的全力支持。&lt;/p&gt;
+&lt;p&gt;当然，也很难说穆里尼奥对维尼修斯存有偏见，毕竟直到最近，他几乎一直都让巴西人首发。真正引发外界担忧的是，维尼修斯在对阵阿森纳的欧冠比赛以及上一轮客场对阵拉科鲁尼亚的西甲比赛中接连替补待命。在此之前，自结束四场禁赛回归以来，他仅在复出首战对阵塞尔塔时担任过替补。&lt;/p&gt;
+&lt;p&gt;巴黎暂无意引进，阿森纳面临薪资难题&lt;/p&gt;
+&lt;p&gt;皇马向来不热衷于冬窗引援，尽管过去也曾多次在这一转会窗口买卖球员，但鲜有重磅交易。虽然维尼修斯的名字已经在巴黎被提及，但巴黎圣日耳曼至少目前并未考虑引进他。英格兰方面，阿森纳则再次与他联系在一起。维尼修斯续约前，双方确实有过接触，阿尔特塔也希望将他招致麾下，但如今枪手若想完成这笔交易，需要付出高昂得多的代价。&lt;/p&gt;
+&lt;p&gt;除了需要向皇马支付巨额转会费之外，维尼修斯目前的薪资也已经完全超出了阿森纳现有的薪资体系。&lt;/p&gt;
+&lt;p&gt;维尼修斯、恩德里克和迪奥曼德同属一家经纪公司&lt;/p&gt;
+&lt;p&gt;穆里尼奥此前曾公开严厉批评恩德里克的经纪人，后者正在积极推动球员冬窗离队。即便恩德里克最终如愿离开，他也将是皇马冬窗唯一离队的球员，因为皇马不会再放走另一名能够出任边锋的球员，更何况是维尼修斯。&lt;/p&gt;
+&lt;p&gt;值得一提的是，负责恩德里克事务的经纪公司Roc Nation Sports，同时也代理着维尼修斯和迪奥曼德。考虑到近期双方完成的几笔交易，这家经纪公司与皇马之间的关系似乎并未受到影响。&lt;/p&gt;
+&lt;p&gt;因此，明年1月显然不是维尼修斯离队的理想时机，现在就考虑转会也过于仓促。不过，如果他的处境没有改善，2026年末这段时间的趋势继续延续下去，维尼修斯或许会改变想法，届时皇马也有可能愿意听取报价。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
       <category>西甲</category>
       <category>英超</category>
-      <category>意甲</category>
       <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs8/M00/52/DF/280x210/crop/-/rBXRn2sxE2OAOrxgABLWh1x_U-A500.png" medium="image" type="image/png" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs8/M00/52/DF/280x210/crop/-/rBXRn2sxE2OAOrxgABLWh1x_U-A500.png" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs8/M00/52/DF/280x210/crop/-/rBXRn2sxE2OAOrxgABLWh1x_U-A500.png" type="image/png" length="0" />
+      <media:content url="https://i3.hoopchina.com.cn//newsPost/24d5180f685c404fa876746fe26ee32c_w_750_h_500_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i3.hoopchina.com.cn//newsPost/24d5180f685c404fa876746fe26ee32c_w_750_h_500_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i3.hoopchina.com.cn//newsPost/24d5180f685c404fa876746fe26ee32c_w_750_h_500_.png?x-oss-process=image/format,png" type="image/png" length="0" />
     </item>
     <item>
-      <title>皇家奥维耶多官方宣布签下桑坦德竞技前锋胡安-阿拉纳</title>
-      <link>https://www.dongqiudi.com/articles/6787992.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6787992.html</guid>
-      <pubDate>Sun, 27 Dec 2026 21:25:12 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/BC/280x210/crop/-/rBUBsmsxEbWAPJWpAAPUnGBfd-s777.jpg" alt="皇家奥维耶多官方宣布签下桑坦德竞技前锋胡安-阿拉纳"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BC/280x210/crop/-/rBUBsmsxEbWAPJWpAAPUnGBfd-s777.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BC/280x210/crop/-/rBUBsmsxEbWAPJWpAAPUnGBfd-s777.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BC/280x210/crop/-/rBUBsmsxEbWAPJWpAAPUnGBfd-s777.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>米体：罗马有意租借富勒姆攻击手凯文，同时也在关注吉滕斯</title>
-      <link>https://www.dongqiudi.com/articles/6787991.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6787991.html</guid>
-      <pubDate>Sun, 27 Dec 2026 21:24:46 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/BC/280x210/crop/-/rBUBsmsxEZqAby73AACSioBwzG8632.jpg" alt="米体：罗马有意租借富勒姆攻击手凯文，同时也在关注吉滕斯"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝英超&lt;/p&gt;</description>
-      <category>英超</category>
-      <category>意甲</category>
-      <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BC/280x210/crop/-/rBUBsmsxEZqAby73AACSioBwzG8632.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BC/280x210/crop/-/rBUBsmsxEZqAby73AACSioBwzG8632.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BC/280x210/crop/-/rBUBsmsxEZqAby73AACSioBwzG8632.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>罗马诺：夸迪奥-科内不是切尔西冬窗优先目标</title>
-      <link>https://www.dongqiudi.com/articles/6787950.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6787950.html</guid>
-      <pubDate>Sun, 27 Dec 2026 20:59:46 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/BA/280x210/crop/-/rBUBsmsxC7-AcJGNAAB550DY6pA747.jpg" alt="罗马诺：夸迪奥-科内不是切尔西冬窗优先目标"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝意甲&lt;/p&gt;</description>
-      <category>英超</category>
-      <category>意甲</category>
-      <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BA/280x210/crop/-/rBUBsmsxC7-AcJGNAAB550DY6pA747.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BA/280x210/crop/-/rBUBsmsxC7-AcJGNAAB550DY6pA747.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/BA/280x210/crop/-/rBUBsmsxC7-AcJGNAAB550DY6pA747.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>萨利哈米季奇：当年没签下哈兰德完全是因为钱</title>
-      <link>https://www.dongqiudi.com/articles/6787930.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6787930.html</guid>
-      <pubDate>Sun, 27 Dec 2026 20:51:19 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/B9/280x210/crop/-/rBUBsmsxCcKAbKr9AAD4veJuV-I886.jpg" alt="萨利哈米季奇：当年没签下哈兰德完全是因为钱"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</description>
-      <category>德甲</category>
-      <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B9/280x210/crop/-/rBUBsmsxCcKAbKr9AAD4veJuV-I886.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B9/280x210/crop/-/rBUBsmsxCcKAbKr9AAD4veJuV-I886.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B9/280x210/crop/-/rBUBsmsxCcKAbKr9AAD4veJuV-I886.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>罗马诺：曼联有意多特后卫施洛特贝克，多特冬窗无意放人</title>
-      <link>https://www.dongqiudi.com/articles/6787915.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6787915.html</guid>
-      <pubDate>Sun, 27 Dec 2026 20:42:01 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/B8/280x210/crop/-/rBUBsmsxB42AKZwlAAQqXWVUj90471.jpg" alt="罗马诺：曼联有意多特后卫施洛特贝克，多特冬窗无意放人"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</description>
-      <category>德甲</category>
-      <category>英超</category>
-      <category>意甲</category>
-      <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B8/280x210/crop/-/rBUBsmsxB42AKZwlAAQqXWVUj90471.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B8/280x210/crop/-/rBUBsmsxB42AKZwlAAQqXWVUj90471.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B8/280x210/crop/-/rBUBsmsxB42AKZwlAAQqXWVUj90471.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>FM独家：米兰马竞有意雷恩左脚中卫奥利维拉，身价500万欧元</title>
-      <link>https://m.hupu.com/bbs/644964142</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644964142</guid>
-      <pubDate>Sun, 27 Dec 2026 12:36:12 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" alt="FM独家：米兰马竞有意雷恩左脚中卫奥利维拉，身价500万欧元"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 法国媒体Foot Mercato首席记者Santi Aouna的独家报道，雷恩在今年秋季涌现出的新星贡萨洛-奥利维拉（Gonçalo Oliveira），在转会窗口开启前就已经吸引了欧洲多家豪门俱乐部的关注。 据Foot Mercato了解，AC米兰和马德里竞技都在密切关注这位葡萄牙后卫的表现。他于今年夏天从本菲卡转会至雷恩，转会费为350万欧元。 在雷恩队最近的9场比赛中，他有7场首发出场。作为一名左脚球员，他在对抗中的投入度、传球能力，以及在首次征战职业赛场过程中所展现出的成熟度，都令人印象深刻。雷恩队对他的器重有迹可循：在对阵萨布莱的比赛中，弗兰克-海斯、塞巴斯蒂安-坦布雷和瓦利德-雷格拉吉都给予了他充分的信任，让他首发出战。 这位葡萄牙青年国脚与雷恩队的合同将持续至2031年。根据“德国转会市场”网站的估值，他目前的身价约为500万欧元；但如果雷恩队未来决定将其出售，最终的转会费很可能会远高于这一数字。 来源：Foot Mercato&lt;/p&gt;
+      <title>每体：皇马认为哈兰德更可能去巴萨；巴萨未来或追恩德里克</title>
+      <link>https://m.hupu.com/bbs/644971686</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971686</guid>
+      <pubDate>Sun, 27 Dec 2026 16:43:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/fb759a95b224437384a282546cd8de3c_w_1200_h_675_.png?x-oss-process=image/format,png" alt="每体：皇马认为哈兰德更可能去巴萨；巴萨未来或追恩德里克"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 据《每日体育报》记者Alfredo Martínez报道，皇马内部认为，相比加盟皇马，哈兰德未来更有可能选择巴萨。即将到来的转会市场变动，可能会改变西班牙两大豪门之间的实力平衡。&lt;/p&gt;
+&lt;p&gt;今年夏天，皇马曾尝试引进拜仁的法国边锋奥利塞，但遭到了拜仁的坚决拒绝，后者甚至不愿坐下来谈判。不过，德国媒体报道称，这名天赋出众的法国球员迟早会加盟皇马。&lt;/p&gt;
+&lt;p&gt;然而，在哈兰德的问题上，皇马内部却有着截然不同的预感。他们认为，挪威人加盟巴萨的可能性要高于加盟皇马。一方面，皇马目前的锋线已经人满为患，另一方面，作为球队头号球星的姆巴佩的存在，似乎也让皇马很难再容纳哈兰德。&lt;/p&gt;
+&lt;p&gt;曼城面临的司法问题是否会迫使哈兰德提前离队，相信很快就会有答案。从竞技层面来看，签下哈兰德几乎是一笔稳赚不赔的买卖，但经济成本极为高昂。无论如何，皇马内部都担心哈兰德最终会选择巴萨的竞技计划。&lt;/p&gt;
+&lt;p&gt;哈兰德是拉波尔塔多年来的心仪目标&lt;/p&gt;
+&lt;p&gt;多年来，拉波尔塔一直对哈兰德情有独钟。他近日在接受意大利《都灵体育报》采访时承认，自己早在2022年夏天就曾尝试签下哈兰德。尽管他与哈兰德当时的经纪人拉伊奥拉关系密切，但这层关系依然不足以抗衡曼城强大的财力。&lt;/p&gt;
+&lt;p&gt;如今，拉波尔塔和德科与哈兰德的现任经纪人皮门塔同样保持着非常良好的关系。&lt;/p&gt;
+&lt;p&gt;目前，最大的障碍依然是经济问题。哈兰德与曼城的合同要到2034年6月才到期，无论是转会费还是球员的薪资，以巴萨目前的财力都几乎无法承担。不过，巴萨正在密切关注曼城的处境，等待后者可能遭受的重罚给这笔交易的条件带来实质性变化。&lt;/p&gt;
+&lt;p&gt;恩德里克未来也有可能成为巴萨的引援目标&lt;/p&gt;
+&lt;p&gt;另一名未来尚未确定的球员是恩德里克。这名曾经受到巴萨追逐的巴西前锋如今也希望离开伯纳乌。米兰新老板非常看好他，尽管皇马目前似乎拒绝了8000万欧元的报价，但这笔交易最终仍有可能达成。&lt;/p&gt;
+&lt;p&gt;考虑到恩德里克只有20岁，如果他离开皇马，不排除几年后欧洲多家豪门都有机会将他签下，其中也包括巴萨。未来的事情谁也说不准。&lt;/p&gt;
+&lt;p&gt;除此之外，还有维尼修斯的未来值得关注。如果他真的以租借的形式加盟阿森纳，那无疑将成为转会市场上一笔出人意料的重磅交易。&lt;/p&gt;
 &lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>法甲</category>
-      <category>比赛</category>
-      <category>意甲</category>
-      <category>转会</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>西甲80人元旦起可自由谈转会，吕迪格、科克、加亚在列</title>
-      <link>https://www.dongqiudi.com/articles/6787866.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6787866.html</guid>
-      <pubDate>Sun, 27 Dec 2026 20:17:33 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/B6/280x210/crop/-/rBUBsmsxARWAU5uLAAo9nj8Kw3w223.jpg" alt="西甲80人元旦起可自由谈转会，吕迪格、科克、加亚在列"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B6/280x210/crop/-/rBUBsmsxARWAU5uLAAo9nj8Kw3w223.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B6/280x210/crop/-/rBUBsmsxARWAU5uLAAo9nj8Kw3w223.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B6/280x210/crop/-/rBUBsmsxARWAU5uLAAo9nj8Kw3w223.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>RB莱比锡有意冬窗签下萨尔茨堡红牛新星巴尔托什-马祖雷克</title>
-      <link>https://www.dongqiudi.com/articles/6787854.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6787854.html</guid>
-      <pubDate>Sun, 27 Dec 2026 20:10:06 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/B6/280x210/crop/-/rBUBsmsxAAeAe-slAAIf_HeHQX8971.jpg" alt="RB莱比锡有意冬窗签下萨尔茨堡红牛新星巴尔托什-马祖雷克"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝德甲&lt;/p&gt;</description>
-      <category>德甲</category>
-      <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B6/280x210/crop/-/rBUBsmsxAAeAe-slAAIf_HeHQX8971.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B6/280x210/crop/-/rBUBsmsxAAeAe-slAAIf_HeHQX8971.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B6/280x210/crop/-/rBUBsmsxAAeAe-slAAIf_HeHQX8971.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>FM独家：马竞也有意雷恩左后卫纳吉达，曼联将面临激烈竞争</title>
-      <link>https://m.hupu.com/bbs/644963050</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644963050</guid>
-      <pubDate>Sun, 27 Dec 2026 12:07:43 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/851b6cdf4a404eb3b969142f3c8bd6db_w_1133_h_1388_.png?x-oss-process=image/format,png" alt="FM独家：马竞也有意雷恩左后卫纳吉达，曼联将面临激烈竞争"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 法国媒体Foot Mercato首席记者Santi Aouna的独家报道，在圣诞假期到来之际，曼联深陷英超积分榜垫底位置，因此在即将到来的冬季转会窗口中，他们绝不能无所作为。 尽管毛里西奥-波切蒂诺已于赛季中期出任主帅，但“红魔”依然难以摆脱降级区，甚至面临着跌入英冠联赛的风险。因此，曼联管理层正在幕后积极运作，旨在补强球队失衡的阵容——尤其是防线，多个位置都需要进行人员加强。 近日，波切蒂诺公开强调，球队需要引进能够“即插即用”的球员，即无需漫长适应期即可投入比赛的球员。这位阿根廷主帅解释道：“我们需要优秀的球员，但更重要的是，我们需要那些性格坚毅、如同战士般的球员；他们必须足够强大，不会被效力曼联所带来的巨大压力所压垮。”在俱乐部管理层锁定的引援目标中，就包括一名左后卫。 曼联将目光投向雷恩 据《卫报》报道，马哈马杜-纳吉达（Mahamadou Nagida）是曼联考虑加强防线的引援人选之一。这位21岁的喀麦隆国脚（曾代表国家队出场14次）本赛季在雷恩表现抢眼，已成为球队阵中的佼佼者。 在各项赛事出场的21次比赛中，他贡献了2个进球和6次助攻，其出色的进攻能力、大范围的跑动覆盖以及在边路不知疲倦的拼抢，给人们留下了深刻印象。 据天空体育报道，曼联已经派遣球探考察了这位雷恩边后卫，并计划与其经纪团队取得联系，以进一步了解其具体情况。马哈马杜·纳吉达的身价约为4…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>法甲</category>
-      <category>英超</category>
-      <category>转会</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/851b6cdf4a404eb3b969142f3c8bd6db_w_1133_h_1388_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/851b6cdf4a404eb3b969142f3c8bd6db_w_1133_h_1388_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/851b6cdf4a404eb3b969142f3c8bd6db_w_1133_h_1388_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>每体：亚马尔&amp;乔安有望赶上同城德比，德容或于1月10日回归</title>
-      <link>https://m.hupu.com/bbs/644962647</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644962647</guid>
-      <pubDate>Sun, 27 Dec 2026 11:58:37 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/44f9ef0a4e3c4414a4fe0109a3c18b67_w_1200_h_675_.png?x-oss-process=image/format,png" alt="每体：亚马尔&amp;amp;乔安有望赶上同城德比，德容或于1月10日回归"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 据《每日体育报》报道，随着圣诞假期结束，巴萨有望在恢复训练后的一周内迎来多名伤员回归。其中，亚马尔有望赶上对阵西班牙人的同城德比，德容则可能需要多等几天。 圣诞假期前的几场新闻发布会上，弗里克曾多次被问及巴萨是否会在冬窗引援，尤其是补强后防线。德国人的态度非常明确，与主席拉波尔塔和体育总监德科保持一致。他表示自己对现有阵容感到“骄傲”“满意”且“放心”，认为球队没有必要引进任何球员。 弗里克甚至直言，对他而言，最好的“引援”就是伤员们的回归。本赛季初，巴萨一度遭遇严重的伤病危机，但按照弗里克此前透露的预计，球队的伤病名单将在“2027年初”基本清空。佩德里和哈维-埃斯帕特已经在今年最后一场对阵皇家社会的比赛中复出，除了需要长期养伤的巴尔德吉，其余伤员也将在不久后陆续回归。 亚马尔有望赶上德比，乔安-加西亚将尝试佩戴面具出战 最令人期待的自然是亚马尔的回归。巴萨10号本赛季开局表现惊艳，19场比赛贡献15球16助攻。然而，12月初在诺坎普对阵马竞、本赛季个人表现最出色的一场比赛中，亚马尔遭遇肌肉伤病，提前结束了2026年的征程。 弗里克的教练组计划让亚马尔在圣诞假期结束后的前几堂训练课中恢复合练。俱乐部内部对他赶上客场对阵西班牙人的加泰德比非常乐观，不过最终仍将取决于球员自身的感受。 目前，亚马尔正在利用迪拜度假的时间进行单独训练，完成最后阶段的康复工作。他本人也…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>比赛</category>
-      <category>转会</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/44f9ef0a4e3c4414a4fe0109a3c18b67_w_1200_h_675_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/44f9ef0a4e3c4414a4fe0109a3c18b67_w_1200_h_675_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/44f9ef0a4e3c4414a4fe0109a3c18b67_w_1200_h_675_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>2026年国际转会佣金超13亿美元，有位经纪人一人赚了5150万</title>
-      <link>https://m.hupu.com/bbs/644962374</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644962374</guid>
-      <pubDate>Sun, 27 Dec 2026 11:45:49 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/8f0e28c29bb642abbaad13e117dacf00_w_828_h_552_.webp?x-oss-process=image/format,png" alt="2026年国际转会佣金超13亿美元，有位经纪人一人赚了5150万"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 西班牙《马卡报》报道了国际足坛的经纪人产业。 在绿茵场上，他们从不披挂上阵，也从未在球场大屏幕上留下名字。然而，世界足坛最重磅的决策往往诞生于他们的手机通话中。他们是经纪人，是在高档餐厅、豪华酒店和隐秘办公室里博弈的“操盘手”。 根据国际足联发布的最新报告，2026年全球足球经纪人佣金支出创下历史第二高点。这不仅是一场关于球员去向的竞赛，更是一场涉及数十亿美金的资本游戏。 13.3亿美元：足球版图下的“金矿” 在2026年1月1日至12月2日期间，全球男足俱乐部在国际转会中支付的经纪人佣金高达 13.292亿美元 。这一数字仅次于去年的13.774亿美元，位列历史第二。 值得注意的是，这还只是冰山一角。FIFA的统计仅涵盖了“国际转会”产生的佣金，而球员续约、国内转会以及球员个人支付给经纪人的服务费均未计入其中。随着足球商业版图的扩张，经纪人已成为左右球员命运和俱乐部战略规划的关键力量。 “超级经纪人”的造富神话 报告披露了一组惊人的数据：在过去的一年里， 某位经纪人单人便赚取了约5150万美元的佣金收入（国际足联未公布其名字）。 另一位“劳模”经纪人则参与了39笔国际转会，累计抽佣约2200万美元。 然而，这个行业也存在着巨大的贫富差距。虽然有336笔交易的佣金超过百万美元，但超过90%的代理合同佣金低于此数额。正如球员分等级一样，经纪人圈子也呈现出金字塔结构…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>转会</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/8f0e28c29bb642abbaad13e117dacf00_w_828_h_552_.webp?x-oss-process=image/format,png" medium="image" type="image/webp" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/8f0e28c29bb642abbaad13e117dacf00_w_828_h_552_.webp?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/8f0e28c29bb642abbaad13e117dacf00_w_828_h_552_.webp?x-oss-process=image/format,png" type="image/webp" length="0" />
-    </item>
-    <item>
-      <title>卡斯卡里诺：里沙利松无法提振热刺士气，要索兰克也不要他</title>
-      <link>https://m.hupu.com/bbs/644961939</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644961939</guid>
-      <pubDate>Sun, 27 Dec 2026 11:30:18 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/c4d526184a7d464b88ba9b6a46e868ec_w_1880_h_1253_.png?x-oss-process=image/format,png" alt="卡斯卡里诺：里沙利松无法提振热刺士气，要索兰克也不要他"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 日前，前切尔西球星卡斯卡里诺在做客节目中时，谈到了他对里沙利松的看法。他表示，热刺放走里沙利松是正确的决定，这名球员并非球队所需要的锋线人选。 里沙利松本赛季只为热刺一线队出战过一场比赛，他上一次参加正式比赛是8月22日，不过在10月13日他也曾代表热刺U21队登场。这一状况使得里沙利松迫切希望离队，如今转会终于成行，但卡斯卡里诺并不认为热刺亏待了他。 在被问及是否觉得里沙利松本可以得到更好的对待时，卡斯卡里诺表示：“并不会。我算不上里沙利松的头号粉丝，在他的职业生涯里，尤其是效力埃弗顿时期，他曾发挥过巨大作用。” “ 但里沙利松在场上的表现……他总是一副情绪低落的样子。作为球员，他更多是一个悲观者，而非乐观者，他似乎无法带动身边的队友。 里沙利松是资历深厚的职业球员，又是巴西国脚，本以为他能为球队贡献更多价值。” “我总觉得，当事情不顺心的时候，里沙利松就会摆出各种神情，流露出来的神态就是如此……我知道每个人面对状况的反应各不相同，但里沙利松从来没法凝聚队内球员。” “ 里沙利松从来无法鼓舞、提振球队士气……这点对我来说是个问题。就算选十次，我也宁愿要索兰克，而不是里沙利松。 索兰克本赛季错失了大量机会，这个赛季过得十分艰难…… 我承认这是索兰克比赛中的一大问题，但里沙利松绝非热刺的解题答案 。” 来源：talkSPORT&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>英超</category>
-      <category>转会</category>
-      <media:content url="https://i3.hoopchina.com.cn//newsPost/c4d526184a7d464b88ba9b6a46e868ec_w_1880_h_1253_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i3.hoopchina.com.cn//newsPost/c4d526184a7d464b88ba9b6a46e868ec_w_1880_h_1253_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i3.hoopchina.com.cn//newsPost/c4d526184a7d464b88ba9b6a46e868ec_w_1880_h_1253_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>跟队：皇马转会策略有变动，皮塔奇作用不大穆帅或让其走人</title>
-      <link>https://m.hupu.com/bbs/644961410</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644961410</guid>
-      <pubDate>Sun, 27 Dec 2026 11:04:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/30e69e4a13634bfda4bb7c38c74ad145_w_828_h_552_.webp?x-oss-process=image/format,png" alt="跟队：皇马转会策略有变动，皮塔奇作用不大穆帅或让其走人"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 TA记者Mario Cortegana在个人频道中详谈了皇马转会策略的变化，以及皮塔奇离队的可能性。 就在过去的几个小时里，我们在《The Athletic》上发布了一则独家新闻，主角是皇马小将蒂亚戈-皮塔奇。这件事不仅关乎他个人的职业生涯，还可能对皇马整个冬窗的转会市场产生连锁反应。 此前，无论是主帅穆里尼奥的公开表态，还是各大媒体的跟进报道，都认为皇马在即将开启的一月转会窗是“大门紧闭”的——既不打算买人，也不打算卖人。在转会市场暗流涌动之际，皇马起初并不打算参与任何操作。 桑坦德竞技的求购与租借方案 虽然皇马原计划按兵不动，但现在的态度确实有所转变。目前，有几支球队对皮塔奇表现出了浓厚兴趣。其实夏天就有过类似情况，但当时穆里尼奥关上了离队大门，俱乐部也认可了这一决定。 但现在，桑坦德竞技在竞争中处于非常有利的位置，动作十分积极。这支球队在西乙时就表现出色，升入西甲后依然势头不减。他们拥有愿意投入的老板，体育总监切马-阿拉贡眼光极其毒辣（他发掘的前锋扎比里如今已轰动西班牙足坛，吸引了全欧洲的目光），主教练的带队水平也备受认可。当初他在西乙坚持极具进攻性的打法时，包括我在内的很多人都担心升入西甲后会“交学费”，但事实证明他们运转得非常好，已经在西甲站稳了脚跟。 桑坦德竞技现在的态度非常坚决，已经与皇马展开谈判，希望租借皮塔奇直至本赛季结束。如果交易达成，这将是…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>转会</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/30e69e4a13634bfda4bb7c38c74ad145_w_828_h_552_.webp?x-oss-process=image/format,png" medium="image" type="image/webp" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/30e69e4a13634bfda4bb7c38c74ad145_w_828_h_552_.webp?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/30e69e4a13634bfda4bb7c38c74ad145_w_828_h_552_.webp?x-oss-process=image/format,png" type="image/webp" length="0" />
-    </item>
-    <item>
-      <title>FM独家：热刺尝试冬窗再次报价加克波，利物浦拒绝就等明夏</title>
-      <link>https://m.hupu.com/bbs/644961316</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644961316</guid>
-      <pubDate>Sun, 27 Dec 2026 10:58:31 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/ef47c1da5dc1426caba3b3f1a72a9417_w_2048_h_1152_.png?x-oss-process=image/format,png" alt="FM独家：热刺尝试冬窗再次报价加克波，利物浦拒绝就等明夏"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 法国媒体Foot Mercato首席记者Santi Aouna独家报道，据消息人士透露，为了进一步加强边路配置（以适配罗伯托·德泽尔比的战术体系），托特纳姆热刺正考虑在今年冬季转会窗口尝试引进科迪-加克波。 不过，这笔交易预计会相当复杂，因为这位荷兰球员与利物浦的合同要到2030年才到期。如果利物浦俱乐部或球员本人在1月份拒绝了报价，热刺已做好准备，计划在明年夏天再次尝试引进他。 尽管本赛季受到伤病困扰——他在11月代表荷兰国家队出战时受伤——但这位27岁的前锋在各项赛事16次出场中，依然贡献了5个进球和6次助攻（其中包括在10场英超联赛中取得3个进球和3次助攻）。 此外，他在12月19日迎来了一次惊艳的回归，在对阵托特纳姆热刺的比赛中独中两元，帮助球队以2-1取胜。 来源：Foot Mercato&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <category>转会</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/ef47c1da5dc1426caba3b3f1a72a9417_w_2048_h_1152_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/ef47c1da5dc1426caba3b3f1a72a9417_w_2048_h_1152_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/ef47c1da5dc1426caba3b3f1a72a9417_w_2048_h_1152_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>马卡：皇马落后巴萨比去年多，更衣室却更平静，巨星也没闹</title>
-      <link>https://m.hupu.com/bbs/644961221</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644961221</guid>
-      <pubDate>Sun, 27 Dec 2026 10:52:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/25293410e09d4f4180dcc68b9259aacc_w_828_h_552_.webp?x-oss-process=image/format,png" alt="马卡：皇马落后巴萨比去年多，更衣室却更平静，巨星也没闹"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 据《马卡报》报道，一年前，阿隆索带领的皇马在积分榜上仅落后巴萨4分，分差只有现在的一半。但当时的皇马内部矛盾重重，像个随时会炸的火药桶；而现在的皇马虽然联赛追赶乏力，内部却十分平静。 去年的这个时候，皇马正准备结束圣诞假期回归赛场，全力备战在沙特举行的西班牙超级杯。当时，阿隆索执教的球队积42分，落后榜首的巴萨4分。而今年，穆里尼奥的球队拿到了43分，虽然比去年还多拿了1分，但由于弗里克带领的巴萨表现过于强势，皇马已经被甩开了8分之多。 昔日的“火药桶”更衣室 尽管现在的联赛形势比去年更严峻，但伯纳乌内部的氛围却好了不止一点半点。 回看2025年12月，皇马虽然在主场2-0击败了塞维利亚，但那场比赛却成了压死骆驼的最后一根稻草。尽管赢了球，主场球迷却对核心球员维尼修斯报以阵阵嘘声。当时明眼人都看得出来，皇马更衣室已经乱套了，主帅阿隆索与几名重量级球员的关系彻底破裂，到了无法挽回的地步。 这种紧张局势最终在2026年1月爆发。尽管皇马在西超杯决赛中踢得不错（2-3惜败巴萨），但阿隆索还是在那场比赛后被解雇了。 穆帅带来的“平静” 明年1月3日，皇马将在联赛中对阵赫塔费。目前，他们已经落后巴萨8分。但在穆里尼奥的打理下，这支球队现在没有内耗。目前唯一的“杂音”仅来自于小将恩德里克，他因为出场时间太少表达了离队意愿，但这在更衣室里几乎掀不起什么风浪。 更令人意外的是，…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>比赛</category>
-      <category>转会</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/25293410e09d4f4180dcc68b9259aacc_w_828_h_552_.webp?x-oss-process=image/format,png" medium="image" type="image/webp" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/25293410e09d4f4180dcc68b9259aacc_w_828_h_552_.webp?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/25293410e09d4f4180dcc68b9259aacc_w_828_h_552_.webp?x-oss-process=image/format,png" type="image/webp" length="0" />
-    </item>
-    <item>
-      <title>阿兰-史密斯：维尼不适合阿森纳，他的高薪可能打破队内平衡</title>
-      <link>https://m.hupu.com/bbs/644961163</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644961163</guid>
-      <pubDate>Sun, 27 Dec 2026 10:50:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/4bc91ccc6d6a4866a07255acd287a786_w_680_h_383_.png?x-oss-process=image/format,png" alt="阿兰-史密斯：维尼不适合阿森纳，他的高薪可能打破队内平衡"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 据《太阳报》阿森纳跟队记者Simon Collings报道，阿森纳名宿阿兰-史密斯建议老东家放弃再次追求维尼修斯的想法，认为引进这名巴西边锋可能会打破球队现有的平衡。 阿森纳一直对维尼修斯很感兴趣，今夏也曾尝试说服他加盟，但巴西人最终拒绝了枪手，与皇马签下了一份为期6年的新合同。本赛季，维尼修斯在穆里尼奥麾下获得的出场机会有所减少，这也引发了外界对他可能在明年1月离队的猜测。 史密斯在接受《太阳报》采访时表示：“我实在想象不出维尼修斯穿上阿森纳球衣的样子。此前那些关于他要离开皇马、加盟阿森纳的传闻，说到底都是为了争取一份待遇更好的合同。此外，他的薪资也可能打乱球队现有的秩序，破坏队内平衡。我不认为这笔转会会发生。” 现年64岁的史密斯曾为阿森纳打进115球。他认为，枪手目前仍需要引进一名左边锋和一名中锋。据悉，作为英超卫冕冠军，阿森纳有意引进莱比锡的挪威前锋努萨，但后者的身价估值超过1亿英镑。 史密斯继续说道：“最理想的情况当然是签下一名中锋，再引进一名左路攻击手。我觉得前几天对阵曼联的比赛，可能是佐利斯加盟以来表现最好的一场，但我依然认为球队需要在这个位置上补强。谁知道呢？如果阿森纳能在1月份签下心仪的球员，我会感到意外，所以他们可能还得再等等。说到底，即便不引进这些球员，阿森纳或许也能赢得英超冠军，但这些引援肯定能让球队变得更强。当然，最难解决的还是中锋位置…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/fb759a95b224437384a282546cd8de3c_w_1200_h_675_.png?x-oss-process=image/format,png" alt="每体：皇马认为哈兰德更可能去巴萨；巴萨未来或追恩德里克"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 据《每日体育报》记者Alfredo Martínez报道，皇马内部认为，相比加盟皇马，哈兰德未来更有可能选择巴萨。即将到来的转会市场变动，可能会改变西班牙两大豪门之间的实力平衡。&lt;/p&gt;
+&lt;p&gt;今年夏天，皇马曾尝试引进拜仁的法国边锋奥利塞，但遭到了拜仁的坚决拒绝，后者甚至不愿坐下来谈判。不过，德国媒体报道称，这名天赋出众的法国球员迟早会加盟皇马。&lt;/p&gt;
+&lt;p&gt;然而，在哈兰德的问题上，皇马内部却有着截然不同的预感。他们认为，挪威人加盟巴萨的可能性要高于加盟皇马。一方面，皇马目前的锋线已经人满为患，另一方面，作为球队头号球星的姆巴佩的存在，似乎也让皇马很难再容纳哈兰德。&lt;/p&gt;
+&lt;p&gt;曼城面临的司法问题是否会迫使哈兰德提前离队，相信很快就会有答案。从竞技层面来看，签下哈兰德几乎是一笔稳赚不赔的买卖，但经济成本极为高昂。无论如何，皇马内部都担心哈兰德最终会选择巴萨的竞技计划。&lt;/p&gt;
+&lt;p&gt;哈兰德是拉波尔塔多年来的心仪目标&lt;/p&gt;
+&lt;p&gt;多年来，拉波尔塔一直对哈兰德情有独钟。他近日在接受意大利《都灵体育报》采访时承认，自己早在2022年夏天就曾尝试签下哈兰德。尽管他与哈兰德当时的经纪人拉伊奥拉关系密切，但这层关系依然不足以抗衡曼城强大的财力。&lt;/p&gt;
+&lt;p&gt;如今，拉波尔塔和德科与哈兰德的现任经纪人皮门塔同样保持着非常良好的关系。&lt;/p&gt;
+&lt;p&gt;目前，最大的障碍依然是经济问题。哈兰德与曼城的合同要到2034年6月才到期，无论是转会费还是球员的薪资，以巴萨目前的财力都几乎无法承担。不过，巴萨正在密切关注曼城的处境，等待后者可能遭受的重罚给这笔交易的条件带来实质性变化。&lt;/p&gt;
+&lt;p&gt;恩德里克未来也有可能成为巴萨的引援目标&lt;/p&gt;
+&lt;p&gt;另一名未来尚未确定的球员是恩德里克。这名曾经受到巴萨追逐的巴西前锋如今也希望离开伯纳乌。米兰新老板非常看好他，尽管皇马目前似乎拒绝了8000万欧元的报价，但这笔交易最终仍有可能达成。&lt;/p&gt;
+&lt;p&gt;考虑到恩德里克只有20岁，如果他离开皇马，不排除几年后欧洲多家豪门都有机会将他签下，其中也包括巴萨。未来的事情谁也说不准。&lt;/p&gt;
+&lt;p&gt;除此之外，还有维尼修斯的未来值得关注。如果他真的以租借的形式加盟阿森纳，那无疑将成为转会市场上一笔出人意料的重磅交易。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
       <category>德甲</category>
       <category>西甲</category>
+      <category>英超</category>
+      <category>意甲</category>
+      <category>转会</category>
+      <media:content url="https://i5.hoopchina.com.cn/newsPost/fb759a95b224437384a282546cd8de3c_w_1200_h_675_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/fb759a95b224437384a282546cd8de3c_w_1200_h_675_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i5.hoopchina.com.cn/newsPost/fb759a95b224437384a282546cd8de3c_w_1200_h_675_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>记者：加纳乔被推荐给拜仁，但拜仁要能踢左路+中锋的球员</title>
+      <link>https://m.hupu.com/bbs/644971495</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971495</guid>
+      <pubDate>Sun, 27 Dec 2026 16:30:12 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/189cfc72e6fb45c98c191d6406fe01ad_w_1920_h_1080_.png?x-oss-process=image/format,png" alt="记者：加纳乔被推荐给拜仁，但拜仁要能踢左路+中锋的球员"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 著名记者Ben Jacobs在talkSPORT的节目中谈到了关于多支球队和多位球员情况。&lt;/p&gt;
+&lt;p&gt;关于加纳乔和拉什福德之间情况&lt;/p&gt;
+&lt;p&gt;阿根廷前锋加纳乔已经被推荐给拜仁慕尼黑，但德甲豪门经过评估之后，并不看好这笔潜在交易，他们现阶段想要的是另一类型的攻击手。&lt;/p&gt;
+&lt;p&gt;眼下拜仁正面临锋线难题，球队头号中锋哈里・凯恩遭遇伤病，暂时无法登场，俱乐部需要在一月冬窗寻找合适人选填补空缺。基于球队战术需求，拜仁的引援标准十分清晰：优先物色一名可以兼顾左路位置，同时也能够顶在中锋位置的多面手球员。正是出于这一标准，马库斯-拉什福德进入了拜仁的考察视野，他是众多候选目标当中的一员。&lt;/p&gt;
+&lt;p&gt;加纳乔虽然拥有不错的边路突破能力，但是球员特点和拜仁当下的需求并不匹配。相比之下，拉什福德的位置属性更加贴合，他既可以在左路发起冲击，也能够出任中锋，能够在凯恩伤缺期间为球队提供更多进攻选择。&lt;/p&gt;
+&lt;p&gt;不过目前消息仅停留在兴趣阶段，并不代表拜仁已经和拉什福德或者曼联开启实质性谈判。冬窗尚未正式开启，拜仁还在持续评估多名锋线人选，对比不同球员的适配度、转会成本以及交易形式。&lt;/p&gt;
+&lt;p&gt;对于加纳乔来说，这次被推荐给拜仁却没能打动对方，也折射出他现阶段的处境。本赛季他的出场机会有限，一直在寻找新的下家，后续他的团队还会继续向外推介，寻找适合自己的落脚点。而拜仁这边，锋线补强计划还在持续推进，后续是否敲定拉什福德，或是转向其他目标，还有待更多消息确认。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/189cfc72e6fb45c98c191d6406fe01ad_w_1920_h_1080_.png?x-oss-process=image/format,png" alt="记者：加纳乔被推荐给拜仁，但拜仁要能踢左路+中锋的球员"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 著名记者Ben Jacobs在talkSPORT的节目中谈到了关于多支球队和多位球员情况。&lt;/p&gt;
+&lt;p&gt;关于加纳乔和拉什福德之间情况&lt;/p&gt;
+&lt;p&gt;阿根廷前锋加纳乔已经被推荐给拜仁慕尼黑，但德甲豪门经过评估之后，并不看好这笔潜在交易，他们现阶段想要的是另一类型的攻击手。&lt;/p&gt;
+&lt;p&gt;眼下拜仁正面临锋线难题，球队头号中锋哈里・凯恩遭遇伤病，暂时无法登场，俱乐部需要在一月冬窗寻找合适人选填补空缺。基于球队战术需求，拜仁的引援标准十分清晰：优先物色一名可以兼顾左路位置，同时也能够顶在中锋位置的多面手球员。正是出于这一标准，马库斯-拉什福德进入了拜仁的考察视野，他是众多候选目标当中的一员。&lt;/p&gt;
+&lt;p&gt;加纳乔虽然拥有不错的边路突破能力，但是球员特点和拜仁当下的需求并不匹配。相比之下，拉什福德的位置属性更加贴合，他既可以在左路发起冲击，也能够出任中锋，能够在凯恩伤缺期间为球队提供更多进攻选择。&lt;/p&gt;
+&lt;p&gt;不过目前消息仅停留在兴趣阶段，并不代表拜仁已经和拉什福德或者曼联开启实质性谈判。冬窗尚未正式开启，拜仁还在持续评估多名锋线人选，对比不同球员的适配度、转会成本以及交易形式。&lt;/p&gt;
+&lt;p&gt;对于加纳乔来说，这次被推荐给拜仁却没能打动对方，也折射出他现阶段的处境。本赛季他的出场机会有限，一直在寻找新的下家，后续他的团队还会继续向外推介，寻找适合自己的落脚点。而拜仁这边，锋线补强计划还在持续推进，后续是否敲定拉什福德，或是转向其他目标，还有待更多消息确认。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>德甲</category>
+      <category>英超</category>
+      <category>转会</category>
+      <media:content url="https://i5.hoopchina.com.cn/newsPost/189cfc72e6fb45c98c191d6406fe01ad_w_1920_h_1080_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/189cfc72e6fb45c98c191d6406fe01ad_w_1920_h_1080_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i5.hoopchina.com.cn/newsPost/189cfc72e6fb45c98c191d6406fe01ad_w_1920_h_1080_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>兰帕德：考文垂大部分球员都无英超经验，得我带着他们适应</title>
+      <link>https://m.hupu.com/bbs/644971470</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971470</guid>
+      <pubDate>Sun, 27 Dec 2026 16:29:09 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/81bed84fe92d494aa4fef13b93223139_w_980_h_608_.png?x-oss-process=image/format,png" alt="兰帕德：考文垂大部分球员都无英超经验，得我带着他们适应"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 考文垂主教练兰帕德在1-3输给老东家切尔西的赛后，接受天空体育瞬采。&lt;/p&gt;
+&lt;p&gt;谈到了今天输给切尔西与上周负于阿斯顿维拉这两场比赛的区别：&lt;/p&gt;
+&lt;p&gt;“对阵阿斯顿维拉的那场比赛是个特例。在本赛季的其他比赛中，小伙子们总的来说都拼尽了全力，这一点大家有目共睹。&lt;/p&gt;
+&lt;p&gt;遗憾的是，像切尔西这样的对手，其前场球员的个人能力非常出色，这在某些时刻让我们陷入了困境。不过，尽管切尔西早早取得进球，我们还是在0-1落后的情况下稳住了局面，并坚持到了半场结束。&lt;/p&gt;
+&lt;p&gt;下半场刚开始时，我们也创造出了一些机会，但随后对手再次进球。这确实令人沮丧，因为我们在防守这些进球时本可以做得更好。不过，球队展现出了拼搏精神，我们必须继续前行。结果固然令人失望，球员们已经尽力了，但切尔西阵中一些球员的超强个人能力确实展现了出来。”&lt;/p&gt;
+&lt;p&gt;在谈到向英超联赛迈进的挑战时，兰帕德表示：&lt;/p&gt;
+&lt;p&gt;“我们离开顶级联赛已经很久了，队中许多球员的职业生涯大部分时间都是在低级别联赛中度过的——我这么说绝无不敬之意。我们新引进的球员正在努力适应环境，我们希望能让这次转型取得成功。&lt;/p&gt;
+&lt;p&gt;球员们在这些比赛中也看到了一些积极的方面，因为大家展现出了足够的努力和战术理解力。遗憾的是，面对切尔西这种级别的球队，你很可能会遭遇这样的局面。我们必须保持积极的心态。&lt;/p&gt;
+&lt;p&gt;考虑到我们的背景，这个赛季注定会经历这样的过程。”&lt;/p&gt;
+&lt;p&gt;在被问及考文垂是否会在一月份的转会窗口寻求补强时，兰帕德回答道：&lt;/p&gt;
+&lt;p&gt;“如果能为球队提供实质性的帮助——即确实能提升球队整体实力——那么我们一定会考虑进行引援。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/81bed84fe92d494aa4fef13b93223139_w_980_h_608_.png?x-oss-process=image/format,png" alt="兰帕德：考文垂大部分球员都无英超经验，得我带着他们适应"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 考文垂主教练兰帕德在1-3输给老东家切尔西的赛后，接受天空体育瞬采。&lt;/p&gt;
+&lt;p&gt;谈到了今天输给切尔西与上周负于阿斯顿维拉这两场比赛的区别：&lt;/p&gt;
+&lt;p&gt;“对阵阿斯顿维拉的那场比赛是个特例。在本赛季的其他比赛中，小伙子们总的来说都拼尽了全力，这一点大家有目共睹。&lt;/p&gt;
+&lt;p&gt;遗憾的是，像切尔西这样的对手，其前场球员的个人能力非常出色，这在某些时刻让我们陷入了困境。不过，尽管切尔西早早取得进球，我们还是在0-1落后的情况下稳住了局面，并坚持到了半场结束。&lt;/p&gt;
+&lt;p&gt;下半场刚开始时，我们也创造出了一些机会，但随后对手再次进球。这确实令人沮丧，因为我们在防守这些进球时本可以做得更好。不过，球队展现出了拼搏精神，我们必须继续前行。结果固然令人失望，球员们已经尽力了，但切尔西阵中一些球员的超强个人能力确实展现了出来。”&lt;/p&gt;
+&lt;p&gt;在谈到向英超联赛迈进的挑战时，兰帕德表示：&lt;/p&gt;
+&lt;p&gt;“我们离开顶级联赛已经很久了，队中许多球员的职业生涯大部分时间都是在低级别联赛中度过的——我这么说绝无不敬之意。我们新引进的球员正在努力适应环境，我们希望能让这次转型取得成功。&lt;/p&gt;
+&lt;p&gt;球员们在这些比赛中也看到了一些积极的方面，因为大家展现出了足够的努力和战术理解力。遗憾的是，面对切尔西这种级别的球队，你很可能会遭遇这样的局面。我们必须保持积极的心态。&lt;/p&gt;
+&lt;p&gt;考虑到我们的背景，这个赛季注定会经历这样的过程。”&lt;/p&gt;
+&lt;p&gt;在被问及考文垂是否会在一月份的转会窗口寻求补强时，兰帕德回答道：&lt;/p&gt;
+&lt;p&gt;“如果能为球队提供实质性的帮助——即确实能提升球队整体实力——那么我们一定会考虑进行引援。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <category>转会</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/4bc91ccc6d6a4866a07255acd287a786_w_680_h_383_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/4bc91ccc6d6a4866a07255acd287a786_w_680_h_383_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/4bc91ccc6d6a4866a07255acd287a786_w_680_h_383_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+      <media:content url="https://i3.hoopchina.com.cn//newsPost/81bed84fe92d494aa4fef13b93223139_w_980_h_608_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i3.hoopchina.com.cn//newsPost/81bed84fe92d494aa4fef13b93223139_w_980_h_608_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i3.hoopchina.com.cn//newsPost/81bed84fe92d494aa4fef13b93223139_w_980_h_608_.png?x-oss-process=image/format,png" type="image/png" length="0" />
     </item>
     <item>
-      <title>奇亚卡准备转会，与凯尔特人有联系——八卦</title>
-      <link>https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&amp;at_campaign=rss</link>
-      <guid isPermaLink="true">https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&amp;at_campaign=rss</guid>
-      <pubDate>Sun, 27 Dec 2026 08:40:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png" alt="奇亚卡准备转会，与凯尔特人有联系——八卦"&gt;&lt;/p&gt;
-&lt;p&gt;凯尔特人队的伤病问题，有联系的前锋表示他已经准备好离开挪威......&lt;/p&gt;
-&lt;p&gt;原标题：Chiakha ready for move amid links to Celtic - gossip&lt;/p&gt;
-&lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <title>迎来又一个里程碑，B费将完成自己代表曼联的第350次出场</title>
+      <link>https://m.hupu.com/bbs/644971452</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971452</guid>
+      <pubDate>Sun, 27 Dec 2026 16:28:03 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/c5897838e5cb48758b75e104205453ef_w_1200_h_800_.jpg?x-oss-process=image/format,png" alt="迎来又一个里程碑，B费将完成自己代表曼联的第350次出场"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 曼联对阵诺丁汉森林的比赛即将开始，曼联队长布鲁诺-费尔南德斯在首发名单中。在这场比赛中，他将完成自己代表曼联的第350次出场。&lt;/p&gt;
+&lt;p&gt;布鲁诺-费尔南德斯在2020年冬窗正式从葡萄牙体育转会加盟曼联，2023年7月接替马奎尔正式出任球队队长。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/c5897838e5cb48758b75e104205453ef_w_1200_h_800_.jpg?x-oss-process=image/format,png" alt="迎来又一个里程碑，B费将完成自己代表曼联的第350次出场"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 曼联对阵诺丁汉森林的比赛即将开始，曼联队长布鲁诺-费尔南德斯在首发名单中。在这场比赛中，他将完成自己代表曼联的第350次出场。&lt;/p&gt;
+&lt;p&gt;布鲁诺-费尔南德斯在2020年冬窗正式从葡萄牙体育转会加盟曼联，2023年7月接替马奎尔正式出任球队队长。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
       <category>转会</category>
-      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png" medium="image" type="image/png" />
-      <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png" type="image/png" length="0" />
+      <media:content url="https://i1.hoopchina.com.cn//newsPost/c5897838e5cb48758b75e104205453ef_w_1200_h_800_.jpg?x-oss-process=image/format,png" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/c5897838e5cb48758b75e104205453ef_w_1200_h_800_.jpg?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn//newsPost/c5897838e5cb48758b75e104205453ef_w_1200_h_800_.jpg?x-oss-process=image/format,png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>真不在波切蒂诺计划内？阿马德连续5场坐在曼联替补席</title>
+      <link>https://m.hupu.com/bbs/644971197</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971197</guid>
+      <pubDate>Sun, 27 Dec 2026 16:14:18 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/cf543bb78f7142a7a8d86ca6e96517e0_w_1080_h_740_.png?x-oss-process=image/format,png" alt="真不在波切蒂诺计划内？阿马德连续5场坐在曼联替补席"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 曼联对阵诺丁汉森林的比赛即将开始，阿马德仍旧没能获得首发机会，最近曼联的5场比赛都在替补席。&lt;/p&gt;
+&lt;p&gt;这名边锋在波切蒂诺麾下的出场时间持续压缩，在球队阵容中的顺位不断下滑，有关他冬窗离队的传闻也在发酵，据悉他不在波切蒂诺的计划内。&lt;/p&gt;
+&lt;p&gt;对阵考文垂：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵莱比锡红牛：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵水晶宫：上场3分钟&lt;/p&gt;
+&lt;p&gt;对阵阿森纳：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵诺丁汉森林：替补席待命&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/cf543bb78f7142a7a8d86ca6e96517e0_w_1080_h_740_.png?x-oss-process=image/format,png" alt="真不在波切蒂诺计划内？阿马德连续5场坐在曼联替补席"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 曼联对阵诺丁汉森林的比赛即将开始，阿马德仍旧没能获得首发机会，最近曼联的5场比赛都在替补席。&lt;/p&gt;
+&lt;p&gt;这名边锋在波切蒂诺麾下的出场时间持续压缩，在球队阵容中的顺位不断下滑，有关他冬窗离队的传闻也在发酵，据悉他不在波切蒂诺的计划内。&lt;/p&gt;
+&lt;p&gt;对阵考文垂：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵莱比锡红牛：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵水晶宫：上场3分钟&lt;/p&gt;
+&lt;p&gt;对阵阿森纳：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵诺丁汉森林：替补席待命&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>德甲</category>
+      <category>比赛</category>
+      <category>英超</category>
+      <category>转会</category>
+      <media:content url="https://i1.hoopchina.com.cn//newsPost/cf543bb78f7142a7a8d86ca6e96517e0_w_1080_h_740_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/cf543bb78f7142a7a8d86ca6e96517e0_w_1080_h_740_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn//newsPost/cf543bb78f7142a7a8d86ca6e96517e0_w_1080_h_740_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>若昂-佩德罗加盟切尔西后各项赛事已打进31球，队内同期最多</title>
+      <link>https://m.hupu.com/bbs/644971111</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971111</guid>
+      <pubDate>Sun, 27 Dec 2026 16:09:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/9142b5937c634e1ba940aaa07b961fd8_w_544_h_680_.png?x-oss-process=image/format,png" alt="若昂-佩德罗加盟切尔西后各项赛事已打进31球，队内同期最多"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 在对阵考文垂的比赛中，若昂-佩德罗上演帽子戏法。自2025年7月完成切尔西首秀以来，他已代表球队在各项赛事中打进31球。&lt;/p&gt;
+&lt;p&gt;自若昂-佩德罗于2025年7月完成切尔西首秀以来，切尔西各项赛事队内射手榜如下：&lt;/p&gt;
+&lt;p&gt;1. 若昂-佩德罗：31球，62场，平均145分钟打进1球&lt;/p&gt;
+&lt;p&gt;2. 帕尔默：20球，56场，平均214分钟打进1球&lt;/p&gt;
+&lt;p&gt;3. 恩佐：15球，58场，平均309分钟打进1球&lt;/p&gt;
+&lt;p&gt;4. 内托：14球，75场，平均390分钟打进1球&lt;/p&gt;
+&lt;p&gt;5. 埃斯特旺：10球，51场，平均218分钟打进1球&lt;/p&gt;
+&lt;p&gt;6. 加纳乔：8球，43场，平均269分钟打进1球&lt;/p&gt;
+&lt;p&gt;7. 摩根-罗杰斯：7球，20场，平均245分钟打进1球&lt;/p&gt;
+&lt;p&gt;若昂-佩德罗以31粒进球高居榜首，比排名第二的帕尔默多出11球。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/9142b5937c634e1ba940aaa07b961fd8_w_544_h_680_.png?x-oss-process=image/format,png" alt="若昂-佩德罗加盟切尔西后各项赛事已打进31球，队内同期最多"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 在对阵考文垂的比赛中，若昂-佩德罗上演帽子戏法。自2025年7月完成切尔西首秀以来，他已代表球队在各项赛事中打进31球。&lt;/p&gt;
+&lt;p&gt;自若昂-佩德罗于2025年7月完成切尔西首秀以来，切尔西各项赛事队内射手榜如下：&lt;/p&gt;
+&lt;p&gt;1. 若昂-佩德罗：31球，62场，平均145分钟打进1球&lt;/p&gt;
+&lt;p&gt;2. 帕尔默：20球，56场，平均214分钟打进1球&lt;/p&gt;
+&lt;p&gt;3. 恩佐：15球，58场，平均309分钟打进1球&lt;/p&gt;
+&lt;p&gt;4. 内托：14球，75场，平均390分钟打进1球&lt;/p&gt;
+&lt;p&gt;5. 埃斯特旺：10球，51场，平均218分钟打进1球&lt;/p&gt;
+&lt;p&gt;6. 加纳乔：8球，43场，平均269分钟打进1球&lt;/p&gt;
+&lt;p&gt;7. 摩根-罗杰斯：7球，20场，平均245分钟打进1球&lt;/p&gt;
+&lt;p&gt;若昂-佩德罗以31粒进球高居榜首，比排名第二的帕尔默多出11球。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <category>转会</category>
+      <media:content url="https://i5.hoopchina.com.cn/newsPost/9142b5937c634e1ba940aaa07b961fd8_w_544_h_680_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/9142b5937c634e1ba940aaa07b961fd8_w_544_h_680_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i5.hoopchina.com.cn/newsPost/9142b5937c634e1ba940aaa07b961fd8_w_544_h_680_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>阿尔特塔暗示一月转会：依赖球员保持健康是“有风险的”</title>
+      <link>https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers</guid>
+      <pubDate>Sun, 27 Dec 2026 11:08:50 -0500</pubDate>
+      <description>&lt;p&gt;米克尔·阿尔特塔暗示，阿森纳将在一月份转会市场上积极寻求补强，此前他表示依靠球员在赛季后半段保持健康是“有风险的”。&lt;/p&gt;
+&lt;p&gt;原标题：Arteta hints at January transfers: &amp;#x27;Risky&amp;#x27; to rely on players staying fit&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;米克尔·阿尔特塔暗示，阿森纳将在一月份转会市场上积极寻求补强，此前他表示依靠球员在赛季后半段保持健康是“有风险的”。&lt;/p&gt;
+&lt;p&gt;原标题：Arteta hints at January transfers: &amp;#x27;Risky&amp;#x27; to rely on players staying fit&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
+      <category>英超</category>
+      <category>转会</category>
+    </item>
+    <item>
+      <title>João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry</title>
+      <link>https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report</link>
+      <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report</guid>
+      <pubDate>Sun, 27 Dec 2026 16:07:39 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/cefda4044b016395f6ad354f4d3da509fea913f2/0_455_3300_2640/master/3300.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=45075e9edf10c55921c3d23ee56fc2ff" alt="João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry"&gt;&lt;/p&gt;
+&lt;p&gt;For João Pedro, a devastating hat-trick on his return to the Chelsea starting lineup was potentially bittersweet. A couple of minutes after netting his third of the afternoon, the No 9 was grounded by injury and required medical treatment before heading down the tunnel after a brief word with Xabi Alonso. The Brazilian put on a clinic in finishing, scoring with all three of his shots on target, but given how sorely he was missed during two months on the sidelines, concerns accompanied a comfortable victory at Frank Lampard’s Coventry. João Pedro’s sixth, seventh and eighth goals of the season…&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/cefda4044b016395f6ad354f4d3da509fea913f2/0_455_3300_2640/master/3300.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=45075e9edf10c55921c3d23ee56fc2ff" alt="João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry"&gt;&lt;/p&gt;
+&lt;p&gt;For João Pedro, a devastating hat-trick on his return to the Chelsea starting lineup was potentially bittersweet. A couple of minutes after netting his third of the afternoon, the No 9 was grounded by injury and required medical treatment before heading down the tunnel after a brief word with Xabi Alonso. The Brazilian put on a clinic in finishing, scoring with all three of his shots on target, but given how sorely he was missed during two months on the sidelines, concerns accompanied a comfortable victory at Frank Lampard’s Coventry. João Pedro’s sixth, seventh and eighth goals of the season…&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <category>转会</category>
+      <media:content url="https://i.guim.co.uk/img/media/cefda4044b016395f6ad354f4d3da509fea913f2/0_455_3300_2640/master/3300.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=45075e9edf10c55921c3d23ee56fc2ff" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i.guim.co.uk/img/media/cefda4044b016395f6ad354f4d3da509fea913f2/0_455_3300_2640/master/3300.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=45075e9edf10c55921c3d23ee56fc2ff" />
+      <enclosure url="https://i.guim.co.uk/img/media/cefda4044b016395f6ad354f4d3da509fea913f2/0_455_3300_2640/master/3300.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=45075e9edf10c55921c3d23ee56fc2ff" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>转会传闻、新闻：如果维尼修斯·儒尼奥离开，皇马想要哈兰德和奥利塞</title>
+      <link>https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius</guid>
+      <pubDate>Sun, 27 Dec 2026 09:01:44 -0500</pubDate>
+      <description>&lt;p&gt;Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.&lt;/p&gt;
+&lt;p&gt;原标题：Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.&lt;/p&gt;
+&lt;p&gt;原标题：Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
+      <category>德甲</category>
+      <category>西甲</category>
+      <category>英超</category>
+      <category>转会</category>
+    </item>
+    <item>
+      <title>英超联赛存在转会市场泡沫……而且它即将破裂</title>
+      <link>https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window</guid>
+      <pubDate>Sun, 27 Dec 2026 05:08:51 -0500</pubDate>
+      <description>&lt;p&gt;多年来，足球转会窗口一直受到球员交易和费用上涨的推动，因为球队用它来抵消支出。但现在看来，泡沫即将破裂，而且一旦破裂，情况可不会那么美好。&lt;/p&gt;
+&lt;p&gt;原标题：The Premier League has a transfer market bubble ... and it&amp;#x27;s going to pop&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;多年来，足球转会窗口一直受到球员交易和费用上涨的推动，因为球队用它来抵消支出。但现在看来，泡沫即将破裂，而且一旦破裂，情况可不会那么美好。&lt;/p&gt;
+&lt;p&gt;原标题：The Premier League has a transfer market bubble ... and it&amp;#x27;s going to pop&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
+      <category>英超</category>
+      <category>转会</category>
     </item>
     <item>
       <title>换乘中心现场直播！西班牙人队的费尔南德斯为英超转会打开大门</title>
@@ -356,6 +680,9 @@
       <description>&lt;p&gt;&lt;img src="https://e1.365dm.com/26/12/1920x1080/skysports-roberto-fernandez_7442309.jpg?20261227082313" alt="换乘中心现场直播！西班牙人队的费尔南德斯为英超转会打开大门"&gt;&lt;/p&gt;
 &lt;p&gt;原标题：Transfer Centre LIVE! Espanyol&amp;#x27;s Fernandez opens door for PL move&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e1.365dm.com/26/12/1920x1080/skysports-roberto-fernandez_7442309.jpg?20261227082313" alt="换乘中心现场直播！西班牙人队的费尔南德斯为英超转会打开大门"&gt;&lt;/p&gt;
+&lt;p&gt;原标题：Transfer Centre LIVE! Espanyol&amp;#x27;s Fernandez opens door for PL move&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</content:encoded>
       <category>西甲</category>
       <category>转会</category>
       <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-roberto-fernandez_7442309.jpg?20261227082313" medium="image" type="image/jpeg" />
@@ -371,6 +698,10 @@
 &lt;p&gt;周日报纸的头条新闻和转会传闻......&lt;/p&gt;
 &lt;p&gt;原标题：Papers: Alexander-Arnold to reject PL return&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824" alt="论文：亚历山大-阿诺德拒绝回归英超"&gt;&lt;/p&gt;
+&lt;p&gt;周日报纸的头条新闻和转会传闻......&lt;/p&gt;
+&lt;p&gt;原标题：Papers: Alexander-Arnold to reject PL return&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</content:encoded>
       <category>英超</category>
       <category>转会</category>
       <media:content url="https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824" medium="image" type="image/jpeg" />
@@ -386,6 +717,10 @@
 &lt;p&gt;曼联和巴塞罗那对水晶宫的让-菲利普·马特塔感兴趣，巴塞罗那左后卫亚历杭德罗·巴尔德热衷于加盟利物浦，纽卡斯尔关注德国和克罗地亚的前锋等等。&lt;/p&gt;
 &lt;p&gt;原标题：Man Utd and Barcelona eye Mateta - Sunday&amp;#x27;s gossip&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png" alt="曼联和巴塞罗那关注马特塔——周日的八卦"&gt;&lt;/p&gt;
+&lt;p&gt;曼联和巴塞罗那对水晶宫的让-菲利普·马特塔感兴趣，巴塞罗那左后卫亚历杭德罗·巴尔德热衷于加盟利物浦，纽卡斯尔关注德国和克罗地亚的前锋等等。&lt;/p&gt;
+&lt;p&gt;原标题：Man Utd and Barcelona eye Mateta - Sunday&amp;#x27;s gossip&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>西甲</category>
       <category>英超</category>
       <category>转会</category>
@@ -402,6 +737,10 @@
 &lt;p&gt;在节礼日输给罗奇代尔的比赛中，在医疗紧急情况下，罗瑟勒姆在单音琴上播放了圣诞节音乐，罗瑟勒姆对此表示歉意。&lt;/p&gt;
 &lt;p&gt;原标题：Rotherham apologise after music played as fan treated&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg" alt="罗瑟勒姆因粉丝对待音乐而道歉"&gt;&lt;/p&gt;
+&lt;p&gt;在节礼日输给罗奇代尔的比赛中，在医疗紧急情况下，罗瑟勒姆在单音琴上播放了圣诞节音乐，罗瑟勒姆对此表示歉意。&lt;/p&gt;
+&lt;p&gt;原标题：Rotherham apologise after music played as fan treated&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>转会</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg" medium="image" type="image/jpeg" />
@@ -417,6 +756,10 @@
 &lt;p&gt;曼联主教练毛里西奥·波切蒂诺（Mauricio Pochettino）叮嘱球队不要听信转会传闻，并表示如果球员担心自己的未来，他的“办公室24小时全天候开放”。&lt;/p&gt;
 &lt;p&gt;原标题：Pochettino wants Man Utd players to ignore transfer rumours&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg" alt="波切蒂诺希望曼联球员忽略转会传闻"&gt;&lt;/p&gt;
+&lt;p&gt;曼联主教练毛里西奥·波切蒂诺（Mauricio Pochettino）叮嘱球队不要听信转会传闻，并表示如果球员担心自己的未来，他的“办公室24小时全天候开放”。&lt;/p&gt;
+&lt;p&gt;原标题：Pochettino wants Man Utd players to ignore transfer rumours&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>英超</category>
       <category>转会</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/515c/live/efb40b50-0142-11f2-a84a-8b8cbb0ee789.jpg" medium="image" type="image/jpeg" />
@@ -432,6 +775,10 @@
 &lt;p&gt;伊普斯维奇在临时主帅索内·阿鲁科的带领下展现出了生机，但不幸的是在0-0战平布伦特福德的比赛中未能拿到最高分。&lt;/p&gt;
 &lt;p&gt;原标题：Ipswich show signs of life in draw with Brentford&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-brentford_7441782.jpg?20261226150634" alt="伊普斯维奇在战平布伦特福德的比赛中展现出生命的迹象"&gt;&lt;/p&gt;
+&lt;p&gt;伊普斯维奇在临时主帅索内·阿鲁科的带领下展现出了生机，但不幸的是在0-0战平布伦特福德的比赛中未能拿到最高分。&lt;/p&gt;
+&lt;p&gt;原标题：Ipswich show signs of life in draw with Brentford&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <category>转会</category>
@@ -448,11 +795,32 @@
 &lt;p&gt;阿斯顿维拉主帅乌奈·埃默里表示亚历杭德罗·加纳乔希望在一月转会窗口中离开俱乐部。&lt;/p&gt;
 &lt;p&gt;原标题：Garnacho wants to leave Villa in January - Emery&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg" alt="埃梅里：加纳乔希望在一月份离开维拉"&gt;&lt;/p&gt;
+&lt;p&gt;阿斯顿维拉主帅乌奈·埃默里表示亚历杭德罗·加纳乔希望在一月转会窗口中离开俱乐部。&lt;/p&gt;
+&lt;p&gt;原标题：Garnacho wants to leave Villa in January - Emery&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>英超</category>
       <category>转会</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0df1/live/760ac920-014b-11f2-b31d-41f86b6a9378.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis</title>
+      <link>https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer</link>
+      <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer</guid>
+      <pubDate>Thu, 24 Dec 2026 12:05:55 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/2d988c81e2546c3b418b5b100fdb6d0c5a3683be/0_106_4672_3738/master/4672.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=7b860dec151fa393d0f9c2faf025a86d" alt="Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis"&gt;&lt;/p&gt;
+&lt;p&gt;Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment in advance of planned surgery. Norwich have moved to bring in Tomasson in an interim capacity after the assistant coach Ryan Garry oversaw Norwich’s past four fixtures. Tomasson told the club’s website in advance of the Boxing Day game at West Ham: “Before anything else, I want…&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/2d988c81e2546c3b418b5b100fdb6d0c5a3683be/0_106_4672_3738/master/4672.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=7b860dec151fa393d0f9c2faf025a86d" alt="Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis"&gt;&lt;/p&gt;
+&lt;p&gt;Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment in advance of planned surgery. Norwich have moved to bring in Tomasson in an interim capacity after the assistant coach Ryan Garry oversaw Norwich’s past four fixtures. Tomasson told the club’s website in advance of the Boxing Day game at West Ham: “Before anything else, I want…&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
+      <category>英超</category>
+      <category>转会</category>
+      <media:content url="https://i.guim.co.uk/img/media/2d988c81e2546c3b418b5b100fdb6d0c5a3683be/0_106_4672_3738/master/4672.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7b860dec151fa393d0f9c2faf025a86d" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i.guim.co.uk/img/media/2d988c81e2546c3b418b5b100fdb6d0c5a3683be/0_106_4672_3738/master/4672.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7b860dec151fa393d0f9c2faf025a86d" />
+      <enclosure url="https://i.guim.co.uk/img/media/2d988c81e2546c3b418b5b100fdb6d0c5a3683be/0_106_4672_3738/master/4672.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7b860dec151fa393d0f9c2faf025a86d" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>迭戈·马拉多纳医疗队的六名成员因足球运动员的死亡而被定罪</title>
@@ -463,6 +831,10 @@
 &lt;p&gt;三名被告犯有条件故意不作为杀人罪，三名被告犯过失杀人罪。阿根廷一家法院判处迭戈·马拉多纳医疗队的六名成员犯有杀人罪，原因是法官认为，迭戈·马拉多纳医疗队的六名成员因疏忽和护理不足而导致这位足球传奇人物于 2020 年死亡。三名被告被判犯有条件不作为故意杀人罪，其中包括当时负责监督马拉多纳治疗的首席神经外科医生，三名被告犯有过失杀人罪。坎&lt;/p&gt;
 &lt;p&gt;原标题：Six members of Diego Maradona’s medical team convicted over footballer’s death&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/444c5b6bb8014584722854c473d6f80f2ae12862/972_0_6880_5504/master/6880.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=53d44ed00376a127a6a5d24556187678" alt="迭戈·马拉多纳医疗队的六名成员因足球运动员的死亡而被定罪"&gt;&lt;/p&gt;
+&lt;p&gt;三名被告犯有条件故意不作为杀人罪，三名被告犯过失杀人罪。阿根廷一家法院判处迭戈·马拉多纳医疗队的六名成员犯有杀人罪，原因是法官认为，迭戈·马拉多纳医疗队的六名成员因疏忽和护理不足而导致这位足球传奇人物于 2020 年死亡。三名被告被判犯有条件不作为故意杀人罪，其中包括当时负责监督马拉多纳治疗的首席神经外科医生，三名被告犯有过失杀人罪。坎&lt;/p&gt;
+&lt;p&gt;原标题：Six members of Diego Maradona’s medical team convicted over footballer’s death&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>转会</category>
       <media:content url="https://i.guim.co.uk/img/media/444c5b6bb8014584722854c473d6f80f2ae12862/972_0_6880_5504/master/6880.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=53d44ed00376a127a6a5d24556187678" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://i.guim.co.uk/img/media/444c5b6bb8014584722854c473d6f80f2ae12862/972_0_6880_5504/master/6880.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=53d44ed00376a127a6a5d24556187678" />
@@ -476,6 +848,9 @@
       <description>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/08/1920x1080/skysports-premier-league-transfer_7336559.jpg?20260831131039" alt="每个英超俱乐部一月份的转会计划均已公布"&gt;&lt;/p&gt;
 &lt;p&gt;原标题：Every Premier League club&amp;#x27;s January transfer plans revealed&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/08/1920x1080/skysports-premier-league-transfer_7336559.jpg?20260831131039" alt="每个英超俱乐部一月份的转会计划均已公布"&gt;&lt;/p&gt;
+&lt;p&gt;原标题：Every Premier League club&amp;#x27;s January transfer plans revealed&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</content:encoded>
       <category>英超</category>
       <category>转会</category>
       <media:content url="https://e2.365dm.com/26/08/1920x1080/skysports-premier-league-transfer_7336559.jpg?20260831131039" medium="image" type="image/jpeg" />
@@ -491,6 +866,10 @@
 &lt;p&gt;国际足联首席财务官等知情人士表示，计划在加沙启动的项目尚未启动，詹尼·因凡蒂诺(Gianni Infantino)在承诺国际足联将在今年早些时候向唐纳德·特朗普领导的和平委员会投资7500万美元时，将国际足联理事会和其他关键委员会排除在外。 《卫报》看到的电子邮件显示，高层对国际足联二月份做出的承诺提出了治理方面的担忧。&lt;/p&gt;
 &lt;p&gt;原标题：Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/ea397c432e651656d349377dcc1cc3a89ecae8a0/484_0_4583_3667/master/4583.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=aead24e3c4fd4b66b98048e2e13e91c4" alt="詹尼·因凡蒂诺 (Gianni Infantino) 在承诺向特朗普和平委员会投资 7500 万美元时退出了国际足联理事会"&gt;&lt;/p&gt;
+&lt;p&gt;国际足联首席财务官等知情人士表示，计划在加沙启动的项目尚未启动，詹尼·因凡蒂诺(Gianni Infantino)在承诺国际足联将在今年早些时候向唐纳德·特朗普领导的和平委员会投资7500万美元时，将国际足联理事会和其他关键委员会排除在外。 《卫报》看到的电子邮件显示，高层对国际足联二月份做出的承诺提出了治理方面的担忧。&lt;/p&gt;
+&lt;p&gt;原标题：Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>转会</category>
       <media:content url="https://i.guim.co.uk/img/media/ea397c432e651656d349377dcc1cc3a89ecae8a0/484_0_4583_3667/master/4583.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aead24e3c4fd4b66b98048e2e13e91c4" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://i.guim.co.uk/img/media/ea397c432e651656d349377dcc1cc3a89ecae8a0/484_0_4583_3667/master/4583.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aead24e3c4fd4b66b98048e2e13e91c4" />
@@ -505,6 +884,10 @@
 &lt;p&gt;英格兰前锋为曼城攻入了她在女超联赛中的首个进球，而伦敦城门将再次发挥了决定性作用。 “心态怪物”是艾玛·海耶斯在女超联赛中所向无敌的切尔西队多年来的绰号。上赛季这种光环开始消散，但周六2-1战胜布莱顿的艰苦比赛表明，索尼娅·邦帕斯托的新一代正在培养一些同样的品质。他们经过了弹性测试&lt;/p&gt;
 &lt;p&gt;原标题：WSL talking points: Mead back among goals as Earps saves another penalty&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/2605ceaa95ae0647b34862001462806407623a32/0_0_5000_4000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=f97196f3770e5a1350b4cd3ffb728866" alt="WSL谈话要点：厄普斯扑出另一个点球，米德重返进球"&gt;&lt;/p&gt;
+&lt;p&gt;英格兰前锋为曼城攻入了她在女超联赛中的首个进球，而伦敦城门将再次发挥了决定性作用。 “心态怪物”是艾玛·海耶斯在女超联赛中所向无敌的切尔西队多年来的绰号。上赛季这种光环开始消散，但周六2-1战胜布莱顿的艰苦比赛表明，索尼娅·邦帕斯托的新一代正在培养一些同样的品质。他们经过了弹性测试&lt;/p&gt;
+&lt;p&gt;原标题：WSL talking points: Mead back among goals as Earps saves another penalty&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <category>转会</category>
@@ -521,6 +904,10 @@
 &lt;p&gt;诺丁汉森林队这位书生气十足的奥地利中场正在球场内外证明自己的价值，奥利弗·格拉斯纳（Oliver Glasner）作为主教练的第一个签约球员哈弗·施拉格（Xaver Schlager）穿着一件朴素的白色T恤，这有点品牌化。他不是一个喜欢令人眼花缭乱的名牌服装的人。或者超级跑车。事实上，有时他会用两轮车去诺丁汉森林训练。 “我住的地方距离酒店有 10 分钟路程，所以无论我骑自行车还是汽车，时间都是一样的……有时我骑自行车更快，&lt;/p&gt;
 &lt;p&gt;原标题：Xaver Schlager: ‘We train our body every day but we should also train our mind’&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/46a8675b00738c5ed35a6f7624a3721c3501f746/681_0_6830_5464/master/6830.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=40e60e4cb458ef931ee7d6267b88a51a" alt="Xaver Schlager：“我们每天训练我们的身体，但我们也应该训练我们的思想”"&gt;&lt;/p&gt;
+&lt;p&gt;诺丁汉森林队这位书生气十足的奥地利中场正在球场内外证明自己的价值，奥利弗·格拉斯纳（Oliver Glasner）作为主教练的第一个签约球员哈弗·施拉格（Xaver Schlager）穿着一件朴素的白色T恤，这有点品牌化。他不是一个喜欢令人眼花缭乱的名牌服装的人。或者超级跑车。事实上，有时他会用两轮车去诺丁汉森林训练。 “我住的地方距离酒店有 10 分钟路程，所以无论我骑自行车还是汽车，时间都是一样的……有时我骑自行车更快，&lt;/p&gt;
+&lt;p&gt;原标题：Xaver Schlager: ‘We train our body every day but we should also train our mind’&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>英超</category>
       <category>转会</category>
       <media:content url="https://i.guim.co.uk/img/media/46a8675b00738c5ed35a6f7624a3721c3501f746/681_0_6830_5464/master/6830.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=40e60e4cb458ef931ee7d6267b88a51a" medium="image" type="image/jpeg" />
@@ -536,6 +923,10 @@
 &lt;p&gt;即将上任的教练并没有在方向或风格上做出巨大改变，但WSL荣誉榜上充满了奖杯。从阿森纳正在寻找主教练的那一刻起，尼克·库欣就成为了他们的首选，有一个关键原因：女超联赛的经验。他的简历包括六座主要奖杯和广泛参与国内主要杯赛决赛的经历，这让阿森纳相信他能够交付他们渴望的奖杯。据报道，阿森纳已经支付了解约金&lt;/p&gt;
 &lt;p&gt;原标题：Nick Cushing may not set pulses racing but is a safe-hands choice for Arsenal | Tom Garry&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/2c346f2a0629904b1d5ce8d8094f8726a666d7b3/0_0_5501_4401/master/5501.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=87d17bceeb2402a19746c26d920c2d92" alt="尼克·库欣可能不会让人兴奋，但对阿森纳来说是一个安全的选择汤姆·加里"&gt;&lt;/p&gt;
+&lt;p&gt;即将上任的教练并没有在方向或风格上做出巨大改变，但WSL荣誉榜上充满了奖杯。从阿森纳正在寻找主教练的那一刻起，尼克·库欣就成为了他们的首选，有一个关键原因：女超联赛的经验。他的简历包括六座主要奖杯和广泛参与国内主要杯赛决赛的经历，这让阿森纳相信他能够交付他们渴望的奖杯。据报道，阿森纳已经支付了解约金&lt;/p&gt;
+&lt;p&gt;原标题：Nick Cushing may not set pulses racing but is a safe-hands choice for Arsenal | Tom Garry&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>英超</category>
       <category>转会</category>
       <media:content url="https://i.guim.co.uk/img/media/2c346f2a0629904b1d5ce8d8094f8726a666d7b3/0_0_5501_4401/master/5501.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=87d17bceeb2402a19746c26d920c2d92" medium="image" type="image/jpeg" />
@@ -549,6 +940,8 @@
       <pubDate>Wed, 18 Nov 2026 13:01:00 +0000</pubDate>
       <description>&lt;p&gt;这就是皇马签下马克·库库雷拉的原因&lt;/p&gt;
 &lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这就是皇马签下马克·库库雷拉的原因&lt;/p&gt;
+&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</content:encoded>
       <category>西甲</category>
       <category>转会</category>
     </item>
@@ -561,6 +954,10 @@
 &lt;p&gt;NWSL、WSL、Liga F、Frauen-Bundesliga、Première Ligue 和 Serie A Femminile 中的每笔交易以及俱乐部指南 男子转会窗口互动指南 继续阅读...&lt;/p&gt;
 &lt;p&gt;原标题：Women’s transfer window summer 2026: all deals from world’s top six leagues&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/05fc0800306c28571b9c257d5e4854d677517434/0_0_4724_3780/master/4724.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=023f3445dce25f5c5c51c6ef6baf1ec4" alt="2026 年夏季女子转会窗口：来自世界六大联赛的所有交易"&gt;&lt;/p&gt;
+&lt;p&gt;NWSL、WSL、Liga F、Frauen-Bundesliga、Première Ligue 和 Serie A Femminile 中的每笔交易以及俱乐部指南 男子转会窗口互动指南 继续阅读...&lt;/p&gt;
+&lt;p&gt;原标题：Women’s transfer window summer 2026: all deals from world’s top six leagues&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>德甲</category>
       <category>意甲</category>
       <category>转会</category>
@@ -577,6 +974,10 @@
 &lt;p&gt;这名 18 岁的球员曾参加过两场大型国际赛事，是上赛季该分区的顶级解围者，也是一名狡猾、令人兴奋、快速且多才多艺的中场球员，阿齐兹在过去两个赛季随米尔沃尔在英冠联赛中证明了自己，现在值得有机会在顶级联赛中考验自己。继续阅读...&lt;/p&gt;
 &lt;p&gt;原标题：Azeez to Andrés: seven smart-looking Premier League deadline day deals&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/52af0c45ed4412848a7eb4121d7f41b911656e73/0_0_5000_4000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=750e3b394857be0d7ebdb3c23f23d6bb" alt="阿齐兹对安德烈斯：七个看起来很聪明的英超联赛截止日交易"&gt;&lt;/p&gt;
+&lt;p&gt;这名 18 岁的球员曾参加过两场大型国际赛事，是上赛季该分区的顶级解围者，也是一名狡猾、令人兴奋、快速且多才多艺的中场球员，阿齐兹在过去两个赛季随米尔沃尔在英冠联赛中证明了自己，现在值得有机会在顶级联赛中考验自己。继续阅读...&lt;/p&gt;
+&lt;p&gt;原标题：Azeez to Andrés: seven smart-looking Premier League deadline day deals&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>英超</category>
       <category>转会</category>
       <media:content url="https://i.guim.co.uk/img/media/52af0c45ed4412848a7eb4121d7f41b911656e73/0_0_5000_4000/master/5000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=750e3b394857be0d7ebdb3c23f23d6bb" medium="image" type="image/jpeg" />
@@ -592,6 +993,10 @@
 &lt;p&gt;英国转会纪录被追平，有俱乐部在另一个忙碌的夏天签下了不少于18名球员。引进克里斯托斯·佐利斯、布鲁诺·吉马良斯和埃兹里·孔萨是转会窗口的一个良好开端，但从长远来看，阿森纳未能签下一名大前锋会让他们付出代价吗？他们开始瞄准摩根·罗杰斯，然后在英格兰前锋维尼修斯转会切尔西后转向维尼修斯，但当维尼修斯与皇家马德里签下新合同时，他们最终感到失望。朱莉&lt;/p&gt;
 &lt;p&gt;原标题：Transfer window verdict: how every Premier League club fared&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/5ca44b28313cf150dc48afe4df7ea7b3822ac1ae/0_0_5000_4000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=3ee1be5f3c38beb00d9d21742151e359" alt="转会窗口裁决：每个英超俱乐部的表现如何"&gt;&lt;/p&gt;
+&lt;p&gt;英国转会纪录被追平，有俱乐部在另一个忙碌的夏天签下了不少于18名球员。引进克里斯托斯·佐利斯、布鲁诺·吉马良斯和埃兹里·孔萨是转会窗口的一个良好开端，但从长远来看，阿森纳未能签下一名大前锋会让他们付出代价吗？他们开始瞄准摩根·罗杰斯，然后在英格兰前锋维尼修斯转会切尔西后转向维尼修斯，但当维尼修斯与皇家马德里签下新合同时，他们最终感到失望。朱莉&lt;/p&gt;
+&lt;p&gt;原标题：Transfer window verdict: how every Premier League club fared&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>西甲</category>
       <category>英超</category>
       <category>转会</category>
@@ -608,6 +1013,10 @@
 &lt;p&gt;所有最新的英超联赛、西甲联赛、德甲联赛、法甲联赛和意甲联赛交易以及俱乐部指南女子转会窗口互动指南继续阅读...&lt;/p&gt;
 &lt;p&gt;原标题：Men’s transfer window summer 2026: all deals from Europe’s top five leagues&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/c4db9b3a05f09dc57dbb617f0d3fe452157908c5/0_0_5000_4000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=c45e306556e88d0357b4030e98e18a42" alt="2026 年夏季男子转会窗口：来自欧洲前五名联赛的所有交易"&gt;&lt;/p&gt;
+&lt;p&gt;所有最新的英超联赛、西甲联赛、德甲联赛、法甲联赛和意甲联赛交易以及俱乐部指南女子转会窗口互动指南继续阅读...&lt;/p&gt;
+&lt;p&gt;原标题：Men’s transfer window summer 2026: all deals from Europe’s top five leagues&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>德甲</category>
       <category>西甲</category>
       <category>法甲</category>
@@ -625,6 +1034,8 @@
       <pubDate>Sun, 16 Aug 2026 01:57:00 +0000</pubDate>
       <description>&lt;p&gt;曼城死咬€70M不放罗德里，巴萨砸锅卖铁也要买：这笔账到底谁亏了？ 罗德里这出转会大戏，从8月初拉扯到现在，眼看要进最后一集了。 巴萨两次报价被拒——第一次€45-50M，第二次€60M——曼城就是咬死€70M+附加条款不松口。今天最新消息，巴萨准备第三次报价，打包总价冲€70M以上。费兰·托雷斯那€50M卖去巴黎，就是给这笔钱凑的首付。 一个30岁、合同只剩一年、7月底刚做完背部手术的后腰，凭什么让曼城有底气死咬€70M？巴萨又为什么非得当这个&amp;quot;冤大头&amp;quot;？ 有一说一，这事没那么简单，两边其实都算得门儿清。 曼城：€70M是&amp;quot;止损价&amp;quot;，不是&amp;quot;狮子大开口&amp;quot; 很多人说，合同年球员该打折甩卖，€70M纯属狮子大开口。但曼城的账不是这么算的。 曼城怕的不是&amp;quot;卖亏了&amp;quot;，是&amp;quot;没人能顶上&amp;quot;。 数据摆这儿：罗德里在场，曼城英超胜率74.3%；他不在，直接掉到60%。场均少拿0.5分，一个赛季38轮下来就是近20分的落差——20分什么概念？直接决定冠军归属。 更要命的是，曼城中场已经空了。贝尔纳多·席尔瓦转会皇马，罗德里再走，曼城6号位直接真空。安德森£116M刚买来，但能不能填上这个坑，谁心里都没底。要补罗德里，里尔那个布阿迪要£86M，切尔西的恩佐要£120M——€70M卖了罗德里，回头买谁都买不到同级别的。 所以曼城死咬€70M，本质是在说：这钱不是罗德里值多少，是&amp;quot;失去罗德里要付出多少代价&amp;quot;…&lt;/p&gt;
 &lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;曼城死咬€70M不放罗德里，巴萨砸锅卖铁也要买：这笔账到底谁亏了？ 罗德里这出转会大戏，从8月初拉扯到现在，眼看要进最后一集了。 巴萨两次报价被拒——第一次€45-50M，第二次€60M——曼城就是咬死€70M+附加条款不松口。今天最新消息，巴萨准备第三次报价，打包总价冲€70M以上。费兰·托雷斯那€50M卖去巴黎，就是给这笔钱凑的首付。 一个30岁、合同只剩一年、7月底刚做完背部手术的后腰，凭什么让曼城有底气死咬€70M？巴萨又为什么非得当这个&amp;quot;冤大头&amp;quot;？ 有一说一，这事没那么简单，两边其实都算得门儿清。 曼城：€70M是&amp;quot;止损价&amp;quot;，不是&amp;quot;狮子大开口&amp;quot; 很多人说，合同年球员该打折甩卖，€70M纯属狮子大开口。但曼城的账不是这么算的。 曼城怕的不是&amp;quot;卖亏了&amp;quot;，是&amp;quot;没人能顶上&amp;quot;。 数据摆这儿：罗德里在场，曼城英超胜率74.3%；他不在，直接掉到60%。场均少拿0.5分，一个赛季38轮下来就是近20分的落差——20分什么概念？直接决定冠军归属。 更要命的是，曼城中场已经空了。贝尔纳多·席尔瓦转会皇马，罗德里再走，曼城6号位直接真空。安德森£116M刚买来，但能不能填上这个坑，谁心里都没底。要补罗德里，里尔那个布阿迪要£86M，切尔西的恩佐要£120M——€70M卖了罗德里，回头买谁都买不到同级别的。 所以曼城死咬€70M，本质是在说：这钱不是罗德里值多少，是&amp;quot;失去罗德里要付出多少代价&amp;quot;…&lt;/p&gt;
+&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</content:encoded>
       <category>西甲</category>
       <category>法甲</category>
       <category>英超</category>
@@ -639,6 +1050,10 @@
 &lt;p&gt;用《卫报》对足球世界的看法开始您的下午每个工作日，我们都会以我们自己的好战、有时聪明、偶尔有趣的方式提供足球新闻和八卦综述。还是不相信？找出你在这里缺少的东西。尝试一下我们的其他体育电子邮件：The Spin 中每周有板球报道，The Breakdown 中有橄榄球联盟报道，而 The Recap 中有我们为期 7 天的最佳体育新闻综述。活的&lt;/p&gt;
 &lt;p&gt;原标题：Sign up for the Football Daily newsletter: our free football email&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/513d45c136273d89f0c4a831b7aba27fd761d10c/0_0_5000_3000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=10dac23881d9bb8f23764167ff481275" alt="订阅《足球日报》时事通讯：我们的免费足球电子邮件"&gt;&lt;/p&gt;
+&lt;p&gt;用《卫报》对足球世界的看法开始您的下午每个工作日，我们都会以我们自己的好战、有时聪明、偶尔有趣的方式提供足球新闻和八卦综述。还是不相信？找出你在这里缺少的东西。尝试一下我们的其他体育电子邮件：The Spin 中每周有板球报道，The Breakdown 中有橄榄球联盟报道，而 The Recap 中有我们为期 7 天的最佳体育新闻综述。活的&lt;/p&gt;
+&lt;p&gt;原标题：Sign up for the Football Daily newsletter: our free football email&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>转会</category>
       <media:content url="https://i.guim.co.uk/img/media/513d45c136273d89f0c4a831b7aba27fd761d10c/0_0_5000_3000/master/5000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=10dac23881d9bb8f23764167ff481275" medium="image" type="image/jpeg" />
@@ -654,6 +1069,10 @@
 &lt;p&gt;过去 7 天我们最好的体育新闻以及周末赛事的预告订阅即可获得我们编辑精选的《卫报》获奖体育报道。 We’ll email you the stand-out features and interviews, insightful analysis and highlights from the archive, plus films, podcasts, galleries and more – all arriving in your inbox at every Friday lunchtime. And we’ll set you up for the weekend and let you know our live coverage plans so you’ll be ahe&lt;/p&gt;
 &lt;p&gt;原标题：Sign up for the Recap newsletter: our free sport highlights email&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/6fbc0eaaba34da9495b23b4743fa97f690c0b49f/496_0_1544_1235/master/1544.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=9d8abf2af2ef8578e612a1376fb7caf7" alt="订阅 Recap 时事通讯：我们的免费体育亮点电子邮件"&gt;&lt;/p&gt;
+&lt;p&gt;过去 7 天我们最好的体育新闻以及周末赛事的预告订阅即可获得我们编辑精选的《卫报》获奖体育报道。 We’ll email you the stand-out features and interviews, insightful analysis and highlights from the archive, plus films, podcasts, galleries and more – all arriving in your inbox at every Friday lunchtime. And we’ll set you up for the weekend and let you know our live coverage plans so you’ll be ahe&lt;/p&gt;
+&lt;p&gt;原标题：Sign up for the Recap newsletter: our free sport highlights email&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>转会</category>
       <media:content url="https://i.guim.co.uk/img/media/6fbc0eaaba34da9495b23b4743fa97f690c0b49f/496_0_1544_1235/master/1544.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9d8abf2af2ef8578e612a1376fb7caf7" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://i.guim.co.uk/img/media/6fbc0eaaba34da9495b23b4743fa97f690c0b49f/496_0_1544_1235/master/1544.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9d8abf2af2ef8578e612a1376fb7caf7" />

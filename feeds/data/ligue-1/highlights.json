@@ -1,0 +1,313 @@
+{
+ "league": "法甲",
+ "leagueSlug": "ligue-1",
+ "leagueCode": "fra.1",
+ "generatedAt": "2026-12-28T00:52:47.998795+08:00",
+ "channelName": "法国足球甲级联赛（B站官方）",
+ "videos": [
+  {
+   "bvid": "BV1UfUkzkESJ",
+   "title": "什么？打铁还能出 集锦 ？",
+   "cover": "https://i2.hdslb.com/bfs/archive/4e7e98bff5c7bcad9e1d518980dfa5669b754713.jpg",
+   "author": "法国足球甲级联赛",
+   "duration": "0:46",
+   "publishedAt": "2026-12-22T09:31:17+00:00",
+   "url": "https://www.bilibili.com/video/BV1UfUkzkESJ",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1UfUkzkESJ&page=1&autoplay=0&danmaku=0&high_quality=1"
+  }
+ ],
+ "round": {
+  "totalGoals": 22,
+  "matches": [
+   {
+    "eventId": "401876375",
+    "kickoff": "2026-12-11T19:45Z",
+    "state": "post",
+    "homeZh": "欧塞尔",
+    "homeEn": "Auxerre",
+    "awayZh": "图卢兹",
+    "awayEn": "Toulouse",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+    "homeScore": 1,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "49'",
+      "scorerZh": "Ismail Diallo",
+      "scorerEn": "Ismail Diallo",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "79'",
+      "scorerZh": "Christ Tapé",
+      "scorerEn": "Christ Tapé",
+      "side": "home",
+      "kind": "乌龙球"
+     }
+    ]
+   },
+   {
+    "eventId": "401876370",
+    "kickoff": "2026-12-12T16:15Z",
+    "state": "post",
+    "homeZh": "巴黎圣日耳曼",
+    "homeEn": "PSG",
+    "awayZh": "巴黎FC",
+    "awayEn": "Paris FC",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
+    "homeScore": 2,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "10'",
+      "scorerZh": "Vitinha",
+      "scorerEn": "Vitinha",
+      "side": "home",
+      "kind": "点球"
+     },
+     {
+      "clock": "42'",
+      "scorerZh": "Quentin Ndjantou",
+      "scorerEn": "Quentin Ndjantou",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401876376",
+    "kickoff": "2026-12-12T19:45Z",
+    "state": "post",
+    "homeZh": "昂热",
+    "homeEn": "Angers",
+    "awayZh": "斯特拉斯堡",
+    "awayEn": "Strasbourg",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
+    "homeScore": 1,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "45'+1'",
+      "scorerZh": "Amine El Ouazzani",
+      "scorerEn": "Amine El Ouazzani",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401876374",
+    "kickoff": "2026-12-12T19:45Z",
+    "state": "post",
+    "homeZh": "布雷斯特",
+    "homeEn": "Brest",
+    "awayZh": "特鲁瓦",
+    "awayEn": "Troyes",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+    "homeScore": 0,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "90'+10'",
+      "scorerZh": "Kandet Diawara",
+      "scorerEn": "Kandet Diawara",
+      "side": "away",
+      "kind": "点球"
+     }
+    ]
+   },
+   {
+    "eventId": "401876373",
+    "kickoff": "2026-12-12T19:45Z",
+    "state": "post",
+    "homeZh": "勒阿弗尔",
+    "homeEn": "Le Havre AC",
+    "awayZh": "勒芒",
+    "awayEn": "Le Mans",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
+    "homeScore": 2,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "18'",
+      "scorerZh": "Josh Maja",
+      "scorerEn": "Josh Maja",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "70'",
+      "scorerZh": "Ismail Bouneb",
+      "scorerEn": "Ismail Bouneb",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401876371",
+    "kickoff": "2026-12-12T19:45Z",
+    "state": "post",
+    "homeZh": "尼斯",
+    "homeEn": "Nice",
+    "awayZh": "朗斯",
+    "awayEn": "Lens",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+    "homeScore": 1,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "13'",
+      "scorerZh": "Florian Sotoca",
+      "scorerEn": "Florian Sotoca",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "53'",
+      "scorerZh": "Samson Baidoo",
+      "scorerEn": "Samson Baidoo",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "64'",
+      "scorerZh": "Jonathan Clauss",
+      "scorerEn": "Jonathan Clauss",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401876372",
+    "kickoff": "2026-12-13T14:00Z",
+    "state": "post",
+    "homeZh": "洛里昂",
+    "homeEn": "Lorient",
+    "awayZh": "里尔",
+    "awayEn": "Lille",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+    "homeScore": 2,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "84'",
+      "scorerZh": "Noah Mbamba",
+      "scorerEn": "Noah Mbamba",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'",
+      "scorerZh": "Gabin Bernardeau",
+      "scorerEn": "Gabin Bernardeau",
+      "side": "home",
+      "kind": "点球"
+     }
+    ]
+   },
+   {
+    "eventId": "401876369",
+    "kickoff": "2026-12-13T16:15Z",
+    "state": "post",
+    "homeZh": "雷恩",
+    "homeEn": "Rennes",
+    "awayZh": "摩纳哥",
+    "awayEn": "Monaco",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+    "homeScore": 4,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "25'",
+      "scorerZh": "Eliezer Mayenda",
+      "scorerEn": "Eliezer Mayenda",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "29'",
+      "scorerZh": "Folarin Balogun",
+      "scorerEn": "Folarin Balogun",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "45'+3'",
+      "scorerZh": "Esteban Lepaul",
+      "scorerEn": "Esteban Lepaul",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "67'",
+      "scorerZh": "Folarin Balogun",
+      "scorerEn": "Folarin Balogun",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "73'",
+      "scorerZh": "Arnaud Nordin",
+      "scorerEn": "Arnaud Nordin",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "78'",
+      "scorerZh": "Boulaye Dia",
+      "scorerEn": "Boulaye Dia",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401876368",
+    "kickoff": "2026-12-13T19:45Z",
+    "state": "post",
+    "homeZh": "里昂",
+    "homeEn": "Lyon",
+    "awayZh": "马赛",
+    "awayEn": "Marseille",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+    "homeScore": 1,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "18'",
+      "scorerZh": "Amine Gouiri",
+      "scorerEn": "Amine Gouiri",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "27'",
+      "scorerZh": "Zachary Athekame",
+      "scorerEn": "Zachary Athekame",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "35'",
+      "scorerZh": "Amine Gouiri",
+      "scorerEn": "Amine Gouiri",
+      "side": "away",
+      "kind": "点球"
+     }
+    ]
+   }
+  ]
+ }
+}

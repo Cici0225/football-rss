@@ -1,85 +1,64 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>足球中文RSS · 法甲</title>
     <link>https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/ligue-1.xml</link>
     <description>法甲联赛新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:03:01 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:52:47 +0800</lastBuildDate>
     <generator>football-rss (generate.py)</generator>
     <item>
-      <title>威尼斯门将菲利普-斯坦科维奇宣布与伴侣将迎来孩子</title>
-      <link>https://www.dongqiudi.com/articles/6788040.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788040.html</guid>
-      <pubDate>Sun, 27 Dec 2026 21:49:46 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF3aAd7C2AAFxcO33_yg293.jpg" alt="威尼斯门将菲利普-斯坦科维奇宣布与伴侣将迎来孩子"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝头条&lt;/p&gt;</description>
-      <category>法甲</category>
-      <category>意甲</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF3aAd7C2AAFxcO33_yg293.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF3aAd7C2AAFxcO33_yg293.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/FA/280x210/crop/-/rBUC6GsxF3aAd7C2AAFxcO33_yg293.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>盖杰米经纪人：目前没有收到埃弗顿或摩纳哥的任何报价</title>
-      <link>https://www.dongqiudi.com/articles/6788011.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788011.html</guid>
-      <pubDate>Sun, 27 Dec 2026 21:35:51 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F2/DA/280x210/crop/-/rBUC6GstcwqAReb5AAHGr8smkos541.jpg" alt="盖杰米经纪人：目前没有收到埃弗顿或摩纳哥的任何报价"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝英超&lt;/p&gt;</description>
+      <title>切尔西/白堡每年承担近1亿债务利息；老板干预+经纪人在掌权</title>
+      <link>https://m.hupu.com/bbs/644970977</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644970977</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:43 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/10a8bf6cdfd949469ae6fb077e8c32d7_w_1721_h_941_.png?x-oss-process=image/format,png" alt="切尔西/白堡每年承担近1亿债务利息；老板干预+经纪人在掌权"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 法国独立调查记者Romain Molina更新切尔西&amp;amp;斯特拉斯堡内幕。&lt;/p&gt;
+&lt;p&gt;就财务状况而言，自新的所有者集团接手以来，累计赤字已接近20亿。这些数据极其糟糕——不过显然无需惊慌，因为所有者们聘请了多家公关公司，声称一切都“好得很”。他们通过阿波罗集团完成了整体再融资。&lt;/p&gt;
+&lt;p&gt;阿波罗是一家相当值得关注的基金；它在足球相关的金融交易中变得愈发活跃——无论是在西班牙、英格兰还是其他地方——主要通过提供快速贷款和进行债务重组来介入。&lt;/p&gt;
+&lt;p&gt;关于切尔西，必须明确一点：债务并未消失，也未被偿清。那笔近20亿（具体应为18亿）的债务依然存在。&lt;/p&gt;
+&lt;p&gt;只不过，这种再融资结构涉及了不同的参数设定。至于具体的财务细节，就留给经济学家去深究吧。我们关注一个更简单的事实：并没有创造出新的财富，也没有开辟出新的收入来源，从而真正改善切尔西或斯特拉斯堡的财务状况。&lt;/p&gt;
+&lt;p&gt;不，这依然是老套路——无非是复杂的金融工程操作，涉及债务处理、重组、利息支付等等。我想指出的是所背负的经济负担极其沉重。在过去三年里，他们支付的利息及相关成本估计在2亿至2.4亿之间。&lt;/p&gt;
+&lt;p&gt;换言之，他们实际上每年都要承担——保守估计——6000万到1亿的债务偿还支出。而且我怀疑这一数字只会进一步增加。&lt;/p&gt;
+&lt;p&gt;或许他们通过重新谈判延长了还款期限，但这并不能解决核心问题：他们的财务管理——考虑到他们号称是“金融专家”，这种管理方式实在令人质疑——其根源在于他们试图将自己的项目与某种在当时被视为“革命性”的事物挂钩。&lt;/p&gt;
+&lt;p&gt;最令人难以置信的是，这些人如果你听听他们的说法，就会发现他们根本没时间处理正事，部分原因在于某些老板的干预。当初是托德-伯利——以恩佐-费尔南德斯的转会为例，还有其他许多类似的情况。只要他说“我要这个球员”，他就会直接出手将其签下。如今，换成了埃格巴利——这位老板非常依赖阿里-巴拉特（Ali Barat），一位和他一样有着伊朗血统的经纪人。&lt;/p&gt;
+&lt;p&gt;人们戏称这为“波斯手法”。每当贝赫达德打来电话，巴拉特就会笑着说：“哦，老板来电话了。”&lt;/p&gt;
+&lt;p&gt;现在，有些人暗示他们之间的关系有时会变得有些……嗯，说得直白点：过去几年里，真正掌权的人其实是阿里-巴拉特。即便是在那些他本该完全没理由插手的交易中，他也介入了——原因很简单，因为俱乐部的管理层实在太无能了。&lt;/p&gt;
+&lt;p&gt;咱们实话实说：切尔西的管理层就是无能。到了一定程度——你看——总得有人（经纪人）来敲定这笔交易。&lt;/p&gt;
+&lt;p&gt;有时，一个本与实际交易毫无关联的经纪人会强行介入其中。他会说：“嗯，你们得去跟阿里谈。”事实上，阿里·巴拉特这类经纪人非常擅长此道。&lt;/p&gt;
+&lt;p&gt;俱乐部里确实有些人——也就是那些老板——非常信任他们。这些经纪人会告诉切尔西方面：“看，还有别的俱乐部也报价了，”或者诸如此类的话，同时又声称：“我是站在你们这边的；我正在跟对方（其他俱乐部）的经纪人沟通。”从本质上讲，他们把自己包装成是在为切尔西的利益服务。&lt;/p&gt;
+&lt;p&gt;但实际上，他们往往只是在向切尔西的老板们灌输他们想让对方相信的说辞。由于老板们缺乏明确的规划，他们的应对方式就是直接提高报价。这就是为什么他们最终在薪资和转会费上都支付了过高的代价：他们被那些人操纵了——这些人让他们相信，在某个特定的价位上，确实有其他买家在竞争。&lt;/p&gt;
+&lt;p&gt;以阿斯顿维拉为例——在摩根-罗杰斯的交易中，他们确实从切尔西身上占了便宜。&lt;/p&gt;
+&lt;p&gt;他确实是一位出色的球员，团队意识也很强，等等——但说实话，他的转会费本应低个1000万到1500万。&lt;/p&gt;
+&lt;p&gt;不过这没关系——切尔西直接就入局了。这种情况…发生在各种各样的交易中——甚至可以说，在那些规模较小的交易里也是如此。真正的问题甚至不在于那些重磅引援；反倒是其他那些无人提及的交易，最终成了俱乐部财务和阵容的沉重负担。&lt;/p&gt;
+&lt;p&gt;此外，你不得不怀疑，到底是谁在真正做主？而那些签下4年、5年甚至6年长约的球员，未来又会怎样？这些合同不仅包含了高额的经纪人佣金和签字费，在某些情况下，球员的薪资水平也与他们的实际身价完全不符。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/10a8bf6cdfd949469ae6fb077e8c32d7_w_1721_h_941_.png?x-oss-process=image/format,png" alt="切尔西/白堡每年承担近1亿债务利息；老板干预+经纪人在掌权"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 法国独立调查记者Romain Molina更新切尔西&amp;amp;斯特拉斯堡内幕。&lt;/p&gt;
+&lt;p&gt;就财务状况而言，自新的所有者集团接手以来，累计赤字已接近20亿。这些数据极其糟糕——不过显然无需惊慌，因为所有者们聘请了多家公关公司，声称一切都“好得很”。他们通过阿波罗集团完成了整体再融资。&lt;/p&gt;
+&lt;p&gt;阿波罗是一家相当值得关注的基金；它在足球相关的金融交易中变得愈发活跃——无论是在西班牙、英格兰还是其他地方——主要通过提供快速贷款和进行债务重组来介入。&lt;/p&gt;
+&lt;p&gt;关于切尔西，必须明确一点：债务并未消失，也未被偿清。那笔近20亿（具体应为18亿）的债务依然存在。&lt;/p&gt;
+&lt;p&gt;只不过，这种再融资结构涉及了不同的参数设定。至于具体的财务细节，就留给经济学家去深究吧。我们关注一个更简单的事实：并没有创造出新的财富，也没有开辟出新的收入来源，从而真正改善切尔西或斯特拉斯堡的财务状况。&lt;/p&gt;
+&lt;p&gt;不，这依然是老套路——无非是复杂的金融工程操作，涉及债务处理、重组、利息支付等等。我想指出的是所背负的经济负担极其沉重。在过去三年里，他们支付的利息及相关成本估计在2亿至2.4亿之间。&lt;/p&gt;
+&lt;p&gt;换言之，他们实际上每年都要承担——保守估计——6000万到1亿的债务偿还支出。而且我怀疑这一数字只会进一步增加。&lt;/p&gt;
+&lt;p&gt;或许他们通过重新谈判延长了还款期限，但这并不能解决核心问题：他们的财务管理——考虑到他们号称是“金融专家”，这种管理方式实在令人质疑——其根源在于他们试图将自己的项目与某种在当时被视为“革命性”的事物挂钩。&lt;/p&gt;
+&lt;p&gt;最令人难以置信的是，这些人如果你听听他们的说法，就会发现他们根本没时间处理正事，部分原因在于某些老板的干预。当初是托德-伯利——以恩佐-费尔南德斯的转会为例，还有其他许多类似的情况。只要他说“我要这个球员”，他就会直接出手将其签下。如今，换成了埃格巴利——这位老板非常依赖阿里-巴拉特（Ali Barat），一位和他一样有着伊朗血统的经纪人。&lt;/p&gt;
+&lt;p&gt;人们戏称这为“波斯手法”。每当贝赫达德打来电话，巴拉特就会笑着说：“哦，老板来电话了。”&lt;/p&gt;
+&lt;p&gt;现在，有些人暗示他们之间的关系有时会变得有些……嗯，说得直白点：过去几年里，真正掌权的人其实是阿里-巴拉特。即便是在那些他本该完全没理由插手的交易中，他也介入了——原因很简单，因为俱乐部的管理层实在太无能了。&lt;/p&gt;
+&lt;p&gt;咱们实话实说：切尔西的管理层就是无能。到了一定程度——你看——总得有人（经纪人）来敲定这笔交易。&lt;/p&gt;
+&lt;p&gt;有时，一个本与实际交易毫无关联的经纪人会强行介入其中。他会说：“嗯，你们得去跟阿里谈。”事实上，阿里·巴拉特这类经纪人非常擅长此道。&lt;/p&gt;
+&lt;p&gt;俱乐部里确实有些人——也就是那些老板——非常信任他们。这些经纪人会告诉切尔西方面：“看，还有别的俱乐部也报价了，”或者诸如此类的话，同时又声称：“我是站在你们这边的；我正在跟对方（其他俱乐部）的经纪人沟通。”从本质上讲，他们把自己包装成是在为切尔西的利益服务。&lt;/p&gt;
+&lt;p&gt;但实际上，他们往往只是在向切尔西的老板们灌输他们想让对方相信的说辞。由于老板们缺乏明确的规划，他们的应对方式就是直接提高报价。这就是为什么他们最终在薪资和转会费上都支付了过高的代价：他们被那些人操纵了——这些人让他们相信，在某个特定的价位上，确实有其他买家在竞争。&lt;/p&gt;
+&lt;p&gt;以阿斯顿维拉为例——在摩根-罗杰斯的交易中，他们确实从切尔西身上占了便宜。&lt;/p&gt;
+&lt;p&gt;他确实是一位出色的球员，团队意识也很强，等等——但说实话，他的转会费本应低个1000万到1500万。&lt;/p&gt;
+&lt;p&gt;不过这没关系——切尔西直接就入局了。这种情况…发生在各种各样的交易中——甚至可以说，在那些规模较小的交易里也是如此。真正的问题甚至不在于那些重磅引援；反倒是其他那些无人提及的交易，最终成了俱乐部财务和阵容的沉重负担。&lt;/p&gt;
+&lt;p&gt;此外，你不得不怀疑，到底是谁在真正做主？而那些签下4年、5年甚至6年长约的球员，未来又会怎样？这些合同不仅包含了高额的经纪人佣金和签字费，在某些情况下，球员的薪资水平也与他们的实际身价完全不符。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
       <category>法甲</category>
       <category>英超</category>
-      <category>转会</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F2/DA/280x210/crop/-/rBUC6GstcwqAReb5AAHGr8smkos541.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F2/DA/280x210/crop/-/rBUC6GstcwqAReb5AAHGr8smkos541.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F2/DA/280x210/crop/-/rBUC6GstcwqAReb5AAHGr8smkos541.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>法媒：AC米兰和马竞关注雷恩后卫贡萨洛-奥利韦拉</title>
-      <link>https://www.dongqiudi.com/articles/6787900.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6787900.html</guid>
-      <pubDate>Sun, 27 Dec 2026 20:37:15 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/B8/280x210/crop/-/rBUBsmsxBniAE0okAAGc3TdWMR8575.jpg" alt="法媒：AC米兰和马竞关注雷恩后卫贡萨洛-奥利韦拉"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>法甲</category>
-      <category>意甲</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B8/280x210/crop/-/rBUBsmsxBniAE0okAAGc3TdWMR8575.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B8/280x210/crop/-/rBUBsmsxBniAE0okAAGc3TdWMR8575.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B8/280x210/crop/-/rBUBsmsxBniAE0okAAGc3TdWMR8575.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>FM独家：米兰马竞有意雷恩左脚中卫奥利维拉，身价500万欧元</title>
-      <link>https://m.hupu.com/bbs/644964142</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644964142</guid>
-      <pubDate>Sun, 27 Dec 2026 12:36:12 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" alt="FM独家：米兰马竞有意雷恩左脚中卫奥利维拉，身价500万欧元"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 法国媒体Foot Mercato首席记者Santi Aouna的独家报道，雷恩在今年秋季涌现出的新星贡萨洛-奥利维拉（Gonçalo Oliveira），在转会窗口开启前就已经吸引了欧洲多家豪门俱乐部的关注。 据Foot Mercato了解，AC米兰和马德里竞技都在密切关注这位葡萄牙后卫的表现。他于今年夏天从本菲卡转会至雷恩，转会费为350万欧元。 在雷恩队最近的9场比赛中，他有7场首发出场。作为一名左脚球员，他在对抗中的投入度、传球能力，以及在首次征战职业赛场过程中所展现出的成熟度，都令人印象深刻。雷恩队对他的器重有迹可循：在对阵萨布莱的比赛中，弗兰克-海斯、塞巴斯蒂安-坦布雷和瓦利德-雷格拉吉都给予了他充分的信任，让他首发出战。 这位葡萄牙青年国脚与雷恩队的合同将持续至2031年。根据“德国转会市场”网站的估值，他目前的身价约为500万欧元；但如果雷恩队未来决定将其出售，最终的转会费很可能会远高于这一数字。 来源：Foot Mercato&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>法甲</category>
-      <category>比赛</category>
-      <category>意甲</category>
-      <category>转会</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>FM独家：马竞也有意雷恩左后卫纳吉达，曼联将面临激烈竞争</title>
-      <link>https://m.hupu.com/bbs/644963050</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644963050</guid>
-      <pubDate>Sun, 27 Dec 2026 12:07:43 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/851b6cdf4a404eb3b969142f3c8bd6db_w_1133_h_1388_.png?x-oss-process=image/format,png" alt="FM独家：马竞也有意雷恩左后卫纳吉达，曼联将面临激烈竞争"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 法国媒体Foot Mercato首席记者Santi Aouna的独家报道，在圣诞假期到来之际，曼联深陷英超积分榜垫底位置，因此在即将到来的冬季转会窗口中，他们绝不能无所作为。 尽管毛里西奥-波切蒂诺已于赛季中期出任主帅，但“红魔”依然难以摆脱降级区，甚至面临着跌入英冠联赛的风险。因此，曼联管理层正在幕后积极运作，旨在补强球队失衡的阵容——尤其是防线，多个位置都需要进行人员加强。 近日，波切蒂诺公开强调，球队需要引进能够“即插即用”的球员，即无需漫长适应期即可投入比赛的球员。这位阿根廷主帅解释道：“我们需要优秀的球员，但更重要的是，我们需要那些性格坚毅、如同战士般的球员；他们必须足够强大，不会被效力曼联所带来的巨大压力所压垮。”在俱乐部管理层锁定的引援目标中，就包括一名左后卫。 曼联将目光投向雷恩 据《卫报》报道，马哈马杜-纳吉达（Mahamadou Nagida）是曼联考虑加强防线的引援人选之一。这位21岁的喀麦隆国脚（曾代表国家队出场14次）本赛季在雷恩表现抢眼，已成为球队阵中的佼佼者。 在各项赛事出场的21次比赛中，他贡献了2个进球和6次助攻，其出色的进攻能力、大范围的跑动覆盖以及在边路不知疲倦的拼抢，给人们留下了深刻印象。 据天空体育报道，曼联已经派遣球探考察了这位雷恩边后卫，并计划与其经纪团队取得联系，以进一步了解其具体情况。马哈马杜·纳吉达的身价约为4…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>法甲</category>
-      <category>英超</category>
-      <category>转会</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/851b6cdf4a404eb3b969142f3c8bd6db_w_1133_h_1388_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/851b6cdf4a404eb3b969142f3c8bd6db_w_1133_h_1388_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/851b6cdf4a404eb3b969142f3c8bd6db_w_1133_h_1388_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+      <media:content url="https://i5.hoopchina.com.cn/newsPost/10a8bf6cdfd949469ae6fb077e8c32d7_w_1721_h_941_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/10a8bf6cdfd949469ae6fb077e8c32d7_w_1721_h_941_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i5.hoopchina.com.cn/newsPost/10a8bf6cdfd949469ae6fb077e8c32d7_w_1721_h_941_.png?x-oss-process=image/format,png" type="image/png" length="0" />
     </item>
     <item>
       <title>2026 年 100 名最佳男足球运动员：我们从数据中学到了什么</title>
@@ -90,6 +69,10 @@
 &lt;p&gt;巴黎圣日耳曼和西班牙队领先，世界杯崇拜英雄晋级——英超联赛是否开始失去统治地位？哈里·凯恩是《卫报》世界上最好的男足球运动员。忘掉金球奖或斯波蒂吧，这肯定是最重要的……就像英超联赛中的阿森纳一样，这位拜仁慕尼黑前锋在过去三年中每年都稍稍落后，最终在 2026 年获得了第一名。英超联赛仍然在积分榜上占据主导地位，但在前十名中所占的份额&lt;/p&gt;
 &lt;p&gt;原标题：The 100 best male footballers 2026: what we learned from the data&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/a5c61ed6d05c3aa62c774a6397294b5624f28310/0_0_5000_4000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=15be6a607a3105fc3643f070184465f4" alt="2026 年 100 名最佳男足球运动员：我们从数据中学到了什么"&gt;&lt;/p&gt;
+&lt;p&gt;巴黎圣日耳曼和西班牙队领先，世界杯崇拜英雄晋级——英超联赛是否开始失去统治地位？哈里·凯恩是《卫报》世界上最好的男足球运动员。忘掉金球奖或斯波蒂吧，这肯定是最重要的……就像英超联赛中的阿森纳一样，这位拜仁慕尼黑前锋在过去三年中每年都稍稍落后，最终在 2026 年获得了第一名。英超联赛仍然在积分榜上占据主导地位，但在前十名中所占的份额&lt;/p&gt;
+&lt;p&gt;原标题：The 100 best male footballers 2026: what we learned from the data&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>德甲</category>
       <category>法甲</category>
       <category>英超</category>
@@ -107,6 +90,10 @@
 &lt;p&gt;这位前比利时和葡萄牙教练有着引人注目的履历，但几乎没有证据表明他是带领这些球员更上一层楼的最佳人选。看，他是一个好人。看来大家都很喜欢他。他给人的印象是一个对家人很好的人。他很有可能成为一个好邻居，不会在半夜把他的垃圾桶扔到街上，而且会及时把它们带回来。草坪？可能是绿色和修剪过的，但并非如此&lt;/p&gt;
 &lt;p&gt;原标题：Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/bd34989a071a6597eda10815057459ce8192a38e/0_0_6712_5373/master/6712.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=57bed897f060f354061178ff16b8c8bc" alt="罗伯托·马丁内斯 (Roberto Martínez) 很有礼貌、令人愉快，但领导美国国家队的选择并不鼓舞人心"&gt;&lt;/p&gt;
+&lt;p&gt;这位前比利时和葡萄牙教练有着引人注目的履历，但几乎没有证据表明他是带领这些球员更上一层楼的最佳人选。看，他是一个好人。看来大家都很喜欢他。他给人的印象是一个对家人很好的人。他很有可能成为一个好邻居，不会在半夜把他的垃圾桶扔到街上，而且会及时把它们带回来。草坪？可能是绿色和修剪过的，但并非如此&lt;/p&gt;
+&lt;p&gt;原标题：Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>法甲</category>
       <media:content url="https://i.guim.co.uk/img/media/bd34989a071a6597eda10815057459ce8192a38e/0_0_6712_5373/master/6712.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=57bed897f060f354061178ff16b8c8bc" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://i.guim.co.uk/img/media/bd34989a071a6597eda10815057459ce8192a38e/0_0_6712_5373/master/6712.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=57bed897f060f354061178ff16b8c8bc" />
@@ -121,6 +108,10 @@
 &lt;p&gt;所有最新的英超联赛、西甲联赛、德甲联赛、法甲联赛和意甲联赛交易以及俱乐部指南女子转会窗口互动指南继续阅读...&lt;/p&gt;
 &lt;p&gt;原标题：Men’s transfer window summer 2026: all deals from Europe’s top five leagues&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/c4db9b3a05f09dc57dbb617f0d3fe452157908c5/0_0_5000_4000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=c45e306556e88d0357b4030e98e18a42" alt="2026 年夏季男子转会窗口：来自欧洲前五名联赛的所有交易"&gt;&lt;/p&gt;
+&lt;p&gt;所有最新的英超联赛、西甲联赛、德甲联赛、法甲联赛和意甲联赛交易以及俱乐部指南女子转会窗口互动指南继续阅读...&lt;/p&gt;
+&lt;p&gt;原标题：Men’s transfer window summer 2026: all deals from Europe’s top five leagues&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>德甲</category>
       <category>西甲</category>
       <category>法甲</category>
@@ -138,6 +129,8 @@
       <pubDate>Sun, 16 Aug 2026 01:57:00 +0000</pubDate>
       <description>&lt;p&gt;曼城死咬€70M不放罗德里，巴萨砸锅卖铁也要买：这笔账到底谁亏了？ 罗德里这出转会大戏，从8月初拉扯到现在，眼看要进最后一集了。 巴萨两次报价被拒——第一次€45-50M，第二次€60M——曼城就是咬死€70M+附加条款不松口。今天最新消息，巴萨准备第三次报价，打包总价冲€70M以上。费兰·托雷斯那€50M卖去巴黎，就是给这笔钱凑的首付。 一个30岁、合同只剩一年、7月底刚做完背部手术的后腰，凭什么让曼城有底气死咬€70M？巴萨又为什么非得当这个&amp;quot;冤大头&amp;quot;？ 有一说一，这事没那么简单，两边其实都算得门儿清。 曼城：€70M是&amp;quot;止损价&amp;quot;，不是&amp;quot;狮子大开口&amp;quot; 很多人说，合同年球员该打折甩卖，€70M纯属狮子大开口。但曼城的账不是这么算的。 曼城怕的不是&amp;quot;卖亏了&amp;quot;，是&amp;quot;没人能顶上&amp;quot;。 数据摆这儿：罗德里在场，曼城英超胜率74.3%；他不在，直接掉到60%。场均少拿0.5分，一个赛季38轮下来就是近20分的落差——20分什么概念？直接决定冠军归属。 更要命的是，曼城中场已经空了。贝尔纳多·席尔瓦转会皇马，罗德里再走，曼城6号位直接真空。安德森£116M刚买来，但能不能填上这个坑，谁心里都没底。要补罗德里，里尔那个布阿迪要£86M，切尔西的恩佐要£120M——€70M卖了罗德里，回头买谁都买不到同级别的。 所以曼城死咬€70M，本质是在说：这钱不是罗德里值多少，是&amp;quot;失去罗德里要付出多少代价&amp;quot;…&lt;/p&gt;
 &lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;曼城死咬€70M不放罗德里，巴萨砸锅卖铁也要买：这笔账到底谁亏了？ 罗德里这出转会大戏，从8月初拉扯到现在，眼看要进最后一集了。 巴萨两次报价被拒——第一次€45-50M，第二次€60M——曼城就是咬死€70M+附加条款不松口。今天最新消息，巴萨准备第三次报价，打包总价冲€70M以上。费兰·托雷斯那€50M卖去巴黎，就是给这笔钱凑的首付。 一个30岁、合同只剩一年、7月底刚做完背部手术的后腰，凭什么让曼城有底气死咬€70M？巴萨又为什么非得当这个&amp;quot;冤大头&amp;quot;？ 有一说一，这事没那么简单，两边其实都算得门儿清。 曼城：€70M是&amp;quot;止损价&amp;quot;，不是&amp;quot;狮子大开口&amp;quot; 很多人说，合同年球员该打折甩卖，€70M纯属狮子大开口。但曼城的账不是这么算的。 曼城怕的不是&amp;quot;卖亏了&amp;quot;，是&amp;quot;没人能顶上&amp;quot;。 数据摆这儿：罗德里在场，曼城英超胜率74.3%；他不在，直接掉到60%。场均少拿0.5分，一个赛季38轮下来就是近20分的落差——20分什么概念？直接决定冠军归属。 更要命的是，曼城中场已经空了。贝尔纳多·席尔瓦转会皇马，罗德里再走，曼城6号位直接真空。安德森£116M刚买来，但能不能填上这个坑，谁心里都没底。要补罗德里，里尔那个布阿迪要£86M，切尔西的恩佐要£120M——€70M卖了罗德里，回头买谁都买不到同级别的。 所以曼城死咬€70M，本质是在说：这钱不是罗德里值多少，是&amp;quot;失去罗德里要付出多少代价&amp;quot;…&lt;/p&gt;
+&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</content:encoded>
       <category>西甲</category>
       <category>法甲</category>
       <category>英超</category>

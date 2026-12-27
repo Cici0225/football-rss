@@ -1,300 +1,1142 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>足球中文RSS · 比赛</title>
     <link>https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/matches.xml</link>
     <description>比赛战报 / 比分 / 阵容新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:03:01 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:52:47 +0800</lastBuildDate>
     <generator>football-rss (generate.py)</generator>
     <item>
-      <title>切尔西近8次英超客战考文垂4平4负，唯一胜利还在英超元年</title>
-      <link>https://m.hupu.com/bbs/644968194</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644968194</guid>
-      <pubDate>Sun, 27 Dec 2026 13:55:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/24f46fe2007d44048c31810597029c76_w_800_h_553_.png?x-oss-process=image/format,png" alt="切尔西近8次英超客战考文垂4平4负，唯一胜利还在英超元年"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 北京时间今晚22点，英超联赛，切尔西将客场挑战升班马考文垂。 切尔西最近8次在英超联赛中客场对阵考文垂均未能取胜，期间取得4平4负的战绩。 值得一提的是，切尔西队史唯一一次在英超客场击败考文垂，还要追溯到英超创立的首个赛季（1992-93赛季），当时蓝军在客场以2-1取胜。 来源：BBC&lt;/p&gt;
+      <title>半场：利雅得胜利0-1迪拜祈祷，塞尔吉尼奥破门</title>
+      <link>https://www.dongqiudi.com/articles/6788420.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788420.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:48:46 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs8/M00/53/26/280x210/crop/-/rBXRn2sxQNuAeLkKAB50GSgOfDQ125.png" alt="半场：利雅得胜利0-1迪拜祈祷，塞尔吉尼奥破门"&gt;&lt;/p&gt;
+&lt;p&gt;北京时间12月28日亚足联冠军精英联赛 联赛阶段 第3轮，利雅得胜利对阵迪拜祈祷。迪拜祈祷塞尔吉尼奥破门。半场战罢，场上比分利雅得胜利 0 - 1 迪拜祈祷。&lt;/p&gt;
+&lt;p&gt;第18分钟，首开记录！ 塞尔吉尼奥兜射破门，迪拜祈祷1-0利雅得胜利&lt;/p&gt;
+&lt;p&gt;双方球员步入赛场，比赛即将打响&lt;/p&gt;
+&lt;p&gt;第9分钟，加布里埃尔-瓦雷塔拼抢犯规，裁判出示黄牌&lt;/p&gt;
+&lt;p&gt;第26分钟，塞尔吉尼奥起脚兜射，皮球偏出底线&lt;/p&gt;
+&lt;p&gt;第28分钟，艾曼-叶海亚拼抢犯规，裁判出示黄牌&lt;/p&gt;
+&lt;p&gt;第29分钟，萨利姆-纳伊迪拉拽犯规，裁判出示黄牌&lt;/p&gt;
+&lt;p&gt;第32分钟，胜利换人调整，科曼被海德尔-阿卜杜勒卡里姆换下&lt;/p&gt;
+&lt;p&gt;第33分钟，塔雷米抢点攻门，皮球击中横梁&lt;/p&gt;
+&lt;p&gt;第42分钟，尼古拉斯-希门尼斯起脚劲射，直接将球踢飞&lt;/p&gt;
+&lt;p&gt;来源：懂球帝头条&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs8/M00/53/26/280x210/crop/-/rBXRn2sxQNuAeLkKAB50GSgOfDQ125.png" alt="半场：利雅得胜利0-1迪拜祈祷，塞尔吉尼奥破门"&gt;&lt;/p&gt;
+&lt;p&gt;北京时间12月28日亚足联冠军精英联赛 联赛阶段 第3轮，利雅得胜利对阵迪拜祈祷。迪拜祈祷塞尔吉尼奥破门。半场战罢，场上比分利雅得胜利 0 - 1 迪拜祈祷。&lt;/p&gt;
+&lt;p&gt;第18分钟，首开记录！ 塞尔吉尼奥兜射破门，迪拜祈祷1-0利雅得胜利&lt;/p&gt;
+&lt;p&gt;双方球员步入赛场，比赛即将打响&lt;/p&gt;
+&lt;p&gt;第9分钟，加布里埃尔-瓦雷塔拼抢犯规，裁判出示黄牌&lt;/p&gt;
+&lt;p&gt;第26分钟，塞尔吉尼奥起脚兜射，皮球偏出底线&lt;/p&gt;
+&lt;p&gt;第28分钟，艾曼-叶海亚拼抢犯规，裁判出示黄牌&lt;/p&gt;
+&lt;p&gt;第29分钟，萨利姆-纳伊迪拉拽犯规，裁判出示黄牌&lt;/p&gt;
+&lt;p&gt;第32分钟，胜利换人调整，科曼被海德尔-阿卜杜勒卡里姆换下&lt;/p&gt;
+&lt;p&gt;第33分钟，塔雷米抢点攻门，皮球击中横梁&lt;/p&gt;
+&lt;p&gt;第42分钟，尼古拉斯-希门尼斯起脚劲射，直接将球踢飞&lt;/p&gt;
+&lt;p&gt;来源：懂球帝头条&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs8/M00/53/26/280x210/crop/-/rBXRn2sxQNuAeLkKAB50GSgOfDQ125.png" medium="image" type="image/png" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs8/M00/53/26/280x210/crop/-/rBXRn2sxQNuAeLkKAB50GSgOfDQ125.png" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs8/M00/53/26/280x210/crop/-/rBXRn2sxQNuAeLkKAB50GSgOfDQ125.png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>孙兴慜首球助洛杉矶FC德比3-0取胜，当选队内最佳瞬间</title>
+      <link>https://www.dongqiudi.com/articles/6788419.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788419.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:48:36 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/D2/280x210/crop/-/rBUBsmsxQU2AFeKaAAE_RVfmgYA560.jpg" alt="孙兴慜首球助洛杉矶FC德比3-0取胜，当选队内最佳瞬间"&gt;&lt;/p&gt;
+&lt;p&gt;据韩国媒体《MyDaily》援引美国职业足球大联盟（MLS）官网消息报道，孙兴慜打入2026赛季联赛首球的洛杉矶德比胜利，被评选为洛杉矶FC本赛季的最佳瞬间。&lt;/p&gt;
+&lt;p&gt;MLS官方于北京时间12月25日在官方网站公布了“2026赛季MLS各队最佳瞬间”。其中，洛杉矶FC的年度最佳瞬间授予了他们在德比战中3-0完胜洛杉矶银河的比赛。&lt;/p&gt;
+&lt;p&gt;MLS官方在介绍这场比赛时表示：“赢得德比战总是意义非凡。在2026年国际足联美加墨世界杯休赛期结束后的首场比赛中，洛杉矶FC在客场3-0击败了洛杉矶银河。丹尼斯-布安加和孙兴慜双双破门，踢出了本赛季最令人印象深刻的比赛之一。”&lt;/p&gt;
+&lt;p&gt;这场比赛于当地时间7月18日在美国加利福尼亚州卡森的尊严健康体育公园进行。上半场，马克-德尔加多先拔头筹，布安加随后点球建功，帮助洛杉矶FC以2-0领先结束半场。&lt;/p&gt;
+&lt;p&gt;下半场第12分钟，孙兴慜为球队锁定第三球。马蒂厄-舒瓦尼埃在中场断球后发动反击，孙兴慜接德尔加多传球，在禁区外起右脚射门得手。这是他在世界杯结束后回归俱乐部的首场比赛，也是他本赛季的MLS首粒进球。&lt;/p&gt;
+&lt;p&gt;这粒进球对孙兴慜而言意义同样特殊。此前他在MLS常规赛前13场比赛中尝试了45次射门却颗粒无收，虽然贡献了9次助攻引领球队进攻，但始终未能打破进球荒。直到这场首次面对洛杉矶银河的德比战，他终于轰入进球，终结了漫长的等待。&lt;/p&gt;
+&lt;p&gt;除了孙兴慜的进球，MLS官方也强调了这场德比大胜的象征意义。作为同处洛杉矶地区的洛杉矶FC与洛杉矶银河之间的对决，这场德比是MLS最具代表性的宿敌之战之一。&lt;/p&gt;
+&lt;p&gt;孙兴慜在赛后曾表示：“德比战总是很特别。我一直渴望参与这场比赛，并渴望赢得胜利，而我们做到了。回归后能取得进球并零封取胜，这对下半赛季的信心会有很大帮助。”&lt;/p&gt;
+&lt;p&gt;来源：懂球帝头条&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/60/D2/280x210/crop/-/rBUBsmsxQU2AFeKaAAE_RVfmgYA560.jpg" alt="孙兴慜首球助洛杉矶FC德比3-0取胜，当选队内最佳瞬间"&gt;&lt;/p&gt;
+&lt;p&gt;据韩国媒体《MyDaily》援引美国职业足球大联盟（MLS）官网消息报道，孙兴慜打入2026赛季联赛首球的洛杉矶德比胜利，被评选为洛杉矶FC本赛季的最佳瞬间。&lt;/p&gt;
+&lt;p&gt;MLS官方于北京时间12月25日在官方网站公布了“2026赛季MLS各队最佳瞬间”。其中，洛杉矶FC的年度最佳瞬间授予了他们在德比战中3-0完胜洛杉矶银河的比赛。&lt;/p&gt;
+&lt;p&gt;MLS官方在介绍这场比赛时表示：“赢得德比战总是意义非凡。在2026年国际足联美加墨世界杯休赛期结束后的首场比赛中，洛杉矶FC在客场3-0击败了洛杉矶银河。丹尼斯-布安加和孙兴慜双双破门，踢出了本赛季最令人印象深刻的比赛之一。”&lt;/p&gt;
+&lt;p&gt;这场比赛于当地时间7月18日在美国加利福尼亚州卡森的尊严健康体育公园进行。上半场，马克-德尔加多先拔头筹，布安加随后点球建功，帮助洛杉矶FC以2-0领先结束半场。&lt;/p&gt;
+&lt;p&gt;下半场第12分钟，孙兴慜为球队锁定第三球。马蒂厄-舒瓦尼埃在中场断球后发动反击，孙兴慜接德尔加多传球，在禁区外起右脚射门得手。这是他在世界杯结束后回归俱乐部的首场比赛，也是他本赛季的MLS首粒进球。&lt;/p&gt;
+&lt;p&gt;这粒进球对孙兴慜而言意义同样特殊。此前他在MLS常规赛前13场比赛中尝试了45次射门却颗粒无收，虽然贡献了9次助攻引领球队进攻，但始终未能打破进球荒。直到这场首次面对洛杉矶银河的德比战，他终于轰入进球，终结了漫长的等待。&lt;/p&gt;
+&lt;p&gt;除了孙兴慜的进球，MLS官方也强调了这场德比大胜的象征意义。作为同处洛杉矶地区的洛杉矶FC与洛杉矶银河之间的对决，这场德比是MLS最具代表性的宿敌之战之一。&lt;/p&gt;
+&lt;p&gt;孙兴慜在赛后曾表示：“德比战总是很特别。我一直渴望参与这场比赛，并渴望赢得胜利，而我们做到了。回归后能取得进球并零封取胜，这对下半赛季的信心会有很大帮助。”&lt;/p&gt;
+&lt;p&gt;来源：懂球帝头条&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/60/D2/280x210/crop/-/rBUBsmsxQU2AFeKaAAE_RVfmgYA560.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/60/D2/280x210/crop/-/rBUBsmsxQU2AFeKaAAE_RVfmgYA560.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/D2/280x210/crop/-/rBUBsmsxQU2AFeKaAAE_RVfmgYA560.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>若昂-佩德罗戴帽助切尔西3-1考文垂，获评全场最高9分</title>
+      <link>https://www.dongqiudi.com/articles/6788403.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788403.html</guid>
+      <pubDate>Mon, 28 Dec 2026 00:41:16 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F4/0D/280x210/crop/-/rBUC6GsxP6iAFFkEAAIyLmzA3aA792.jpg" alt="若昂-佩德罗戴帽助切尔西3-1考文垂，获评全场最高9分"&gt;&lt;/p&gt;
+&lt;p&gt;据Goal报道，在切尔西客场3-1击败考文垂的英超比赛中，若昂-佩德罗上演帽子戏法，展现出了极高的进攻效率。这名巴西前锋的三个进球也体现出球队在哈维-阿隆索执教下的战术进步。尽管考文垂在比赛末段扳回一城，但考文垂主帅兰帕德的球队整场都未能找到应对之策。&lt;/p&gt;
+&lt;p&gt;切尔西在这场比赛中展现出明显的实力优势。哈维-阿隆索的战术部署精准奏效，球队控球率高达72%，让考文垂很难摸到球权。第7分钟，古斯托送出助攻，若昂-佩德罗首开纪录。切尔西依靠边后卫内收和纵向传球打乱对手的三中卫防线，整个上半场都牢牢掌控局面。&lt;/p&gt;
+&lt;p&gt;下半场，若昂-佩德罗在第56分钟和第62分钟连入两球，分别接到了“JP摩根”组合另外两名成员帕尔默和摩根-罗杰斯的助攻，彻底杀死比赛悬念。第76分钟，切尔西防线短暂走神，梅森-克拉克为考文垂扳回一球。全场预期进球方面，切尔西为2.063，考文垂为1.35，切尔西更好地把握住了关键机会，带走三分。&lt;/p&gt;
+&lt;p&gt;达米安-马丁内斯：7分&lt;/p&gt;
+&lt;p&gt;这位阿根廷门将大部分时间无所事事，但在需要他站出来时保持了专注，全场完成3次扑救。考文垂最后时刻的进球主要源于后防线站位停滞，他对此无能为力。他的出球能力也帮助切尔西保持了控球权。&lt;/p&gt;
+&lt;p&gt;他在右路持续保持活跃，第7分钟助攻球队首开纪录。他几乎起到了额外组织核心的作用，经常在考文垂翼卫身后找到空当。在大量奔跑消耗体能后，他在第75分钟被韦斯利-福法纳换下。&lt;/p&gt;
+&lt;p&gt;法国中卫在空中对抗中占据统治地位，在限制西迪基-谢里夫的身体威胁方面发挥了关键作用。尽管球队丢了一球，但他的选位化解了多次潜在险情，并完成了不少解围和拦截。&lt;/p&gt;
+&lt;p&gt;这位年轻后卫在这个体系里显得非常适应，展现出了超越年龄的成熟度，为切尔西的防线稳固做出了贡献。&lt;/p&gt;
+&lt;p&gt;查瓦里亚为防线带来了稳定性，冷静应对了考文垂为数不多的反击。他赢下了大部分地面对抗，并严格保持高位防线，帮助球队把阵型压在考文垂半场。&lt;/p&gt;
+&lt;p&gt;作为经验丰富的拖后中场，亨德森高效地梳理球权，并在防守转换时做好覆盖。他的任务更多是维持哈维-阿隆索体系的平衡，而不是追求个人亮眼表现。比赛末段，巴伦廷-巴尔科替补换下他。&lt;/p&gt;
+&lt;p&gt;佩戴队长袖标的凯塞多是球队的引擎。他完成了大量传球，并在反抢阶段对快速夺回球权起到了决定性作用。第75分钟，他被拉维亚换下以补充体能。&lt;/p&gt;
+&lt;p&gt;佩德罗-内托凭借爆发力和突破迫使考文垂的三中卫防线后撤，为队友拉开了更多空间。虽然没有进球，但他在边路的威胁对于牵制对手防守至关重要。&lt;/p&gt;
+&lt;p&gt;作为球队主要的进攻创造者，帕尔默在第56分钟助攻若昂-佩德罗打入第二球。他的视野和在两线之间的活动能力迫使考文垂中场不断回防。补时阶段，他被热奥瓦尼-昆达换下休息。&lt;/p&gt;
+&lt;p&gt;他在进攻三区表现出色，第62分钟助攻若昂-佩德罗打入球队第三球。他和若昂-佩德罗之间的默契近乎直觉，强壮的身体也给考文垂后卫制造了很大麻烦。&lt;/p&gt;
+&lt;p&gt;毫无疑问的全场最佳球员。他在第7、56和62分钟完成帽子戏法，首开纪录展现门前嗅觉，随后两球则体现出冷静的终结能力。这名现代型前锋拿出了全面的表现，既能回撤参与组织，也能在恰当时机杀入禁区。&lt;/p&gt;
+&lt;p&gt;第66分钟换下戴帽的若昂-佩德罗，为球队提供了不同的支点选择，但在比赛尾声未能展现出同样的门前效率。&lt;/p&gt;
+&lt;p&gt;韦斯利-福法纳：5分&lt;/p&gt;
+&lt;p&gt;第75分钟替补古斯托登场，但他刚上场不久，切尔西就丢了一球。&lt;/p&gt;
+&lt;p&gt;第75分钟换下凯塞多，处理球简洁稳健，帮助球队平稳度过比赛剩余时间。&lt;/p&gt;
+&lt;p&gt;巴伦廷-巴尔科：无评分&lt;/p&gt;
+&lt;p&gt;第93分钟换下亨德森，出场时间太短，未能对比赛产生实质影响。&lt;/p&gt;
+&lt;p&gt;热奥瓦尼-昆达：无评分&lt;/p&gt;
+&lt;p&gt;第93分钟换下帕尔默，没有足够时间影响比赛走势。&lt;/p&gt;
+&lt;p&gt;在与昔日对手兰帕德的战术较量中，哈维-阿隆索取得了压倒性胜利。他的体系在半空间制造了人数优势，考文垂完全无力应对。他安排若昂-佩德罗在灵活的进攻三人组中出战，也收获了帽子戏法的回报。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F4/0D/280x210/crop/-/rBUC6GsxP6iAFFkEAAIyLmzA3aA792.jpg" alt="若昂-佩德罗戴帽助切尔西3-1考文垂，获评全场最高9分"&gt;&lt;/p&gt;
+&lt;p&gt;据Goal报道，在切尔西客场3-1击败考文垂的英超比赛中，若昂-佩德罗上演帽子戏法，展现出了极高的进攻效率。这名巴西前锋的三个进球也体现出球队在哈维-阿隆索执教下的战术进步。尽管考文垂在比赛末段扳回一城，但考文垂主帅兰帕德的球队整场都未能找到应对之策。&lt;/p&gt;
+&lt;p&gt;切尔西在这场比赛中展现出明显的实力优势。哈维-阿隆索的战术部署精准奏效，球队控球率高达72%，让考文垂很难摸到球权。第7分钟，古斯托送出助攻，若昂-佩德罗首开纪录。切尔西依靠边后卫内收和纵向传球打乱对手的三中卫防线，整个上半场都牢牢掌控局面。&lt;/p&gt;
+&lt;p&gt;下半场，若昂-佩德罗在第56分钟和第62分钟连入两球，分别接到了“JP摩根”组合另外两名成员帕尔默和摩根-罗杰斯的助攻，彻底杀死比赛悬念。第76分钟，切尔西防线短暂走神，梅森-克拉克为考文垂扳回一球。全场预期进球方面，切尔西为2.063，考文垂为1.35，切尔西更好地把握住了关键机会，带走三分。&lt;/p&gt;
+&lt;p&gt;达米安-马丁内斯：7分&lt;/p&gt;
+&lt;p&gt;这位阿根廷门将大部分时间无所事事，但在需要他站出来时保持了专注，全场完成3次扑救。考文垂最后时刻的进球主要源于后防线站位停滞，他对此无能为力。他的出球能力也帮助切尔西保持了控球权。&lt;/p&gt;
+&lt;p&gt;他在右路持续保持活跃，第7分钟助攻球队首开纪录。他几乎起到了额外组织核心的作用，经常在考文垂翼卫身后找到空当。在大量奔跑消耗体能后，他在第75分钟被韦斯利-福法纳换下。&lt;/p&gt;
+&lt;p&gt;法国中卫在空中对抗中占据统治地位，在限制西迪基-谢里夫的身体威胁方面发挥了关键作用。尽管球队丢了一球，但他的选位化解了多次潜在险情，并完成了不少解围和拦截。&lt;/p&gt;
+&lt;p&gt;这位年轻后卫在这个体系里显得非常适应，展现出了超越年龄的成熟度，为切尔西的防线稳固做出了贡献。&lt;/p&gt;
+&lt;p&gt;查瓦里亚为防线带来了稳定性，冷静应对了考文垂为数不多的反击。他赢下了大部分地面对抗，并严格保持高位防线，帮助球队把阵型压在考文垂半场。&lt;/p&gt;
+&lt;p&gt;作为经验丰富的拖后中场，亨德森高效地梳理球权，并在防守转换时做好覆盖。他的任务更多是维持哈维-阿隆索体系的平衡，而不是追求个人亮眼表现。比赛末段，巴伦廷-巴尔科替补换下他。&lt;/p&gt;
+&lt;p&gt;佩戴队长袖标的凯塞多是球队的引擎。他完成了大量传球，并在反抢阶段对快速夺回球权起到了决定性作用。第75分钟，他被拉维亚换下以补充体能。&lt;/p&gt;
+&lt;p&gt;佩德罗-内托凭借爆发力和突破迫使考文垂的三中卫防线后撤，为队友拉开了更多空间。虽然没有进球，但他在边路的威胁对于牵制对手防守至关重要。&lt;/p&gt;
+&lt;p&gt;作为球队主要的进攻创造者，帕尔默在第56分钟助攻若昂-佩德罗打入第二球。他的视野和在两线之间的活动能力迫使考文垂中场不断回防。补时阶段，他被热奥瓦尼-昆达换下休息。&lt;/p&gt;
+&lt;p&gt;他在进攻三区表现出色，第62分钟助攻若昂-佩德罗打入球队第三球。他和若昂-佩德罗之间的默契近乎直觉，强壮的身体也给考文垂后卫制造了很大麻烦。&lt;/p&gt;
+&lt;p&gt;毫无疑问的全场最佳球员。他在第7、56和62分钟完成帽子戏法，首开纪录展现门前嗅觉，随后两球则体现出冷静的终结能力。这名现代型前锋拿出了全面的表现，既能回撤参与组织，也能在恰当时机杀入禁区。&lt;/p&gt;
+&lt;p&gt;第66分钟换下戴帽的若昂-佩德罗，为球队提供了不同的支点选择，但在比赛尾声未能展现出同样的门前效率。&lt;/p&gt;
+&lt;p&gt;韦斯利-福法纳：5分&lt;/p&gt;
+&lt;p&gt;第75分钟替补古斯托登场，但他刚上场不久，切尔西就丢了一球。&lt;/p&gt;
+&lt;p&gt;第75分钟换下凯塞多，处理球简洁稳健，帮助球队平稳度过比赛剩余时间。&lt;/p&gt;
+&lt;p&gt;巴伦廷-巴尔科：无评分&lt;/p&gt;
+&lt;p&gt;第93分钟换下亨德森，出场时间太短，未能对比赛产生实质影响。&lt;/p&gt;
+&lt;p&gt;热奥瓦尼-昆达：无评分&lt;/p&gt;
+&lt;p&gt;第93分钟换下帕尔默，没有足够时间影响比赛走势。&lt;/p&gt;
+&lt;p&gt;在与昔日对手兰帕德的战术较量中，哈维-阿隆索取得了压倒性胜利。他的体系在半空间制造了人数优势，考文垂完全无力应对。他安排若昂-佩德罗在灵活的进攻三人组中出战，也收获了帽子戏法的回报。&lt;/p&gt;
+&lt;p&gt;来源：懂球帝英超&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/0D/280x210/crop/-/rBUC6GsxP6iAFFkEAAIyLmzA3aA792.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/0D/280x210/crop/-/rBUC6GsxP6iAFFkEAAIyLmzA3aA792.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F4/0D/280x210/crop/-/rBUC6GsxP6iAFFkEAAIyLmzA3aA792.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>剑南春｜切尔西3-1考文垂，若昂-佩德罗戴帽后伤退，大马丁神扑</title>
+      <link>https://www.dongqiudi.com/articles/6788268.html</link>
+      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788268.html</guid>
+      <pubDate>Sun, 27 Dec 2026 23:55:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs8/M00/53/0B/280x210/crop/-/rBXRn2sxMRqARKrSAApvxVrM-DQ204.jpg" alt="剑南春｜切尔西3-1考文垂，若昂-佩德罗戴帽后伤退，大马丁神扑"&gt;&lt;/p&gt;
+&lt;p&gt;北京时间12月27日22:00，英超第17轮继续进行，切尔西做客考文垂建筑协会竞技场挑战考文垂，本场主裁判为法拉伊-哈勒姆。上半场，古斯托助攻若昂-佩德罗破门。下半场，大马丁献神扑，帕尔默、罗杰斯送助攻，若昂-佩德罗再入两球戴帽后伤退，梅森-克拉克扳回一城。最终，切尔西3-1客胜考文垂。&lt;/p&gt;
+&lt;p&gt;第7分钟，古斯托传中，若昂-佩德罗轻松推射破门，切尔西1-0领先&lt;/p&gt;
+&lt;p&gt;第56分钟，梦幻配合传进球门！帕尔默传中，若昂-佩德罗双响，切尔西2-0领先&lt;/p&gt;
+&lt;p&gt;第62分钟，若昂-佩德罗完成帽子戏法，对镜头高呼I&amp;#x27;m back！切尔西3-0领先&lt;/p&gt;
+&lt;p&gt;第76分钟，梅森-克拉克破门，经VAR检查进球有效，切尔西3-1&lt;/p&gt;
+&lt;p&gt;双方球员步入球场，比赛即将打响&lt;/p&gt;
+&lt;p&gt;第5分钟，拉克鲁瓦后场传球失误，格博霍迎球打门被扑&lt;/p&gt;
+&lt;p&gt;第5分钟，坂元达裕禁区内倒地，主裁判未予判罚&lt;/p&gt;
+&lt;p&gt;第20分钟，查瓦里亚前场断球，内托扣过防守打门被挡&lt;/p&gt;
+&lt;p&gt;第24分钟，若昂-佩德罗与阿梅尔互相推搡，主裁判上前警告&lt;/p&gt;
+&lt;p&gt;第29分钟，凯塞多回传失误，西迪基-谢里夫造角球&lt;/p&gt;
+&lt;p&gt;第35分钟，罗杰斯前场带球被断，内托回防完成抢断&lt;/p&gt;
+&lt;p&gt;第38分钟，帕尔默造定位球，随后罗杰斯战术定位球回传被破坏&lt;/p&gt;
+&lt;p&gt;第43分钟，罗杰斯头球回传失误，随后考文垂传中被没收&lt;/p&gt;
+&lt;p&gt;第47分钟，罗杰斯险些自摆乌龙，大马丁献神扑&lt;/p&gt;
+&lt;p&gt;第50分钟，古斯托假摔，被出示黄牌&lt;/p&gt;
+&lt;p&gt;第54分钟，西迪基-谢里夫投诉拉克鲁瓦手球，主裁判未予理睬&lt;/p&gt;
+&lt;p&gt;第65分钟，若昂-佩德罗戴帽后腿部有些不适，被维尔贝克换下&lt;/p&gt;
+&lt;p&gt;第84分钟，亨德森挑传，内托突入禁区打门踢高&lt;/p&gt;
+&lt;p&gt;第89分钟，考文垂威胁传中，坂元达裕球停大了&lt;/p&gt;
+&lt;p&gt;第90分钟，拉维亚丢球后回追犯规，被出示黄牌&lt;/p&gt;
+&lt;p&gt;来源：懂球帝头条&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs8/M00/53/0B/280x210/crop/-/rBXRn2sxMRqARKrSAApvxVrM-DQ204.jpg" alt="剑南春｜切尔西3-1考文垂，若昂-佩德罗戴帽后伤退，大马丁神扑"&gt;&lt;/p&gt;
+&lt;p&gt;北京时间12月27日22:00，英超第17轮继续进行，切尔西做客考文垂建筑协会竞技场挑战考文垂，本场主裁判为法拉伊-哈勒姆。上半场，古斯托助攻若昂-佩德罗破门。下半场，大马丁献神扑，帕尔默、罗杰斯送助攻，若昂-佩德罗再入两球戴帽后伤退，梅森-克拉克扳回一城。最终，切尔西3-1客胜考文垂。&lt;/p&gt;
+&lt;p&gt;第7分钟，古斯托传中，若昂-佩德罗轻松推射破门，切尔西1-0领先&lt;/p&gt;
+&lt;p&gt;第56分钟，梦幻配合传进球门！帕尔默传中，若昂-佩德罗双响，切尔西2-0领先&lt;/p&gt;
+&lt;p&gt;第62分钟，若昂-佩德罗完成帽子戏法，对镜头高呼I&amp;#x27;m back！切尔西3-0领先&lt;/p&gt;
+&lt;p&gt;第76分钟，梅森-克拉克破门，经VAR检查进球有效，切尔西3-1&lt;/p&gt;
+&lt;p&gt;双方球员步入球场，比赛即将打响&lt;/p&gt;
+&lt;p&gt;第5分钟，拉克鲁瓦后场传球失误，格博霍迎球打门被扑&lt;/p&gt;
+&lt;p&gt;第5分钟，坂元达裕禁区内倒地，主裁判未予判罚&lt;/p&gt;
+&lt;p&gt;第20分钟，查瓦里亚前场断球，内托扣过防守打门被挡&lt;/p&gt;
+&lt;p&gt;第24分钟，若昂-佩德罗与阿梅尔互相推搡，主裁判上前警告&lt;/p&gt;
+&lt;p&gt;第29分钟，凯塞多回传失误，西迪基-谢里夫造角球&lt;/p&gt;
+&lt;p&gt;第35分钟，罗杰斯前场带球被断，内托回防完成抢断&lt;/p&gt;
+&lt;p&gt;第38分钟，帕尔默造定位球，随后罗杰斯战术定位球回传被破坏&lt;/p&gt;
+&lt;p&gt;第43分钟，罗杰斯头球回传失误，随后考文垂传中被没收&lt;/p&gt;
+&lt;p&gt;第47分钟，罗杰斯险些自摆乌龙，大马丁献神扑&lt;/p&gt;
+&lt;p&gt;第50分钟，古斯托假摔，被出示黄牌&lt;/p&gt;
+&lt;p&gt;第54分钟，西迪基-谢里夫投诉拉克鲁瓦手球，主裁判未予理睬&lt;/p&gt;
+&lt;p&gt;第65分钟，若昂-佩德罗戴帽后腿部有些不适，被维尔贝克换下&lt;/p&gt;
+&lt;p&gt;第84分钟，亨德森挑传，内托突入禁区打门踢高&lt;/p&gt;
+&lt;p&gt;第89分钟，考文垂威胁传中，坂元达裕球停大了&lt;/p&gt;
+&lt;p&gt;第90分钟，拉维亚丢球后回追犯规，被出示黄牌&lt;/p&gt;
+&lt;p&gt;来源：懂球帝头条&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://bdimg7.qunliao.info/fastdfs8/M00/53/0B/280x210/crop/-/rBXRn2sxMRqARKrSAApvxVrM-DQ204.jpg" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs8/M00/53/0B/280x210/crop/-/rBXRn2sxMRqARKrSAApvxVrM-DQ204.jpg" />
+      <enclosure url="https://bdimg7.qunliao.info/fastdfs8/M00/53/0B/280x210/crop/-/rBXRn2sxMRqARKrSAApvxVrM-DQ204.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>五大联赛射门至少20次的球员中，若佩转化率仅次于拉菲尼亚</title>
+      <link>https://m.hupu.com/bbs/644971807</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971807</guid>
+      <pubDate>Sun, 27 Dec 2026 16:50:53 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/ac5e1f4091da4941996fad74dd711851_w_360_h_360_.png?x-oss-process=image/format,png" alt="五大联赛射门至少20次的球员中，若佩转化率仅次于拉菲尼亚"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，切尔西客场对阵考文垂，若昂-佩德罗上演帽子戏法，个人本赛季英超进球数来到8球。&lt;/p&gt;
+&lt;p&gt;据Opta统计，本赛季欧洲五大联赛共有331名球员在联赛中完成至少20次射门，其中若昂-佩德罗以38%的射门转化率排名第二，仅次于巴西同胞拉菲尼亚。&lt;/p&gt;
+&lt;p&gt;若昂-佩德罗本赛季在英超21次射门打进8球，而排名榜首的拉菲尼亚则在西甲57次射门打进24球，射门转化率高达42%。&lt;/p&gt;
+&lt;p&gt;评论区开荒，我辈义不容辞&lt;/p&gt;
 &lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/24f46fe2007d44048c31810597029c76_w_800_h_553_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/24f46fe2007d44048c31810597029c76_w_800_h_553_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/24f46fe2007d44048c31810597029c76_w_800_h_553_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>考文垂城 v 切尔西：英超联赛 - 直播</title>
-      <link>https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live</link>
-      <guid isPermaLink="true">https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live</guid>
-      <pubDate>Sun, 27 Dec 2026 13:53:55 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/e747b284fee8188b21a1f329af54fd6b5e7c625a/752_0_4560_3648/master/4560.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=f50492e35d736c867d7c313288b6e8c8" alt="考文垂城 v 切尔西：英超联赛 - 直播"&gt;&lt;/p&gt;
-&lt;p&gt;⚽️ 格林尼治标准时间下午 2 点开球后的英超联赛更新 ⚽️ 英超联赛积分表 |最佳射手 |考文垂队主帅迈克尔·弗兰克·兰帕德也在赛前发表了讲话。鲁多尼的肩膀受到了撞击，但他的身体状况足以胜任替补席：鲁多尼在夏天接受了肩膀手术，他在伯恩茅斯的比赛中受到了很大的伤害，这让他受到了一些骨头瘀伤。不幸的是他无法开始。这对我们来说是一种损失。总是有一种情感依恋[面对切尔&lt;/p&gt;
-&lt;p&gt;原标题：Coventry City v Chelsea: Premier League – live&lt;/p&gt;
-&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://i.guim.co.uk/img/media/e747b284fee8188b21a1f329af54fd6b5e7c625a/752_0_4560_3648/master/4560.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f50492e35d736c867d7c313288b6e8c8" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://i.guim.co.uk/img/media/e747b284fee8188b21a1f329af54fd6b5e7c625a/752_0_4560_3648/master/4560.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f50492e35d736c867d7c313288b6e8c8" />
-      <enclosure url="https://i.guim.co.uk/img/media/e747b284fee8188b21a1f329af54fd6b5e7c625a/752_0_4560_3648/master/4560.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f50492e35d736c867d7c313288b6e8c8" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>卡萨诺：迈尼昂赛后发言不妥，只会毁了卡克雷和裁判</title>
-      <link>https://www.dongqiudi.com/articles/6788027.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788027.html</guid>
-      <pubDate>Sun, 27 Dec 2026 21:44:18 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/5D/6E/280x210/crop/-/rBUBsmsm3puALvi_AAJjTJNMar0889.jpg" alt="卡萨诺：迈尼昂赛后发言不妥，只会毁了卡克雷和裁判"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝国际&lt;/p&gt;</description>
-      <category>比赛</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/5D/6E/280x210/crop/-/rBUBsmsm3puALvi_AAJjTJNMar0889.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/5D/6E/280x210/crop/-/rBUBsmsm3puALvi_AAJjTJNMar0889.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/5D/6E/280x210/crop/-/rBUBsmsm3puALvi_AAJjTJNMar0889.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>利物浦主帅伊劳拉赛后理论未受罚，凯尔凯兹将停赛</title>
-      <link>https://www.dongqiudi.com/articles/6788024.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6788024.html</guid>
-      <pubDate>Sun, 27 Dec 2026 21:39:08 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/F9/280x210/crop/-/rBUC6GsxFOyAWkYmAAHpeHtT1Jo514.jpg" alt="利物浦主帅伊劳拉赛后理论未受罚，凯尔凯兹将停赛"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝国际&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/F9/280x210/crop/-/rBUC6GsxFOyAWkYmAAHpeHtT1Jo514.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/F9/280x210/crop/-/rBUC6GsxFOyAWkYmAAHpeHtT1Jo514.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/F9/280x210/crop/-/rBUC6GsxFOyAWkYmAAHpeHtT1Jo514.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>阿隆索：若佩回归很重要，他与帕尔默&amp;罗杰斯配合让球队受益</title>
-      <link>https://m.hupu.com/bbs/644966802</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644966802</guid>
-      <pubDate>Sun, 27 Dec 2026 13:25:25 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/18790f4e396b40b0b802a002ff2576bb_w_1200_h_675_.png?x-oss-process=image/format,png" alt="阿隆索：若佩回归很重要，他与帕尔默&amp;amp;罗杰斯配合让球队受益"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 英超切尔西客场对阵考文垂的比赛前，切尔西主帅哈维-阿隆索接受了媒体采访，谈到了球队输给阿斯顿维拉后的调整以及若昂-佩德罗的回归。 输给维拉后，希望球队作出怎样的回应？ “我们需要在各个方面作出回应。我们知道英超的每一场比赛都很艰难，考文垂是升班马也不例外。他们踢得很拼，表现也很出色，所以我们必须拿出最佳状态。” 谈若昂-佩德罗重返首发 “若昂的回归对我们很重要。我们知道，当若昂、科尔和摩根之间能够形成默契配合时，整支球队都会从中受益。当然，我们还有很多其他事情需要做好，但若昂能够回来确实是一件好事。” 拉克鲁瓦的回归能否让防线更加稳固？ “保持防守的稳定性需要全队共同努力，这也是我们需要共同实现的目标。毫无疑问，我们在这方面还可以做得更好。” 谈考文垂 “他们的主场战斗力非常强，赢下了大部分主场比赛。我们知道，想要在这里有所收获，就必须保持足够的竞争力和耐心。” 来源：BBC&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/18790f4e396b40b0b802a002ff2576bb_w_1200_h_675_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/18790f4e396b40b0b802a002ff2576bb_w_1200_h_675_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/18790f4e396b40b0b802a002ff2576bb_w_1200_h_675_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>兰帕德：不能让0-6维拉定义整个赛季，很自豪执教考文垂百场</title>
-      <link>https://m.hupu.com/bbs/644965795</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644965795</guid>
-      <pubDate>Sun, 27 Dec 2026 13:16:21 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/b67119d1c2814dc1ae36f13f65850772_w_1200_h_880_.png?x-oss-process=image/format,png" alt="兰帕德：不能让0-6维拉定义整个赛季，很自豪执教考文垂百场"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 考文垂主帅兰帕德在本轮比赛的官方场刊中撰文，回顾了此前主场0-6惨败阿斯顿维拉的比赛，以及球队随后客场战平伯恩茅斯的表现，同时也谈到了自己执教考文垂迎来百场里程碑的感受。 兰帕德写道：“上一次在这座球场比赛时，我们的对手是阿斯顿维拉。最后20分钟，我们彻底崩盘了，而面对维拉这样一支在英超站稳脚跟、拥有众多优秀球员的球队，他们自然不会放过这样的机会。这个比分确实很难看，也让人很不好受。但你不能让一场比赛定义自己，更不能让它定义你的整个赛季。你必须清楚接下来该怎么做，并作出回应。” “上周对阵伯恩茅斯时，我们就作出了积极的回应，拿到了非常宝贵的1分。那场比赛也是我执教考文垂的第100场比赛，能够迎来这一里程碑，我感到非常自豪。在所有人的共同努力下，与我执教的第一场比赛相比，球队已经取得了巨大的进步。我期待着未来能和大家一起享受更多美好的时刻。” 来源：天空体育&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/b67119d1c2814dc1ae36f13f65850772_w_1200_h_880_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/b67119d1c2814dc1ae36f13f65850772_w_1200_h_880_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/b67119d1c2814dc1ae36f13f65850772_w_1200_h_880_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>兰帕德：切尔西永远在我心中特别，感激球迷但我得做好工作</title>
-      <link>https://m.hupu.com/bbs/644965662</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644965662</guid>
-      <pubDate>Sun, 27 Dec 2026 13:13:23 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/e2394aa6e837458b87cd8f79277a9b81_w_680_h_453_.png?x-oss-process=image/format,png" alt="兰帕德：切尔西永远在我心中特别，感激球迷但我得做好工作"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 考文垂主教练兰帕德在对阵老东家切尔西的赛前接受多家媒体瞬采。 兰帕德在谈到杰克-鲁多尼为何坐在替补席上时表示：“这对我们来说是个损失。他夏天刚做过肩部手术，在对阵伯恩茅斯的比赛中，他的肩膀又受到重重一击，导致骨挫伤。很遗憾，他无法首发出场。” 在被问及对阵伯恩茅斯的表现是否让他相信考文垂能够击败切尔西时，他说： “我们展现出了很强的韧性。如果我们能保持这种韧性和精神面貌，我相信我们有能力给任何对手制造麻烦。” 在被问及随着时间推移，面对老东家切尔西是否会变得更容易时，他回答道： “那种情感纽带始终存在。从人员构成来看，现在的切尔西已经大不相同了。切尔西是我生命中非常重要的一部分，这一点永远不会改变。我很感激球迷们，但我现在有自己的职责，今天我会尽我所能去完成好这份工作。” 来源：BBC&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/e2394aa6e837458b87cd8f79277a9b81_w_680_h_453_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/e2394aa6e837458b87cd8f79277a9b81_w_680_h_453_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/e2394aa6e837458b87cd8f79277a9b81_w_680_h_453_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>英超公布水晶宫vs阿森纳裁判名单，蒂尔尼担任主裁</title>
-      <link>https://m.hupu.com/bbs/644964981</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644964981</guid>
-      <pubDate>Sun, 27 Dec 2026 13:00:20 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/073ac60d1799a625f9764f211f11acb6_w_901_h_676_.png?x-oss-process=image/format,png" alt="英超公布水晶宫vs阿森纳裁判名单，蒂尔尼担任主裁"&gt;&lt;/p&gt;
-&lt;p&gt;北京时间12月28日3点00分，英超第 17 轮，水晶宫主场对阵阿森纳。赛前，英超官方公布了本场比赛的裁判名单。 主裁判：保罗·蒂尔尼（英格兰籍） 助理裁判：Ian Hussin、Blake Antrobus VAR：John Brooks 助理 VAR：Edward Smart 第四官员：Tony Harrington 蒂尔尼本赛季已执法 12 场比赛，共出示 47 张黄牌、1 张红牌，判罚 1 个点球。 他上一次执法水晶宫的比赛是 2026 年 10 月 25 日的英超第8轮，当时水晶宫 0-2 纽卡斯尔联。 他上一次执法阿森纳的比赛是 2026 年 10 月 10 日的英超第6轮，当时阿森纳 2-1 利兹联。 来源：虎扑&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/073ac60d1799a625f9764f211f11acb6_w_901_h_676_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/073ac60d1799a625f9764f211f11acb6_w_901_h_676_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/073ac60d1799a625f9764f211f11acb6_w_901_h_676_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>剑南春首发-考文垂vs切尔西：帕尔默、罗杰斯、凯塞多出战</title>
-      <link>https://m.hupu.com/bbs/644964847</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644964847</guid>
-      <pubDate>Sun, 27 Dec 2026 12:55:06 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i11.hoopchina.com.cn/news-editor/7fa6a033aa68706d483cf3eecc4f0c4d_w_1917_h_1078_.png?x-oss-process=image/format,png" alt="剑南春首发-考文垂vs切尔西：帕尔默、罗杰斯、凯塞多出战"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 北京时间22：00，英超第17轮将开战，切尔西客场迎战考文垂。 赛前，双方公布了首发阵容。 考文垂首发：19 - 拉什沃思、2 - 平诺克、4 - 波比-托马斯、12 - 姆富尼、24 - 阿门达、27 - 范埃韦克、29 - 维克托-托尔普、38 - 哈默、7 - 坂元达裕、34 - 扬-格博霍、49 - 谢里夫 考文垂替补：25 - 本特利、3 - 达席尔瓦、5 - 鲁多尼、6 - 格莱姆斯、8 - 伊伦基、10 - 梅森 - 克拉克、16 - 奥涅卡、22 - 拉蒂博迪耶尔、23 - 托马斯 - 阿桑特 切尔西首发：1 - 达米安-马丁内斯、5 - 拉克鲁瓦、27 - 古斯托、29 - 查瓦里亚、34 - 阿昌庞、10 - 帕尔默、14 - 亨德森、17 - 摩根-罗杰斯、25 - 凯塞多、7 - 佩德罗-内托、9 - 若昂-佩德罗 切尔西替补：39 - 彭德斯、3 - 福法纳、4 - 巴尔科、45 - 拉维亚、31 - 沃森、23 - 昆达、41 - 埃斯特旺、11 - 吉滕斯、18 - 维尔贝克 来源：X&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://i11.hoopchina.com.cn/news-editor/7fa6a033aa68706d483cf3eecc4f0c4d_w_1917_h_1078_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i11.hoopchina.com.cn/news-editor/7fa6a033aa68706d483cf3eecc4f0c4d_w_1917_h_1078_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i11.hoopchina.com.cn/news-editor/7fa6a033aa68706d483cf3eecc4f0c4d_w_1917_h_1078_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>太阳报：警方增派警力监控曼联球迷，担心球迷再度拖延比赛</title>
-      <link>https://m.hupu.com/bbs/644964657</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644964657</guid>
-      <pubDate>Sun, 27 Dec 2026 12:48:37 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/e7094019c43c4497b674274347df689e_w_1178_h_716_.png?x-oss-process=image/format,png" alt="太阳报：警方增派警力监控曼联球迷，担心球迷再度拖延比赛"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 据《太阳报》报道，警方增派警力应对曼联球迷抗议。警方正在监控球迷社群，担心情绪不满的曼联球迷再度采取行动，拖延比赛。 警方今日持续关注各个球迷群组，担心不满的曼联球迷会尝试阻拦诺丁汉森林的球队大巴抵达老特拉福德。 本月早些时候，约200名球迷在曼联对阵考文垂城的赛前，堵住球队大巴、使其无法离开训练基地，导致开球时间推迟90分钟。 本场比赛原定当地时间下午4:30开球，警方已经做好预案，防范任何扰乱赛事的举动。有传言称球迷计划拦截森林队大巴。 另外，五支曼联球迷组织正在发起 “全球绿金日” 活动，以此表达对格雷泽家族以及俱乐部所有者吉姆-拉特克利夫爵士的反对。 大曼彻斯特警方确认，将在老特拉福德增派警力资源，避免 12 月 5 日对阵考文垂一役的混乱场面重演。 大曼彻斯特警方表示：“周日的曼联主场对阵诺丁汉森林的比赛，我们会部署额外警力，保障到场球迷安全。 执勤警员将为前往观赛的球迷提供协助，同时随时应对可能出现的抗议活动。” 声明同时说明，警方尚未收到在球场外举行示威的提前报备：“截至目前，没有组织者主动告知警方周日计划在球场外举行公开抗议。” 虽然警方预判老特拉福德外围不会爆发大规模骚乱，但鉴于近期接连出现抗议事件，高级警官仍保持高度戒备。 助理首席警司里克-杰克逊称：“足球大赛安保是我们日常工作的重要一环，我们持续研判情报与公共安全风险。 目前我们预计周日这…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/e7094019c43c4497b674274347df689e_w_1178_h_716_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/e7094019c43c4497b674274347df689e_w_1178_h_716_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/e7094019c43c4497b674274347df689e_w_1178_h_716_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>FM独家：米兰马竞有意雷恩左脚中卫奥利维拉，身价500万欧元</title>
-      <link>https://m.hupu.com/bbs/644964142</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644964142</guid>
-      <pubDate>Sun, 27 Dec 2026 12:36:12 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" alt="FM独家：米兰马竞有意雷恩左脚中卫奥利维拉，身价500万欧元"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 法国媒体Foot Mercato首席记者Santi Aouna的独家报道，雷恩在今年秋季涌现出的新星贡萨洛-奥利维拉（Gonçalo Oliveira），在转会窗口开启前就已经吸引了欧洲多家豪门俱乐部的关注。 据Foot Mercato了解，AC米兰和马德里竞技都在密切关注这位葡萄牙后卫的表现。他于今年夏天从本菲卡转会至雷恩，转会费为350万欧元。 在雷恩队最近的9场比赛中，他有7场首发出场。作为一名左脚球员，他在对抗中的投入度、传球能力，以及在首次征战职业赛场过程中所展现出的成熟度，都令人印象深刻。雷恩队对他的器重有迹可循：在对阵萨布莱的比赛中，弗兰克-海斯、塞巴斯蒂安-坦布雷和瓦利德-雷格拉吉都给予了他充分的信任，让他首发出战。 这位葡萄牙青年国脚与雷恩队的合同将持续至2031年。根据“德国转会市场”网站的估值，他目前的身价约为500万欧元；但如果雷恩队未来决定将其出售，最终的转会费很可能会远高于这一数字。 来源：Foot Mercato&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/ac5e1f4091da4941996fad74dd711851_w_360_h_360_.png?x-oss-process=image/format,png" alt="五大联赛射门至少20次的球员中，若佩转化率仅次于拉菲尼亚"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，切尔西客场对阵考文垂，若昂-佩德罗上演帽子戏法，个人本赛季英超进球数来到8球。&lt;/p&gt;
+&lt;p&gt;据Opta统计，本赛季欧洲五大联赛共有331名球员在联赛中完成至少20次射门，其中若昂-佩德罗以38%的射门转化率排名第二，仅次于巴西同胞拉菲尼亚。&lt;/p&gt;
+&lt;p&gt;若昂-佩德罗本赛季在英超21次射门打进8球，而排名榜首的拉菲尼亚则在西甲57次射门打进24球，射门转化率高达42%。&lt;/p&gt;
+&lt;p&gt;评论区开荒，我辈义不容辞&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
       <category>西甲</category>
-      <category>法甲</category>
-      <category>比赛</category>
-      <category>意甲</category>
-      <category>转会</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/7fea854b70544c409381e7ff7543182e_w_1200_h_675_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>阿利松：利物浦球员有责任帮伊萨克破球荒；不能完全赖判罚</title>
-      <link>https://m.hupu.com/bbs/644962958</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644962958</guid>
-      <pubDate>Sun, 27 Dec 2026 12:06:07 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/17af03006c82489084a4e4e47bb7174d_w_770_h_514_.png?x-oss-process=image/format,png" alt="阿利松：利物浦球员有责任帮伊萨克破球荒；不能完全赖判罚"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 利物浦多位跟队记者发布球队门将阿利松在1-1赫尔城赛后的混采。 阿利松表示，利物浦球员有责任帮助亚历山大-伊萨克走出进球荒。 这位瑞典前锋已经连续七场比赛未能进球。在上周六客场1-1战平赫尔城的比赛中，他度过了一个糟糕的夜晚——比赛早段，他未能将里奥-恩古莫哈的传中转化为进球，错失了本赛季最离谱的机会之一。 “所有顶级球员都会经历这样的时刻，”阿利松在MKM球场赛后对记者说道。 “他一直在努力，在拼搏，也在为球队而战。他这场比赛表现其实不错，只是在把握机会时运气欠佳。当然，这并非他所愿，也不是我们所希望看到的。我们都希望他能进球，也希望球队能赢下比赛。 但凡事要看好的一面。像他这样的球员，在经历这段低谷之前，曾有过一段场场进球的高光期。只要他能找回那种状态，无论是对他个人还是对球队，都大有裨益。 我们都在这里支持他，我认为球队还可以做得更好，给予他更多帮助。作为团队，我们需要为他创造更好的得分机会。信心自然会随之而来。信心不是那种‘哦，今天我要有信心’就能凭空产生的；你需要去争取、去建立，并积攒势头。一旦拥有了信心，就必须紧紧抓住，别让它溜走。” 比赛中，安多尼-伊劳拉执教的球队曾短暂陷入10人应战的局面——在后卫乔-戈麦斯受伤倒地后，主裁判达伦-英格兰叫停了比赛，并要求戈麦斯离场接受60秒的治疗。 阿利松对主裁判英格兰未就马特-克鲁克斯对戈麦斯的犯规做出判罚感…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
       <category>比赛</category>
       <category>英超</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/17af03006c82489084a4e4e47bb7174d_w_770_h_514_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/17af03006c82489084a4e4e47bb7174d_w_770_h_514_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/17af03006c82489084a4e4e47bb7174d_w_770_h_514_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+      <media:content url="https://i5.hoopchina.com.cn/newsPost/ac5e1f4091da4941996fad74dd711851_w_360_h_360_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/ac5e1f4091da4941996fad74dd711851_w_360_h_360_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i5.hoopchina.com.cn/newsPost/ac5e1f4091da4941996fad74dd711851_w_360_h_360_.png?x-oss-process=image/format,png" type="image/png" length="0" />
     </item>
     <item>
-      <title>考文垂 vs 切尔西直播！</title>
+      <title>半场：利雅得胜利0-1迪拜祈祷，塞尔吉尼奥首开记录</title>
+      <link>https://m.hupu.com/bbs/644971789</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971789</guid>
+      <pubDate>Sun, 27 Dec 2026 16:49:16 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/a009d09a278d6aa58f23e15294628690_w_1200_h_900_.png?x-oss-process=image/format,png" alt="半场：利雅得胜利0-1迪拜祈祷，塞尔吉尼奥首开记录"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 北京时间2027年12月28日00:00，利雅得胜利在亚精英赛西亚区迎战迪拜祈祷。 目前双方半场战罢，利雅得胜利与迪拜祈祷暂时战成0-1。 来源：虎扑&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/a009d09a278d6aa58f23e15294628690_w_1200_h_900_.png?x-oss-process=image/format,png" alt="半场：利雅得胜利0-1迪拜祈祷，塞尔吉尼奥首开记录"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 北京时间2027年12月28日00:00，利雅得胜利在亚精英赛西亚区迎战迪拜祈祷。 目前双方半场战罢，利雅得胜利与迪拜祈祷暂时战成0-1。 来源：虎扑&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <media:content url="https://i1.hoopchina.com.cn/newsPost/a009d09a278d6aa58f23e15294628690_w_1200_h_900_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn/newsPost/a009d09a278d6aa58f23e15294628690_w_1200_h_900_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn/newsPost/a009d09a278d6aa58f23e15294628690_w_1200_h_900_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>绿金色遍布老特拉福德，曼联四面看台均有球迷参与抗议</title>
+      <link>https://m.hupu.com/bbs/644971761</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971761</guid>
+      <pubDate>Sun, 27 Dec 2026 16:47:47 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/064234bf6f7f4ba09d941e020557c1d0_w_900_h_675_.png?x-oss-process=image/format,png" alt="绿金色遍布老特拉福德，曼联四面看台均有球迷参与抗议"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，曼联主场迎战诺丁汉森林，曼联球迷在老特拉福德球场内举行了针对俱乐部所有者的抗议活动。&lt;/p&gt;
+&lt;p&gt;据天空体育现场记者Laura Hunter报道，随着双方球员步入球场，斯特雷特福德看台已被绿金两色覆盖，事实上，老特拉福德球场的大部分看台也都呈现出相似的景象。现场球迷还打出了一条横幅，上面写着：“我们不要新球场，我们要新老板。”&lt;/p&gt;
+&lt;p&gt;此前，五家曼联球迷组织联合发起了“全球绿金日”活动，以表达对格雷泽家族和拉特克利夫爵士的不满。曼联球迷组织PBL在赛前派发的绿金色标语牌已经遍布老特拉福德球场的大部分区域。&lt;/p&gt;
+&lt;p&gt;和往常一样，作为球迷抗议活动最为集中的区域，斯特雷特福德看台的绿金色最为醒目。不过，东看台也有大量球迷举起了标语牌，北看台以及南看台媒体席前方同样有球迷参与其中。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/064234bf6f7f4ba09d941e020557c1d0_w_900_h_675_.png?x-oss-process=image/format,png" alt="绿金色遍布老特拉福德，曼联四面看台均有球迷参与抗议"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，曼联主场迎战诺丁汉森林，曼联球迷在老特拉福德球场内举行了针对俱乐部所有者的抗议活动。&lt;/p&gt;
+&lt;p&gt;据天空体育现场记者Laura Hunter报道，随着双方球员步入球场，斯特雷特福德看台已被绿金两色覆盖，事实上，老特拉福德球场的大部分看台也都呈现出相似的景象。现场球迷还打出了一条横幅，上面写着：“我们不要新球场，我们要新老板。”&lt;/p&gt;
+&lt;p&gt;此前，五家曼联球迷组织联合发起了“全球绿金日”活动，以表达对格雷泽家族和拉特克利夫爵士的不满。曼联球迷组织PBL在赛前派发的绿金色标语牌已经遍布老特拉福德球场的大部分区域。&lt;/p&gt;
+&lt;p&gt;和往常一样，作为球迷抗议活动最为集中的区域，斯特雷特福德看台的绿金色最为醒目。不过，东看台也有大量球迷举起了标语牌，北看台以及南看台媒体席前方同样有球迷参与其中。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn//newsPost/064234bf6f7f4ba09d941e020557c1d0_w_900_h_675_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/064234bf6f7f4ba09d941e020557c1d0_w_900_h_675_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn//newsPost/064234bf6f7f4ba09d941e020557c1d0_w_900_h_675_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>亨德森：佩德罗表现很出色全面；切尔西仍然需要保持稳定性</title>
+      <link>https://m.hupu.com/bbs/644971751</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971751</guid>
+      <pubDate>Sun, 27 Dec 2026 16:47:04 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/e5bc833a39da462c89aa4af632404e4d_w_972_h_598_.png?x-oss-process=image/format,png" alt="亨德森：佩德罗表现很出色全面；切尔西仍然需要保持稳定性"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 切尔西老将乔丹-亨德森在3-1击败考文垂的赛后，接受BBC MOTD节目采访。&lt;/p&gt;
+&lt;p&gt;“无论从表现还是结果来看，这对我们来说都是一场重要的比赛。总的来说，我们很高兴，因为我们赢下了比赛。&lt;/p&gt;
+&lt;p&gt;这是一场稳健的客场表现。考文垂队能给对手制造很大的麻烦。若昂为我们带来了一些此前所欠缺的不同元素。你能看出他的实力，他今天的表现非常出色。”&lt;/p&gt;
+&lt;p&gt;谈及若昂-佩德罗时，他说：&lt;/p&gt;
+&lt;p&gt;“关键在于他的全面表现，不仅仅是进球。无论是持球还是无球状态下，他的跑位都很出色。他能为其他队友创造空间，这让对手防守起来变得困难得多。”&lt;/p&gt;
+&lt;p&gt;谈及近期表现带来的信心提升时，他说：&lt;/p&gt;
+&lt;p&gt;“我们仍需保持稳定性。我们需要每天持续努力，确保在各项事务中都能维持稳定的水准。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/e5bc833a39da462c89aa4af632404e4d_w_972_h_598_.png?x-oss-process=image/format,png" alt="亨德森：佩德罗表现很出色全面；切尔西仍然需要保持稳定性"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 切尔西老将乔丹-亨德森在3-1击败考文垂的赛后，接受BBC MOTD节目采访。&lt;/p&gt;
+&lt;p&gt;“无论从表现还是结果来看，这对我们来说都是一场重要的比赛。总的来说，我们很高兴，因为我们赢下了比赛。&lt;/p&gt;
+&lt;p&gt;这是一场稳健的客场表现。考文垂队能给对手制造很大的麻烦。若昂为我们带来了一些此前所欠缺的不同元素。你能看出他的实力，他今天的表现非常出色。”&lt;/p&gt;
+&lt;p&gt;谈及若昂-佩德罗时，他说：&lt;/p&gt;
+&lt;p&gt;“关键在于他的全面表现，不仅仅是进球。无论是持球还是无球状态下，他的跑位都很出色。他能为其他队友创造空间，这让对手防守起来变得困难得多。”&lt;/p&gt;
+&lt;p&gt;谈及近期表现带来的信心提升时，他说：&lt;/p&gt;
+&lt;p&gt;“我们仍需保持稳定性。我们需要每天持续努力，确保在各项事务中都能维持稳定的水准。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i3.hoopchina.com.cn//newsPost/e5bc833a39da462c89aa4af632404e4d_w_972_h_598_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i3.hoopchina.com.cn//newsPost/e5bc833a39da462c89aa4af632404e4d_w_972_h_598_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i3.hoopchina.com.cn//newsPost/e5bc833a39da462c89aa4af632404e4d_w_972_h_598_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>兰帕德：虽1-3输给切尔西，但考文垂累积经验+场面并未失控</title>
+      <link>https://m.hupu.com/bbs/644971713</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971713</guid>
+      <pubDate>Sun, 27 Dec 2026 16:44:26 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/5d914d59999e4b5baa82ed323fe5248a_w_800_h_485_.png?x-oss-process=image/format,png" alt="兰帕德：虽1-3输给切尔西，但考文垂累积经验+场面并未失控"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 考文垂主教练兰帕德在1-3输给老东家切尔西的赛后，接受BBC MOTD节目采访。&lt;/p&gt;
+&lt;p&gt;“比赛很艰难，因为对手阵中拥有高质量的球员，他们总能制造出多种进球威胁。整场比赛，小伙子们竭尽全力，在身体对抗和战术执行上都拼尽了所有。&lt;/p&gt;
+&lt;p&gt;从这个层面来看，对手的实力确实体现了出来。我们始终没有放弃尝试，最终也收获了一粒进球。其实在此之前，我们本有机会通过定位球取得进球。结果令人失望。”&lt;/p&gt;
+&lt;p&gt;谈及球队没有像此前对阵阿斯顿维拉和布莱顿那样让比赛彻底失控时，他说：&lt;/p&gt;
+&lt;p&gt;“确实没有失控，因为小伙子们正在进步。对阵布莱顿时，我们很早就吃到红牌；而对阵维拉时，比赛确实完全脱离了我们的掌控。今天我们没有那种失控的感觉，尽管最终以1-3输掉了比赛，但这依然是一个巨大的积极信号。&lt;/p&gt;
+&lt;p&gt;球员们都在拼尽全力。在丢球过程中，我们出现了一些本可以避免的小失误，这方面我们需要做得更好。顶级球员总会抓住这些失误给予惩罚，所以我们必须继续努力。”&lt;/p&gt;
+&lt;p&gt;谈及这粒进球是否有助于提升梅森-克拉克的信心时，他说：&lt;/p&gt;
+&lt;p&gt;“希望如此。在过去18个月里，以及我们征战英冠联赛的过程中，埃弗隆一直是我们阵中的重要球员。本赛季他受到了一些小伤病的困扰。和许多其他球员一样，他们需要在心理层面去适应英超联赛的强度与节奏。&lt;/p&gt;
+&lt;p&gt;他能从中获得一些信心，这太好了。”&lt;/p&gt;
+&lt;p&gt;谈到将杰克-鲁多尼列入替补名单：&lt;/p&gt;
+&lt;p&gt;“他在对阵伯恩茅斯的比赛中受了伤。他之前做过肩部手术，这次出现了严重的骨挫伤。我把他放在替补席上，本打算让他替补出场，但比赛进程没能如愿。希望再过几天，他就能做好准备，赶上对阵布伦特福德的比赛。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/5d914d59999e4b5baa82ed323fe5248a_w_800_h_485_.png?x-oss-process=image/format,png" alt="兰帕德：虽1-3输给切尔西，但考文垂累积经验+场面并未失控"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 考文垂主教练兰帕德在1-3输给老东家切尔西的赛后，接受BBC MOTD节目采访。&lt;/p&gt;
+&lt;p&gt;“比赛很艰难，因为对手阵中拥有高质量的球员，他们总能制造出多种进球威胁。整场比赛，小伙子们竭尽全力，在身体对抗和战术执行上都拼尽了所有。&lt;/p&gt;
+&lt;p&gt;从这个层面来看，对手的实力确实体现了出来。我们始终没有放弃尝试，最终也收获了一粒进球。其实在此之前，我们本有机会通过定位球取得进球。结果令人失望。”&lt;/p&gt;
+&lt;p&gt;谈及球队没有像此前对阵阿斯顿维拉和布莱顿那样让比赛彻底失控时，他说：&lt;/p&gt;
+&lt;p&gt;“确实没有失控，因为小伙子们正在进步。对阵布莱顿时，我们很早就吃到红牌；而对阵维拉时，比赛确实完全脱离了我们的掌控。今天我们没有那种失控的感觉，尽管最终以1-3输掉了比赛，但这依然是一个巨大的积极信号。&lt;/p&gt;
+&lt;p&gt;球员们都在拼尽全力。在丢球过程中，我们出现了一些本可以避免的小失误，这方面我们需要做得更好。顶级球员总会抓住这些失误给予惩罚，所以我们必须继续努力。”&lt;/p&gt;
+&lt;p&gt;谈及这粒进球是否有助于提升梅森-克拉克的信心时，他说：&lt;/p&gt;
+&lt;p&gt;“希望如此。在过去18个月里，以及我们征战英冠联赛的过程中，埃弗隆一直是我们阵中的重要球员。本赛季他受到了一些小伤病的困扰。和许多其他球员一样，他们需要在心理层面去适应英超联赛的强度与节奏。&lt;/p&gt;
+&lt;p&gt;他能从中获得一些信心，这太好了。”&lt;/p&gt;
+&lt;p&gt;谈到将杰克-鲁多尼列入替补名单：&lt;/p&gt;
+&lt;p&gt;“他在对阵伯恩茅斯的比赛中受了伤。他之前做过肩部手术，这次出现了严重的骨挫伤。我把他放在替补席上，本打算让他替补出场，但比赛进程没能如愿。希望再过几天，他就能做好准备，赶上对阵布伦特福德的比赛。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn//newsPost/5d914d59999e4b5baa82ed323fe5248a_w_800_h_485_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/5d914d59999e4b5baa82ed323fe5248a_w_800_h_485_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn//newsPost/5d914d59999e4b5baa82ed323fe5248a_w_800_h_485_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>罗杰斯再次违规将佩德罗换回范特西首发，阿隆索：无法置评</title>
+      <link>https://m.hupu.com/bbs/644971637</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971637</guid>
+      <pubDate>Sun, 27 Dec 2026 16:40:10 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/ad4ebe74585544029e19f25cc5166716_w_1412_h_927_.png?x-oss-process=image/format,png" alt="罗杰斯再次违规将佩德罗换回范特西首发，阿隆索：无法置评"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 切尔西主教练哈维-阿隆索出席3-1击败考文垂的赛后发布会。&lt;/p&gt;
+&lt;p&gt;哈维，我想先问一下若昂-佩德罗的伤情——他下场时跟你说了什么吗？&lt;/p&gt;
+&lt;p&gt;他感觉膝盖有些不适，所以我们还得再等等，现在下定论还为时过早。距离下一场比赛还有几天时间，目前我还没有什么新的消息可以提供。&lt;/p&gt;
+&lt;p&gt;他时隔两周多再次进入首发阵容，这带来了怎样的改变？&lt;/p&gt;
+&lt;p&gt;无需多言，他所带来的改变显而易见。我们本就期待他有好的表现，但他所产生的影响力，无论是对球队整体还是在比赛中，都堪称卓越。我当然希望他能一场比一场状态更好，而今天，对他和球队来说，这都是一个非常棒的开端。&lt;/p&gt;
+&lt;p&gt;我认为我们需要一场出色的、认真的表现，尤其是在经历了上周的波折之后，我们需要做出积极的回应——今天我们确实做到了。&lt;/p&gt;
+&lt;p&gt;你是否觉得在某些时刻，运气也起到了一定作用？我们之前谈到过球队状态的不稳定：好不容易迎来一名关键球员，他表现出色却随即受伤；对阵维拉时进球被判无效；若昂-佩德罗回归并上演帽子戏法，结果又因伤下场……这难道仅仅是…&lt;/p&gt;
+&lt;p&gt;不，单就某一场比赛而言，或许可以归结为运气；但从长远来看，足球通常是公平的——什么样的表现就是什么样的位置。&lt;/p&gt;
+&lt;p&gt;考虑到之前有些比赛我们确实欠缺一点运气，或许我们现在所处的位置正是我们应得的。&lt;/p&gt;
+&lt;p&gt;但从长远来看，一切都是公平的，毕竟赛季还很漫长，后面还有很多比赛要踢。今天这场胜利至关重要，它让我们在圣诞赛程开启之际收获了良好的状态，我们今天做到了这一点，接下来我们要继续前行，迎接下一场挑战。&lt;/p&gt;
+&lt;p&gt;你如何看待接下来的这两场比赛？你刚才提到了现阶段的情况——这两场比赛是否压力格外大？&lt;/p&gt;
+&lt;p&gt;每场比赛都有压力，但这两场确实非常重要。我们希望能多少扫除之前对阵维拉时留下的糟糕情绪——尤其是考虑到当时的结果。我们渴望重拾胜利的感觉，今天我们做到了。不过我们也清楚，接下来对阵伊普斯维奇的比赛（节礼日）会非常艰难。&lt;/p&gt;
+&lt;p&gt;但今天球队的表现很稳健，态度认真且非常专业；球员们在比赛中配合默契，注意力高度集中，对此我感到很满意。&lt;/p&gt;
+&lt;p&gt;哈维，佩德罗的进球显然成了媒体关注的焦点，但除了进球之外，作为一名“9号位”球员，他还有哪些表现是你所看重的？&lt;/p&gt;
+&lt;p&gt;他是一位非常全面的“9号位”球员。他不仅能进球，在禁区内也极具威胁；同时，他还能参与球队的串联，在空档处积极跑位。在我看来，他是一位天赋异禀的前锋，也是世界上最优秀的前锋之一。今天他的表现再次证明了这一点，而且在伤愈复出后，他的状态正变得越来越好。&lt;/p&gt;
+&lt;p&gt;关于韦斯利-福法纳，他替补登场时受到了球迷非常严厉的对待。在这种情况下，你打算如何处理？&lt;/p&gt;
+&lt;p&gt;我认为他需要做出解释，表达自己的真实感受；他必须承担起自己犯错的责任，并尝试为过失道歉。&lt;/p&gt;
+&lt;p&gt;但总会有机会去重新开始、调整心态——因为我们需要每一位球员，我们需要处于最佳状态的“韦斯”。希望他能主动做出改变，从而缓解目前这种尴尬的局面。&lt;/p&gt;
+&lt;p&gt;凯塞多情况如何？他似乎受了点伤，是不是在与乔丹-亨德森的那次碰撞中受伤的？&lt;/p&gt;
+&lt;p&gt;不，他没问题，他并不感到疼痛，也没有向我提及任何不适，所以我们只是需要管理一下他的身体情况，做常规的理疗。&lt;/p&gt;
+&lt;p&gt;关于埃米的那次扑救，动作非常规，但在当时他整个人都倒在地上的情况下，这算得上是一次顶级的扑救吗？（指的是从门线上用手指后仰捞出了罗杰斯的“攻门”）&lt;/p&gt;
+&lt;p&gt;是的，那次扑救在当时非常关键，对比赛比分有着重要影响。当然，比赛结束后，如果能保持零封他会更高兴——他确实很看重零封，这对他也非常重要。但我告诉他，他又完成了一次精彩的扑救，那次扑救确实非常特别。&lt;/p&gt;
+&lt;p&gt;摩根-罗杰斯在赛前把若昂-佩德罗放回了他的“梦幻联赛（英超范特西）”阵容中。我想问一下，这是否会让人担心，从而无意中向对手透露了球队的一些信息？&lt;/p&gt;
+&lt;p&gt;我无法对此发表评论，因为我不了解这些事情；不过，我们确实就这类问题进行过沟通。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/ad4ebe74585544029e19f25cc5166716_w_1412_h_927_.png?x-oss-process=image/format,png" alt="罗杰斯再次违规将佩德罗换回范特西首发，阿隆索：无法置评"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 切尔西主教练哈维-阿隆索出席3-1击败考文垂的赛后发布会。&lt;/p&gt;
+&lt;p&gt;哈维，我想先问一下若昂-佩德罗的伤情——他下场时跟你说了什么吗？&lt;/p&gt;
+&lt;p&gt;他感觉膝盖有些不适，所以我们还得再等等，现在下定论还为时过早。距离下一场比赛还有几天时间，目前我还没有什么新的消息可以提供。&lt;/p&gt;
+&lt;p&gt;他时隔两周多再次进入首发阵容，这带来了怎样的改变？&lt;/p&gt;
+&lt;p&gt;无需多言，他所带来的改变显而易见。我们本就期待他有好的表现，但他所产生的影响力，无论是对球队整体还是在比赛中，都堪称卓越。我当然希望他能一场比一场状态更好，而今天，对他和球队来说，这都是一个非常棒的开端。&lt;/p&gt;
+&lt;p&gt;我认为我们需要一场出色的、认真的表现，尤其是在经历了上周的波折之后，我们需要做出积极的回应——今天我们确实做到了。&lt;/p&gt;
+&lt;p&gt;你是否觉得在某些时刻，运气也起到了一定作用？我们之前谈到过球队状态的不稳定：好不容易迎来一名关键球员，他表现出色却随即受伤；对阵维拉时进球被判无效；若昂-佩德罗回归并上演帽子戏法，结果又因伤下场……这难道仅仅是…&lt;/p&gt;
+&lt;p&gt;不，单就某一场比赛而言，或许可以归结为运气；但从长远来看，足球通常是公平的——什么样的表现就是什么样的位置。&lt;/p&gt;
+&lt;p&gt;考虑到之前有些比赛我们确实欠缺一点运气，或许我们现在所处的位置正是我们应得的。&lt;/p&gt;
+&lt;p&gt;但从长远来看，一切都是公平的，毕竟赛季还很漫长，后面还有很多比赛要踢。今天这场胜利至关重要，它让我们在圣诞赛程开启之际收获了良好的状态，我们今天做到了这一点，接下来我们要继续前行，迎接下一场挑战。&lt;/p&gt;
+&lt;p&gt;你如何看待接下来的这两场比赛？你刚才提到了现阶段的情况——这两场比赛是否压力格外大？&lt;/p&gt;
+&lt;p&gt;每场比赛都有压力，但这两场确实非常重要。我们希望能多少扫除之前对阵维拉时留下的糟糕情绪——尤其是考虑到当时的结果。我们渴望重拾胜利的感觉，今天我们做到了。不过我们也清楚，接下来对阵伊普斯维奇的比赛（节礼日）会非常艰难。&lt;/p&gt;
+&lt;p&gt;但今天球队的表现很稳健，态度认真且非常专业；球员们在比赛中配合默契，注意力高度集中，对此我感到很满意。&lt;/p&gt;
+&lt;p&gt;哈维，佩德罗的进球显然成了媒体关注的焦点，但除了进球之外，作为一名“9号位”球员，他还有哪些表现是你所看重的？&lt;/p&gt;
+&lt;p&gt;他是一位非常全面的“9号位”球员。他不仅能进球，在禁区内也极具威胁；同时，他还能参与球队的串联，在空档处积极跑位。在我看来，他是一位天赋异禀的前锋，也是世界上最优秀的前锋之一。今天他的表现再次证明了这一点，而且在伤愈复出后，他的状态正变得越来越好。&lt;/p&gt;
+&lt;p&gt;关于韦斯利-福法纳，他替补登场时受到了球迷非常严厉的对待。在这种情况下，你打算如何处理？&lt;/p&gt;
+&lt;p&gt;我认为他需要做出解释，表达自己的真实感受；他必须承担起自己犯错的责任，并尝试为过失道歉。&lt;/p&gt;
+&lt;p&gt;但总会有机会去重新开始、调整心态——因为我们需要每一位球员，我们需要处于最佳状态的“韦斯”。希望他能主动做出改变，从而缓解目前这种尴尬的局面。&lt;/p&gt;
+&lt;p&gt;凯塞多情况如何？他似乎受了点伤，是不是在与乔丹-亨德森的那次碰撞中受伤的？&lt;/p&gt;
+&lt;p&gt;不，他没问题，他并不感到疼痛，也没有向我提及任何不适，所以我们只是需要管理一下他的身体情况，做常规的理疗。&lt;/p&gt;
+&lt;p&gt;关于埃米的那次扑救，动作非常规，但在当时他整个人都倒在地上的情况下，这算得上是一次顶级的扑救吗？（指的是从门线上用手指后仰捞出了罗杰斯的“攻门”）&lt;/p&gt;
+&lt;p&gt;是的，那次扑救在当时非常关键，对比赛比分有着重要影响。当然，比赛结束后，如果能保持零封他会更高兴——他确实很看重零封，这对他也非常重要。但我告诉他，他又完成了一次精彩的扑救，那次扑救确实非常特别。&lt;/p&gt;
+&lt;p&gt;摩根-罗杰斯在赛前把若昂-佩德罗放回了他的“梦幻联赛（英超范特西）”阵容中。我想问一下，这是否会让人担心，从而无意中向对手透露了球队的一些信息？&lt;/p&gt;
+&lt;p&gt;我无法对此发表评论，因为我不了解这些事情；不过，我们确实就这类问题进行过沟通。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i3.hoopchina.com.cn//newsPost/ad4ebe74585544029e19f25cc5166716_w_1412_h_927_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i3.hoopchina.com.cn//newsPost/ad4ebe74585544029e19f25cc5166716_w_1412_h_927_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i3.hoopchina.com.cn//newsPost/ad4ebe74585544029e19f25cc5166716_w_1412_h_927_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>Manchester United v Nottingham Forest: Premier League – live</title>
+      <link>https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live</link>
+      <guid isPermaLink="true">https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live</guid>
+      <pubDate>Sun, 27 Dec 2026 16:39:01 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/44c9f4d253080ba744d92cb404b2c477a8f9a81a/366_0_2962_2371/master/2962.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=9acc3fc072aa689fbe4a3d0419114fac" alt="Manchester United v Nottingham Forest: Premier League – live"&gt;&lt;/p&gt;
+&lt;p&gt;⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim The mailbag is warming up. “With so many Clint Eastwood movies on here (in USA USA USA) over Christmas,” says Justin Kavanagh, “ finally we get a good comedy to watch in this festive season. Go ahead Harry, make my day...” “Good stats from yourself,” says Tim Stappard. “That Utd team looks painfully slow though. Why not give Lacey and Munro a go?” Continue reading...&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/44c9f4d253080ba744d92cb404b2c477a8f9a81a/366_0_2962_2371/master/2962.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=9acc3fc072aa689fbe4a3d0419114fac" alt="Manchester United v Nottingham Forest: Premier League – live"&gt;&lt;/p&gt;
+&lt;p&gt;⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim The mailbag is warming up. “With so many Clint Eastwood movies on here (in USA USA USA) over Christmas,” says Justin Kavanagh, “ finally we get a good comedy to watch in this festive season. Go ahead Harry, make my day...” “Good stats from yourself,” says Tim Stappard. “That Utd team looks painfully slow though. Why not give Lacey and Munro a go?” Continue reading...&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i.guim.co.uk/img/media/44c9f4d253080ba744d92cb404b2c477a8f9a81a/366_0_2962_2371/master/2962.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9acc3fc072aa689fbe4a3d0419114fac" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i.guim.co.uk/img/media/44c9f4d253080ba744d92cb404b2c477a8f9a81a/366_0_2962_2371/master/2962.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9acc3fc072aa689fbe4a3d0419114fac" />
+      <enclosure url="https://i.guim.co.uk/img/media/44c9f4d253080ba744d92cb404b2c477a8f9a81a/366_0_2962_2371/master/2962.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9acc3fc072aa689fbe4a3d0419114fac" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>格拉斯纳：曼联今天会很有侵略性；近期表现让我们信心十足</title>
+      <link>https://m.hupu.com/bbs/644971478</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971478</guid>
+      <pubDate>Sun, 27 Dec 2026 16:29:45 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/3e251ec88c0742d28e00956dfb7f09e1_w_1200_h_675_.png?x-oss-process=image/format,png" alt="格拉斯纳：曼联今天会很有侵略性；近期表现让我们信心十足"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，诺丁汉森林客场挑战曼联。赛前，森林主帅格拉斯纳接受了天空体育采访，谈到了曼联可能采取的战术以及球队近期的状态。&lt;/p&gt;
+&lt;p&gt;从首发来看，他们排出的似乎是4231阵型，但即便是在酋长球场对阵阿森纳时，他们也会在后场组织进攻时让桑托斯回撤，形成三后卫体系，很多时候阵型就变成了343。&lt;/p&gt;
+&lt;p&gt;今天他们也可能采取同样的打法，让多古大幅压上，芒特则内收到对方中场与后卫线之间的空当，因为这或许是最能发挥他自身优势的区域。&lt;/p&gt;
+&lt;p&gt;这是我们预计曼联会采取的打法，但归根结底，我们必须随时做好应对各种情况的准备。我预计曼联今天坐镇老特拉福德，会踢得极具侵略性。上一场在酋长球场，多古和蒂勒曼斯在下半场都给球队带来了非常积极的影响，今天他们两人也都获得了首发机会。&lt;/p&gt;
+&lt;p&gt;近期的比赛结果和表现给了我们很大的信心。其实赛季初我们也踢过几场不错的比赛，只是没能取得理想的结果，大家都知道这会影响球队的情绪和氛围。最近几场比赛，我们在踢出好表现的同时也取得了理想的结果。我们感觉自己的状态很好，但每一场比赛都需要重新证明这一点。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/3e251ec88c0742d28e00956dfb7f09e1_w_1200_h_675_.png?x-oss-process=image/format,png" alt="格拉斯纳：曼联今天会很有侵略性；近期表现让我们信心十足"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，诺丁汉森林客场挑战曼联。赛前，森林主帅格拉斯纳接受了天空体育采访，谈到了曼联可能采取的战术以及球队近期的状态。&lt;/p&gt;
+&lt;p&gt;从首发来看，他们排出的似乎是4231阵型，但即便是在酋长球场对阵阿森纳时，他们也会在后场组织进攻时让桑托斯回撤，形成三后卫体系，很多时候阵型就变成了343。&lt;/p&gt;
+&lt;p&gt;今天他们也可能采取同样的打法，让多古大幅压上，芒特则内收到对方中场与后卫线之间的空当，因为这或许是最能发挥他自身优势的区域。&lt;/p&gt;
+&lt;p&gt;这是我们预计曼联会采取的打法，但归根结底，我们必须随时做好应对各种情况的准备。我预计曼联今天坐镇老特拉福德，会踢得极具侵略性。上一场在酋长球场，多古和蒂勒曼斯在下半场都给球队带来了非常积极的影响，今天他们两人也都获得了首发机会。&lt;/p&gt;
+&lt;p&gt;近期的比赛结果和表现给了我们很大的信心。其实赛季初我们也踢过几场不错的比赛，只是没能取得理想的结果，大家都知道这会影响球队的情绪和氛围。最近几场比赛，我们在踢出好表现的同时也取得了理想的结果。我们感觉自己的状态很好，但每一场比赛都需要重新证明这一点。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i5.hoopchina.com.cn/newsPost/3e251ec88c0742d28e00956dfb7f09e1_w_1200_h_675_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/3e251ec88c0742d28e00956dfb7f09e1_w_1200_h_675_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i5.hoopchina.com.cn/newsPost/3e251ec88c0742d28e00956dfb7f09e1_w_1200_h_675_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>兰帕德：考文垂大部分球员都无英超经验，得我带着他们适应</title>
+      <link>https://m.hupu.com/bbs/644971470</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971470</guid>
+      <pubDate>Sun, 27 Dec 2026 16:29:09 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/81bed84fe92d494aa4fef13b93223139_w_980_h_608_.png?x-oss-process=image/format,png" alt="兰帕德：考文垂大部分球员都无英超经验，得我带着他们适应"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 考文垂主教练兰帕德在1-3输给老东家切尔西的赛后，接受天空体育瞬采。&lt;/p&gt;
+&lt;p&gt;谈到了今天输给切尔西与上周负于阿斯顿维拉这两场比赛的区别：&lt;/p&gt;
+&lt;p&gt;“对阵阿斯顿维拉的那场比赛是个特例。在本赛季的其他比赛中，小伙子们总的来说都拼尽了全力，这一点大家有目共睹。&lt;/p&gt;
+&lt;p&gt;遗憾的是，像切尔西这样的对手，其前场球员的个人能力非常出色，这在某些时刻让我们陷入了困境。不过，尽管切尔西早早取得进球，我们还是在0-1落后的情况下稳住了局面，并坚持到了半场结束。&lt;/p&gt;
+&lt;p&gt;下半场刚开始时，我们也创造出了一些机会，但随后对手再次进球。这确实令人沮丧，因为我们在防守这些进球时本可以做得更好。不过，球队展现出了拼搏精神，我们必须继续前行。结果固然令人失望，球员们已经尽力了，但切尔西阵中一些球员的超强个人能力确实展现了出来。”&lt;/p&gt;
+&lt;p&gt;在谈到向英超联赛迈进的挑战时，兰帕德表示：&lt;/p&gt;
+&lt;p&gt;“我们离开顶级联赛已经很久了，队中许多球员的职业生涯大部分时间都是在低级别联赛中度过的——我这么说绝无不敬之意。我们新引进的球员正在努力适应环境，我们希望能让这次转型取得成功。&lt;/p&gt;
+&lt;p&gt;球员们在这些比赛中也看到了一些积极的方面，因为大家展现出了足够的努力和战术理解力。遗憾的是，面对切尔西这种级别的球队，你很可能会遭遇这样的局面。我们必须保持积极的心态。&lt;/p&gt;
+&lt;p&gt;考虑到我们的背景，这个赛季注定会经历这样的过程。”&lt;/p&gt;
+&lt;p&gt;在被问及考文垂是否会在一月份的转会窗口寻求补强时，兰帕德回答道：&lt;/p&gt;
+&lt;p&gt;“如果能为球队提供实质性的帮助——即确实能提升球队整体实力——那么我们一定会考虑进行引援。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/81bed84fe92d494aa4fef13b93223139_w_980_h_608_.png?x-oss-process=image/format,png" alt="兰帕德：考文垂大部分球员都无英超经验，得我带着他们适应"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 考文垂主教练兰帕德在1-3输给老东家切尔西的赛后，接受天空体育瞬采。&lt;/p&gt;
+&lt;p&gt;谈到了今天输给切尔西与上周负于阿斯顿维拉这两场比赛的区别：&lt;/p&gt;
+&lt;p&gt;“对阵阿斯顿维拉的那场比赛是个特例。在本赛季的其他比赛中，小伙子们总的来说都拼尽了全力，这一点大家有目共睹。&lt;/p&gt;
+&lt;p&gt;遗憾的是，像切尔西这样的对手，其前场球员的个人能力非常出色，这在某些时刻让我们陷入了困境。不过，尽管切尔西早早取得进球，我们还是在0-1落后的情况下稳住了局面，并坚持到了半场结束。&lt;/p&gt;
+&lt;p&gt;下半场刚开始时，我们也创造出了一些机会，但随后对手再次进球。这确实令人沮丧，因为我们在防守这些进球时本可以做得更好。不过，球队展现出了拼搏精神，我们必须继续前行。结果固然令人失望，球员们已经尽力了，但切尔西阵中一些球员的超强个人能力确实展现了出来。”&lt;/p&gt;
+&lt;p&gt;在谈到向英超联赛迈进的挑战时，兰帕德表示：&lt;/p&gt;
+&lt;p&gt;“我们离开顶级联赛已经很久了，队中许多球员的职业生涯大部分时间都是在低级别联赛中度过的——我这么说绝无不敬之意。我们新引进的球员正在努力适应环境，我们希望能让这次转型取得成功。&lt;/p&gt;
+&lt;p&gt;球员们在这些比赛中也看到了一些积极的方面，因为大家展现出了足够的努力和战术理解力。遗憾的是，面对切尔西这种级别的球队，你很可能会遭遇这样的局面。我们必须保持积极的心态。&lt;/p&gt;
+&lt;p&gt;考虑到我们的背景，这个赛季注定会经历这样的过程。”&lt;/p&gt;
+&lt;p&gt;在被问及考文垂是否会在一月份的转会窗口寻求补强时，兰帕德回答道：&lt;/p&gt;
+&lt;p&gt;“如果能为球队提供实质性的帮助——即确实能提升球队整体实力——那么我们一定会考虑进行引援。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <category>转会</category>
+      <media:content url="https://i3.hoopchina.com.cn//newsPost/81bed84fe92d494aa4fef13b93223139_w_980_h_608_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i3.hoopchina.com.cn//newsPost/81bed84fe92d494aa4fef13b93223139_w_980_h_608_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i3.hoopchina.com.cn//newsPost/81bed84fe92d494aa4fef13b93223139_w_980_h_608_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>迎来又一个里程碑，B费将完成自己代表曼联的第350次出场</title>
+      <link>https://m.hupu.com/bbs/644971452</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971452</guid>
+      <pubDate>Sun, 27 Dec 2026 16:28:03 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/c5897838e5cb48758b75e104205453ef_w_1200_h_800_.jpg?x-oss-process=image/format,png" alt="迎来又一个里程碑，B费将完成自己代表曼联的第350次出场"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 曼联对阵诺丁汉森林的比赛即将开始，曼联队长布鲁诺-费尔南德斯在首发名单中。在这场比赛中，他将完成自己代表曼联的第350次出场。&lt;/p&gt;
+&lt;p&gt;布鲁诺-费尔南德斯在2020年冬窗正式从葡萄牙体育转会加盟曼联，2023年7月接替马奎尔正式出任球队队长。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/c5897838e5cb48758b75e104205453ef_w_1200_h_800_.jpg?x-oss-process=image/format,png" alt="迎来又一个里程碑，B费将完成自己代表曼联的第350次出场"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 曼联对阵诺丁汉森林的比赛即将开始，曼联队长布鲁诺-费尔南德斯在首发名单中。在这场比赛中，他将完成自己代表曼联的第350次出场。&lt;/p&gt;
+&lt;p&gt;布鲁诺-费尔南德斯在2020年冬窗正式从葡萄牙体育转会加盟曼联，2023年7月接替马奎尔正式出任球队队长。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <category>转会</category>
+      <media:content url="https://i1.hoopchina.com.cn//newsPost/c5897838e5cb48758b75e104205453ef_w_1200_h_800_.jpg?x-oss-process=image/format,png" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/c5897838e5cb48758b75e104205453ef_w_1200_h_800_.jpg?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn//newsPost/c5897838e5cb48758b75e104205453ef_w_1200_h_800_.jpg?x-oss-process=image/format,png" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>阿隆索：佩德罗的回归确实带来积极影响，而他伤情需要等待</title>
+      <link>https://m.hupu.com/bbs/644971433</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971433</guid>
+      <pubDate>Sun, 27 Dec 2026 16:27:02 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/a35fb06fa4a94bc185512858cc40a153_w_1600_h_1600_.png?x-oss-process=image/format,png" alt="阿隆索：佩德罗的回归确实带来积极影响，而他伤情需要等待"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 切尔西主教练哈维-阿隆索在3-1击败考文垂的赛后，接受BBC MOTD节目采访。&lt;/p&gt;
+&lt;p&gt;“这是一场非常稳健、展现出职业素养的比赛。来到这里（客场）从不容易，对手的主场战绩一直很出色。我们开局很好，也深知必须保持这种势头。我们希望能做出积极的回应，今天我们确实做到了。”&lt;/p&gt;
+&lt;p&gt;在谈到若昂-佩德罗的回归是否激励了全队时，他说：“他确实带来了积极的影响，这一点毋庸置疑。可以说，他确实对其他球员产生了影响。”&lt;/p&gt;
+&lt;p&gt;在谈到若昂​​-佩德罗的伤情严重程度时，他说：“我们需要进一步检查。还得再等等看，接下来还有几天时间。目前我还没有更多相关信息。”&lt;/p&gt;
+&lt;p&gt;在谈到科尔-帕尔默时，他说：“他表现得非常出色。在我看来，他踢出了一场极其精彩的比赛。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/a35fb06fa4a94bc185512858cc40a153_w_1600_h_1600_.png?x-oss-process=image/format,png" alt="阿隆索：佩德罗的回归确实带来积极影响，而他伤情需要等待"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 切尔西主教练哈维-阿隆索在3-1击败考文垂的赛后，接受BBC MOTD节目采访。&lt;/p&gt;
+&lt;p&gt;“这是一场非常稳健、展现出职业素养的比赛。来到这里（客场）从不容易，对手的主场战绩一直很出色。我们开局很好，也深知必须保持这种势头。我们希望能做出积极的回应，今天我们确实做到了。”&lt;/p&gt;
+&lt;p&gt;在谈到若昂-佩德罗的回归是否激励了全队时，他说：“他确实带来了积极的影响，这一点毋庸置疑。可以说，他确实对其他球员产生了影响。”&lt;/p&gt;
+&lt;p&gt;在谈到若昂​​-佩德罗的伤情严重程度时，他说：“我们需要进一步检查。还得再等等看，接下来还有几天时间。目前我还没有更多相关信息。”&lt;/p&gt;
+&lt;p&gt;在谈到科尔-帕尔默时，他说：“他表现得非常出色。在我看来，他踢出了一场极其精彩的比赛。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i3.hoopchina.com.cn//newsPost/a35fb06fa4a94bc185512858cc40a153_w_1600_h_1600_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i3.hoopchina.com.cn//newsPost/a35fb06fa4a94bc185512858cc40a153_w_1600_h_1600_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i3.hoopchina.com.cn//newsPost/a35fb06fa4a94bc185512858cc40a153_w_1600_h_1600_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>波切蒂诺：曼联接受现状但有信心扭转局面，我们会回报球迷</title>
+      <link>https://m.hupu.com/bbs/644971425</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971425</guid>
+      <pubDate>Sun, 27 Dec 2026 16:26:26 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/0a905a17f71545c28809108fad0c54be_w_1320_h_1321_.png?x-oss-process=image/format,png" alt="波切蒂诺：曼联接受现状但有信心扭转局面，我们会回报球迷"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，曼联主场迎战诺丁汉森林。曼联主帅波切蒂诺在本场比赛的官方场刊中撰文，呼吁全队团结一致，并向在困难时期始终支持球队的球迷作出承诺。&lt;/p&gt;
+&lt;p&gt;波切蒂诺写道：“显然，俱乐部目前所处的位置远非我们所有人所期望的。我们接受现实，但依然有信心很快改变这一局面。接下来，我们将以两场重要的主场比赛结束2026年的征程。所有人都已经准备好迎接接下来的挑战，我们会带着最坚定的决心去面对这一切，回报你们在这段艰难时期始终如一的支持。”&lt;/p&gt;
+&lt;p&gt;曼联上一场英超主场比赛对阵考文垂时，由于球迷围堵卡灵顿训练基地，阻止波切蒂诺和麾下球员前往老特拉福德，比赛最终推迟了95分钟开球。预计今天的比赛前后，曼联球迷还将举行针对俱乐部所有者的抗议活动，不过规模预计不会达到上一次的程度。&lt;/p&gt;
+&lt;p&gt;评论区开荒，我辈义不容辞&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/0a905a17f71545c28809108fad0c54be_w_1320_h_1321_.png?x-oss-process=image/format,png" alt="波切蒂诺：曼联接受现状但有信心扭转局面，我们会回报球迷"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，曼联主场迎战诺丁汉森林。曼联主帅波切蒂诺在本场比赛的官方场刊中撰文，呼吁全队团结一致，并向在困难时期始终支持球队的球迷作出承诺。&lt;/p&gt;
+&lt;p&gt;波切蒂诺写道：“显然，俱乐部目前所处的位置远非我们所有人所期望的。我们接受现实，但依然有信心很快改变这一局面。接下来，我们将以两场重要的主场比赛结束2026年的征程。所有人都已经准备好迎接接下来的挑战，我们会带着最坚定的决心去面对这一切，回报你们在这段艰难时期始终如一的支持。”&lt;/p&gt;
+&lt;p&gt;曼联上一场英超主场比赛对阵考文垂时，由于球迷围堵卡灵顿训练基地，阻止波切蒂诺和麾下球员前往老特拉福德，比赛最终推迟了95分钟开球。预计今天的比赛前后，曼联球迷还将举行针对俱乐部所有者的抗议活动，不过规模预计不会达到上一次的程度。&lt;/p&gt;
+&lt;p&gt;评论区开荒，我辈义不容辞&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i5.hoopchina.com.cn/newsPost/0a905a17f71545c28809108fad0c54be_w_1320_h_1321_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/0a905a17f71545c28809108fad0c54be_w_1320_h_1321_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i5.hoopchina.com.cn/newsPost/0a905a17f71545c28809108fad0c54be_w_1320_h_1321_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>切尔西未来5场：伊普斯维奇、纽卡斯尔联、水晶宫、曼联、桑德兰</title>
+      <link>https://m.hupu.com/bbs/644971423</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971423</guid>
+      <pubDate>Sun, 27 Dec 2026 16:26:11 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/91fe97aa07dfa9be5449c057f8fb4b43_w_1200_h_900_.png?x-oss-process=image/format,png" alt="切尔西未来5场：伊普斯维奇、纽卡斯尔联、水晶宫、曼联、桑德兰"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月27日讯 在英超第17轮的比赛中，切尔西客场3-1战胜考文垂。&lt;/p&gt;
+&lt;p&gt;切尔西目前7胜2平7负积23分，排名英超第10，切尔西接下来的5场赛程如下（时间均为北京时间）：&lt;/p&gt;
+&lt;p&gt;12月31日 04:15 英超第18轮 客场 vs 伊普斯维奇（英超第18） 1月3日 22:00 英超第19轮 主场 vs 纽卡斯尔联（英超第9） 1月7日 03:30 英超第20轮 客场 vs 水晶宫（英超第19） 1月11日 00:30 足总杯第三轮 主场 vs 曼联（英超第20） 1月16日 23:00 英超第21轮 主场 vs 桑德兰（英超第15）&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/91fe97aa07dfa9be5449c057f8fb4b43_w_1200_h_900_.png?x-oss-process=image/format,png" alt="切尔西未来5场：伊普斯维奇、纽卡斯尔联、水晶宫、曼联、桑德兰"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月27日讯 在英超第17轮的比赛中，切尔西客场3-1战胜考文垂。&lt;/p&gt;
+&lt;p&gt;切尔西目前7胜2平7负积23分，排名英超第10，切尔西接下来的5场赛程如下（时间均为北京时间）：&lt;/p&gt;
+&lt;p&gt;12月31日 04:15 英超第18轮 客场 vs 伊普斯维奇（英超第18） 1月3日 22:00 英超第19轮 主场 vs 纽卡斯尔联（英超第9） 1月7日 03:30 英超第20轮 客场 vs 水晶宫（英超第19） 1月11日 00:30 足总杯第三轮 主场 vs 曼联（英超第20） 1月16日 23:00 英超第21轮 主场 vs 桑德兰（英超第15）&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn/newsPost/91fe97aa07dfa9be5449c057f8fb4b43_w_1200_h_900_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn/newsPost/91fe97aa07dfa9be5449c057f8fb4b43_w_1200_h_900_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn/newsPost/91fe97aa07dfa9be5449c057f8fb4b43_w_1200_h_900_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>波切蒂诺：提前抵达老特拉福德备战并不理想，但别无选择</title>
+      <link>https://m.hupu.com/bbs/644971382</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971382</guid>
+      <pubDate>Sun, 27 Dec 2026 16:24:33 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/3e1053ca650d460ea7e0c5daa492484f_w_1200_h_675_.png?x-oss-process=image/format,png" alt="波切蒂诺：提前抵达老特拉福德备战并不理想，但别无选择"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，曼联主场迎战诺丁汉森林。赛前，曼联主帅波切蒂诺接受天空体育采访，谈到了球队提前抵达球场备战以及阵型调整等话题。&lt;/p&gt;
+&lt;p&gt;由于此前对阵考文垂时遭遇球迷围堵，曼联球员今天在距离开球还有4个多小时的时候便陆续抵达了老特拉福德。&lt;/p&gt;
+&lt;p&gt;谈提前抵达老特拉福德&lt;/p&gt;
+&lt;p&gt;问题在于我们没有其他选择，所以只能接受这一点。既然已经来到这里，我们就得尽量利用好这段时间，好好休息，保持良好的状态，把注意力集中在比赛上。确实，这并不是最理想的备战方式，但我认为除了现在的做法之外，我们也别无选择。&lt;/p&gt;
+&lt;p&gt;谈对阵阿森纳时的变阵&lt;/p&gt;
+&lt;p&gt;这与球员的特点有关，或许也和我们在下半场作出的调整有关。我认为球队找到了发挥不同类型球员特点的方式。不过从整体来看，我们那场比赛的表现不错，即便是上半场也是如此。至于今天的安排，也要考虑到这一周内出现的各种情况。我们认为这是最适合出战本场比赛的首发11人。&lt;/p&gt;
+&lt;p&gt;是否考虑过采用343阵型？&lt;/p&gt;
+&lt;p&gt;是的，在进攻时确实如此。至于其他阶段，我们会尝试一些不同的打法。正如我之前所说，每次制定比赛计划时，我们都会根据球员的特点作出不同的安排。无论是有球还是无球状态下，我们既可以保持原有的阵型，也可以尝试一些不同的变化。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/3e1053ca650d460ea7e0c5daa492484f_w_1200_h_675_.png?x-oss-process=image/format,png" alt="波切蒂诺：提前抵达老特拉福德备战并不理想，但别无选择"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，曼联主场迎战诺丁汉森林。赛前，曼联主帅波切蒂诺接受天空体育采访，谈到了球队提前抵达球场备战以及阵型调整等话题。&lt;/p&gt;
+&lt;p&gt;由于此前对阵考文垂时遭遇球迷围堵，曼联球员今天在距离开球还有4个多小时的时候便陆续抵达了老特拉福德。&lt;/p&gt;
+&lt;p&gt;谈提前抵达老特拉福德&lt;/p&gt;
+&lt;p&gt;问题在于我们没有其他选择，所以只能接受这一点。既然已经来到这里，我们就得尽量利用好这段时间，好好休息，保持良好的状态，把注意力集中在比赛上。确实，这并不是最理想的备战方式，但我认为除了现在的做法之外，我们也别无选择。&lt;/p&gt;
+&lt;p&gt;谈对阵阿森纳时的变阵&lt;/p&gt;
+&lt;p&gt;这与球员的特点有关，或许也和我们在下半场作出的调整有关。我认为球队找到了发挥不同类型球员特点的方式。不过从整体来看，我们那场比赛的表现不错，即便是上半场也是如此。至于今天的安排，也要考虑到这一周内出现的各种情况。我们认为这是最适合出战本场比赛的首发11人。&lt;/p&gt;
+&lt;p&gt;是否考虑过采用343阵型？&lt;/p&gt;
+&lt;p&gt;是的，在进攻时确实如此。至于其他阶段，我们会尝试一些不同的打法。正如我之前所说，每次制定比赛计划时，我们都会根据球员的特点作出不同的安排。无论是有球还是无球状态下，我们既可以保持原有的阵型，也可以尝试一些不同的变化。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i5.hoopchina.com.cn/newsPost/3e1053ca650d460ea7e0c5daa492484f_w_1200_h_675_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/3e1053ca650d460ea7e0c5daa492484f_w_1200_h_675_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i5.hoopchina.com.cn/newsPost/3e1053ca650d460ea7e0c5daa492484f_w_1200_h_675_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>每56分钟1球！佩德罗本赛季参与进球效率暂列英超历史第一</title>
+      <link>https://m.hupu.com/bbs/644971367</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971367</guid>
+      <pubDate>Sun, 27 Dec 2026 16:23:49 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/3282d9a86ee248d2be6ea97152b7b34a_w_1200_h_1200_.png?x-oss-process=image/format,png" alt="每56分钟1球！佩德罗本赛季参与进球效率暂列英超历史第一"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 在对阵考文垂的比赛中，若昂-佩德罗上演帽子戏法。&lt;/p&gt;
+&lt;p&gt;据英超官方统计，若昂-佩德罗本赛季至今在英超联赛中已经贡献8粒进球和3次助攻，平均每56分钟就能直接参与一粒进球。&lt;/p&gt;
+&lt;p&gt;在英超历史上所有单赛季出场时间达到500分钟的球员中，这一参与进球效率目前排名第一，若昂-佩德罗由此创造了英超历史最佳纪录。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/3282d9a86ee248d2be6ea97152b7b34a_w_1200_h_1200_.png?x-oss-process=image/format,png" alt="每56分钟1球！佩德罗本赛季参与进球效率暂列英超历史第一"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 在对阵考文垂的比赛中，若昂-佩德罗上演帽子戏法。&lt;/p&gt;
+&lt;p&gt;据英超官方统计，若昂-佩德罗本赛季至今在英超联赛中已经贡献8粒进球和3次助攻，平均每56分钟就能直接参与一粒进球。&lt;/p&gt;
+&lt;p&gt;在英超历史上所有单赛季出场时间达到500分钟的球员中，这一参与进球效率目前排名第一，若昂-佩德罗由此创造了英超历史最佳纪录。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn//newsPost/3282d9a86ee248d2be6ea97152b7b34a_w_1200_h_1200_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/3282d9a86ee248d2be6ea97152b7b34a_w_1200_h_1200_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn//newsPost/3282d9a86ee248d2be6ea97152b7b34a_w_1200_h_1200_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>阿隆索：切尔西配得上胜利；若昂-佩德罗是世界顶尖前锋之一</title>
+      <link>https://m.hupu.com/bbs/644971360</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971360</guid>
+      <pubDate>Sun, 27 Dec 2026 16:23:32 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/60d58b7a134542e28f9d03f982486a8a_w_1242_h_859_.png?x-oss-process=image/format,png" alt="阿隆索：切尔西配得上胜利；若昂-佩德罗是世界顶尖前锋之一"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 切尔西主教练哈维-阿隆索在3-1击败考文垂的赛后，接受天空体育瞬采。&lt;/p&gt;
+&lt;p&gt;“这是一场非常扎实的表现。我们看起来很稳健，清楚自己必须在各个环节做好，这场胜利是我们应得的。接下来，我们要全力备战对阵伊普斯维奇的比赛。”&lt;/p&gt;
+&lt;p&gt;谈及若昂-佩德罗的帽子戏法，他说&lt;/p&gt;
+&lt;p&gt;“这太特别了。在我看来，他是世界上最顶尖的前锋之一。在缺阵两个月后，他一回归就上演了帽子戏法，打进了关键进球，始终保持着极强的威胁。他的表现超出了预期，我们对此感到非常高兴。”&lt;/p&gt;
+&lt;p&gt;谈及对进球过程中团队配合的满意程度，他说：&lt;/p&gt;
+&lt;p&gt;“第二个进球非常精彩。虽然我还没在电视上回看，但那次进攻涉及了多名球员的参与。科尔（帕尔默）贡献了神来之笔，促成了若昂的进球。我们很好地掌控了比赛节奏，整体表现非常稳健。”&lt;/p&gt;
+&lt;p&gt;谈及防守表现，他说：&lt;/p&gt;
+&lt;p&gt;“防守端的各项工作都做得很好。我们本希望能零封对手，但最重要的是拿下了三分，现在我们要继续前行了。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/60d58b7a134542e28f9d03f982486a8a_w_1242_h_859_.png?x-oss-process=image/format,png" alt="阿隆索：切尔西配得上胜利；若昂-佩德罗是世界顶尖前锋之一"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 切尔西主教练哈维-阿隆索在3-1击败考文垂的赛后，接受天空体育瞬采。&lt;/p&gt;
+&lt;p&gt;“这是一场非常扎实的表现。我们看起来很稳健，清楚自己必须在各个环节做好，这场胜利是我们应得的。接下来，我们要全力备战对阵伊普斯维奇的比赛。”&lt;/p&gt;
+&lt;p&gt;谈及若昂-佩德罗的帽子戏法，他说&lt;/p&gt;
+&lt;p&gt;“这太特别了。在我看来，他是世界上最顶尖的前锋之一。在缺阵两个月后，他一回归就上演了帽子戏法，打进了关键进球，始终保持着极强的威胁。他的表现超出了预期，我们对此感到非常高兴。”&lt;/p&gt;
+&lt;p&gt;谈及对进球过程中团队配合的满意程度，他说：&lt;/p&gt;
+&lt;p&gt;“第二个进球非常精彩。虽然我还没在电视上回看，但那次进攻涉及了多名球员的参与。科尔（帕尔默）贡献了神来之笔，促成了若昂的进球。我们很好地掌控了比赛节奏，整体表现非常稳健。”&lt;/p&gt;
+&lt;p&gt;谈及防守表现，他说：&lt;/p&gt;
+&lt;p&gt;“防守端的各项工作都做得很好。我们本希望能零封对手，但最重要的是拿下了三分，现在我们要继续前行了。”&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i3.hoopchina.com.cn//newsPost/60d58b7a134542e28f9d03f982486a8a_w_1242_h_859_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i3.hoopchina.com.cn//newsPost/60d58b7a134542e28f9d03f982486a8a_w_1242_h_859_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i3.hoopchina.com.cn//newsPost/60d58b7a134542e28f9d03f982486a8a_w_1242_h_859_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>塞尔吉尼奥兜射破门首开记录！迪拜祈祷1-0胜利</title>
+      <link>https://m.hupu.com/bbs/644971296</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971296</guid>
+      <pubDate>Sun, 27 Dec 2026 16:20:17 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/ef1a3b66faa810b72eef309eaf5b82d1_w_440_h_192_.gif" alt="塞尔吉尼奥兜射破门首开记录！迪拜祈祷1-0胜利"&gt;&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/ef1a3b66faa810b72eef309eaf5b82d1_w_440_h_192_.gif" alt="塞尔吉尼奥兜射破门首开记录！迪拜祈祷1-0胜利"&gt;&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <media:content url="https://i1.hoopchina.com.cn/newsPost/ef1a3b66faa810b72eef309eaf5b82d1_w_440_h_192_.gif" medium="image" type="image/gif" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn/newsPost/ef1a3b66faa810b72eef309eaf5b82d1_w_440_h_192_.gif" />
+      <enclosure url="https://i1.hoopchina.com.cn/newsPost/ef1a3b66faa810b72eef309eaf5b82d1_w_440_h_192_.gif" type="image/gif" length="0" />
+    </item>
+    <item>
+      <title>阿隆索：若昂-佩德罗膝盖再次感到不适，只能等待后续的复查</title>
+      <link>https://m.hupu.com/bbs/644971294</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971294</guid>
+      <pubDate>Sun, 27 Dec 2026 16:20:11 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/9fd979bf7ae0420a81f510a0870638cd_w_680_h_383_.png?x-oss-process=image/format,png" alt="阿隆索：若昂-佩德罗膝盖再次感到不适，只能等待后续的复查"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 切尔西主教练哈维-阿隆索出席3-1击败考文垂的赛后发布会。 （以下为突发） 哈维-阿隆索表示，若昂-佩德罗感到膝盖有些不适：“我们需要等待。目前我还没有关于此事的最新消息。” 来源：X&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/9fd979bf7ae0420a81f510a0870638cd_w_680_h_383_.png?x-oss-process=image/format,png" alt="阿隆索：若昂-佩德罗膝盖再次感到不适，只能等待后续的复查"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 切尔西主教练哈维-阿隆索出席3-1击败考文垂的赛后发布会。 （以下为突发） 哈维-阿隆索表示，若昂-佩德罗感到膝盖有些不适：“我们需要等待。目前我还没有关于此事的最新消息。” 来源：X&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn//newsPost/9fd979bf7ae0420a81f510a0870638cd_w_680_h_383_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/9fd979bf7ae0420a81f510a0870638cd_w_680_h_383_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn//newsPost/9fd979bf7ae0420a81f510a0870638cd_w_680_h_383_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>曼联官方：库尼亚因病并伴有轻微伤病，缺席对阵森林</title>
+      <link>https://m.hupu.com/bbs/644971282</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971282</guid>
+      <pubDate>Sun, 27 Dec 2026 16:19:14 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/f7d63f6df37745e482aeb4b707819f55_w_960_h_1200_.png?x-oss-process=image/format,png" alt="曼联官方：库尼亚因病并伴有轻微伤病，缺席对阵森林"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 曼联官方消息，库尼亚因病并伴有轻微伤病，将缺席球队主场对阵诺丁汉森林的英超比赛。&lt;/p&gt;
+&lt;p&gt;库尼亚此前曾短暂缺阵，并在上周末曼联2-3不敌阿森纳的比赛中替补登场，重新回归赛场。不过，他未能进入本场比赛的大名单。&lt;/p&gt;
+&lt;p&gt;赛前接受天空体育采访时，曼联主教练波切蒂诺透露，库尼亚目前同时受到疾病和轻微伤病的困扰。&lt;/p&gt;
+&lt;p&gt;曼联接下来将在周三主场迎战桑德兰，库尼亚能否及时恢复并参加下一场比赛，目前尚无进一步消息。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/f7d63f6df37745e482aeb4b707819f55_w_960_h_1200_.png?x-oss-process=image/format,png" alt="曼联官方：库尼亚因病并伴有轻微伤病，缺席对阵森林"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 曼联官方消息，库尼亚因病并伴有轻微伤病，将缺席球队主场对阵诺丁汉森林的英超比赛。&lt;/p&gt;
+&lt;p&gt;库尼亚此前曾短暂缺阵，并在上周末曼联2-3不敌阿森纳的比赛中替补登场，重新回归赛场。不过，他未能进入本场比赛的大名单。&lt;/p&gt;
+&lt;p&gt;赛前接受天空体育采访时，曼联主教练波切蒂诺透露，库尼亚目前同时受到疾病和轻微伤病的困扰。&lt;/p&gt;
+&lt;p&gt;曼联接下来将在周三主场迎战桑德兰，库尼亚能否及时恢复并参加下一场比赛，目前尚无进一步消息。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn//newsPost/f7d63f6df37745e482aeb4b707819f55_w_960_h_1200_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/f7d63f6df37745e482aeb4b707819f55_w_960_h_1200_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn//newsPost/f7d63f6df37745e482aeb4b707819f55_w_960_h_1200_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>考文垂1-3切尔西走势：考文垂占优46%，切尔西54%</title>
+      <link>https://m.hupu.com/bbs/644971233</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971233</guid>
+      <pubDate>Sun, 27 Dec 2026 16:16:20 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/6ca72f4806d87c8102a633ab18e0d003_w_1200_h_900_.png?x-oss-process=image/format,png" alt="考文垂1-3切尔西走势：考文垂占优46%，切尔西54%"&gt;&lt;/p&gt;
+&lt;p&gt;英超，考文垂1-3切尔西。&lt;/p&gt;
+&lt;p&gt;ESPN 每分钟记录一次场上走势。全场100个采样点中，考文垂占优46次（46%），切尔西占优54次（54%）。上半场切尔西在47个采样点中占优25次，下半场切尔西在53个采样点中占优29次。第56至第70分钟，切尔西连续15分钟占优，是全场持续最久的一段优势。&lt;/p&gt;
+&lt;p&gt;考文垂在第30分钟达到本队峰值（0.08709），切尔西在第85分钟达到本队峰值（0.09813）。&lt;/p&gt;
+&lt;p&gt;评论区开荒，我辈义不容辞&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/6ca72f4806d87c8102a633ab18e0d003_w_1200_h_900_.png?x-oss-process=image/format,png" alt="考文垂1-3切尔西走势：考文垂占优46%，切尔西54%"&gt;&lt;/p&gt;
+&lt;p&gt;英超，考文垂1-3切尔西。&lt;/p&gt;
+&lt;p&gt;ESPN 每分钟记录一次场上走势。全场100个采样点中，考文垂占优46次（46%），切尔西占优54次（54%）。上半场切尔西在47个采样点中占优25次，下半场切尔西在53个采样点中占优29次。第56至第70分钟，切尔西连续15分钟占优，是全场持续最久的一段优势。&lt;/p&gt;
+&lt;p&gt;考文垂在第30分钟达到本队峰值（0.08709），切尔西在第85分钟达到本队峰值（0.09813）。&lt;/p&gt;
+&lt;p&gt;评论区开荒，我辈义不容辞&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn/newsPost/6ca72f4806d87c8102a633ab18e0d003_w_1200_h_900_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn/newsPost/6ca72f4806d87c8102a633ab18e0d003_w_1200_h_900_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn/newsPost/6ca72f4806d87c8102a633ab18e0d003_w_1200_h_900_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>内维尔：这或是曼联队史最弱4后卫；德利赫特有伤还穿UGG？</title>
+      <link>https://m.hupu.com/bbs/644971210</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971210</guid>
+      <pubDate>Sun, 27 Dec 2026 16:15:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/b6132e7fb77f41da818228047424ee2c_w_1200_h_675_.png?x-oss-process=image/format,png" alt="内维尔：这或是曼联队史最弱4后卫；德利赫特有伤还穿UGG？"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，曼联主场迎战诺丁汉森林。赛前，曼联名宿加里-内维尔在天空体育节目中谈到了球队的防线危机，并表示自己对本场比赛感到有些紧张。&lt;/p&gt;
+&lt;p&gt;我不想在比赛开始前就说得太悲观，但这条四后卫防线可能是曼联有史以来最弱的一条。无论是从纸面实力来看，还是从每周的实际表现来看，我都从未见过曼联有这么差的四后卫组合。&lt;/p&gt;
+&lt;p&gt;谈对阵诺丁汉森林的比赛&lt;/p&gt;
+&lt;p&gt;这是一场非常重要的比赛。过去一个月里，大家一直在讨论曼联接下来的这两场比赛，一场是今天对阵诺丁汉森林，另一场是30日对阵桑德兰。&lt;/p&gt;
+&lt;p&gt;这两场比赛一直被认为是曼联最有希望拿分、摆脱降级区的机会。但随着比赛越来越近，你会意识到，眼前的对手其实极具威胁，完全有能力赢下比赛，这时候你就会开始有些紧张了。&lt;/p&gt;
+&lt;p&gt;曼联必须改踢五后卫，但这跟五后卫是否最适合曼联的长远发展毫无关系。之所以要这么做，是因为利桑德罗-马丁内斯此前受伤了，约罗和德利赫特也都有伤在身。不过，前几天我还看到德利赫特穿着一双UGG拖鞋走进一家餐厅。对于一个背部有伤的人来说，我实在不明白他为什么要这么穿。&lt;/p&gt;
+&lt;p&gt;现在你能用的还有马奎尔和卢克-肖，这显然不太理想。考虑到目前可用的人手，踢五后卫多少有些迫不得已。曼联如今的处境非常严峻，他们必须遏制住诺丁汉森林的反击，这对他们来说是个实实在在的威胁。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/b6132e7fb77f41da818228047424ee2c_w_1200_h_675_.png?x-oss-process=image/format,png" alt="内维尔：这或是曼联队史最弱4后卫；德利赫特有伤还穿UGG？"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，曼联主场迎战诺丁汉森林。赛前，曼联名宿加里-内维尔在天空体育节目中谈到了球队的防线危机，并表示自己对本场比赛感到有些紧张。&lt;/p&gt;
+&lt;p&gt;我不想在比赛开始前就说得太悲观，但这条四后卫防线可能是曼联有史以来最弱的一条。无论是从纸面实力来看，还是从每周的实际表现来看，我都从未见过曼联有这么差的四后卫组合。&lt;/p&gt;
+&lt;p&gt;谈对阵诺丁汉森林的比赛&lt;/p&gt;
+&lt;p&gt;这是一场非常重要的比赛。过去一个月里，大家一直在讨论曼联接下来的这两场比赛，一场是今天对阵诺丁汉森林，另一场是30日对阵桑德兰。&lt;/p&gt;
+&lt;p&gt;这两场比赛一直被认为是曼联最有希望拿分、摆脱降级区的机会。但随着比赛越来越近，你会意识到，眼前的对手其实极具威胁，完全有能力赢下比赛，这时候你就会开始有些紧张了。&lt;/p&gt;
+&lt;p&gt;曼联必须改踢五后卫，但这跟五后卫是否最适合曼联的长远发展毫无关系。之所以要这么做，是因为利桑德罗-马丁内斯此前受伤了，约罗和德利赫特也都有伤在身。不过，前几天我还看到德利赫特穿着一双UGG拖鞋走进一家餐厅。对于一个背部有伤的人来说，我实在不明白他为什么要这么穿。&lt;/p&gt;
+&lt;p&gt;现在你能用的还有马奎尔和卢克-肖，这显然不太理想。考虑到目前可用的人手，踢五后卫多少有些迫不得已。曼联如今的处境非常严峻，他们必须遏制住诺丁汉森林的反击，这对他们来说是个实实在在的威胁。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i5.hoopchina.com.cn/newsPost/b6132e7fb77f41da818228047424ee2c_w_1200_h_675_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/b6132e7fb77f41da818228047424ee2c_w_1200_h_675_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i5.hoopchina.com.cn/newsPost/b6132e7fb77f41da818228047424ee2c_w_1200_h_675_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>真不在波切蒂诺计划内？阿马德连续5场坐在曼联替补席</title>
+      <link>https://m.hupu.com/bbs/644971197</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971197</guid>
+      <pubDate>Sun, 27 Dec 2026 16:14:18 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/cf543bb78f7142a7a8d86ca6e96517e0_w_1080_h_740_.png?x-oss-process=image/format,png" alt="真不在波切蒂诺计划内？阿马德连续5场坐在曼联替补席"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 曼联对阵诺丁汉森林的比赛即将开始，阿马德仍旧没能获得首发机会，最近曼联的5场比赛都在替补席。&lt;/p&gt;
+&lt;p&gt;这名边锋在波切蒂诺麾下的出场时间持续压缩，在球队阵容中的顺位不断下滑，有关他冬窗离队的传闻也在发酵，据悉他不在波切蒂诺的计划内。&lt;/p&gt;
+&lt;p&gt;对阵考文垂：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵莱比锡红牛：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵水晶宫：上场3分钟&lt;/p&gt;
+&lt;p&gt;对阵阿森纳：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵诺丁汉森林：替补席待命&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/cf543bb78f7142a7a8d86ca6e96517e0_w_1080_h_740_.png?x-oss-process=image/format,png" alt="真不在波切蒂诺计划内？阿马德连续5场坐在曼联替补席"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 曼联对阵诺丁汉森林的比赛即将开始，阿马德仍旧没能获得首发机会，最近曼联的5场比赛都在替补席。&lt;/p&gt;
+&lt;p&gt;这名边锋在波切蒂诺麾下的出场时间持续压缩，在球队阵容中的顺位不断下滑，有关他冬窗离队的传闻也在发酵，据悉他不在波切蒂诺的计划内。&lt;/p&gt;
+&lt;p&gt;对阵考文垂：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵莱比锡红牛：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵水晶宫：上场3分钟&lt;/p&gt;
+&lt;p&gt;对阵阿森纳：替补未上场&lt;/p&gt;
+&lt;p&gt;对阵诺丁汉森林：替补席待命&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>德甲</category>
+      <category>比赛</category>
+      <category>英超</category>
+      <category>转会</category>
+      <media:content url="https://i1.hoopchina.com.cn//newsPost/cf543bb78f7142a7a8d86ca6e96517e0_w_1080_h_740_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/cf543bb78f7142a7a8d86ca6e96517e0_w_1080_h_740_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn//newsPost/cf543bb78f7142a7a8d86ca6e96517e0_w_1080_h_740_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>凯塞多vs考文垂数据：预期助攻0.02，86次触球</title>
+      <link>https://m.hupu.com/bbs/644971157</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971157</guid>
+      <pubDate>Sun, 27 Dec 2026 16:11:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/746a33bab994d943c484977af5805889_w_1200_h_900_.png?x-oss-process=image/format,png" alt="凯塞多vs考文垂数据：预期助攻0.02，86次触球"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，切尔西3-1战胜考文垂。&lt;/p&gt;
+&lt;p&gt;切尔西球员莫伊塞斯·凯塞多本场数据：触球86次，预期助攻0.02，完成6次防守干预，赢得3次对抗。&lt;/p&gt;
+&lt;p&gt;凯塞多本赛季在英超：打入1球，送出1次助攻，场均传球61.77次，传球成功率91.28%，场均关键传球0.77次。&lt;/p&gt;
+&lt;p&gt;评论区开荒，我辈义不容辞&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/746a33bab994d943c484977af5805889_w_1200_h_900_.png?x-oss-process=image/format,png" alt="凯塞多vs考文垂数据：预期助攻0.02，86次触球"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，切尔西3-1战胜考文垂。&lt;/p&gt;
+&lt;p&gt;切尔西球员莫伊塞斯·凯塞多本场数据：触球86次，预期助攻0.02，完成6次防守干预，赢得3次对抗。&lt;/p&gt;
+&lt;p&gt;凯塞多本赛季在英超：打入1球，送出1次助攻，场均传球61.77次，传球成功率91.28%，场均关键传球0.77次。&lt;/p&gt;
+&lt;p&gt;评论区开荒，我辈义不容辞&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn/newsPost/746a33bab994d943c484977af5805889_w_1200_h_900_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn/newsPost/746a33bab994d943c484977af5805889_w_1200_h_900_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn/newsPost/746a33bab994d943c484977af5805889_w_1200_h_900_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>英超官方：佩德罗当选切尔西3-1考文垂一役全场最佳</title>
+      <link>https://m.hupu.com/bbs/644971156</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971156</guid>
+      <pubDate>Sun, 27 Dec 2026 16:11:21 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/cae45aef213a3dd8abd1142243de94b9_w_1200_h_900_.png?x-oss-process=image/format,png" alt="英超官方：佩德罗当选切尔西3-1考文垂一役全场最佳"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，切尔西3-1战胜考文垂。&lt;/p&gt;
+&lt;p&gt;赛后，切尔西球员若昂·佩德罗当选英超官网球迷票选的全场最佳球员。&lt;/p&gt;
+&lt;p&gt;佩德罗本场数据：触球34次，进球3个，助攻0次，预期进球1.51，预期助攻0.04，射门4次，中目标射门3次，创造0次绝佳进球机会，完成2次拦截，赢得5次对抗。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/cae45aef213a3dd8abd1142243de94b9_w_1200_h_900_.png?x-oss-process=image/format,png" alt="英超官方：佩德罗当选切尔西3-1考文垂一役全场最佳"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，切尔西3-1战胜考文垂。&lt;/p&gt;
+&lt;p&gt;赛后，切尔西球员若昂·佩德罗当选英超官网球迷票选的全场最佳球员。&lt;/p&gt;
+&lt;p&gt;佩德罗本场数据：触球34次，进球3个，助攻0次，预期进球1.51，预期助攻0.04，射门4次，中目标射门3次，创造0次绝佳进球机会，完成2次拦截，赢得5次对抗。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn/newsPost/cae45aef213a3dd8abd1142243de94b9_w_1200_h_900_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn/newsPost/cae45aef213a3dd8abd1142243de94b9_w_1200_h_900_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn/newsPost/cae45aef213a3dd8abd1142243de94b9_w_1200_h_900_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>佩德罗vs考文垂数据：3进球，预期进球1.51，4次射门3次射正</title>
+      <link>https://m.hupu.com/bbs/644971155</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971155</guid>
+      <pubDate>Sun, 27 Dec 2026 16:11:20 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/f9afd28623e1c56d6c62938f6caf73b3_w_1200_h_900_.png?x-oss-process=image/format,png" alt="佩德罗vs考文垂数据：3进球，预期进球1.51，4次射门3次射正"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，切尔西3-1战胜考文垂。&lt;/p&gt;
+&lt;p&gt;切尔西球员若昂·佩德罗本场数据：触球34次，进球3个，预期进球1.51，预期助攻0.04，射门4次，射正3次，完成2次防守干预，赢得5次对抗。&lt;/p&gt;
+&lt;p&gt;佩德罗本赛季在英超：打入7球，送出3次助攻，20脚射门10次射正，射正率50%。&lt;/p&gt;
+&lt;p&gt;评论区开荒，我辈义不容辞&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/f9afd28623e1c56d6c62938f6caf73b3_w_1200_h_900_.png?x-oss-process=image/format,png" alt="佩德罗vs考文垂数据：3进球，预期进球1.51，4次射门3次射正"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，切尔西3-1战胜考文垂。&lt;/p&gt;
+&lt;p&gt;切尔西球员若昂·佩德罗本场数据：触球34次，进球3个，预期进球1.51，预期助攻0.04，射门4次，射正3次，完成2次防守干预，赢得5次对抗。&lt;/p&gt;
+&lt;p&gt;佩德罗本赛季在英超：打入7球，送出3次助攻，20脚射门10次射正，射正率50%。&lt;/p&gt;
+&lt;p&gt;评论区开荒，我辈义不容辞&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn/newsPost/f9afd28623e1c56d6c62938f6caf73b3_w_1200_h_900_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn/newsPost/f9afd28623e1c56d6c62938f6caf73b3_w_1200_h_900_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn/newsPost/f9afd28623e1c56d6c62938f6caf73b3_w_1200_h_900_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>罗杰斯vs考文垂数据：1助攻，预期助攻0.23，73次触球</title>
+      <link>https://m.hupu.com/bbs/644971154</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971154</guid>
+      <pubDate>Sun, 27 Dec 2026 16:11:19 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/c11db4338ac580b29a629c2f44c75428_w_1200_h_900_.png?x-oss-process=image/format,png" alt="罗杰斯vs考文垂数据：1助攻，预期助攻0.23，73次触球"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，切尔西3-1战胜考文垂。&lt;/p&gt;
+&lt;p&gt;切尔西球员摩根·罗杰斯本场数据：触球73次，助攻1次，预期进球0.05，预期助攻0.23，射门1次，创造1次绝佳进球机会，完成4次防守干预，赢得5次对抗。&lt;/p&gt;
+&lt;p&gt;罗杰斯本赛季在英超：打入6球，送出2次助攻，场均传球33.65次，传球成功率78.15%，场均关键传球1.71次。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/c11db4338ac580b29a629c2f44c75428_w_1200_h_900_.png?x-oss-process=image/format,png" alt="罗杰斯vs考文垂数据：1助攻，预期助攻0.23，73次触球"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，切尔西3-1战胜考文垂。&lt;/p&gt;
+&lt;p&gt;切尔西球员摩根·罗杰斯本场数据：触球73次，助攻1次，预期进球0.05，预期助攻0.23，射门1次，创造1次绝佳进球机会，完成4次防守干预，赢得5次对抗。&lt;/p&gt;
+&lt;p&gt;罗杰斯本赛季在英超：打入6球，送出2次助攻，场均传球33.65次，传球成功率78.15%，场均关键传球1.71次。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn/newsPost/c11db4338ac580b29a629c2f44c75428_w_1200_h_900_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn/newsPost/c11db4338ac580b29a629c2f44c75428_w_1200_h_900_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn/newsPost/c11db4338ac580b29a629c2f44c75428_w_1200_h_900_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>Joao Pedro scores hat-trick as Chelsea see off Coventry</title>
+      <link>https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights</link>
+      <guid isPermaLink="true">https://www.skysports.com/watch/video/13627883/coventry-1-3-chelsea-premier-league-highlights</guid>
+      <pubDate>Sun, 27 Dec 2026 16:11:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/12/1920x1080/skysports-coventry-chelsea_7442520.jpg?20261227160119" alt="Joao Pedro scores hat-trick as Chelsea see off Coventry"&gt;&lt;/p&gt;
+&lt;p&gt;Highlights from the Premier League match between Coventry and Chelsea.&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/12/1920x1080/skysports-coventry-chelsea_7442520.jpg?20261227160119" alt="Joao Pedro scores hat-trick as Chelsea see off Coventry"&gt;&lt;/p&gt;
+&lt;p&gt;Highlights from the Premier League match between Coventry and Chelsea.&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-coventry-chelsea_7442520.jpg?20261227160119" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://e2.365dm.com/26/12/1920x1080/skysports-coventry-chelsea_7442520.jpg?20261227160119" />
+      <enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-coventry-chelsea_7442520.jpg?20261227160119" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>天体：曼联球迷用绿金两色装点老特拉福德，呼吁更换老板</title>
+      <link>https://m.hupu.com/bbs/644971135</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971135</guid>
+      <pubDate>Sun, 27 Dec 2026 16:10:22 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/75bef598637744b4aef7e5986a17e07f_w_1024_h_683_.png?x-oss-process=image/format,png" alt="天体：曼联球迷用绿金两色装点老特拉福德，呼吁更换老板"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，曼联将坐镇老特拉福德迎战诺丁汉森林。天空体育记者Laura Hunter在现场报道了曼联球迷的抗议活动。&lt;/p&gt;
+&lt;p&gt;“曼联球迷今天丝毫没有低调抗议的打算。现场随处可见绿金两色的物品，T恤、围巾、横幅，应有尽有。他们要让整座老特拉福德都染上绿色。我在进场途中遇到了一群球迷，他们正在招呼每一位路人领取一块写着‘老特拉福德，新老板’（Old Trafford. New Owners）的标语牌。现场球迷想要传达的信息已经非常明确了。我想，等到比赛开球时，世界各地的观众也都能清楚地看到他们的诉求。”&lt;/p&gt;
+&lt;p&gt;此前，五家曼联球迷组织联合发起了“全球绿金日”活动，以表达对格雷泽家族以及拉特克利夫爵士的不满。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/75bef598637744b4aef7e5986a17e07f_w_1024_h_683_.png?x-oss-process=image/format,png" alt="天体：曼联球迷用绿金两色装点老特拉福德，呼吁更换老板"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 英超第17轮，曼联将坐镇老特拉福德迎战诺丁汉森林。天空体育记者Laura Hunter在现场报道了曼联球迷的抗议活动。&lt;/p&gt;
+&lt;p&gt;“曼联球迷今天丝毫没有低调抗议的打算。现场随处可见绿金两色的物品，T恤、围巾、横幅，应有尽有。他们要让整座老特拉福德都染上绿色。我在进场途中遇到了一群球迷，他们正在招呼每一位路人领取一块写着‘老特拉福德，新老板’（Old Trafford. New Owners）的标语牌。现场球迷想要传达的信息已经非常明确了。我想，等到比赛开球时，世界各地的观众也都能清楚地看到他们的诉求。”&lt;/p&gt;
+&lt;p&gt;此前，五家曼联球迷组织联合发起了“全球绿金日”活动，以表达对格雷泽家族以及拉特克利夫爵士的不满。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i3.hoopchina.com.cn//newsPost/75bef598637744b4aef7e5986a17e07f_w_1024_h_683_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i3.hoopchina.com.cn//newsPost/75bef598637744b4aef7e5986a17e07f_w_1024_h_683_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i3.hoopchina.com.cn//newsPost/75bef598637744b4aef7e5986a17e07f_w_1024_h_683_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>若昂-佩德罗加盟切尔西后各项赛事已打进31球，队内同期最多</title>
+      <link>https://m.hupu.com/bbs/644971111</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971111</guid>
+      <pubDate>Sun, 27 Dec 2026 16:09:06 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/9142b5937c634e1ba940aaa07b961fd8_w_544_h_680_.png?x-oss-process=image/format,png" alt="若昂-佩德罗加盟切尔西后各项赛事已打进31球，队内同期最多"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 在对阵考文垂的比赛中，若昂-佩德罗上演帽子戏法。自2025年7月完成切尔西首秀以来，他已代表球队在各项赛事中打进31球。&lt;/p&gt;
+&lt;p&gt;自若昂-佩德罗于2025年7月完成切尔西首秀以来，切尔西各项赛事队内射手榜如下：&lt;/p&gt;
+&lt;p&gt;1. 若昂-佩德罗：31球，62场，平均145分钟打进1球&lt;/p&gt;
+&lt;p&gt;2. 帕尔默：20球，56场，平均214分钟打进1球&lt;/p&gt;
+&lt;p&gt;3. 恩佐：15球，58场，平均309分钟打进1球&lt;/p&gt;
+&lt;p&gt;4. 内托：14球，75场，平均390分钟打进1球&lt;/p&gt;
+&lt;p&gt;5. 埃斯特旺：10球，51场，平均218分钟打进1球&lt;/p&gt;
+&lt;p&gt;6. 加纳乔：8球，43场，平均269分钟打进1球&lt;/p&gt;
+&lt;p&gt;7. 摩根-罗杰斯：7球，20场，平均245分钟打进1球&lt;/p&gt;
+&lt;p&gt;若昂-佩德罗以31粒进球高居榜首，比排名第二的帕尔默多出11球。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/9142b5937c634e1ba940aaa07b961fd8_w_544_h_680_.png?x-oss-process=image/format,png" alt="若昂-佩德罗加盟切尔西后各项赛事已打进31球，队内同期最多"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 在对阵考文垂的比赛中，若昂-佩德罗上演帽子戏法。自2025年7月完成切尔西首秀以来，他已代表球队在各项赛事中打进31球。&lt;/p&gt;
+&lt;p&gt;自若昂-佩德罗于2025年7月完成切尔西首秀以来，切尔西各项赛事队内射手榜如下：&lt;/p&gt;
+&lt;p&gt;1. 若昂-佩德罗：31球，62场，平均145分钟打进1球&lt;/p&gt;
+&lt;p&gt;2. 帕尔默：20球，56场，平均214分钟打进1球&lt;/p&gt;
+&lt;p&gt;3. 恩佐：15球，58场，平均309分钟打进1球&lt;/p&gt;
+&lt;p&gt;4. 内托：14球，75场，平均390分钟打进1球&lt;/p&gt;
+&lt;p&gt;5. 埃斯特旺：10球，51场，平均218分钟打进1球&lt;/p&gt;
+&lt;p&gt;6. 加纳乔：8球，43场，平均269分钟打进1球&lt;/p&gt;
+&lt;p&gt;7. 摩根-罗杰斯：7球，20场，平均245分钟打进1球&lt;/p&gt;
+&lt;p&gt;若昂-佩德罗以31粒进球高居榜首，比排名第二的帕尔默多出11球。&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <category>转会</category>
+      <media:content url="https://i5.hoopchina.com.cn/newsPost/9142b5937c634e1ba940aaa07b961fd8_w_544_h_680_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/9142b5937c634e1ba940aaa07b961fd8_w_544_h_680_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i5.hoopchina.com.cn/newsPost/9142b5937c634e1ba940aaa07b961fd8_w_544_h_680_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>利物浦主帅伊劳拉怒斥裁判“失误”导致赫尔城扳平比分</title>
+      <link>https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city</guid>
+      <pubDate>Sun, 27 Dec 2026 11:08:50 -0500</pubDate>
+      <description>&lt;p&gt;利物浦主教练安多尼·伊劳拉认为，在节礼日1-1战平赫尔城的比赛中，裁判围绕乔·戈麦斯做出的决定是一个“错误”。&lt;/p&gt;
+&lt;p&gt;原标题：Liverpool boss Iraola blasts referee &amp;#x27;mistake&amp;#x27; leading to Hull equaliser&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;利物浦主教练安多尼·伊劳拉认为，在节礼日1-1战平赫尔城的比赛中，裁判围绕乔·戈麦斯做出的决定是一个“错误”。&lt;/p&gt;
+&lt;p&gt;原标题：Liverpool boss Iraola blasts referee &amp;#x27;mistake&amp;#x27; leading to Hull equaliser&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+    </item>
+    <item>
+      <title>布伦特福德 GK 加盟 19 年后首次亮相英超联赛</title>
+      <link>https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich</guid>
+      <pubDate>Sun, 27 Dec 2026 11:08:50 -0500</pubDate>
+      <description>&lt;p&gt;布伦特福德门将埃勒里·巴尔科姆在加盟俱乐部 19 年后完成了英超首秀，并在周六与伊普斯维奇互交白卷的比赛中保持了令人印象深刻的零失球。&lt;/p&gt;
+&lt;p&gt;原标题：Brentford GK gets Premier League debut 19 years after joining&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;布伦特福德门将埃勒里·巴尔科姆在加盟俱乐部 19 年后完成了英超首秀，并在周六与伊普斯维奇互交白卷的比赛中保持了令人印象深刻的零失球。&lt;/p&gt;
+&lt;p&gt;原标题：Brentford GK gets Premier League debut 19 years after joining&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+    </item>
+    <item>
+      <title>河床队在观众人数排名中名列前茅，超过曼联、拜仁和国际米兰</title>
+      <link>https://www.espn.com/soccer/story/_/id/50886178/river-plate-football-attendance-record</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50886178/river-plate-football-attendance-record</guid>
+      <pubDate>Sun, 27 Dec 2026 11:08:50 -0500</pubDate>
+      <description>&lt;p&gt;阿根廷河床队以场均85,018名观众连续第四年位居全球足球上座率榜首。&lt;/p&gt;
+&lt;p&gt;原标题：River Plate top attendance rankings, beat Man United, Bayern, Inter&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;阿根廷河床队以场均85,018名观众连续第四年位居全球足球上座率榜首。&lt;/p&gt;
+&lt;p&gt;原标题：River Plate top attendance rankings, beat Man United, Bayern, Inter&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
+      <category>德甲</category>
+      <category>比赛</category>
+    </item>
+    <item>
+      <title>João Pedro nets sublime hat-trick on return to sink Coventry</title>
+      <link>https://www.espn.com/soccer/report/_/gameId/401878736</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/report/_/gameId/401878736</guid>
+      <pubDate>Sun, 27 Dec 2026 11:08:49 -0500</pubDate>
+      <description>&lt;p&gt;João Pedro marked his return to Chelsea&amp;#x27;s starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;João Pedro marked his return to Chelsea&amp;#x27;s starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+    </item>
+    <item>
+      <title>德泽尔比谈放弃马穆什：他所做的“还不够”</title>
+      <link>https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league</guid>
+      <pubDate>Sun, 27 Dec 2026 11:08:49 -0500</pubDate>
+      <description>&lt;p&gt;罗伯托·德泽尔比在周六主场1-0战胜伯恩茅斯的比赛中丢下奥马尔·马穆什后，向步履蹒跚的热刺前锋发出了警告。&lt;/p&gt;
+&lt;p&gt;原标题：De Zerbi on dropping Marmoush: What he is doing is &amp;#x27;not enough&amp;#x27;&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;罗伯托·德泽尔比在周六主场1-0战胜伯恩茅斯的比赛中丢下奥马尔·马穆什后，向步履蹒跚的热刺前锋发出了警告。&lt;/p&gt;
+&lt;p&gt;原标题：De Zerbi on dropping Marmoush: What he is doing is &amp;#x27;not enough&amp;#x27;&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+    </item>
+    <item>
+      <title>João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry</title>
+      <link>https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report</link>
+      <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report</guid>
+      <pubDate>Sun, 27 Dec 2026 16:07:39 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/cefda4044b016395f6ad354f4d3da509fea913f2/0_455_3300_2640/master/3300.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=45075e9edf10c55921c3d23ee56fc2ff" alt="João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry"&gt;&lt;/p&gt;
+&lt;p&gt;For João Pedro, a devastating hat-trick on his return to the Chelsea starting lineup was potentially bittersweet. A couple of minutes after netting his third of the afternoon, the No 9 was grounded by injury and required medical treatment before heading down the tunnel after a brief word with Xabi Alonso. The Brazilian put on a clinic in finishing, scoring with all three of his shots on target, but given how sorely he was missed during two months on the sidelines, concerns accompanied a comfortable victory at Frank Lampard’s Coventry. João Pedro’s sixth, seventh and eighth goals of the season…&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/cefda4044b016395f6ad354f4d3da509fea913f2/0_455_3300_2640/master/3300.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=45075e9edf10c55921c3d23ee56fc2ff" alt="João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry"&gt;&lt;/p&gt;
+&lt;p&gt;For João Pedro, a devastating hat-trick on his return to the Chelsea starting lineup was potentially bittersweet. A couple of minutes after netting his third of the afternoon, the No 9 was grounded by injury and required medical treatment before heading down the tunnel after a brief word with Xabi Alonso. The Brazilian put on a clinic in finishing, scoring with all three of his shots on target, but given how sorely he was missed during two months on the sidelines, concerns accompanied a comfortable victory at Frank Lampard’s Coventry. João Pedro’s sixth, seventh and eighth goals of the season…&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <category>转会</category>
+      <media:content url="https://i.guim.co.uk/img/media/cefda4044b016395f6ad354f4d3da509fea913f2/0_455_3300_2640/master/3300.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=45075e9edf10c55921c3d23ee56fc2ff" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i.guim.co.uk/img/media/cefda4044b016395f6ad354f4d3da509fea913f2/0_455_3300_2640/master/3300.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=45075e9edf10c55921c3d23ee56fc2ff" />
+      <enclosure url="https://i.guim.co.uk/img/media/cefda4044b016395f6ad354f4d3da509fea913f2/0_455_3300_2640/master/3300.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=45075e9edf10c55921c3d23ee56fc2ff" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>切尔西球迷赛后高喊超级超级弗兰克，兰帕德也前往致谢球迷</title>
+      <link>https://m.hupu.com/bbs/644971050</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644971050</guid>
+      <pubDate>Sun, 27 Dec 2026 16:04:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/a63a9130b9794f25925dfa5f23e6de3b_w_383_h_680_.png?x-oss-process=image/format,png" alt="切尔西球迷赛后高喊超级超级弗兰克，兰帕德也前往致谢球迷"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 在切尔西3-1客场击败考文垂的赛后，切尔西球迷在客队区响起了：“超级、超级弗兰克。” 兰帕德也前往向切尔西球迷致谢。 来源：X&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/a63a9130b9794f25925dfa5f23e6de3b_w_383_h_680_.png?x-oss-process=image/format,png" alt="切尔西球迷赛后高喊超级超级弗兰克，兰帕德也前往致谢球迷"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月28日讯 在切尔西3-1客场击败考文垂的赛后，切尔西球迷在客队区响起了：“超级、超级弗兰克。” 兰帕德也前往向切尔西球迷致谢。 来源：X&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn//newsPost/a63a9130b9794f25925dfa5f23e6de3b_w_383_h_680_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/a63a9130b9794f25925dfa5f23e6de3b_w_383_h_680_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn//newsPost/a63a9130b9794f25925dfa5f23e6de3b_w_383_h_680_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>Joao Pedro hat-trick guides Chelsea to win at Coventry</title>
+      <link>https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605</link>
+      <guid isPermaLink="true">https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605</guid>
+      <pubDate>Sun, 27 Dec 2026 16:00:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442496.jpg?20261227152749" alt="Joao Pedro hat-trick guides Chelsea to win at Coventry"&gt;&lt;/p&gt;
+&lt;p&gt;Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442496.jpg?20261227152749" alt="Joao Pedro hat-trick guides Chelsea to win at Coventry"&gt;&lt;/p&gt;
+&lt;p&gt;Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442496.jpg?20261227152749" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442496.jpg?20261227152749" />
+      <enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442496.jpg?20261227152749" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>剑南春战报：考文垂1-3切尔西，若昂-佩德罗戴帽，克拉克破门</title>
+      <link>https://m.hupu.com/bbs/644970889</link>
+      <guid isPermaLink="true">https://m.hupu.com/bbs/644970889</guid>
+      <pubDate>Sun, 27 Dec 2026 15:55:23 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/5d4edf05ba2ba2f334dbd02029104b1c_w_1200_h_1600_.png?x-oss-process=image/format,png" alt="剑南春战报：考文垂1-3切尔西，若昂-佩德罗戴帽，克拉克破门"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月27日讯，北京时间22点，英超考文垂迎战切尔西。比赛第7分钟，古斯托助攻佩德罗破门。下半时佩德罗再入两球戴帽后伤退。克拉克扳回一城。全场战罢，考文垂1-3切尔西。&lt;/p&gt;
+&lt;p&gt;7&amp;#x27; 古斯托助攻，佩德罗破门！考文垂0-1切尔西！&lt;/p&gt;
+&lt;p&gt;56&amp;#x27; 帕尔默助攻，佩德罗梅开二度！考文垂0-2切尔西！&lt;/p&gt;
+&lt;p&gt;62&amp;#x27; 罗杰斯直塞助攻，佩德罗戴帽！考文垂0-3切尔西！&lt;/p&gt;
+&lt;p&gt;76&amp;#x27; 克拉克推射破门，阿桑特送助攻！考文垂1-3切尔西！&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn/newsPost/5d4edf05ba2ba2f334dbd02029104b1c_w_1200_h_1600_.png?x-oss-process=image/format,png" alt="剑南春战报：考文垂1-3切尔西，若昂-佩德罗戴帽，克拉克破门"&gt;&lt;/p&gt;
+&lt;p&gt;虎扑12月27日讯，北京时间22点，英超考文垂迎战切尔西。比赛第7分钟，古斯托助攻佩德罗破门。下半时佩德罗再入两球戴帽后伤退。克拉克扳回一城。全场战罢，考文垂1-3切尔西。&lt;/p&gt;
+&lt;p&gt;7&amp;#x27; 古斯托助攻，佩德罗破门！考文垂0-1切尔西！&lt;/p&gt;
+&lt;p&gt;56&amp;#x27; 帕尔默助攻，佩德罗梅开二度！考文垂0-2切尔西！&lt;/p&gt;
+&lt;p&gt;62&amp;#x27; 罗杰斯直塞助攻，佩德罗戴帽！考文垂0-3切尔西！&lt;/p&gt;
+&lt;p&gt;76&amp;#x27; 克拉克推射破门，阿桑特送助攻！考文垂1-3切尔西！&lt;/p&gt;
+&lt;p&gt;来源：虎扑足球&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i1.hoopchina.com.cn/newsPost/5d4edf05ba2ba2f334dbd02029104b1c_w_1200_h_1600_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
+      <media:thumbnail url="https://i1.hoopchina.com.cn/newsPost/5d4edf05ba2ba2f334dbd02029104b1c_w_1200_h_1600_.png?x-oss-process=image/format,png" />
+      <enclosure url="https://i1.hoopchina.com.cn/newsPost/5d4edf05ba2ba2f334dbd02029104b1c_w_1200_h_1600_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>Premier League live updates: Pedro hits hat trick for Chelsea, leaves injured</title>
+      <link>https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal</link>
+      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal</guid>
+      <pubDate>Sun, 27 Dec 2026 10:31:05 -0500</pubDate>
+      <description>&lt;p&gt;Mauricio Pochettino and Man United are aiming to get off the foot of the table vs. Nottingham Forest. Join ESPN for updates.&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Mauricio Pochettino and Man United are aiming to get off the foot of the table vs. Nottingham Forest. Join ESPN for updates.&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+    </item>
+    <item>
+      <title>Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs</title>
+      <link>https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen</link>
+      <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen</guid>
+      <pubDate>Sun, 27 Dec 2026 14:47:35 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/b0577129c6c6d40a296c29d612a3c73c8d669eec/366_0_2839_2273/master/2839.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=dbfe133fead6db7a638579f98c15f5a7" alt="Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs"&gt;&lt;/p&gt;
+&lt;p&gt;Win keeps Hearts in third as Hibs stay joint-bottom Saturday: Rangers win takes advantage of Celtic slip Jordi Altena scored a magnificent free-kick as Hearts closed the gap on second-placed Celtic to six points with a 1-0 Edinburgh derby victory at home to city rivals Hibernian. The Dutch right-back notched the only goal midway through the second half after teammate Claudio Braga missed a penalty just before the break. Continue reading...&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/b0577129c6c6d40a296c29d612a3c73c8d669eec/366_0_2839_2273/master/2839.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=dbfe133fead6db7a638579f98c15f5a7" alt="Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs"&gt;&lt;/p&gt;
+&lt;p&gt;Win keeps Hearts in third as Hibs stay joint-bottom Saturday: Rangers win takes advantage of Celtic slip Jordi Altena scored a magnificent free-kick as Hearts closed the gap on second-placed Celtic to six points with a 1-0 Edinburgh derby victory at home to city rivals Hibernian. The Dutch right-back notched the only goal midway through the second half after teammate Claudio Braga missed a penalty just before the break. Continue reading...&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <media:content url="https://i.guim.co.uk/img/media/b0577129c6c6d40a296c29d612a3c73c8d669eec/366_0_2839_2273/master/2839.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dbfe133fead6db7a638579f98c15f5a7" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i.guim.co.uk/img/media/b0577129c6c6d40a296c29d612a3c73c8d669eec/366_0_2839_2273/master/2839.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dbfe133fead6db7a638579f98c15f5a7" />
+      <enclosure url="https://i.guim.co.uk/img/media/b0577129c6c6d40a296c29d612a3c73c8d669eec/366_0_2839_2273/master/2839.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dbfe133fead6db7a638579f98c15f5a7" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Altena's stunning free-kick earns Hearts derby win over Hibs</title>
+      <link>https://www.skysports.com/football/hearts-vs-hibernian/report/558450</link>
+      <guid isPermaLink="true">https://www.skysports.com/football/hearts-vs-hibernian/report/558450</guid>
+      <pubDate>Sun, 27 Dec 2026 13:50:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://e1.365dm.com/26/12/1920x1080/skysports-hearts-hibs_7442429.jpg?20261227133730" alt="Altena&amp;#x27;s stunning free-kick earns Hearts derby win over Hibs"&gt;&lt;/p&gt;
+&lt;p&gt;Jordi Altena&amp;#x27;s delightful second-half free-kick was enough to see Hearts edge Hibs 1-0 in a tightly contested Edinburgh derby at Tynecastle.&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e1.365dm.com/26/12/1920x1080/skysports-hearts-hibs_7442429.jpg?20261227133730" alt="Altena&amp;#x27;s stunning free-kick earns Hearts derby win over Hibs"&gt;&lt;/p&gt;
+&lt;p&gt;Jordi Altena&amp;#x27;s delightful second-half free-kick was enough to see Hearts edge Hibs 1-0 in a tightly contested Edinburgh derby at Tynecastle.&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-hearts-hibs_7442429.jpg?20261227133730" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://e1.365dm.com/26/12/1920x1080/skysports-hearts-hibs_7442429.jpg?20261227133730" />
+      <enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-hearts-hibs_7442429.jpg?20261227133730" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Reaction as Joao Pedro scores hat-trick in Chelsea win LIVE!</title>
       <link>https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605</link>
       <guid isPermaLink="true">https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605</guid>
       <pubDate>Sun, 27 Dec 2026 12:00:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-coventry_7439116.jpg?20261221092130" alt="考文垂 vs 切尔西直播！"&gt;&lt;/p&gt;
-&lt;p&gt;原标题：Coventry vs Chelsea LIVE!&lt;/p&gt;
+      <description>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442492.jpg?20261227152433" alt="Reaction as Joao Pedro scores hat-trick in Chelsea win LIVE!"&gt;&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442492.jpg?20261227152433" alt="Reaction as Joao Pedro scores hat-trick in Chelsea win LIVE!"&gt;&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
-      <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-coventry_7439116.jpg?20261221092130" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-coventry_7439116.jpg?20261221092130" />
-      <enclosure url="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-coventry_7439116.jpg?20261221092130" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>因梅西不去现场，所以主办方把年度最佳运动员颁给帕雷德斯</title>
-      <link>https://m.hupu.com/bbs/644962703</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644962703</guid>
-      <pubDate>Sun, 27 Dec 2026 11:59:57 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i3.hoopchina.com.cn//newsPost/84d37cc4d471479b956ad4a2bd8b4b14_w_720_h_480_.jpg?x-oss-process=image/format,png" alt="因梅西不去现场，所以主办方把年度最佳运动员颁给帕雷德斯"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 阿根廷《号角报》最近披露了梅西未能获得年度奥林匹克金奖（阿根廷年度最佳运动员）的内幕。 阿根廷，真是一个奇特的国家。 在这里，一个在世界杯上狂轰8球、只身带领国家队杀入决赛的民族英雄，竟然会被自己国家的体育最高奖项拒之门外。 荒诞的“缺席即出局” 2026年阿根廷体育界的逻辑本该非常简单：将年度最佳运动员（奥林匹亚金奖）颁给梅西。这不仅是顺理成章，更是唯一的公正。无论是帕雷德斯、国际象棋神童法斯蒂诺-奥罗，还是游泳新星阿戈斯蒂娜-海因，在梅西那史诗级的2026年表现面前，任何讨论都显得苍白无力。在这样一个足球至上的国度，当梅西交出那样的答卷时，其他项目的运动员注定只能角逐“第二名”。 然而，闹剧在周一晚上的颁奖典礼上开演了。 因为梅西决定留在罗萨里奥陪伴家人，不出席在布宜诺斯艾利斯举行的颁奖礼，主办方阿根廷体育记者协会（CPD）便触发了一种陈旧且狭隘的“条件反射”： 如果不来现场拍照，就不给你颁奖。 这种为了“合影留念”而强行更改获奖者的行为，不仅是对体育精神的亵渎，更是对奖项严肃性的毁灭。 帕雷德斯的“尴尬”金奖 当周二早晨，外界得知帕雷德斯被评为2026年阿根廷年度最佳运动员时，无数外国观察家感到错愕。 梅西在哪？更讽刺的是，为什么偏偏是帕雷德斯？这位中场大将因为世界杯决赛后的违规行为，正处于国际足联（FIFA）10场禁赛的处罚期。一个正处于禁赛期的球员，取…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>世界杯</category>
-      <media:content url="https://i3.hoopchina.com.cn//newsPost/84d37cc4d471479b956ad4a2bd8b4b14_w_720_h_480_.jpg?x-oss-process=image/format,png" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://i3.hoopchina.com.cn//newsPost/84d37cc4d471479b956ad4a2bd8b4b14_w_720_h_480_.jpg?x-oss-process=image/format,png" />
-      <enclosure url="https://i3.hoopchina.com.cn//newsPost/84d37cc4d471479b956ad4a2bd8b4b14_w_720_h_480_.jpg?x-oss-process=image/format,png" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>阿尔特塔：夺冠那天我情绪太激动了状态不好，所以决定回家</title>
-      <link>https://m.hupu.com/bbs/644962649</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644962649</guid>
-      <pubDate>Sun, 27 Dec 2026 11:58:38 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/a2aa7421121a426f9012f38909938652_w_2673_h_1498_.png?x-oss-process=image/format,png" alt="阿尔特塔：夺冠那天我情绪太激动了状态不好，所以决定回家"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 阿森纳结束了长达22年的英超冠军等待。卡拉格在伦敦科尔尼训练基地专访阿尔特塔，和他回到球员们观看曼城比赛、庆祝夺冠的房间。阿尔特塔回忆了自己为何临时决定回家，以及争冠冲刺时等待西汉姆联那个进球判罚的几分钟。 卡拉格： 先谢谢你让我们进来聊一聊。周末赢了曼联，阿森纳对曼联一直是英超的重头戏。至少对我们这些中立观众来说，那场比赛太精彩了。你的感受呢？ 阿尔特塔： 那是一场让人很激动的比赛。上下半场完全不同，总体来说，我对赢球和球队的一些表现很满意。当然，和平时一样，还有很多要改进的地方。 卡拉格： 接下来就是圣诞赛程，你们的联赛排名也不错。你怎么看这个阶段？对手一个接一个，比赛来得特别快。 阿尔特塔： 这是一年里最关键的阶段之一。从现在到一月踢足总杯，比赛一场接一场，这段时间会在很大程度上决定整个赛季。我们知道接下来要做什么，每场都会很难踢，不过球员们的状态不错。 卡拉格： 录节目时你们还领先6分，赛季当然还长，也还有可以提升的地方。你们或许能把差距再拉大一点。不过我们天空体育可不想，那样就没争冠悬念了。 阿尔特塔： 我们当然想把差距拉大。只是现在这个联赛和我们过去认识的任何联赛都很不一样。“踢得好”可以有很多种含义。我们常常把精力放在自己拿球时要做什么，可要掌控一场比赛，还有很多事情得做好。现在球队更强，教练更好，比赛的身体要求也到了另一个层次。这有时感觉都像是另…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/a2aa7421121a426f9012f38909938652_w_2673_h_1498_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/a2aa7421121a426f9012f38909938652_w_2673_h_1498_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/a2aa7421121a426f9012f38909938652_w_2673_h_1498_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>每体：亚马尔&amp;乔安有望赶上同城德比，德容或于1月10日回归</title>
-      <link>https://m.hupu.com/bbs/644962647</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644962647</guid>
-      <pubDate>Sun, 27 Dec 2026 11:58:37 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/44f9ef0a4e3c4414a4fe0109a3c18b67_w_1200_h_675_.png?x-oss-process=image/format,png" alt="每体：亚马尔&amp;amp;乔安有望赶上同城德比，德容或于1月10日回归"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 据《每日体育报》报道，随着圣诞假期结束，巴萨有望在恢复训练后的一周内迎来多名伤员回归。其中，亚马尔有望赶上对阵西班牙人的同城德比，德容则可能需要多等几天。 圣诞假期前的几场新闻发布会上，弗里克曾多次被问及巴萨是否会在冬窗引援，尤其是补强后防线。德国人的态度非常明确，与主席拉波尔塔和体育总监德科保持一致。他表示自己对现有阵容感到“骄傲”“满意”且“放心”，认为球队没有必要引进任何球员。 弗里克甚至直言，对他而言，最好的“引援”就是伤员们的回归。本赛季初，巴萨一度遭遇严重的伤病危机，但按照弗里克此前透露的预计，球队的伤病名单将在“2027年初”基本清空。佩德里和哈维-埃斯帕特已经在今年最后一场对阵皇家社会的比赛中复出，除了需要长期养伤的巴尔德吉，其余伤员也将在不久后陆续回归。 亚马尔有望赶上德比，乔安-加西亚将尝试佩戴面具出战 最令人期待的自然是亚马尔的回归。巴萨10号本赛季开局表现惊艳，19场比赛贡献15球16助攻。然而，12月初在诺坎普对阵马竞、本赛季个人表现最出色的一场比赛中，亚马尔遭遇肌肉伤病，提前结束了2026年的征程。 弗里克的教练组计划让亚马尔在圣诞假期结束后的前几堂训练课中恢复合练。俱乐部内部对他赶上客场对阵西班牙人的加泰德比非常乐观，不过最终仍将取决于球员自身的感受。 目前，亚马尔正在利用迪拜度假的时间进行单独训练，完成最后阶段的康复工作。他本人也…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>比赛</category>
-      <category>转会</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/44f9ef0a4e3c4414a4fe0109a3c18b67_w_1200_h_675_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/44f9ef0a4e3c4414a4fe0109a3c18b67_w_1200_h_675_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/44f9ef0a4e3c4414a4fe0109a3c18b67_w_1200_h_675_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>FM独家：热刺尝试冬窗再次报价加克波，利物浦拒绝就等明夏</title>
-      <link>https://m.hupu.com/bbs/644961316</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644961316</guid>
-      <pubDate>Sun, 27 Dec 2026 10:58:31 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/ef47c1da5dc1426caba3b3f1a72a9417_w_2048_h_1152_.png?x-oss-process=image/format,png" alt="FM独家：热刺尝试冬窗再次报价加克波，利物浦拒绝就等明夏"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 法国媒体Foot Mercato首席记者Santi Aouna独家报道，据消息人士透露，为了进一步加强边路配置（以适配罗伯托·德泽尔比的战术体系），托特纳姆热刺正考虑在今年冬季转会窗口尝试引进科迪-加克波。 不过，这笔交易预计会相当复杂，因为这位荷兰球员与利物浦的合同要到2030年才到期。如果利物浦俱乐部或球员本人在1月份拒绝了报价，热刺已做好准备，计划在明年夏天再次尝试引进他。 尽管本赛季受到伤病困扰——他在11月代表荷兰国家队出战时受伤——但这位27岁的前锋在各项赛事16次出场中，依然贡献了5个进球和6次助攻（其中包括在10场英超联赛中取得3个进球和3次助攻）。 此外，他在12月19日迎来了一次惊艳的回归，在对阵托特纳姆热刺的比赛中独中两元，帮助球队以2-1取胜。 来源：Foot Mercato&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <category>转会</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/ef47c1da5dc1426caba3b3f1a72a9417_w_2048_h_1152_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/ef47c1da5dc1426caba3b3f1a72a9417_w_2048_h_1152_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/ef47c1da5dc1426caba3b3f1a72a9417_w_2048_h_1152_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>马卡：皇马落后巴萨比去年多，更衣室却更平静，巨星也没闹</title>
-      <link>https://m.hupu.com/bbs/644961221</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644961221</guid>
-      <pubDate>Sun, 27 Dec 2026 10:52:29 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i1.hoopchina.com.cn//newsPost/25293410e09d4f4180dcc68b9259aacc_w_828_h_552_.webp?x-oss-process=image/format,png" alt="马卡：皇马落后巴萨比去年多，更衣室却更平静，巨星也没闹"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 据《马卡报》报道，一年前，阿隆索带领的皇马在积分榜上仅落后巴萨4分，分差只有现在的一半。但当时的皇马内部矛盾重重，像个随时会炸的火药桶；而现在的皇马虽然联赛追赶乏力，内部却十分平静。 去年的这个时候，皇马正准备结束圣诞假期回归赛场，全力备战在沙特举行的西班牙超级杯。当时，阿隆索执教的球队积42分，落后榜首的巴萨4分。而今年，穆里尼奥的球队拿到了43分，虽然比去年还多拿了1分，但由于弗里克带领的巴萨表现过于强势，皇马已经被甩开了8分之多。 昔日的“火药桶”更衣室 尽管现在的联赛形势比去年更严峻，但伯纳乌内部的氛围却好了不止一点半点。 回看2025年12月，皇马虽然在主场2-0击败了塞维利亚，但那场比赛却成了压死骆驼的最后一根稻草。尽管赢了球，主场球迷却对核心球员维尼修斯报以阵阵嘘声。当时明眼人都看得出来，皇马更衣室已经乱套了，主帅阿隆索与几名重量级球员的关系彻底破裂，到了无法挽回的地步。 这种紧张局势最终在2026年1月爆发。尽管皇马在西超杯决赛中踢得不错（2-3惜败巴萨），但阿隆索还是在那场比赛后被解雇了。 穆帅带来的“平静” 明年1月3日，皇马将在联赛中对阵赫塔费。目前，他们已经落后巴萨8分。但在穆里尼奥的打理下，这支球队现在没有内耗。目前唯一的“杂音”仅来自于小将恩德里克，他因为出场时间太少表达了离队意愿，但这在更衣室里几乎掀不起什么风浪。 更令人意外的是，…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>西甲</category>
-      <category>比赛</category>
-      <category>转会</category>
-      <media:content url="https://i1.hoopchina.com.cn//newsPost/25293410e09d4f4180dcc68b9259aacc_w_828_h_552_.webp?x-oss-process=image/format,png" medium="image" type="image/webp" />
-      <media:thumbnail url="https://i1.hoopchina.com.cn//newsPost/25293410e09d4f4180dcc68b9259aacc_w_828_h_552_.webp?x-oss-process=image/format,png" />
-      <enclosure url="https://i1.hoopchina.com.cn//newsPost/25293410e09d4f4180dcc68b9259aacc_w_828_h_552_.webp?x-oss-process=image/format,png" type="image/webp" length="0" />
-    </item>
-    <item>
-      <title>阿兰-史密斯：维尼不适合阿森纳，他的高薪可能打破队内平衡</title>
-      <link>https://m.hupu.com/bbs/644961163</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644961163</guid>
-      <pubDate>Sun, 27 Dec 2026 10:50:05 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/4bc91ccc6d6a4866a07255acd287a786_w_680_h_383_.png?x-oss-process=image/format,png" alt="阿兰-史密斯：维尼不适合阿森纳，他的高薪可能打破队内平衡"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 据《太阳报》阿森纳跟队记者Simon Collings报道，阿森纳名宿阿兰-史密斯建议老东家放弃再次追求维尼修斯的想法，认为引进这名巴西边锋可能会打破球队现有的平衡。 阿森纳一直对维尼修斯很感兴趣，今夏也曾尝试说服他加盟，但巴西人最终拒绝了枪手，与皇马签下了一份为期6年的新合同。本赛季，维尼修斯在穆里尼奥麾下获得的出场机会有所减少，这也引发了外界对他可能在明年1月离队的猜测。 史密斯在接受《太阳报》采访时表示：“我实在想象不出维尼修斯穿上阿森纳球衣的样子。此前那些关于他要离开皇马、加盟阿森纳的传闻，说到底都是为了争取一份待遇更好的合同。此外，他的薪资也可能打乱球队现有的秩序，破坏队内平衡。我不认为这笔转会会发生。” 现年64岁的史密斯曾为阿森纳打进115球。他认为，枪手目前仍需要引进一名左边锋和一名中锋。据悉，作为英超卫冕冠军，阿森纳有意引进莱比锡的挪威前锋努萨，但后者的身价估值超过1亿英镑。 史密斯继续说道：“最理想的情况当然是签下一名中锋，再引进一名左路攻击手。我觉得前几天对阵曼联的比赛，可能是佐利斯加盟以来表现最好的一场，但我依然认为球队需要在这个位置上补强。谁知道呢？如果阿森纳能在1月份签下心仪的球员，我会感到意外，所以他们可能还得再等等。说到底，即便不引进这些球员，阿森纳或许也能赢得英超冠军，但这些引援肯定能让球队变得更强。当然，最难解决的还是中锋位置…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>德甲</category>
-      <category>西甲</category>
-      <category>比赛</category>
-      <category>英超</category>
-      <category>转会</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/4bc91ccc6d6a4866a07255acd287a786_w_680_h_383_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/4bc91ccc6d6a4866a07255acd287a786_w_680_h_383_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/4bc91ccc6d6a4866a07255acd287a786_w_680_h_383_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>热刺582天没拿过英超点球；是英格兰四级别联赛唯一球队</title>
-      <link>https://m.hupu.com/bbs/644959132</link>
-      <guid isPermaLink="true">https://m.hupu.com/bbs/644959132</guid>
-      <pubDate>Sun, 27 Dec 2026 09:21:30 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i5.hoopchina.com.cn/newsPost/2afca8c4407c4614bd1033847e020b2b_w_1258_h_790_.png?x-oss-process=image/format,png" alt="热刺582天没拿过英超点球；是英格兰四级别联赛唯一球队"&gt;&lt;/p&gt;
-&lt;p&gt;虎扑12月27日讯 《纽约时报》旗下体育板块《The Athletic》刊文，谈热刺的点球荒。截至目前是热刺等待英超点球的第 582 天（还在继续）。 在对阵伯恩茅斯的比赛中，热刺球员、球迷以及主教练绝望地呼喊手球犯规，更多是抱着一丝希望，而不觉得真的能得到判罚。 就算伯恩茅斯后卫詹姆斯-希尔双手抱住皮球、用功夫踢踹多米尼克・索兰克的胸口，再用肘击打詹姆斯-麦迪逊的头部，他们恐怕也不指望主裁判萨姆-巴罗特点点球点。 希尔在禁区内碰到了球…… 但点球没有到来。热刺再也得不到点球了。 时间还没有漫长到 84 年，但体感上已经差不多。如今他们已经连续 582 天，在等待一粒英超点球。 时间回到 2025 年 5 月。 当时萨拉赫是英超状态最好的球员，阿森纳再次拿到联赛第二，鲁本-阿莫林正憧憬着执教曼联的光明未来。你还记得吗？ 彼时，在安格-波斯特科格鲁麾下，热刺正在完成一件不可思议、足以载入俱乐部近年史册的事 —— 不是在毕尔巴鄂拿下欧联杯，而是对阵布莱顿拿到点球。 赛季收官战对阵布莱顿，比赛刚开始，马蒂斯-特尔在禁区内轻巧带球，当时看起来平平无奇。布莱顿后卫马茨-维弗用鞋钉踩到特尔的右脚，是一次非常清晰的犯规，随后索兰克稳稳罚进点球，皮球直窜球门中路，越过扑救的巴特-费布鲁亨。那时候，点球只是一件平常事。 自那之后，热刺一共踢了 55 场英超，打进 66 球，但没有一粒进球来自点球。他…&lt;/p&gt;
-&lt;p&gt;来源：虎扑足球&lt;/p&gt;</description>
-      <category>欧战</category>
-      <category>西甲</category>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://i5.hoopchina.com.cn/newsPost/2afca8c4407c4614bd1033847e020b2b_w_1258_h_790_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
-      <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/2afca8c4407c4614bd1033847e020b2b_w_1258_h_790_.png?x-oss-process=image/format,png" />
-      <enclosure url="https://i5.hoopchina.com.cn/newsPost/2afca8c4407c4614bd1033847e020b2b_w_1258_h_790_.png?x-oss-process=image/format,png" type="image/png" length="0" />
+      <media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442492.jpg?20261227152433" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442492.jpg?20261227152433" />
+      <enclosure url="https://e2.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442492.jpg?20261227152433" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>“连续犯了很多错误”——伊劳拉在利物浦平局中对裁判吹罚代价高昂</title>
@@ -305,6 +1147,10 @@
 &lt;p&gt;利物浦主帅安多尼·伊劳拉表示，裁判达伦·英格兰在这起事件中“连续犯了很多错误”，乔·戈麦斯在赫尔城打进有争议的扳平球之前被迫离场。&lt;/p&gt;
 &lt;p&gt;原标题：&amp;#x27;A lot of mistakes in a row&amp;#x27; - Iraola on costly ref call in Liverpool draw&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354" alt="“连续犯了很多错误”——伊劳拉在利物浦平局中对裁判吹罚代价高昂"&gt;&lt;/p&gt;
+&lt;p&gt;利物浦主帅安多尼·伊劳拉表示，裁判达伦·英格兰在这起事件中“连续犯了很多错误”，乔·戈麦斯在赫尔城打进有争议的扳平球之前被迫离场。&lt;/p&gt;
+&lt;p&gt;原标题：&amp;#x27;A lot of mistakes in a row&amp;#x27; - Iraola on costly ref call in Liverpool draw&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg?20261226203354" medium="image" type="image/jpeg" />
@@ -313,13 +1159,17 @@
     </item>
     <item>
       <title>阿贝洛亚在球迷呼吁解雇时说道：“那不是我的球队，那不是我的球员”</title>
-      <link>https://www.skysports.com/football/news/11661/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking</link>
-      <guid isPermaLink="true">https://www.skysports.com/football/news/11661/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking</guid>
+      <link>https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking</link>
+      <guid isPermaLink="true">https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking</guid>
       <pubDate>Sun, 27 Dec 2026 07:03:00 +0000</pubDate>
       <description>&lt;p&gt;&lt;img src="https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956" alt="阿贝洛亚在球迷呼吁解雇时说道：“那不是我的球队，那不是我的球员”"&gt;&lt;/p&gt;
 &lt;p&gt;目中无人的阿尔瓦罗·阿贝洛亚表示，在富勒姆0-4输给布莱顿的比赛中，他没有看到自己的球员或球队，这场比赛最终导致球迷要求砍下他的头。&lt;/p&gt;
 &lt;p&gt;原标题：&amp;#x27;That&amp;#x27;s not my team, that&amp;#x27;s not my players&amp;#x27; says Arbeloa as fans call for sack&lt;/p&gt;
-&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</description>
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956" alt="阿贝洛亚在球迷呼吁解雇时说道：“那不是我的球队，那不是我的球员”"&gt;&lt;/p&gt;
+&lt;p&gt;目中无人的阿尔瓦罗·阿贝洛亚表示，在富勒姆0-4输给布莱顿的比赛中，他没有看到自己的球员或球队，这场比赛最终导致球迷要求砍下他的头。&lt;/p&gt;
+&lt;p&gt;原标题：&amp;#x27;That&amp;#x27;s not my team, that&amp;#x27;s not my players&amp;#x27; says Arbeloa as fans call for sack&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956" medium="image" type="image/jpeg" />
@@ -335,6 +1185,10 @@
 &lt;p&gt;在节礼日战胜伯恩茅斯的比赛中，奥马尔·马尔穆什被排除在比赛阵容之外后，热刺主帅罗伯托·德泽尔比对奥马尔·马尔穆什的表现进行了坦率的评估。&lt;/p&gt;
 &lt;p&gt;原标题：&amp;#x27;Not enough for the level of Spurs&amp;#x27; - De Zerbi on Marmoush and attacking issues&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/08/1920x1080/skysports-omar-marmoush-tottenham_7335149.jpg?20260829194618" alt="“对于热刺的水平来说还不够”——德泽尔比谈马穆什和进攻问题"&gt;&lt;/p&gt;
+&lt;p&gt;在节礼日战胜伯恩茅斯的比赛中，奥马尔·马尔穆什被排除在比赛阵容之外后，热刺主帅罗伯托·德泽尔比对奥马尔·马尔穆什的表现进行了坦率的评估。&lt;/p&gt;
+&lt;p&gt;原标题：&amp;#x27;Not enough for the level of Spurs&amp;#x27; - De Zerbi on Marmoush and attacking issues&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://e2.365dm.com/26/08/1920x1080/skysports-omar-marmoush-tottenham_7335149.jpg?20260829194618" medium="image" type="image/jpeg" />
@@ -350,6 +1204,10 @@
 &lt;p&gt;每日比赛评论员格伦·穆雷和韦恩·鲁尼认为乔·戈麦斯在被犯规后倒地时间不够长，被认为需要离开球场接受治疗，此前利物浦在对阵赫尔城的比赛中扳平了比分，同时被迫以十人防守。&lt;/p&gt;
 &lt;p&gt;原标题：Is the injury time out law flawed?&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg" alt="伤病暂停法是否有缺陷？"&gt;&lt;/p&gt;
+&lt;p&gt;每日比赛评论员格伦·穆雷和韦恩·鲁尼认为乔·戈麦斯在被犯规后倒地时间不够长，被认为需要离开球场接受治疗，此前利物浦在对阵赫尔城的比赛中扳平了比分，同时被迫以十人防守。&lt;/p&gt;
+&lt;p&gt;原标题：Is the injury time out law flawed?&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg" medium="image" type="image/jpeg" />
@@ -365,6 +1223,10 @@
 &lt;p&gt;每日比赛评论员韦恩·鲁尼和格伦·穆雷认为，在曼城2-1战胜纽卡斯尔联队的比赛中，又一个“可怕”的错误导致曼城失球，吉安路易吉·多纳鲁马应该被淘汰。&lt;/p&gt;
 &lt;p&gt;原标题：Donnarumma needs to be taken out of Man City team - Rooney&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg" alt="鲁尼：多纳鲁马需要离开曼城队"&gt;&lt;/p&gt;
+&lt;p&gt;每日比赛评论员韦恩·鲁尼和格伦·穆雷认为，在曼城2-1战胜纽卡斯尔联队的比赛中，又一个“可怕”的错误导致曼城失球，吉安路易吉·多纳鲁马应该被淘汰。&lt;/p&gt;
+&lt;p&gt;原标题：Donnarumma needs to be taken out of Man City team - Rooney&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg" medium="image" type="image/jpeg" />
@@ -380,6 +1242,10 @@
 &lt;p&gt;恩佐·马雷斯卡承认，在意大利门将詹路易吉·多纳鲁马在英超联赛中曼城以 2-1 战胜纽卡斯尔联的比赛中再次犯错导致失球后，他正在考虑多纳鲁马作为曼城首发门将的未来。&lt;/p&gt;
 &lt;p&gt;原标题：&amp;#x27;You have to think to change something&amp;#x27; - Maresca on Donnarumma error&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg" alt="“你必须考虑改变一些事情”——马雷斯卡谈到多纳鲁马的错误"&gt;&lt;/p&gt;
+&lt;p&gt;恩佐·马雷斯卡承认，在意大利门将詹路易吉·多纳鲁马在英超联赛中曼城以 2-1 战胜纽卡斯尔联的比赛中再次犯错导致失球后，他正在考虑多纳鲁马作为曼城首发门将的未来。&lt;/p&gt;
+&lt;p&gt;原标题：&amp;#x27;You have to think to change something&amp;#x27; - Maresca on Donnarumma error&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg" medium="image" type="image/jpeg" />
@@ -395,6 +1261,10 @@
 &lt;p&gt;杰里米·多库（Jeremy Doku）的精彩冰壶射门抵消了吉安路易吉·多纳鲁马（Gianluigi Donnarumma）的另一场咆哮，曼城以 2-1 击败纽卡斯尔联队，自 10 月以来首次在英超联赛中取得背靠背胜利。&lt;/p&gt;
 &lt;p&gt;原标题：Doku spares Donnarumma&amp;#x27;s blushes as Man City beat Newcastle&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg" alt="曼城击败纽卡斯尔，多库让多纳鲁马脸红"&gt;&lt;/p&gt;
+&lt;p&gt;杰里米·多库（Jeremy Doku）的精彩冰壶射门抵消了吉安路易吉·多纳鲁马（Gianluigi Donnarumma）的另一场咆哮，曼城以 2-1 击败纽卡斯尔联队，自 10 月以来首次在英超联赛中取得背靠背胜利。&lt;/p&gt;
+&lt;p&gt;原标题：Doku spares Donnarumma&amp;#x27;s blushes as Man City beat Newcastle&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg" medium="image" type="image/jpeg" />
@@ -410,6 +1280,10 @@
 &lt;p&gt;赫尔城后来居上，1-1战平利物浦，扳平比分，但客队因乔·戈麦斯犯规而暂时被迫以十人防守。&lt;/p&gt;
 &lt;p&gt;原标题：Contentious Hull equaliser earns draw with Liverpool&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg" alt="有争议的赫尔城扳平比分，与利物浦战平"&gt;&lt;/p&gt;
+&lt;p&gt;赫尔城后来居上，1-1战平利物浦，扳平比分，但客队因乔·戈麦斯犯规而暂时被迫以十人防守。&lt;/p&gt;
+&lt;p&gt;原标题：Contentious Hull equaliser earns draw with Liverpool&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg" medium="image" type="image/jpeg" />
@@ -425,6 +1299,10 @@
 &lt;p&gt;詹姆斯·麦迪森在连续两场比赛中进球，帮助托特纳姆热刺超越伯恩茅斯在英超联赛中排名第 11 位，而马可·罗斯的球队将所有比赛的不胜纪录扩大到七场。&lt;/p&gt;
 &lt;p&gt;原标题：Early Maddison strike gives Spurs narrow win over Bournemouth&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg" alt="麦迪逊早早进球帮助热刺险胜伯恩茅斯"&gt;&lt;/p&gt;
+&lt;p&gt;詹姆斯·麦迪森在连续两场比赛中进球，帮助托特纳姆热刺超越伯恩茅斯在英超联赛中排名第 11 位，而马可·罗斯的球队将所有比赛的不胜纪录扩大到七场。&lt;/p&gt;
+&lt;p&gt;原标题：Early Maddison strike gives Spurs narrow win over Bournemouth&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg" medium="image" type="image/jpeg" />
@@ -440,6 +1318,10 @@
 &lt;p&gt;伊普斯维奇在加里·奥尼尔之后开始了新的生活，结束了英超联赛的四连败，在看守主教练索恩·阿鲁科执教的第一场比赛中，伊普斯维奇主场0-0战平布伦特福德。&lt;/p&gt;
 &lt;p&gt;原标题：Ipswich end four-match losing streak with goalless draw against Brentford&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700c/live/6139aa80-014f-11f2-857b-116d6e26972c.jpg" alt="伊普斯维奇0-0战平布伦特福德，终结四连败"&gt;&lt;/p&gt;
+&lt;p&gt;伊普斯维奇在加里·奥尼尔之后开始了新的生活，结束了英超联赛的四连败，在看守主教练索恩·阿鲁科执教的第一场比赛中，伊普斯维奇主场0-0战平布伦特福德。&lt;/p&gt;
+&lt;p&gt;原标题：Ipswich end four-match losing streak with goalless draw against Brentford&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700c/live/6139aa80-014f-11f2-857b-116d6e26972c.jpg" medium="image" type="image/jpeg" />
@@ -455,6 +1337,10 @@
 &lt;p&gt;桑德兰客场2-0战胜埃弗顿，远离降级区4分，大卫·莫耶斯的球队遭遇英超三连败。&lt;/p&gt;
 &lt;p&gt;原标题：Sunderland win at Everton as pressure mounts on Moyes&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/152a/live/db65d420-014d-11f2-83aa-1be806eb3ef7.jpg" alt="莫耶斯压力加大，桑德兰战胜埃弗顿"&gt;&lt;/p&gt;
+&lt;p&gt;桑德兰客场2-0战胜埃弗顿，远离降级区4分，大卫·莫耶斯的球队遭遇英超三连败。&lt;/p&gt;
+&lt;p&gt;原标题：Sunderland win at Everton as pressure mounts on Moyes&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/152a/live/db65d420-014d-11f2-83aa-1be806eb3ef7.jpg" medium="image" type="image/jpeg" />
@@ -470,6 +1356,10 @@
 &lt;p&gt;伊利亚·格鲁耶夫灾难性的乌龙球帮助阿斯顿维拉在维拉公园2-0战胜利兹联，乌奈·埃梅里的球队超越对手跃居英超积分榜第五位。&lt;/p&gt;
 &lt;p&gt;原标题：Gruev howler condemns Leeds to defeat at Villa&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg" alt="格鲁耶夫怒吼谴责利兹联队输给维拉"&gt;&lt;/p&gt;
+&lt;p&gt;伊利亚·格鲁耶夫灾难性的乌龙球帮助阿斯顿维拉在维拉公园2-0战胜利兹联，乌奈·埃梅里的球队超越对手跃居英超积分榜第五位。&lt;/p&gt;
+&lt;p&gt;原标题：Gruev howler condemns Leeds to defeat at Villa&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg" medium="image" type="image/jpeg" />
@@ -485,6 +1375,10 @@
 &lt;p&gt;自从11月份联赛领头羊周日造访水晶宫以来，阿森纳就没有保持过零失球。米克尔·阿尔特塔坚称他更愿意以3-2而不是1-0赢得每场比赛，但他承认阿森纳必须改善他们最近的防守表现。自11月初对阵赫尔城以来，阿森纳已经连续八场比赛没有保持不失球。上赛季联赛失27球，无懈可击的防守是他们夺冠的基础&lt;/p&gt;
 &lt;p&gt;原标题：Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/e379f4d73ed56bb3070d518b7279a6015f51b5ea/360_95_2886_2309/master/2886.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=ed151aeefba96b796611b05dcd88286e" alt="米克尔·阿尔特塔的目标是娱乐，但阿森纳需要在防守中“完全控制”"&gt;&lt;/p&gt;
+&lt;p&gt;自从11月份联赛领头羊周日造访水晶宫以来，阿森纳就没有保持过零失球。米克尔·阿尔特塔坚称他更愿意以3-2而不是1-0赢得每场比赛，但他承认阿森纳必须改善他们最近的防守表现。自11月初对阵赫尔城以来，阿森纳已经连续八场比赛没有保持不失球。上赛季联赛失27球，无懈可击的防守是他们夺冠的基础&lt;/p&gt;
+&lt;p&gt;原标题：Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://i.guim.co.uk/img/media/e379f4d73ed56bb3070d518b7279a6015f51b5ea/360_95_2886_2309/master/2886.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ed151aeefba96b796611b05dcd88286e" medium="image" type="image/jpeg" />
@@ -500,6 +1394,10 @@
 &lt;p&gt;纽卡斯尔联队与曼城英超联赛精彩集锦。&lt;/p&gt;
 &lt;p&gt;原标题：Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/12/1920x1080/skysports-newcastle-manchester-city_7442203.jpg?20261226221257" alt="多库的才华帮助曼城克服多纳鲁马的失误击败纽卡斯尔"&gt;&lt;/p&gt;
+&lt;p&gt;纽卡斯尔联队与曼城英超联赛精彩集锦。&lt;/p&gt;
+&lt;p&gt;原标题：Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-newcastle-manchester-city_7442203.jpg?20261226221257" medium="image" type="image/jpeg" />
@@ -515,6 +1413,10 @@
 &lt;p&gt;安多尼·伊劳拉表示，裁判达伦·英格兰“连续犯了很多错误”，导致赫尔城对阵利物浦的扳平比分。&lt;/p&gt;
 &lt;p&gt;原标题：Referee made &amp;#x27;lot of mistakes in a row&amp;#x27; - Liverpool angry at Hull goal&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg" alt="裁判“连续犯了很多错误”——利物浦对赫尔城的进球感到愤怒"&gt;&lt;/p&gt;
+&lt;p&gt;安多尼·伊劳拉表示，裁判达伦·英格兰“连续犯了很多错误”，导致赫尔城对阵利物浦的扳平比分。&lt;/p&gt;
+&lt;p&gt;原标题：Referee made &amp;#x27;lot of mistakes in a row&amp;#x27; - Liverpool angry at Hull goal&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg" medium="image" type="image/jpeg" />
@@ -529,6 +1431,9 @@
       <description>&lt;p&gt;&lt;img src="https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421" alt="利物浦最新消息：卡拉格对“荒谬”的赫尔扳平球感到愤怒"&gt;&lt;/p&gt;
 &lt;p&gt;原标题：Liverpool latest: Carragher fumes at &amp;#x27;ridiculous&amp;#x27; Hull equaliser&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421" alt="利物浦最新消息：卡拉格对“荒谬”的赫尔扳平球感到愤怒"&gt;&lt;/p&gt;
+&lt;p&gt;原标题：Liverpool latest: Carragher fumes at &amp;#x27;ridiculous&amp;#x27; Hull equaliser&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421" medium="image" type="image/jpeg" />
@@ -544,6 +1449,10 @@
 &lt;p&gt;赫尔城助理主教练迪恩·霍尔登表示，他理解为什么利物浦对裁判在乔·戈麦斯被犯规后强迫他下场一分钟的决定感到不满，这导致赫尔城在英超MKM体育场1-1战平十人的比赛中扳平比分。&lt;/p&gt;
 &lt;p&gt;原标题：Hull assistant head coach Holden &amp;#x27;surprised&amp;#x27; ref blew whistle in Gomez incident&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9352/live/e74f3410-016c-11f2-857b-116d6e26972c.jpg" alt="赫尔城助理主教练霍尔登对裁判在戈麦斯事件中吹哨感到“惊讶”"&gt;&lt;/p&gt;
+&lt;p&gt;赫尔城助理主教练迪恩·霍尔登表示，他理解为什么利物浦对裁判在乔·戈麦斯被犯规后强迫他下场一分钟的决定感到不满，这导致赫尔城在英超MKM体育场1-1战平十人的比赛中扳平比分。&lt;/p&gt;
+&lt;p&gt;原标题：Hull assistant head coach Holden &amp;#x27;surprised&amp;#x27; ref blew whistle in Gomez incident&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9352/live/e74f3410-016c-11f2-857b-116d6e26972c.jpg" medium="image" type="image/jpeg" />
@@ -559,6 +1468,10 @@
 &lt;p&gt;安多尼·伊劳拉 (Andoni Iraola) 对利物浦后卫乔·戈麦斯 (Joe Gomez) 犯规而被迫下场的决定感到不满，随后赫尔城扳平了比分，客队只剩下 10 人。&lt;/p&gt;
 &lt;p&gt;原标题：The referee &amp;#x27;panicked&amp;#x27; - Iraola critical over Hull equaliser&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg" alt="裁判“惊慌失措”——伊劳拉批评赫尔城扳平比分"&gt;&lt;/p&gt;
+&lt;p&gt;安多尼·伊劳拉 (Andoni Iraola) 对利物浦后卫乔·戈麦斯 (Joe Gomez) 犯规而被迫下场的决定感到不满，随后赫尔城扳平了比分，客队只剩下 10 人。&lt;/p&gt;
+&lt;p&gt;原标题：The referee &amp;#x27;panicked&amp;#x27; - Iraola critical over Hull equaliser&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg" medium="image" type="image/jpeg" />
@@ -574,26 +1487,15 @@
 &lt;p&gt;赫尔不是一个坏地方。尽管游客们要小心——利物浦成为最新一支在没有取得英超胜利的情况下离开东约克郡的球队。他们对错失良机感到遗憾，亚历克西斯·麦克·阿利斯特的头球是约翰·伊根扳平比分之前 21 次射门中唯一的进球，这意味着自 2009 年 4 月以来利物浦在亨伯赛德仍能获胜。埃根的进球引起了很大争议，该进球是在乔·戈麦斯下场时打进的。裁判达伦·英格兰（Darren England）关注了本赛季的新伤&lt;/p&gt;
 &lt;p&gt;原标题：Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/535240a3db11565c2ca9cbe98e18b30dd69ba0bb/1038_98_1903_1523/master/1903.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=ec6514df1ef9330cb3f043022ee848b6" alt="埃根凭借有争议的进球为赫尔城赢得一分，利物浦的伊劳拉怒不可遏"&gt;&lt;/p&gt;
+&lt;p&gt;赫尔不是一个坏地方。尽管游客们要小心——利物浦成为最新一支在没有取得英超胜利的情况下离开东约克郡的球队。他们对错失良机感到遗憾，亚历克西斯·麦克·阿利斯特的头球是约翰·伊根扳平比分之前 21 次射门中唯一的进球，这意味着自 2009 年 4 月以来利物浦在亨伯赛德仍能获胜。埃根的进球引起了很大争议，该进球是在乔·戈麦斯下场时打进的。裁判达伦·英格兰（Darren England）关注了本赛季的新伤&lt;/p&gt;
+&lt;p&gt;原标题：Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://i.guim.co.uk/img/media/535240a3db11565c2ca9cbe98e18b30dd69ba0bb/1038_98_1903_1523/master/1903.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ec6514df1ef9330cb3f043022ee848b6" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://i.guim.co.uk/img/media/535240a3db11565c2ca9cbe98e18b30dd69ba0bb/1038_98_1903_1523/master/1903.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ec6514df1ef9330cb3f043022ee848b6" />
       <enclosure url="https://i.guim.co.uk/img/media/535240a3db11565c2ca9cbe98e18b30dd69ba0bb/1038_98_1903_1523/master/1903.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ec6514df1ef9330cb3f043022ee848b6" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>有争议的赫尔城扳平比分，利物浦战平</title>
-      <link>https://www.skysports.com/watch/video/13627714/hull-1-1-liverpool-premier-league-highlights</link>
-      <guid isPermaLink="true">https://www.skysports.com/watch/video/13627714/hull-1-1-liverpool-premier-league-highlights</guid>
-      <pubDate>Sat, 26 Dec 2026 19:36:00 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://e0.365dm.com/26/12/1920x1080/skysports-hull-liverpool_7442119.jpg?20261226193147" alt="有争议的赫尔城扳平比分，利物浦战平"&gt;&lt;/p&gt;
-&lt;p&gt;赫尔城 和 利物浦 之间的英超比赛集锦。&lt;/p&gt;
-&lt;p&gt;原标题：Contentious Hull equaliser sees Liverpool draw&lt;/p&gt;
-&lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
-      <category>比赛</category>
-      <category>英超</category>
-      <media:content url="https://e0.365dm.com/26/12/1920x1080/skysports-hull-liverpool_7442119.jpg?20261226193147" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://e0.365dm.com/26/12/1920x1080/skysports-hull-liverpool_7442119.jpg?20261226193147" />
-      <enclosure url="https://e0.365dm.com/26/12/1920x1080/skysports-hull-liverpool_7442119.jpg?20261226193147" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>恩古莫哈表现出色，但伊萨克表现不佳——赫尔城对阵利物浦的球员评分</title>
@@ -604,6 +1506,10 @@
 &lt;p&gt;赫尔城和利物浦在英超联赛中1-1战平后球员的评价。&lt;/p&gt;
 &lt;p&gt;原标题：Ngumoha shines but Isak poor - player ratings for Hull v Liverpool&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg" alt="恩古莫哈表现出色，但伊萨克表现不佳——赫尔城对阵利物浦的球员评分"&gt;&lt;/p&gt;
+&lt;p&gt;赫尔城和利物浦在英超联赛中1-1战平后球员的评价。&lt;/p&gt;
+&lt;p&gt;原标题：Ngumoha shines but Isak poor - player ratings for Hull v Liverpool&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc89/live/64adb410-017a-11f2-b462-6bbda1ac84cb.jpg" medium="image" type="image/jpeg" />
@@ -619,6 +1525,10 @@
 &lt;p&gt;在节礼日输给罗奇代尔的比赛中，在医疗紧急情况下，罗瑟勒姆在单音琴上播放了圣诞节音乐，罗瑟勒姆对此表示歉意。&lt;/p&gt;
 &lt;p&gt;原标题：Rotherham apologise after music played as fan treated&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg" alt="罗瑟勒姆因粉丝对待音乐而道歉"&gt;&lt;/p&gt;
+&lt;p&gt;在节礼日输给罗奇代尔的比赛中，在医疗紧急情况下，罗瑟勒姆在单音琴上播放了圣诞节音乐，罗瑟勒姆对此表示歉意。&lt;/p&gt;
+&lt;p&gt;原标题：Rotherham apologise after music played as fan treated&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>转会</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a069/live/4c21fa10-0160-11f2-84f4-0511ec828f92.jpg" medium="image" type="image/jpeg" />
@@ -634,6 +1544,10 @@
 &lt;p&gt;伊普斯维奇临时主教练索内·阿卢科表示，在与布伦特福德的苦战后，他为自己的球队感到自豪。这是伊普斯维奇在36场顶级联赛中第一次没有失球，这是上周日加里·奥尼尔离开后，伊普斯维奇执掌一线队教练的第一场比赛。当伊萨·迪奥普的头球击中横梁时，伊普斯维奇几乎夺取了比赛最后时刻的致胜一球。继续阅读...&lt;/p&gt;
 &lt;p&gt;原标题：Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/d0d9d5d029784b12b636ec2e3b1971ca468c23db/0_132_2258_1807/master/2258.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=0200282bb3bbd577cb7ac7424f742547" alt="在无主教练的伊普斯维奇对阵布伦特福德后，阿卢科为“出色”的球员感到自豪"&gt;&lt;/p&gt;
+&lt;p&gt;伊普斯维奇临时主教练索内·阿卢科表示，在与布伦特福德的苦战后，他为自己的球队感到自豪。这是伊普斯维奇在36场顶级联赛中第一次没有失球，这是上周日加里·奥尼尔离开后，伊普斯维奇执掌一线队教练的第一场比赛。当伊萨·迪奥普的头球击中横梁时，伊普斯维奇几乎夺取了比赛最后时刻的致胜一球。继续阅读...&lt;/p&gt;
+&lt;p&gt;原标题：Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://i.guim.co.uk/img/media/d0d9d5d029784b12b636ec2e3b1971ca468c23db/0_132_2258_1807/master/2258.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0200282bb3bbd577cb7ac7424f742547" medium="image" type="image/jpeg" />
@@ -649,6 +1563,10 @@
 &lt;p&gt;伊普斯维奇镇看守主教练索恩·阿鲁科认为他的球队在英超联赛波特曼路0-0战平布伦特福德的比赛中“战斗得非常好”。&lt;/p&gt;
 &lt;p&gt;原标题：Performance made me proud - Ipswich caretaker head coach Aluko&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1884/live/b7d40f50-0156-11f2-857b-116d6e26972c.jpg" alt="表现让我感到骄傲——伊普斯维奇看守主教练阿卢科"&gt;&lt;/p&gt;
+&lt;p&gt;伊普斯维奇镇看守主教练索恩·阿鲁科认为他的球队在英超联赛波特曼路0-0战平布伦特福德的比赛中“战斗得非常好”。&lt;/p&gt;
+&lt;p&gt;原标题：Performance made me proud - Ipswich caretaker head coach Aluko&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1884/live/b7d40f50-0156-11f2-857b-116d6e26972c.jpg" medium="image" type="image/jpeg" />
@@ -664,6 +1582,10 @@
 &lt;p&gt;米堡0-1负于谢菲尔德联；狼队客场2-2斯旺西伯明翰获胜；对阵朴茨茅斯的八个进球惊悚片金·赫尔伯格承认他的米德尔斯堡球员“不够好”，因为领头羊在布拉莫巷以 1-0 输给了谢菲尔德联队。第18分钟，本·布雷尔顿·迪亚斯接乔丹·阿尤的精彩传中，头球攻入制胜球。海尔伯格说：“我们在创造机会方面做得不够好。我们只是创造得不够。[&lt;/p&gt;
 &lt;p&gt;原标题：Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/9a18f39f15af62c6b4f279c578c578a1c56cd088/469_148_2775_2220/master/2775.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=c818064bc215f48411ac07bac465c905" alt="冠军综述：领头羊米德尔斯堡被击败；狼队主场迎战斯旺西"&gt;&lt;/p&gt;
+&lt;p&gt;米堡0-1负于谢菲尔德联；狼队客场2-2斯旺西伯明翰获胜；对阵朴茨茅斯的八个进球惊悚片金·赫尔伯格承认他的米德尔斯堡球员“不够好”，因为领头羊在布拉莫巷以 1-0 输给了谢菲尔德联队。第18分钟，本·布雷尔顿·迪亚斯接乔丹·阿尤的精彩传中，头球攻入制胜球。海尔伯格说：“我们在创造机会方面做得不够好。我们只是创造得不够。[&lt;/p&gt;
+&lt;p&gt;原标题：Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://i.guim.co.uk/img/media/9a18f39f15af62c6b4f279c578c578a1c56cd088/469_148_2775_2220/master/2775.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c818064bc215f48411ac07bac465c905" medium="image" type="image/jpeg" />
@@ -679,25 +1601,15 @@
 &lt;p&gt;大卫·莫耶斯对他的球队在英超联赛中遭遇三连败做出了反应，埃弗顿在希尔迪金森体育场以 2-0 被桑德兰击败。&lt;/p&gt;
 &lt;p&gt;原标题：Everton need to find way out of run we&amp;#x27;re in - Moyes&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96f6/live/2d7253c0-0152-11f2-857b-116d6e26972c.jpg" alt="埃弗顿需要找到摆脱困境的方法——莫耶斯"&gt;&lt;/p&gt;
+&lt;p&gt;大卫·莫耶斯对他的球队在英超联赛中遭遇三连败做出了反应，埃弗顿在希尔迪金森体育场以 2-0 被桑德兰击败。&lt;/p&gt;
+&lt;p&gt;原标题：Everton need to find way out of run we&amp;#x27;re in - Moyes&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96f6/live/2d7253c0-0152-11f2-857b-116d6e26972c.jpg" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96f6/live/2d7253c0-0152-11f2-857b-116d6e26972c.jpg" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96f6/live/2d7253c0-0152-11f2-857b-116d6e26972c.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>苏格兰综述：流浪者队击败基尔马诺克领先四分</title>
-      <link>https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen</link>
-      <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen</guid>
-      <pubDate>Sat, 26 Dec 2026 17:19:19 +0000</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/2e93f4ef948b27c970ac0709522a4f1a3da2d7d3/661_142_2107_1686/master/2107.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=1cf9e4581e666024fa5d664c59f76a2a" alt="苏格兰综述：流浪者队击败基尔马诺克领先四分"&gt;&lt;/p&gt;
-&lt;p&gt;凯尔特人队在所有比赛中取得了十连胜，凯尔特人队最后时刻的扳平比分否认了马瑟韦尔的历史性胜利，流浪者队在橄榄球公园以 4-1 击败基尔马诺克，将他们在苏格兰超级联赛榜首的领先优势扩大到了 4 分。节礼日早些时候，凯尔特人队与马瑟韦尔战平，流浪者队已经受到鼓舞，六分钟后，后卫伊曼纽尔·费尔南德斯 (Emmanuel Fernandez) 头球破门，流浪者队取得了领先。裁判戴维·迪克森推翻了点球&lt;/p&gt;
-&lt;p&gt;原标题：Scottish roundup: Rangers crush Kilmarnock to go four points clear at top&lt;/p&gt;
-&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
-      <category>比赛</category>
-      <media:content url="https://i.guim.co.uk/img/media/2e93f4ef948b27c970ac0709522a4f1a3da2d7d3/661_142_2107_1686/master/2107.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1cf9e4581e666024fa5d664c59f76a2a" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://i.guim.co.uk/img/media/2e93f4ef948b27c970ac0709522a4f1a3da2d7d3/661_142_2107_1686/master/2107.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1cf9e4581e666024fa5d664c59f76a2a" />
-      <enclosure url="https://i.guim.co.uk/img/media/2e93f4ef948b27c970ac0709522a4f1a3da2d7d3/661_142_2107_1686/master/2107.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1cf9e4581e666024fa5d664c59f76a2a" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>杰克·欣谢尔伍德（Jack Hinshelwood）双双让布莱顿高歌猛进，而富勒姆则陷入困境</title>
@@ -708,6 +1620,10 @@
 &lt;p&gt;在克雷文小屋比赛结束一个小时后，布莱顿已经以 3-0 领先，客场球迷在节礼日球场几近寂静的地方唱着一首以“今年，为了让我不再流泪，我会把它交给法比安·许泽勒”的歌曲来取乐，人们的思绪转向了富勒姆主教练阿尔瓦罗·阿贝洛亚的近期前景。最终0-4失利意味着富勒姆已经连续九场联赛未尝一胜。在他的边线附近，阿韦洛亚已经露出了熟悉的脏兮兮的样子，&lt;/p&gt;
 &lt;p&gt;原标题：Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/ef9f6d9b46077a23a8be09a57288199489f8955e/1457_186_832_665/master/832.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=de43c428be07641a7a3c2f726fdb45e9" alt="杰克·欣谢尔伍德（Jack Hinshelwood）双双让布莱顿高歌猛进，而富勒姆则陷入困境"&gt;&lt;/p&gt;
+&lt;p&gt;在克雷文小屋比赛结束一个小时后，布莱顿已经以 3-0 领先，客场球迷在节礼日球场几近寂静的地方唱着一首以“今年，为了让我不再流泪，我会把它交给法比安·许泽勒”的歌曲来取乐，人们的思绪转向了富勒姆主教练阿尔瓦罗·阿贝洛亚的近期前景。最终0-4失利意味着富勒姆已经连续九场联赛未尝一胜。在他的边线附近，阿韦洛亚已经露出了熟悉的脏兮兮的样子，&lt;/p&gt;
+&lt;p&gt;原标题：Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://i.guim.co.uk/img/media/ef9f6d9b46077a23a8be09a57288199489f8955e/1457_186_832_665/master/832.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=de43c428be07641a7a3c2f726fdb45e9" medium="image" type="image/jpeg" />
@@ -723,6 +1639,10 @@
 &lt;p&gt;大卫·莫耶斯可能会预料到，在2017年目睹桑德兰俱乐部从英超降级后，无情的桑德兰球迷会高呼“早上被解雇”。他没想到一些埃弗顿支持者会加入进来，但这就是残酷的现实，这位苏格兰人执教俱乐部的第600场比赛以一场极具破坏性的失败告终。桑德兰已经精疲力竭，但在保级斗争中取得一场重大胜利是值得的，埃弗顿似乎注定要为此而战。时间&lt;/p&gt;
 &lt;p&gt;原标题：Everton fans pile misery on Moyes as Sadiki ensures Sunderland win&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/66f76cdea231c45e6dd9af11a752dc7c206f640f/302_0_4350_3480/master/4350.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=0dbdd6925e690ee15b6fa5ccd49c22cb" alt="埃弗顿球迷对莫耶斯感到痛苦，萨迪基确保桑德兰获胜"&gt;&lt;/p&gt;
+&lt;p&gt;大卫·莫耶斯可能会预料到，在2017年目睹桑德兰俱乐部从英超降级后，无情的桑德兰球迷会高呼“早上被解雇”。他没想到一些埃弗顿支持者会加入进来，但这就是残酷的现实，这位苏格兰人执教俱乐部的第600场比赛以一场极具破坏性的失败告终。桑德兰已经精疲力竭，但在保级斗争中取得一场重大胜利是值得的，埃弗顿似乎注定要为此而战。时间&lt;/p&gt;
+&lt;p&gt;原标题：Everton fans pile misery on Moyes as Sadiki ensures Sunderland win&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://i.guim.co.uk/img/media/66f76cdea231c45e6dd9af11a752dc7c206f640f/302_0_4350_3480/master/4350.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0dbdd6925e690ee15b6fa5ccd49c22cb" medium="image" type="image/jpeg" />
@@ -738,6 +1658,10 @@
 &lt;p&gt;伊普斯维奇在临时主帅索内·阿鲁科的带领下展现出了生机，但不幸的是在0-0战平布伦特福德的比赛中未能拿到最高分。&lt;/p&gt;
 &lt;p&gt;原标题：Ipswich show signs of life in draw with Brentford&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-brentford_7441782.jpg?20261226150634" alt="伊普斯维奇在战平布伦特福德的比赛中展现出生命的迹象"&gt;&lt;/p&gt;
+&lt;p&gt;伊普斯维奇在临时主帅索内·阿鲁科的带领下展现出了生机，但不幸的是在0-0战平布伦特福德的比赛中未能拿到最高分。&lt;/p&gt;
+&lt;p&gt;原标题：Ipswich show signs of life in draw with Brentford&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <category>转会</category>
@@ -754,6 +1678,10 @@
 &lt;p&gt;埃弗顿0-2输给桑德兰后遭到全场嘘声，联赛不胜纪录延续到7场。&lt;/p&gt;
 &lt;p&gt;原标题：Everton continue to slide after worrying Sunderland defeat&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e1.365dm.com/26/12/1920x1080/skysports-jordan-pickford-everton_7441842.jpg?20261226162454" alt="埃弗顿在担心桑德兰失利后继续下滑"&gt;&lt;/p&gt;
+&lt;p&gt;埃弗顿0-2输给桑德兰后遭到全场嘘声，联赛不胜纪录延续到7场。&lt;/p&gt;
+&lt;p&gt;原标题：Everton continue to slide after worrying Sunderland defeat&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://e1.365dm.com/26/12/1920x1080/skysports-jordan-pickford-everton_7441842.jpg?20261226162454" medium="image" type="image/jpeg" />
@@ -769,6 +1697,10 @@
 &lt;p&gt;詹姆斯·麦迪森打进全场唯一进球，热刺1-0战胜伯恩茅斯，结束了四场不胜的颓势，超越了樱桃队，登上英超榜首。&lt;/p&gt;
 &lt;p&gt;原标题：Maddison lifts Spurs above Bournemouth&lt;/p&gt;
 &lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-spurs_7441792.jpg?20261226151837" alt="麦迪逊帮助热刺超越伯恩茅斯"&gt;&lt;/p&gt;
+&lt;p&gt;詹姆斯·麦迪森打进全场唯一进球，热刺1-0战胜伯恩茅斯，结束了四场不胜的颓势，超越了樱桃队，登上英超榜首。&lt;/p&gt;
+&lt;p&gt;原标题：Maddison lifts Spurs above Bournemouth&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-spurs_7441792.jpg?20261226151837" medium="image" type="image/jpeg" />
@@ -784,11 +1716,31 @@
 &lt;p&gt;利兹联队的伊利亚·格鲁耶夫在输给阿斯顿维拉的比赛中打进了一个灾难性的乌龙球——它在令人震惊的乌龙球排行榜上排名第几？&lt;/p&gt;
 &lt;p&gt;原标题：&amp;#x27;Absolute calamity&amp;#x27; - where does Gruev rank in list of shocking own goals?&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg" alt="“绝对的灾难”——格鲁耶夫在令人震惊的乌龙球排行榜上排名第几？"&gt;&lt;/p&gt;
+&lt;p&gt;利兹联队的伊利亚·格鲁耶夫在输给阿斯顿维拉的比赛中打进了一个灾难性的乌龙球——它在令人震惊的乌龙球排行榜上排名第几？&lt;/p&gt;
+&lt;p&gt;原标题：&amp;#x27;Absolute calamity&amp;#x27; - where does Gruev rank in list of shocking own goals?&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Brazil dream turns to nightmare for crisis-hit Indian football</title>
+      <link>https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis</link>
+      <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:26 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/16eac187d75b0cfa86976dba290895394a924c6d/604_0_4553_3644/master/4553.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=83a813563f388cb12bfcec8d774ae98f" alt="Brazil dream turns to nightmare for crisis-hit Indian football"&gt;&lt;/p&gt;
+&lt;p&gt;Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely but the occasion would give the domestic game a much-needed boost after some tough times, or at least that was the plan. Here was a chance for Indian football to make headlines. Sadly those headlines are still going strong as 2027 approaches. The game ended in a 4-0 defeat for India, a sco…&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/16eac187d75b0cfa86976dba290895394a924c6d/604_0_4553_3644/master/4553.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=83a813563f388cb12bfcec8d774ae98f" alt="Brazil dream turns to nightmare for crisis-hit Indian football"&gt;&lt;/p&gt;
+&lt;p&gt;Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? All expected the South Americans to win handsomely but the occasion would give the domestic game a much-needed boost after some tough times, or at least that was the plan. Here was a chance for Indian football to make headlines. Sadly those headlines are still going strong as 2027 approaches. The game ended in a 4-0 defeat for India, a sco…&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <media:content url="https://i.guim.co.uk/img/media/16eac187d75b0cfa86976dba290895394a924c6d/604_0_4553_3644/master/4553.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=83a813563f388cb12bfcec8d774ae98f" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i.guim.co.uk/img/media/16eac187d75b0cfa86976dba290895394a924c6d/604_0_4553_3644/master/4553.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=83a813563f388cb12bfcec8d774ae98f" />
+      <enclosure url="https://i.guim.co.uk/img/media/16eac187d75b0cfa86976dba290895394a924c6d/604_0_4553_3644/master/4553.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=83a813563f388cb12bfcec8d774ae98f" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>伊普斯维奇终止安东尼·巴里的转会并恢复寻找新主帅</title>
@@ -799,6 +1751,10 @@
 &lt;p&gt;俱乐部并不相信图赫尔的二号人物想要得到这份工作，在谈判陷入僵局后，维托·佩雷拉和卡洛斯·科贝兰回到伊普斯维奇，已经结束了对安东尼·巴里的兴趣，安东尼·巴里是托马斯·图赫尔在英格兰男队的助理教练。这位40岁的球员预计将被任命为加里·奥尼尔的替代者，加里·奥尼尔在周日0-4输给布莱顿后被解雇。然而，在不确定巴里是否想要转会后，俱乐部决定寻求其他选择&lt;/p&gt;
 &lt;p&gt;原标题：Ipswich pull plug on Anthony Barry move and resume search for new manager&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/68d949f1414ee31d6d08350481dfc4b0ebb80629/253_79_2949_2360/master/2949.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=540a46252c3ce5be0c3452cc7b11a9ba" alt="伊普斯维奇终止安东尼·巴里的转会并恢复寻找新主帅"&gt;&lt;/p&gt;
+&lt;p&gt;俱乐部并不相信图赫尔的二号人物想要得到这份工作，在谈判陷入僵局后，维托·佩雷拉和卡洛斯·科贝兰回到伊普斯维奇，已经结束了对安东尼·巴里的兴趣，安东尼·巴里是托马斯·图赫尔在英格兰男队的助理教练。这位40岁的球员预计将被任命为加里·奥尼尔的替代者，加里·奥尼尔在周日0-4输给布莱顿后被解雇。然而，在不确定巴里是否想要转会后，俱乐部决定寻求其他选择&lt;/p&gt;
+&lt;p&gt;原标题：Ipswich pull plug on Anthony Barry move and resume search for new manager&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://i.guim.co.uk/img/media/68d949f1414ee31d6d08350481dfc4b0ebb80629/253_79_2949_2360/master/2949.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=540a46252c3ce5be0c3452cc7b11a9ba" medium="image" type="image/jpeg" />
@@ -814,6 +1770,10 @@
 &lt;p&gt;拜仁慕尼黑前锋凭借惊人的数据和出色的串联表现，在 2026 年《卫报》世界最佳男足球运动员排行榜上名列前茅。凯恩击败拉明和姆巴佩登上第一名。自从哈里·凯恩加盟拜仁慕尼黑以来，登上《卫报》百强男足球运动员的榜首是必然的，这可能有些夸张。然而，最确定的是，他搬到巴伐利亚使他完全走上了受到尊重的道路&lt;/p&gt;
 &lt;p&gt;原标题：Harry Kane and the gamble that paid off to make him the best in the world&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/c6d30aa32d42f4086bdbdebeede3eecac9c1bfd1/334_2275_4447_3558/master/4447.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=6872e4fd2c9da6a799c2eb0f4b169420" alt="哈里·凯恩和这场赌博得到了回报，使他成为世界上最好的球员"&gt;&lt;/p&gt;
+&lt;p&gt;拜仁慕尼黑前锋凭借惊人的数据和出色的串联表现，在 2026 年《卫报》世界最佳男足球运动员排行榜上名列前茅。凯恩击败拉明和姆巴佩登上第一名。自从哈里·凯恩加盟拜仁慕尼黑以来，登上《卫报》百强男足球运动员的榜首是必然的，这可能有些夸张。然而，最确定的是，他搬到巴伐利亚使他完全走上了受到尊重的道路&lt;/p&gt;
+&lt;p&gt;原标题：Harry Kane and the gamble that paid off to make him the best in the world&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>德甲</category>
       <category>比赛</category>
       <media:content url="https://i.guim.co.uk/img/media/c6d30aa32d42f4086bdbdebeede3eecac9c1bfd1/334_2275_4447_3558/master/4447.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6872e4fd2c9da6a799c2eb0f4b169420" medium="image" type="image/jpeg" />
@@ -829,11 +1789,32 @@
 &lt;p&gt;拉菲尼亚有望打破莱昂内尔·梅西(Lionel Messi)创下的西甲赛季进球纪录——他是如何如此适应巴塞罗那前锋的角色的呢？&lt;/p&gt;
 &lt;p&gt;原标题：Chasing Messi and solving No 9 issue - inside Raphinha&amp;#x27;s brilliant season&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg" alt="追赶梅西并解决9号问题——拉菲尼亚辉煌赛季的内幕"&gt;&lt;/p&gt;
+&lt;p&gt;拉菲尼亚有望打破莱昂内尔·梅西(Lionel Messi)创下的西甲赛季进球纪录——他是如何如此适应巴塞罗那前锋的角色的呢？&lt;/p&gt;
+&lt;p&gt;原标题：Chasing Messi and solving No 9 issue - inside Raphinha&amp;#x27;s brilliant season&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>西甲</category>
       <category>比赛</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Cody Gakpo divides opinion but he is an effective player for Liverpool</title>
+      <link>https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player</link>
+      <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:40 +0000</pubDate>
+      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=06f3dacab4c052c6244c114bdc097d61" alt="Cody Gakpo divides opinion but he is an effective player for Liverpool"&gt;&lt;/p&gt;
+&lt;p&gt;The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday . The Dutch forward slalomed his way through the Spurs defence and prodded in the opener before responding to James Maddison’s equaliser with a back-post header to win the game 2-1 for Andoni Iraola’s side. Yet this is a player Liverpool reportedly tried to s…&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=06f3dacab4c052c6244c114bdc097d61" alt="Cody Gakpo divides opinion but he is an effective player for Liverpool"&gt;&lt;/p&gt;
+&lt;p&gt;The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at Anfield on Saturday . The Dutch forward slalomed his way through the Spurs defence and prodded in the opener before responding to James Maddison’s equaliser with a back-post header to win the game 2-1 for Andoni Iraola’s side. Yet this is a player Liverpool reportedly tried to s…&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
+      <category>比赛</category>
+      <category>英超</category>
+      <media:content url="https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=06f3dacab4c052c6244c114bdc097d61" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=06f3dacab4c052c6244c114bdc097d61" />
+      <enclosure url="https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=06f3dacab4c052c6244c114bdc097d61" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>“闭嘴，开始踩踏板”：加图索的拉齐奥队告别了超级杯的荣耀尼基·班迪尼</title>
@@ -844,6 +1825,10 @@
 &lt;p&gt;对阵国际米兰的胜利表明，自八月份主教练的耻辱开局以来，意甲领头羊已经取得了多大的进步。自拉齐奥被曼托瓦淘汰出意大利杯以来已经过去了四个月。这是加图索担任主教练期间的第一场正式比赛，许多人认为这会很短暂。蓝蓝军团曾在五月份打过同一赛事的决赛，但现在甚至无法在主场击败意乙球队。从外面看，他们就像一个cl&lt;/p&gt;
 &lt;p&gt;原标题：‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/887fbee22fc3a173e8b8838cc7bf3c1dad05dd67/502_0_6602_5283/master/6602.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=78a4bb2c2972f8c134df4cf1b43efde8" alt="“闭嘴，开始踩踏板”：加图索的拉齐奥队告别了超级杯的荣耀尼基·班迪尼"&gt;&lt;/p&gt;
+&lt;p&gt;对阵国际米兰的胜利表明，自八月份主教练的耻辱开局以来，意甲领头羊已经取得了多大的进步。自拉齐奥被曼托瓦淘汰出意大利杯以来已经过去了四个月。这是加图索担任主教练期间的第一场正式比赛，许多人认为这会很短暂。蓝蓝军团曾在五月份打过同一赛事的决赛，但现在甚至无法在主场击败意乙球队。从外面看，他们就像一个cl&lt;/p&gt;
+&lt;p&gt;原标题：‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>意甲</category>
       <media:content url="https://i.guim.co.uk/img/media/887fbee22fc3a173e8b8838cc7bf3c1dad05dd67/502_0_6602_5283/master/6602.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=78a4bb2c2972f8c134df4cf1b43efde8" medium="image" type="image/jpeg" />
@@ -859,6 +1844,10 @@
 &lt;p&gt;阿利森梅开二度，帮助 10 人的阿斯顿维拉在斯坦福桥一场戏剧性的比赛中击败切尔西，将他们的英超不败纪录扩大到 12 场。&lt;/p&gt;
 &lt;p&gt;原标题：Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg" alt="阿利森梅开二度帮助10人维拉击败切尔西延续不败纪录"&gt;&lt;/p&gt;
+&lt;p&gt;阿利森梅开二度，帮助 10 人的阿斯顿维拉在斯坦福桥一场戏剧性的比赛中击败切尔西，将他们的英超不败纪录扩大到 12 场。&lt;/p&gt;
+&lt;p&gt;原标题：Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg" medium="image" type="image/jpeg" />
@@ -874,6 +1863,10 @@
 &lt;p&gt;英格兰前锋为曼城攻入了她在女超联赛中的首个进球，而伦敦城门将再次发挥了决定性作用。 “心态怪物”是艾玛·海耶斯在女超联赛中所向无敌的切尔西队多年来的绰号。上赛季这种光环开始消散，但周六2-1战胜布莱顿的艰苦比赛表明，索尼娅·邦帕斯托的新一代正在培养一些同样的品质。他们经过了弹性测试&lt;/p&gt;
 &lt;p&gt;原标题：WSL talking points: Mead back among goals as Earps saves another penalty&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/2605ceaa95ae0647b34862001462806407623a32/0_0_5000_4000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=f97196f3770e5a1350b4cd3ffb728866" alt="WSL谈话要点：厄普斯扑出另一个点球，米德重返进球"&gt;&lt;/p&gt;
+&lt;p&gt;英格兰前锋为曼城攻入了她在女超联赛中的首个进球，而伦敦城门将再次发挥了决定性作用。 “心态怪物”是艾玛·海耶斯在女超联赛中所向无敌的切尔西队多年来的绰号。上赛季这种光环开始消散，但周六2-1战胜布莱顿的艰苦比赛表明，索尼娅·邦帕斯托的新一代正在培养一些同样的品质。他们经过了弹性测试&lt;/p&gt;
+&lt;p&gt;原标题：WSL talking points: Mead back among goals as Earps saves another penalty&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <category>转会</category>
@@ -890,6 +1883,10 @@
 &lt;p&gt;曼联过不去阿森纳，多纳鲁马有母马与布莱顿争冠之眼倾斜最佳射手 |曼联将在圣诞节那天遭遇另一场失利，这是他们在联赛中的第九场失利，但在酋长球场的最后 30 分钟表明，毛里西奥·波切蒂诺的球队可能不会在积分榜上呆太久。是的，他们需要一些礼物才能重返比赛，首先是裁判贾里德的礼物&lt;/p&gt;
 &lt;p&gt;原标题：Premier League: 10 talking points from the weekend’s action&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/a31c15ee796309acba583f4394236a2240823e70/0_0_5000_4000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=a5c29f941a74809c40dd93f983e8f370" alt="英超联赛：周末比赛的 10 个话题"&gt;&lt;/p&gt;
+&lt;p&gt;曼联过不去阿森纳，多纳鲁马有母马与布莱顿争冠之眼倾斜最佳射手 |曼联将在圣诞节那天遭遇另一场失利，这是他们在联赛中的第九场失利，但在酋长球场的最后 30 分钟表明，毛里西奥·波切蒂诺的球队可能不会在积分榜上呆太久。是的，他们需要一些礼物才能重返比赛，首先是裁判贾里德的礼物&lt;/p&gt;
+&lt;p&gt;原标题：Premier League: 10 talking points from the weekend’s action&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://i.guim.co.uk/img/media/a31c15ee796309acba583f4394236a2240823e70/0_0_5000_4000/master/5000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a5c29f941a74809c40dd93f983e8f370" medium="image" type="image/jpeg" />
@@ -905,6 +1902,10 @@
 &lt;p&gt;由于米克尔·阿尔特塔的防守和中场失灵，曼联多次刺穿冠军的心脏，这是两支陌生球队之间的奇怪比赛。话又说回来，我们现在正处于一个真正奇怪的英超赛季的仲冬时刻，而这是在酋长球场的一个下午，就像曼城的账目一样，有些事情并没有加起来。半场结束后不久，阿森纳以 3-1 领先，凯·哈弗茨 (Kai Havertz) 攻入最后一球，这也是球队最终的进球。&lt;/p&gt;
 &lt;p&gt;原标题：Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/e70da7012c4fad22ba2aa633ce943a89c0f654bc/418_0_3257_2605/master/3257.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=2f8895a905e62141130a3715bd2779cb" alt="奇怪的事情：欢迎来到阿森纳跌跌撞撞、马奎尔雄伟的颠倒局面 |巴尼·罗奈"&gt;&lt;/p&gt;
+&lt;p&gt;由于米克尔·阿尔特塔的防守和中场失灵，曼联多次刺穿冠军的心脏，这是两支陌生球队之间的奇怪比赛。话又说回来，我们现在正处于一个真正奇怪的英超赛季的仲冬时刻，而这是在酋长球场的一个下午，就像曼城的账目一样，有些事情并没有加起来。半场结束后不久，阿森纳以 3-1 领先，凯·哈弗茨 (Kai Havertz) 攻入最后一球，这也是球队最终的进球。&lt;/p&gt;
+&lt;p&gt;原标题：Stranger things: welcome to the upside down where Arsenal stumble and Maguire is majestic | Barney Ronay&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://i.guim.co.uk/img/media/e70da7012c4fad22ba2aa633ce943a89c0f654bc/418_0_3257_2605/master/3257.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2f8895a905e62141130a3715bd2779cb" medium="image" type="image/jpeg" />
@@ -920,6 +1921,10 @@
 &lt;p&gt;托特纳姆热刺队在女足超级联赛前三名中取得了长足的进步，而曼联队决心与她们匹敌，尽管他们在周日的比赛中失利。&lt;/p&gt;
 &lt;p&gt;原标题：Spurs make WSL strides as Man Utd seek forward power&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d417/live/9a938ef0-fc9e-11f1-83aa-1be806eb3ef7.jpg" alt="曼联寻求前锋力量，热刺在 WSL 上取得了长足进步"&gt;&lt;/p&gt;
+&lt;p&gt;托特纳姆热刺队在女足超级联赛前三名中取得了长足的进步，而曼联队决心与她们匹敌，尽管他们在周日的比赛中失利。&lt;/p&gt;
+&lt;p&gt;原标题：Spurs make WSL strides as Man Utd seek forward power&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d417/live/9a938ef0-fc9e-11f1-83aa-1be806eb3ef7.jpg" medium="image" type="image/jpeg" />
@@ -935,6 +1940,10 @@
 &lt;p&gt;这位前凯尔特人球星回答了你关于他转会伦敦的问题，为什么他应该选择安菲尔德，以及他与乔治·格雷厄姆的关系。你谈到丹尼·麦格莱恩在凯尔特人队的经历对你来说几乎是一个父亲般的人物。有什么关于他的支持者可能没有听说过的故事吗？康莱斯·戈登，亚利桑那州 我一生中最伟大的凯尔特人球员。我是一个非常幸运的男孩。我住在玛丽希尔的工人阶级地区，丹尼曾经开车经过那里&lt;/p&gt;
 &lt;p&gt;原标题：Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/f8d1dd484ad802ea9ccf586dd170ffd4d2d9173a/1395_465_6246_4999/master/6246.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=18733926f277db1622d29999a445ebe4" alt="查理·尼古拉斯：“当乔治·格雷厄姆接手阿森纳的工作时，我知道我的日子屈指可数了”"&gt;&lt;/p&gt;
+&lt;p&gt;这位前凯尔特人球星回答了你关于他转会伦敦的问题，为什么他应该选择安菲尔德，以及他与乔治·格雷厄姆的关系。你谈到丹尼·麦格莱恩在凯尔特人队的经历对你来说几乎是一个父亲般的人物。有什么关于他的支持者可能没有听说过的故事吗？康莱斯·戈登，亚利桑那州 我一生中最伟大的凯尔特人球员。我是一个非常幸运的男孩。我住在玛丽希尔的工人阶级地区，丹尼曾经开车经过那里&lt;/p&gt;
+&lt;p&gt;原标题：Charlie Nicholas: ‘I knew my days were numbered when George Graham got the Arsenal job’&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://i.guim.co.uk/img/media/f8d1dd484ad802ea9ccf586dd170ffd4d2d9173a/1395_465_6246_4999/master/6246.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=18733926f277db1622d29999a445ebe4" medium="image" type="image/jpeg" />
@@ -950,6 +1959,10 @@
 &lt;p&gt;我们的“Ask Me Anything”团队会告诉您在女足世界杯抽签前需要了解的所有信息。&lt;/p&gt;
 &lt;p&gt;原标题：When is the Women&amp;#x27;s World Cup draw and how does it work?&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg" alt="女足世界杯抽签何时进行以及如何进行？"&gt;&lt;/p&gt;
+&lt;p&gt;我们的“Ask Me Anything”团队会告诉您在女足世界杯抽签前需要了解的所有信息。&lt;/p&gt;
+&lt;p&gt;原标题：When is the Women&amp;#x27;s World Cup draw and how does it work?&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>世界杯</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg" medium="image" type="image/jpeg" />
@@ -965,6 +1978,10 @@
 &lt;p&gt;我们的“Ask Me Anything”团队解释了为什么英超联赛本周末的开球时间有些不寻常。&lt;/p&gt;
 &lt;p&gt;原标题：Why are there 2:05pm kick-offs in the Premier League on Sunday?&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93e1/live/1b641f20-e8bf-11f1-99b6-a35a62fa4264.jpg" alt="为什么英超联赛在周日下午 2:05 开球？"&gt;&lt;/p&gt;
+&lt;p&gt;我们的“Ask Me Anything”团队解释了为什么英超联赛本周末的开球时间有些不寻常。&lt;/p&gt;
+&lt;p&gt;原标题：Why are there 2:05pm kick-offs in the Premier League on Sunday?&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93e1/live/1b641f20-e8bf-11f1-99b6-a35a62fa4264.jpg" medium="image" type="image/jpeg" />
@@ -978,6 +1995,8 @@
       <pubDate>Sat, 07 Nov 2026 13:59:00 +0000</pubDate>
       <description>&lt;p&gt;这段模拟生涯留下877次出场、544球、319次助攻。球队荣誉：世界杯×1、意甲冠军×1、德国杯×2、德甲冠军×9、欧冠×4、西甲冠军×3。个人成就：欧洲金童×1、英超金靴×1、联赛年度最佳球员×13、德甲金靴×9、金球奖×8、西甲金靴×2。以上为游戏模拟结果。&lt;/p&gt;
 &lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;这段模拟生涯留下877次出场、544球、319次助攻。球队荣誉：世界杯×1、意甲冠军×1、德国杯×2、德甲冠军×9、欧冠×4、西甲冠军×3。个人成就：欧洲金童×1、英超金靴×1、联赛年度最佳球员×13、德甲金靴×9、金球奖×8、西甲金靴×2。以上为游戏模拟结果。&lt;/p&gt;
+&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</content:encoded>
       <category>德甲</category>
       <category>欧战</category>
       <category>西甲</category>
@@ -993,6 +2012,8 @@
       <pubDate>Mon, 12 Oct 2026 23:56:00 +0000</pubDate>
       <description>&lt;p&gt;最近折腾了个 AI 分析足球比赛的工具，每天自动分析当天的比赛，搜赔率、伤停、近期状态这些数据，然后给出预测。 昨天结果出来，有点意外： 洛城银河 vs 科罗拉多，AI 给的首选比分 3:2 (18%)，实际比分 3:2 奥地利 vs 科索沃，AI 给的 3:1 (18%)，实际比分 3:1 哥伦布机员 vs 迈阿密国际，AI 给的 2:1 (20%)，实际比分 2:1 三场比分全中，连总进球数都对了。 当然也有翻车的，比如德国 0:1 希腊那场，AI 看好德国主胜结果爆冷了。不过整体命中率还行，胜平负大概 5 成多。 就是好奇问下大家，你们觉得这种 AI 分析有参考价值吗？还是说最终还是得靠自己看？&lt;/p&gt;
 &lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;最近折腾了个 AI 分析足球比赛的工具，每天自动分析当天的比赛，搜赔率、伤停、近期状态这些数据，然后给出预测。 昨天结果出来，有点意外： 洛城银河 vs 科罗拉多，AI 给的首选比分 3:2 (18%)，实际比分 3:2 奥地利 vs 科索沃，AI 给的 3:1 (18%)，实际比分 3:1 哥伦布机员 vs 迈阿密国际，AI 给的 2:1 (20%)，实际比分 2:1 三场比分全中，连总进球数都对了。 当然也有翻车的，比如德国 0:1 希腊那场，AI 看好德国主胜结果爆冷了。不过整体命中率还行，胜平负大概 5 成多。 就是好奇问下大家，你们觉得这种 AI 分析有参考价值吗？还是说最终还是得靠自己看？&lt;/p&gt;
+&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</content:encoded>
       <category>比赛</category>
     </item>
     <item>
@@ -1004,6 +2025,10 @@
 &lt;p&gt;您可能知道瓜迪奥拉的曼城在 2018 年至 2021 年期间赢得了四次联赛杯冠军，但另一支球队首先上演了奖杯帽子戏法。&lt;/p&gt;
 &lt;p&gt;原标题：The part-timers who won three Wembley finals in a row&lt;/p&gt;
 &lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d58b/live/3b41aaf0-bb16-11f1-bc1f-3f186ca4140c.jpg" alt="连续三届温布利决赛夺冠的兼职球员"&gt;&lt;/p&gt;
+&lt;p&gt;您可能知道瓜迪奥拉的曼城在 2018 年至 2021 年期间赢得了四次联赛杯冠军，但另一支球队首先上演了奖杯帽子戏法。&lt;/p&gt;
+&lt;p&gt;原标题：The part-timers who won three Wembley finals in a row&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d58b/live/3b41aaf0-bb16-11f1-bc1f-3f186ca4140c.jpg" medium="image" type="image/jpeg" />
@@ -1017,6 +2042,8 @@
       <pubDate>Wed, 09 Sep 2026 13:44:00 +0000</pubDate>
       <description>&lt;p&gt;GOLES 和 EL ÚLTIMO MINUTO del REAL MADRID 和 LALIGA ⏰&lt;/p&gt;
 &lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;GOLES 和 EL ÚLTIMO MINUTO del REAL MADRID 和 LALIGA ⏰&lt;/p&gt;
+&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</content:encoded>
       <category>西甲</category>
       <category>比赛</category>
     </item>
@@ -1026,6 +2053,7 @@
       <guid isPermaLink="true">https://m.hupu.com/bbs/641706749.html</guid>
       <pubDate>Sat, 08 Aug 2026 06:53:00 +0000</pubDate>
       <description>&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</content:encoded>
       <category>比赛</category>
     </item>
     <item>
@@ -1036,7 +2064,11 @@
       <description>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858" alt="曼城击败纽卡斯尔，多纳鲁马再次脸红"&gt;&lt;/p&gt;
 &lt;p&gt;曼城以 2-1 击败纽卡斯尔，缩小了与领头羊阿森纳的差距，尽管门将吉安路易吉·多纳鲁马再次犯下引人注目的错误，导致进球。&lt;/p&gt;
 &lt;p&gt;原标题：Donnarumma&amp;#x27;s blushes spared once again as Man City beat Newcastle&lt;/p&gt;
-&lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
+&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858" alt="曼城击败纽卡斯尔，多纳鲁马再次脸红"&gt;&lt;/p&gt;
+&lt;p&gt;曼城以 2-1 击败纽卡斯尔，缩小了与领头羊阿森纳的差距，尽管门将吉安路易吉·多纳鲁马再次犯下引人注目的错误，导致进球。&lt;/p&gt;
+&lt;p&gt;原标题：Donnarumma&amp;#x27;s blushes spared once again as Man City beat Newcastle&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-ruben-dias-gianluigi-donnarumma_7442200.jpg?20261226214858" medium="image" type="image/jpeg" />
@@ -1051,7 +2083,11 @@
       <description>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513" alt="赫尔城在对阵利物浦的比赛中凭借备受争议的扳平比分延续不败本垒打"&gt;&lt;/p&gt;
 &lt;p&gt;赫尔城在与利物浦1-1战平后，延续了本赛季英超联赛主场不败的纪录。&lt;/p&gt;
 &lt;p&gt;原标题：Hull extend unbeaten home run with controversial equaliser against Liverpool&lt;/p&gt;
-&lt;p&gt;来源：Sky Sports&lt;/p&gt;</description>
+&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513" alt="赫尔城在对阵利物浦的比赛中凭借备受争议的扳平比分延续不败本垒打"&gt;&lt;/p&gt;
+&lt;p&gt;赫尔城在与利物浦1-1战平后，延续了本赛季英超联赛主场不败的纪录。&lt;/p&gt;
+&lt;p&gt;原标题：Hull extend unbeaten home run with controversial equaliser against Liverpool&lt;/p&gt;
+&lt;p&gt;来源：Sky Sports 英超&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>英超</category>
       <media:content url="https://e2.365dm.com/26/12/1920x1080/skysports-john-egan-hull-liverpool_7442075.jpg?20261226185513" medium="image" type="image/jpeg" />
@@ -1067,6 +2103,10 @@
 &lt;p&gt;用《卫报》对足球世界的看法开始您的下午每个工作日，我们都会以我们自己的好战、有时聪明、偶尔有趣的方式提供足球新闻和八卦综述。还是不相信？找出你在这里缺少的东西。尝试一下我们的其他体育电子邮件：The Spin 中每周有板球报道，The Breakdown 中有橄榄球联盟报道，而 The Recap 中有我们为期 7 天的最佳体育新闻综述。活的&lt;/p&gt;
 &lt;p&gt;原标题：Sign up for the Football Daily newsletter: our free football email&lt;/p&gt;
 &lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/513d45c136273d89f0c4a831b7aba27fd761d10c/0_0_5000_3000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=10dac23881d9bb8f23764167ff481275" alt="订阅《足球日报》时事通讯：我们的免费足球电子邮件"&gt;&lt;/p&gt;
+&lt;p&gt;用《卫报》对足球世界的看法开始您的下午每个工作日，我们都会以我们自己的好战、有时聪明、偶尔有趣的方式提供足球新闻和八卦综述。还是不相信？找出你在这里缺少的东西。尝试一下我们的其他体育电子邮件：The Spin 中每周有板球报道，The Breakdown 中有橄榄球联盟报道，而 The Recap 中有我们为期 7 天的最佳体育新闻综述。活的&lt;/p&gt;
+&lt;p&gt;原标题：Sign up for the Football Daily newsletter: our free football email&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</content:encoded>
       <category>比赛</category>
       <category>转会</category>
       <media:content url="https://i.guim.co.uk/img/media/513d45c136273d89f0c4a831b7aba27fd761d10c/0_0_5000_3000/master/5000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=10dac23881d9bb8f23764167ff481275" medium="image" type="image/jpeg" />

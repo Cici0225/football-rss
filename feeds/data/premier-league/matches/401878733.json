@@ -1,0 +1,2054 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401878733",
+ "kickoff": "2026-12-26T17:30Z",
+ "state": "post",
+ "statusText": "已结束",
+ "venue": "The MKM Stadium",
+ "city": "Hull · England",
+ "attendance": 24470,
+ "home": {
+  "nameZh": "赫尔城",
+  "nameEn": "Hull",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+  "score": 1,
+  "linescores": [
+   0,
+   1
+  ]
+ },
+ "away": {
+  "nameZh": "利物浦",
+  "nameEn": "Liverpool",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "score": 1,
+  "linescores": [
+   1,
+   0
+  ]
+ },
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "38'",
+   "type": "黄牌",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "Brooke Norton-Cuffy"
+   ],
+   "playersEn": [
+    "Brooke Norton-Cuffy"
+   ]
+  },
+  {
+   "clock": "45'+1'",
+   "type": "Goal - Header",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "Alexis Mac Allister",
+    "Dominik Szoboszlai"
+   ],
+   "playersEn": [
+    "Alexis Mac Allister",
+    "Dominik Szoboszlai"
+   ]
+  },
+  {
+   "clock": "45'+3'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "48'",
+   "type": "Start Delay",
+   "teamZh": "利物浦",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "48'",
+   "type": "Start Delay",
+   "teamZh": "赫尔城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "49'",
+   "type": "End Delay",
+   "teamZh": "利物浦",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "49'",
+   "type": "End Delay",
+   "teamZh": "赫尔城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "53'",
+   "type": "Start Delay",
+   "teamZh": "赫尔城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "53'",
+   "type": "Start Delay",
+   "teamZh": "利物浦",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "54'",
+   "type": "End Delay",
+   "teamZh": "赫尔城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "54'",
+   "type": "End Delay",
+   "teamZh": "利物浦",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "54'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "Paddy McNair",
+    "Nobel Mendy"
+   ],
+   "playersEn": [
+    "Paddy McNair",
+    "Nobel Mendy"
+   ]
+  },
+  {
+   "clock": "59'",
+   "type": "Start Delay",
+   "teamZh": "利物浦",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "59'",
+   "type": "Start Delay",
+   "teamZh": "赫尔城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "59'",
+   "type": "End Delay",
+   "teamZh": "利物浦",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "59'",
+   "type": "End Delay",
+   "teamZh": "赫尔城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "60'",
+   "type": "Goal - Volley",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "John Egan",
+    "Sorba Thomas"
+   ],
+   "playersEn": [
+    "John Egan",
+    "Sorba Thomas"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "换人",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "Florian Wirtz",
+    "Jeremie Frimpong"
+   ],
+   "playersEn": [
+    "Florian Wirtz",
+    "Jeremie Frimpong"
+   ]
+  },
+  {
+   "clock": "72'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "Jens Hjerto Dahl",
+    "Matt Crooks"
+   ],
+   "playersEn": [
+    "Jens Hjerto Dahl",
+    "Matt Crooks"
+   ]
+  },
+  {
+   "clock": "72'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "Mohamed-Ali Cho",
+    "Ilyas Ansah"
+   ],
+   "playersEn": [
+    "Mohamed-Ali Cho",
+    "Ilyas Ansah"
+   ]
+  },
+  {
+   "clock": "77'",
+   "type": "黄牌",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "Regan Slater"
+   ],
+   "playersEn": [
+    "Regan Slater"
+   ]
+  },
+  {
+   "clock": "82'",
+   "type": "黄牌",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "Milos Kerkez"
+   ],
+   "playersEn": [
+    "Milos Kerkez"
+   ]
+  },
+  {
+   "clock": "82'",
+   "type": "换人",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "Federico Chiesa",
+    "Rio Ngumoha"
+   ],
+   "playersEn": [
+    "Federico Chiesa",
+    "Rio Ngumoha"
+   ]
+  },
+  {
+   "clock": "83'",
+   "type": "换人",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "Kostas Tsimikas",
+    "Milos Kerkez"
+   ],
+   "playersEn": [
+    "Kostas Tsimikas",
+    "Milos Kerkez"
+   ]
+  },
+  {
+   "clock": "87'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "Christos Mouzakitis",
+    "Regan Slater"
+   ],
+   "playersEn": [
+    "Christos Mouzakitis",
+    "Regan Slater"
+   ]
+  },
+  {
+   "clock": "87'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "Joe Gelhardt",
+    "Mohamed Belloumi"
+   ],
+   "playersEn": [
+    "Joe Gelhardt",
+    "Mohamed Belloumi"
+   ]
+  },
+  {
+   "clock": "89'",
+   "type": "换人",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "Lewis Koumas",
+    "Víctor Muñoz"
+   ],
+   "playersEn": [
+    "Lewis Koumas",
+    "Víctor Muñoz"
+   ]
+  },
+  {
+   "clock": "90'+2'",
+   "type": "黄牌",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "Lucas Gourna-Douath"
+   ],
+   "playersEn": [
+    "Lucas Gourna-Douath"
+   ]
+  },
+  {
+   "clock": "90'+6'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "31.5%",
+   "away": "68.5%",
+   "homePct": 32
+  },
+  {
+   "label": "射门",
+   "home": "11",
+   "away": "21",
+   "homePct": 34
+  },
+  {
+   "label": "射正",
+   "home": "3",
+   "away": "7",
+   "homePct": 30
+  },
+  {
+   "label": "射正率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "被封堵射门",
+   "home": "2",
+   "away": "5",
+   "homePct": 29
+  },
+  {
+   "label": "角球",
+   "home": "2",
+   "away": "8",
+   "homePct": 20
+  },
+  {
+   "label": "越位",
+   "home": "5",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "犯规",
+   "home": "8",
+   "away": "10",
+   "homePct": 44
+  },
+  {
+   "label": "黄牌",
+   "home": "3",
+   "away": "1",
+   "homePct": 75
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "6",
+   "away": "2",
+   "homePct": 75
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "163",
+   "away": "452",
+   "homePct": 27
+  },
+  {
+   "label": "传球总数",
+   "home": "246",
+   "away": "547",
+   "homePct": 31
+  },
+  {
+   "label": "传球成功率",
+   "home": "70%",
+   "away": "80%",
+   "homePct": 47
+  },
+  {
+   "label": "成功传中",
+   "home": "3",
+   "away": "14",
+   "homePct": 18
+  },
+  {
+   "label": "传中总数",
+   "home": "16",
+   "away": "31",
+   "homePct": 34
+  },
+  {
+   "label": "传中成功率",
+   "home": "20%",
+   "away": "50%",
+   "homePct": 29
+  },
+  {
+   "label": "成功长传",
+   "home": "22",
+   "away": "25",
+   "homePct": 47
+  },
+  {
+   "label": "长传总数",
+   "home": "59",
+   "away": "54",
+   "homePct": 52
+  },
+  {
+   "label": "长传成功率",
+   "home": "40%",
+   "away": "50%",
+   "homePct": 44
+  },
+  {
+   "label": "成功抢断",
+   "home": "10",
+   "away": "8",
+   "homePct": 56
+  },
+  {
+   "label": "抢断总数",
+   "home": "20",
+   "away": "11",
+   "homePct": 65
+  },
+  {
+   "label": "抢断成功率",
+   "home": "50%",
+   "away": "70%",
+   "homePct": 42
+  },
+  {
+   "label": "拦截",
+   "home": "9",
+   "away": "6",
+   "homePct": 60
+  },
+  {
+   "label": "成功解围",
+   "home": "35",
+   "away": "27",
+   "homePct": 56
+  },
+  {
+   "label": "解围总数",
+   "home": "35",
+   "away": "27",
+   "homePct": 56
+  }
+ ],
+ "best": [
+  {
+   "teamZh": "赫尔城",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Lucas Gourna-Douath",
+     "playerEn": "Lucas Gourna-Douath",
+     "value": "4"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Lucas Gourna-Douath",
+     "playerEn": "Lucas Gourna-Douath",
+     "value": "30"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Semi Ajayi",
+     "playerEn": "Semi Ajayi",
+     "value": "13"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Konstantinos Tzolakis",
+     "playerEn": "Konstantinos Tzolakis",
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "teamZh": "利物浦",
+   "items": [
+    {
+     "label": "射门最多",
+     "playerZh": "Alexander Isak",
+     "playerEn": "Alexander Isak",
+     "value": "7"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Trey Nyoni",
+     "playerEn": "Trey Nyoni",
+     "value": "73"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Joe Gomez",
+     "playerEn": "Joe Gomez",
+     "value": "11"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Alisson Becker",
+     "playerEn": "Alisson Becker",
+     "value": "2"
+    }
+   ]
+  }
+ ],
+ "rosters": [
+  {
+   "teamZh": "赫尔城",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "nameZh": "Konstantinos Tzolakis",
+     "nameEn": "Konstantinos Tzolakis",
+     "jersey": "19",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 6,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "John Egan",
+     "nameEn": "John Egan",
+     "jersey": "15",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Semi Ajayi",
+     "nameEn": "Semi Ajayi",
+     "jersey": "6",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Nobel Mendy",
+     "nameEn": "Nobel Mendy",
+     "jersey": "32",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Paddy McNair",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Brooke Norton-Cuffy",
+     "nameEn": "Brooke Norton-Cuffy",
+     "jersey": "18",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lucas Gourna-Douath",
+     "nameEn": "Lucas Gourna-Douath",
+     "jersey": "29",
+     "position": "中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Regan Slater",
+     "nameEn": "Regan Slater",
+     "jersey": "27",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Christos Mouzakitis",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Matt Crooks",
+     "nameEn": "Matt Crooks",
+     "jersey": "25",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Jens Hjerto Dahl",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ilyas Ansah",
+     "nameEn": "Ilyas Ansah",
+     "jersey": "28",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Mohamed-Ali Cho",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Sorba Thomas",
+     "nameEn": "Sorba Thomas",
+     "jersey": "7",
+     "position": "左前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 4,
+     "offsides": 2,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Mohamed Belloumi",
+     "nameEn": "Mohamed Belloumi",
+     "jersey": "10",
+     "position": "右前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Joe Gelhardt",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Charlie Hughes",
+     "nameEn": "Charlie Hughes",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Mohamed-Ali Cho",
+     "nameEn": "Mohamed-Ali Cho",
+     "jersey": "50",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Paddy McNair",
+     "nameEn": "Paddy McNair",
+     "jersey": "17",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jens Hjerto Dahl",
+     "nameEn": "Jens Hjerto Dahl",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Joe Gelhardt",
+     "nameEn": "Joe Gelhardt",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lucas Herrington",
+     "nameEn": "Lucas Herrington",
+     "jersey": "22",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Christos Mouzakitis",
+     "nameEn": "Christos Mouzakitis",
+     "jersey": "36",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dillon Phillips",
+     "nameEn": "Dillon Phillips",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Jack Butland",
+     "nameEn": "Jack Butland",
+     "jersey": "1",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  },
+  {
+   "teamZh": "利物浦",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "nameZh": "Alisson Becker",
+     "nameEn": "Alisson Becker",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 2,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jérémy Jacquet",
+     "nameEn": "Jérémy Jacquet",
+     "jersey": "5",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Joe Gomez",
+     "nameEn": "Joe Gomez",
+     "jersey": "2",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Milos Kerkez",
+     "nameEn": "Milos Kerkez",
+     "jersey": "6",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Kostas Tsimikas",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jeremie Frimpong",
+     "nameEn": "Jeremie Frimpong",
+     "jersey": "30",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Florian Wirtz",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Trey Nyoni",
+     "nameEn": "Trey Nyoni",
+     "jersey": "42",
+     "position": "中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alexis Mac Allister",
+     "nameEn": "Alexis Mac Allister",
+     "jersey": "10",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dominik Szoboszlai",
+     "nameEn": "Dominik Szoboszlai",
+     "jersey": "8",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 4,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alexander Isak",
+     "nameEn": "Alexander Isak",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 7,
+     "shotsOnTarget": 3,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Víctor Muñoz",
+     "nameEn": "Víctor Muñoz",
+     "jersey": "23",
+     "position": "左前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Lewis Koumas",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Rio Ngumoha",
+     "nameEn": "Rio Ngumoha",
+     "jersey": "73",
+     "position": "右前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Federico Chiesa",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Kostas Tsimikas",
+     "nameEn": "Kostas Tsimikas",
+     "jersey": "21",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lewis Koumas",
+     "nameEn": "Lewis Koumas",
+     "jersey": "67",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Luke Chambers",
+     "nameEn": "Luke Chambers",
+     "jersey": "44",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Florian Wirtz",
+     "nameEn": "Florian Wirtz",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Federico Chiesa",
+     "nameEn": "Federico Chiesa",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Giovanni Leoni",
+     "nameEn": "Giovanni Leoni",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Giorgi Mamardashvili",
+     "nameEn": "Giorgi Mamardashvili",
+     "jersey": "25",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Will Wright",
+     "nameEn": "Will Wright",
+     "jersey": "79",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "James McConnell",
+     "nameEn": "James McConnell",
+     "jersey": "53",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
+ "form": [
+  {
+   "teamZh": "赫尔城",
+   "games": [
+    {
+     "date": "2026-11-29T14:05Z",
+     "opponentZh": "水晶宫",
+     "score": "3-2",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-02T19:30Z",
+     "opponentZh": "诺丁汉森林",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-05T15:00Z",
+     "opponentZh": "AFC Bournemouth",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-14T20:00Z",
+     "opponentZh": "热刺",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T15:00Z",
+     "opponentZh": "曼城",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "利物浦",
+   "games": [
+    {
+     "date": "2026-12-05T12:30Z",
+     "opponentZh": "切尔西",
+     "score": "3-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-09T20:00Z",
+     "opponentZh": "波尔图",
+     "score": "2-1",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T15:00Z",
+     "opponentZh": "利兹联",
+     "score": "0-0",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-16T20:00Z",
+     "opponentZh": "AFC Bournemouth",
+     "score": "4-2",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T17:30Z",
+     "opponentZh": "热刺",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2017-02-04T15:00:00Z",
+   "homeZh": "赫尔城",
+   "awayZh": "利物浦",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2016-09-24T14:00:00Z",
+   "homeZh": "利物浦",
+   "awayZh": "赫尔城",
+   "homeScore": "5",
+   "awayScore": "1"
+  },
+  {
+   "date": "2015-04-28T18:45:00Z",
+   "homeZh": "赫尔城",
+   "awayZh": "利物浦",
+   "homeScore": "1",
+   "awayScore": "0"
+  },
+  {
+   "date": "2014-10-25T14:00:00Z",
+   "homeZh": "利物浦",
+   "awayZh": "赫尔城",
+   "homeScore": "0",
+   "awayScore": "0"
+  },
+  {
+   "date": "2014-01-01T15:00:00Z",
+   "homeZh": "利物浦",
+   "awayZh": "赫尔城",
+   "homeScore": "2",
+   "awayScore": "0"
+  }
+ ],
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "3'",
+   "text": "Lucas Gourna-Douath (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "3'",
+   "text": "Foul by Dominik Szoboszlai (Liverpool)."
+  },
+  {
+   "clock": "5'",
+   "text": "Attempt blocked. Rio Ngumoha (Liverpool) right footed shot from the centre of the box is blocked. Assisted by Trey Nyoni."
+  },
+  {
+   "clock": "5'",
+   "text": "Corner, Liverpool. Conceded by Nobel Mendy."
+  },
+  {
+   "clock": "6'",
+   "text": "Attempt saved. Joe Gomez (Liverpool) header from the centre of the box is saved in the centre of the goal by Konstantinos Tzolakis (Hull City). Assisted by Dominik Szoboszlai with a cross."
+  },
+  {
+   "clock": "7'",
+   "text": "Attempt saved. Alexander Isak (Liverpool) left footed shot from very close range is saved in the bottom right corner by Konstantinos Tzolakis (Hull City). Assisted by Rio Ngumoha with a cross."
+  },
+  {
+   "clock": "8'",
+   "text": "Foul by Mohamed Belloumi (Hull City)."
+  },
+  {
+   "clock": "8'",
+   "text": "Milos Kerkez (Liverpool) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "9'",
+   "text": "Offside, Hull City. Mohamed Belloumi is caught offside."
+  },
+  {
+   "clock": "11'",
+   "text": "Attempt saved. Dominik Szoboszlai (Liverpool) right footed shot from outside the box is saved in the centre of the goal by Konstantinos Tzolakis (Hull City). Assisted by Alexis Mac Allister."
+  },
+  {
+   "clock": "12'",
+   "text": "Sorba Thomas (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "12'",
+   "text": "Foul by Jeremie Frimpong (Liverpool)."
+  },
+  {
+   "clock": "13'",
+   "text": "Corner, Hull City. Conceded by Jérémy Jacquet."
+  },
+  {
+   "clock": "15'",
+   "text": "Lucas Gourna-Douath (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "15'",
+   "text": "Foul by Rio Ngumoha (Liverpool)."
+  },
+  {
+   "clock": "17'",
+   "text": "Offside, Hull City. Matt Crooks is caught offside."
+  },
+  {
+   "clock": "18'",
+   "text": "Attempt missed. Dominik Szoboszlai (Liverpool) right footed shot from the centre of the box misses to the right. Assisted by Milos Kerkez following a fast break."
+  },
+  {
+   "clock": "19'",
+   "text": "Ilyas Ansah (Hull City) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "19'",
+   "text": "Foul by Joe Gomez (Liverpool)."
+  },
+  {
+   "clock": "20'",
+   "text": "Attempt blocked. Ilyas Ansah (Hull City) header from the centre of the box is blocked. Assisted by Sorba Thomas with a cross."
+  },
+  {
+   "clock": "21'",
+   "text": "Attempt saved. Mohamed Belloumi (Hull City) left footed shot from the right side of the box is saved in the bottom right corner by Alisson Becker (Liverpool). Assisted by Lucas Gourna-Douath."
+  },
+  {
+   "clock": "22'",
+   "text": "Attempt blocked. Alexander Isak (Liverpool) right footed shot from the right side of the box is blocked. Assisted by Dominik Szoboszlai."
+  },
+  {
+   "clock": "22'",
+   "text": "Corner, Liverpool. Conceded by Semi Ajayi."
+  },
+  {
+   "clock": "24'",
+   "text": "Lucas Gourna-Douath (Hull City) hits the right post with a right footed shot from the centre of the box. Assisted by Mohamed Belloumi."
+  },
+  {
+   "clock": "27'",
+   "text": "Corner, Liverpool. Conceded by Brooke Norton-Cuffy."
+  },
+  {
+   "clock": "27'",
+   "text": "Attempt missed. Alexander Isak (Liverpool) left footed shot from the centre of the box misses to the right. Assisted by Dominik Szoboszlai following a corner."
+  },
+  {
+   "clock": "30'",
+   "text": "Attempt blocked. Rio Ngumoha (Liverpool) left footed shot from the right side of the box is blocked. Assisted by Jeremie Frimpong."
+  },
+  {
+   "clock": "31'",
+   "text": "Corner, Liverpool. Conceded by Mohamed Belloumi."
+  },
+  {
+   "clock": "34'",
+   "text": "Nobel Mendy (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "34'",
+   "text": "Foul by Dominik Szoboszlai (Liverpool)."
+  },
+  {
+   "clock": "35'",
+   "text": "Foul by Semi Ajayi (Hull City)."
+  },
+  {
+   "clock": "35'",
+   "text": "Víctor Muñoz (Liverpool) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "37'",
+   "text": "Attempt missed. Lucas Gourna-Douath (Hull City) right footed shot from outside the box is high and wide to the right. Assisted by John Egan with a headed pass."
+  },
+  {
+   "clock": "38'",
+   "text": "Foul by Brooke Norton-Cuffy (Hull City)."
+  },
+  {
+   "clock": "38'",
+   "text": "Víctor Muñoz (Liverpool) wins a free kick on the left wing."
+  },
+  {
+   "clock": "38'",
+   "text": "Brooke Norton-Cuffy (Hull City) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "39'",
+   "text": "Alexander Isak (Liverpool) hits the bar with a header from very close range. Assisted by Rio Ngumoha."
+  },
+  {
+   "clock": "40'",
+   "text": "Attempt saved. Alexander Isak (Liverpool) left footed shot from the centre of the box is saved in the bottom left corner by Konstantinos Tzolakis (Hull City)."
+  },
+  {
+   "clock": "40'",
+   "text": "Attempt saved. Alexander Isak (Liverpool) right footed shot from the centre of the box is saved in the bottom right corner by Konstantinos Tzolakis (Hull City). Assisted by Víctor Muñoz."
+  },
+  {
+   "clock": "44'",
+   "text": "Corner, Liverpool. Conceded by Semi Ajayi."
+  },
+  {
+   "clock": "45'",
+   "text": "Corner, Liverpool. Conceded by Lucas Gourna-Douath."
+  },
+  {
+   "clock": "45'",
+   "text": "Corner, Liverpool. Conceded by Semi Ajayi."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Goal! Hull City 0, Liverpool 1. Alexis Mac Allister (Liverpool) header from very close range to the centre of the goal. Assisted by Dominik Szoboszlai with a cross following a corner."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "First Half ends, Hull City 0, Liverpool 1."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Hull City 0, Liverpool 1."
+  },
+  {
+   "clock": "48'",
+   "text": "Delay in match because of an injury Jeremie Frimpong (Liverpool)."
+  },
+  {
+   "clock": "49'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "51'",
+   "text": "Attempt saved. Brooke Norton-Cuffy (Hull City) right footed shot from a difficult angle on the right is saved in the centre of the goal by Alisson Becker (Liverpool). Assisted by Mohamed Belloumi with a headed pass."
+  },
+  {
+   "clock": "51'",
+   "text": "Corner, Hull City. Conceded by Alisson Becker."
+  },
+  {
+   "clock": "53'",
+   "text": "Attempt missed. Mohamed Belloumi (Hull City) left footed shot from the right side of the box is high and wide to the left. Assisted by Brooke Norton-Cuffy."
+  },
+  {
+   "clock": "53'",
+   "text": "Delay in match because of an injury Nobel Mendy (Hull City)."
+  },
+  {
+   "clock": "54'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "54'",
+   "text": "Substitution, Hull City. Paddy McNair replaces Nobel Mendy because of an injury."
+  },
+  {
+   "clock": "59'",
+   "text": "Delay in match because of an injury Joe Gomez (Liverpool)."
+  },
+  {
+   "clock": "59'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "60'",
+   "text": "Goal! Hull City 1, Liverpool 1. John Egan (Hull City) right footed shot from very close range to the top right corner. Assisted by Sorba Thomas with a cross."
+  },
+  {
+   "clock": "62'",
+   "text": "Sorba Thomas (Hull City) wins a free kick on the left wing."
+  },
+  {
+   "clock": "62'",
+   "text": "Foul by Dominik Szoboszlai (Liverpool)."
+  },
+  {
+   "clock": "63'",
+   "text": "Attempt missed. Lucas Gourna-Douath (Hull City) right footed shot from outside the box misses to the left following a set piece situation."
+  },
+  {
+   "clock": "63'",
+   "text": "Attempt missed. John Egan (Hull City) header from the centre of the box is close, but misses to the left. Assisted by Lucas Gourna-Douath following a set piece situation."
+  },
+  {
+   "clock": "65'",
+   "text": "Offside, Hull City. Sorba Thomas is caught offside."
+  },
+  {
+   "clock": "67'",
+   "text": "Attempt missed. Rio Ngumoha (Liverpool) left footed shot from the right side of the box is too high."
+  },
+  {
+   "clock": "68'",
+   "text": "Sorba Thomas (Hull City) wins a free kick on the left wing."
+  },
+  {
+   "clock": "68'",
+   "text": "Foul by Jeremie Frimpong (Liverpool)."
+  },
+  {
+   "clock": "68'",
+   "text": "Attempt blocked. Lucas Gourna-Douath (Hull City) right footed shot from outside the box is blocked. Assisted by Regan Slater."
+  },
+  {
+   "clock": "69'",
+   "text": "Foul by Lucas Gourna-Douath (Hull City)."
+  },
+  {
+   "clock": "69'",
+   "text": "Alexis Mac Allister (Liverpool) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "70'",
+   "text": "Attempt missed. Alexis Mac Allister (Liverpool) header from the centre of the box is just a bit too high. Assisted by Dominik Szoboszlai with a cross following a set piece situation."
+  },
+  {
+   "clock": "71'",
+   "text": "Substitution, Liverpool. Florian Wirtz replaces Jeremie Frimpong."
+  },
+  {
+   "clock": "72'",
+   "text": "Substitution, Hull City. Jens Hjertø-Dahl replaces Matt Crooks."
+  },
+  {
+   "clock": "72'",
+   "text": "Substitution, Hull City. Mohamed-Ali Cho replaces Ilyas Ansah."
+  },
+  {
+   "clock": "72'",
+   "text": "Foul by Jens Hjertø-Dahl (Hull City)."
+  },
+  {
+   "clock": "72'",
+   "text": "Rio Ngumoha (Liverpool) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "73'",
+   "text": "Attempt missed. Víctor Muñoz (Liverpool) left footed shot from a difficult angle on the left misses to the right. Assisted by Rio Ngumoha with a cross."
+  },
+  {
+   "clock": "74'",
+   "text": "Attempt missed. Sorba Thomas (Hull City) right footed shot from outside the box is high and wide to the right. Assisted by Mohamed-Ali Cho following a fast break."
+  },
+  {
+   "clock": "77'",
+   "text": "Foul by Regan Slater (Hull City)."
+  },
+  {
+   "clock": "77'",
+   "text": "Florian Wirtz (Liverpool) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "77'",
+   "text": "Regan Slater (Hull City) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "78'",
+   "text": "Attempt blocked. Dominik Szoboszlai (Liverpool) right footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "79'",
+   "text": "Brooke Norton-Cuffy (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "79'",
+   "text": "Foul by Víctor Muñoz (Liverpool)."
+  },
+  {
+   "clock": "79'",
+   "text": "Sorba Thomas (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "79'",
+   "text": "Foul by Dominik Szoboszlai (Liverpool)."
+  },
+  {
+   "clock": "80'",
+   "text": "Offside, Hull City. Sorba Thomas is caught offside."
+  },
+  {
+   "clock": "81'",
+   "text": "Attempt saved. Alexis Mac Allister (Liverpool) left footed shot from outside the box is saved in the top centre of the goal by Konstantinos Tzolakis (Hull City). Assisted by Trey Nyoni."
+  },
+  {
+   "clock": "82'",
+   "text": "Milos Kerkez (Liverpool) has gone down, but the referee deems it simulation."
+  },
+  {
+   "clock": "82'",
+   "text": "Milos Kerkez (Liverpool) is shown the yellow card."
+  },
+  {
+   "clock": "82'",
+   "text": "Substitution, Liverpool. Federico Chiesa replaces Rio Ngumoha."
+  },
+  {
+   "clock": "83'",
+   "text": "Substitution, Liverpool. Kostas Tsimikas replaces Milos Kerkez."
+  },
+  {
+   "clock": "83'",
+   "text": "Foul by Paddy McNair (Hull City)."
+  },
+  {
+   "clock": "83'",
+   "text": "Federico Chiesa (Liverpool) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "84'",
+   "text": "Attempt missed. Alexis Mac Allister (Liverpool) left footed shot from outside the box is high and wide to the left. Assisted by Florian Wirtz."
+  },
+  {
+   "clock": "87'",
+   "text": "Substitution, Hull City. Christos Mouzakitis replaces Regan Slater."
+  },
+  {
+   "clock": "87'",
+   "text": "Substitution, Hull City. Joe Gelhardt replaces Mohamed Belloumi."
+  },
+  {
+   "clock": "88'",
+   "text": "Attempt missed. Florian Wirtz (Liverpool) left footed shot from outside the box is high and wide to the left. Assisted by Joe Gomez."
+  },
+  {
+   "clock": "89'",
+   "text": "Substitution, Liverpool. Lewis Koumas replaces Víctor Muñoz."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 5 minutes of added time."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Offside, Hull City. Mohamed-Ali Cho is caught offside."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Lucas Gourna-Douath (Hull City) is shown the yellow card."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Foul by Jens Hjertø-Dahl (Hull City)."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Dominik Szoboszlai (Liverpool) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Attempt blocked. Trey Nyoni (Liverpool) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Corner, Liverpool. Conceded by Joe Gelhardt."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Attempt missed. Alexander Isak (Liverpool) header from the centre of the box is high and wide to the left. Assisted by Kostas Tsimikas with a cross following a corner."
+  },
+  {
+   "clock": "90'+6'",
+   "text": "Second Half ends, Hull City 1, Liverpool 1."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Hull City 1, Liverpool 1."
+  }
+ ],
+ "generatedAt": "2026-12-28T00:52:47.998795+08:00"
+}
