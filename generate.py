@@ -257,6 +257,22 @@ def parse_feed(data, source):
     for node in nodes:
         fields = {}
         image = ""
+        image_width = -1
+        # media:thumbnail / media:content（可能嵌在 media:group 里）/ enclosure：取最宽的一张
+        for desc_node in node.iter():
+            name = localname(desc_node.tag)
+            url = desc_node.get("url") or ""
+            if not url:
+                continue
+            if name in ("thumbnail", "content") or (
+                    name == "enclosure"
+                    and (desc_node.get("type") or "image").startswith("image")):
+                try:
+                    width = int(desc_node.get("width") or 0)
+                except ValueError:
+                    width = 0
+                if width >= image_width:
+                    image, image_width = url, width
         for child in node:
             name = localname(child.tag)
             if name == "link":
@@ -269,10 +285,14 @@ def parse_feed(data, source):
                           "published", "updated", "date", "guid", "id", "author"):
                 if name not in fields and child.text:
                     fields[name] = child.text.strip()
-            elif name in ("thumbnail", "content") and child.get("url"):
-                image = image or child.get("url")
-            elif name == "enclosure" and (child.get("type") or "").startswith("image"):
-                image = image or child.get("url", "")
+        if not image:
+            # 虎扑等源图片只在正文 HTML 的 <img> 里，剥标签前先抽出来
+            for key in ("description", "content", "summary"):
+                m = re.search(r'<img[^>]+src=["\']([^"\']+)["\']',
+                              fields.get(key, ""), re.I)
+                if m:
+                    image = html.unescape(m.group(1))
+                    break
         title = strip_html(fields.get("title", ""))
         link = (fields.get("link") or "").strip()
         if not title or not link:
@@ -324,15 +344,22 @@ def fetch_source(source):
                 log(f"  RSSHub 实例失败 {base}/{source['path']}: {e}")
         raise last_err
     if source["kind"] == "dongqiudi":
+        # 直连懂球帝接口优先：带缩略图和摘要；RSSHub 路由只有标题、无图
+        try:
+            items = fetch_dongqiudi_api(source["tab"], source)
+            if items:
+                return items
+        except Exception as e:  # noqa: BLE001
+            log(f"  懂球帝接口失败 tab={source['tab']}: {e}，改 RSSHub")
         path = f"dongqiudi/top_news/{source['tab']}"
+        last_err = None
         for base in RSSHUB_BASES:
             try:
-                items = parse_feed(http_get(f"{base}/{path}"), source)
-                if items:
-                    return items
+                return parse_feed(http_get(f"{base}/{path}"), source)
             except Exception as e:  # noqa: BLE001
-                log(f"  RSSHub 懂球帝失败 {base}/{path}: {e}，改直连懂球帝接口")
-        return fetch_dongqiudi_api(source["tab"], source)
+                last_err = e
+                log(f"  RSSHub 懂球帝失败 {base}/{path}: {e}")
+        raise last_err
     raise ValueError(source["kind"])
 
 # ---------------------------------------------------------------- 过滤 / 去重 / 分类
@@ -520,18 +547,27 @@ def build_rss(slug, name, desc, items, base_url, now):
         if it["pub"]:
             ET.SubElement(node, "pubDate").text = format_datetime(it["pub"])
         parts = []
+        if it["image"]:
+            # description 嵌图：只认正文图片的阅读器也能显示
+            parts.append(f'<p><img src="{html.escape(it["image"], quote=True)}" '
+                         f'alt="{html.escape(it["title_zh"], quote=True)}"></p>')
         if it["desc_zh"]:
-            parts.append(it["desc_zh"])
+            parts.append(f"<p>{html.escape(it['desc_zh'])}</p>")
         if it["title_zh"] != it["title"]:
-            parts.append(f"原标题：{it['title']}")
-        parts.append(f"来源：{it['source']}")
+            parts.append(f"<p>原标题：{html.escape(it['title'])}</p>")
+        parts.append(f"<p>来源：{html.escape(it['source'])}</p>")
         ET.SubElement(node, "description").text = "\n".join(parts)
         for cat in sorted(it["cats"]):
             ET.SubElement(node, "category").text = CAT_NAME.get(cat, cat)
         if it["image"]:
+            ext = it["image"].split("?")[0].rsplit(".", 1)[-1].lower()
+            mime = {"png": "image/png", "webp": "image/webp",
+                    "gif": "image/gif"}.get(ext, "image/jpeg")
+            ET.SubElement(node, "media:content",
+                          {"url": it["image"], "medium": "image", "type": mime})
             ET.SubElement(node, "media:thumbnail", {"url": it["image"]})
             ET.SubElement(node, "enclosure",
-                          {"url": it["image"], "type": "image/jpeg", "length": "0"})
+                          {"url": it["image"], "type": mime, "length": "0"})
     ET.indent(rss, space="  ")
     return ET.tostring(rss, encoding="unicode", xml_declaration=True)
 

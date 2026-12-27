@@ -5,16 +5,16 @@
     <link>https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/world-cup.xml</link>
     <description>世界杯新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:58:17 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:11:45 +0800</lastBuildDate>
     <generator>football-rss (generate.py)</generator>
     <item>
       <title>🎖️USWNT球员排名：2027年世界杯美国球员名单中前50名</title>
       <link>https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup</link>
       <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup</guid>
-      <pubDate>Sun, 27 Dec 2026 05:11:06 -0500</pubDate>
-      <description>随着女足世界杯的临近，我们深入研究了 USWNT 的球员阵容，并对美国前 50 名球员进行了排名。
-原标题：🎖️Ranking USWNT players: Top 50 Americans in the player pool for 2027 World Cup
-来源：ESPN</description>
+      <pubDate>Sun, 27 Dec 2026 05:50:53 -0500</pubDate>
+      <description>&lt;p&gt;随着女足世界杯的临近，我们深入研究了 USWNT 的球员阵容，并对美国前 50 名球员进行了排名。&lt;/p&gt;
+&lt;p&gt;原标题：🎖️Ranking USWNT players: Top 50 Americans in the player pool for 2027 World Cup&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
       <category>世界杯</category>
     </item>
     <item>
@@ -22,9 +22,9 @@
       <link>https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship</link>
       <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship</guid>
       <pubDate>Sun, 27 Dec 2026 04:43:35 -0500</pubDate>
-      <description>中场球员杰克·麦克格林错过了美国国家队 2026 年世界杯的阵容，但他告诉 ESPN，转会斯托克城如何重振了他的职业生涯。
-原标题：How USMNT's McGlynn bounced back after 'worst day of my life' World Cup snub
-来源：ESPN</description>
+      <description>&lt;p&gt;中场球员杰克·麦克格林错过了美国国家队 2026 年世界杯的阵容，但他告诉 ESPN，转会斯托克城如何重振了他的职业生涯。&lt;/p&gt;
+&lt;p&gt;原标题：How USMNT&amp;#x27;s McGlynn bounced back after &amp;#x27;worst day of my life&amp;#x27; World Cup snub&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
       <category>世界杯</category>
     </item>
     <item>
@@ -32,20 +32,24 @@
       <link>https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football</link>
       <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football</guid>
       <pubDate>Sat, 26 Dec 2026 20:00:30 +0000</pubDate>
-      <description>由微弱优势决定的分区竞争非常有趣，但我们仍在等待足球界的下一个伟大想法。人们越来越抱怨英超联赛中没有一支球队踢得特别好。只有赫尔城在上周末的前两场比赛中获胜；进入十二月的第一个周末，只有纽卡斯尔有这样的表现。如果没有人能把任何形式的跑动放在一起，那听起来确实像是一个没人能找到状态的赛季。解释 ar
-原标题：Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson
-来源：The Guardian</description>
+      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=94496c857c8dda5930a557b91ab58d51" alt="英超联赛比以往任何时候都更加紧张，但瓜迪奥拉的永恒革命被错过了乔纳森·威尔逊"&gt;&lt;/p&gt;
+&lt;p&gt;由微弱优势决定的分区竞争非常有趣，但我们仍在等待足球界的下一个伟大想法。人们越来越抱怨英超联赛中没有一支球队踢得特别好。只有赫尔城在上周末的前两场比赛中获胜；进入十二月的第一个周末，只有纽卡斯尔有这样的表现。如果没有人能把任何形式的跑动放在一起，那听起来确实像是一个没人能找到状态的赛季。解释 ar&lt;/p&gt;
+&lt;p&gt;原标题：Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
       <category>英超</category>
       <category>世界杯</category>
+      <media:content url="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=94496c857c8dda5930a557b91ab58d51" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=94496c857c8dda5930a557b91ab58d51" />
+      <enclosure url="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=94496c857c8dda5930a557b91ab58d51" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>2026年全球50名最佳女足运动员排名！</title>
       <link>https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026</link>
       <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026</guid>
       <pubDate>Fri, 25 Dec 2026 03:37:17 -0500</pubDate>
-      <description>距离女足世界杯仅剩六个月，我们在由著名教练、体育总监和分析师组成的专家投票小组的帮助下对世界上最好的球员进行了排名。
-原标题：The 50 best women's soccer players in the world for 2026, ranked!
-来源：ESPN</description>
+      <description>&lt;p&gt;距离女足世界杯仅剩六个月，我们在由著名教练、体育总监和分析师组成的专家投票小组的帮助下对世界上最好的球员进行了排名。&lt;/p&gt;
+&lt;p&gt;原标题：The 50 best women&amp;#x27;s soccer players in the world for 2026, ranked!&lt;/p&gt;
+&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
       <category>世界杯</category>
     </item>
     <item>
@@ -53,36 +57,44 @@
       <link>https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="true">https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&amp;at_campaign=rss</guid>
       <pubDate>Thu, 24 Dec 2026 23:02:45 +0000</pubDate>
-      <description>BBC体育预测谁将成为本赛季英超、WSL、欧洲和女足世界杯的大赢家和大输家。
-原标题：Who will be football's winners and losers in 2027? BBC Sport predictions
-来源：BBC Sport</description>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png" alt="谁将成为 2027 年足球的赢家和输家？ BBC体育预测"&gt;&lt;/p&gt;
+&lt;p&gt;BBC体育预测谁将成为本赛季英超、WSL、欧洲和女足世界杯的大赢家和大输家。&lt;/p&gt;
+&lt;p&gt;原标题：Who will be football&amp;#x27;s winners and losers in 2027? BBC Sport predictions&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
       <category>英超</category>
       <category>世界杯</category>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png" medium="image" type="image/png" />
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png" />
-      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png" type="image/jpeg" length="0" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png" type="image/png" length="0" />
     </item>
     <item>
       <title>2026 年 100 名最佳男足球运动员：我们从数据中学到了什么</title>
       <link>https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data</link>
       <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data</guid>
       <pubDate>Thu, 24 Dec 2026 08:05:56 +0000</pubDate>
-      <description>巴黎圣日耳曼和西班牙队领先，世界杯崇拜英雄晋级——英超联赛是否开始失去统治地位？哈里·凯恩是《卫报》世界上最好的男足球运动员。忘掉金球奖或斯波蒂吧，这肯定是最重要的……就像英超联赛中的阿森纳一样，这位拜仁慕尼黑前锋在过去三年中每年都稍稍落后，最终在 2026 年获得了第一名。英超联赛仍然在积分榜上占据主导地位，但在前十名中所占的份额
-原标题：The 100 best male footballers 2026: what we learned from the data
-来源：The Guardian</description>
+      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/a5c61ed6d05c3aa62c774a6397294b5624f28310/0_0_5000_4000/master/5000.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=15be6a607a3105fc3643f070184465f4" alt="2026 年 100 名最佳男足球运动员：我们从数据中学到了什么"&gt;&lt;/p&gt;
+&lt;p&gt;巴黎圣日耳曼和西班牙队领先，世界杯崇拜英雄晋级——英超联赛是否开始失去统治地位？哈里·凯恩是《卫报》世界上最好的男足球运动员。忘掉金球奖或斯波蒂吧，这肯定是最重要的……就像英超联赛中的阿森纳一样，这位拜仁慕尼黑前锋在过去三年中每年都稍稍落后，最终在 2026 年获得了第一名。英超联赛仍然在积分榜上占据主导地位，但在前十名中所占的份额&lt;/p&gt;
+&lt;p&gt;原标题：The 100 best male footballers 2026: what we learned from the data&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
       <category>德甲</category>
       <category>法甲</category>
       <category>英超</category>
       <category>世界杯</category>
+      <media:content url="https://i.guim.co.uk/img/media/a5c61ed6d05c3aa62c774a6397294b5624f28310/0_0_5000_4000/master/5000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=15be6a607a3105fc3643f070184465f4" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i.guim.co.uk/img/media/a5c61ed6d05c3aa62c774a6397294b5624f28310/0_0_5000_4000/master/5000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=15be6a607a3105fc3643f070184465f4" />
+      <enclosure url="https://i.guim.co.uk/img/media/a5c61ed6d05c3aa62c774a6397294b5624f28310/0_0_5000_4000/master/5000.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=15be6a607a3105fc3643f070184465f4" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>西班牙最高法院维持路易斯·鲁维亚莱斯因世界杯接吻罪被定罪</title>
       <link>https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&amp;at_campaign=rss</guid>
       <pubDate>Tue, 22 Dec 2026 16:41:08 +0000</pubDate>
-      <description>鲁维亚莱斯因在 2023 年世界杯决赛后未经队长珍妮·埃尔莫索同意而亲吻队长而被定罪。
-原标题：Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss
-来源：BBC Sport</description>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg" alt="西班牙最高法院维持路易斯·鲁维亚莱斯因世界杯接吻罪被定罪"&gt;&lt;/p&gt;
+&lt;p&gt;鲁维亚莱斯因在 2023 年世界杯决赛后未经队长珍妮·埃尔莫索同意而亲吻队长而被定罪。&lt;/p&gt;
+&lt;p&gt;原标题：Spain&amp;#x27;s Supreme Court upholds Luis Rubiales conviction over World Cup kiss&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
       <category>世界杯</category>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg" type="image/jpeg" length="0" />
     </item>
@@ -91,20 +103,26 @@
       <link>https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso</link>
       <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso</guid>
       <pubDate>Tue, 22 Dec 2026 15:47:35 +0000</pubDate>
-      <description>西班牙最高法院维持 2025 年 2 月的裁决“她决定接触的自由受到损害”。西班牙最高法院维持了路易斯·鲁维亚莱斯 (Luis Rubiales) 因在 2023 年 8 月世界杯决赛后未经西班牙前锋詹妮弗·埃尔莫索 (Jennifer Hermoso) 允许而亲吻西班牙前锋詹妮弗·埃尔莫索 (Jennifer Hermoso) 的性侵犯定罪。这位西班牙足协 (RFEF) 前主席对 2025 年 2 月的法院裁决提出上诉，该裁决中他被判犯有性侵犯罪，但最终被无罪释放。
-原标题：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso
-来源：The Guardian</description>
+      <description>&lt;p&gt;&lt;img src="https://i.guim.co.uk/img/media/412f016a4cc1a7b137505ed94b0e7444f903e371/696_297_4625_3702/master/4625.jpg?width=700&amp;amp;quality=85&amp;amp;auto=format&amp;amp;fit=max&amp;amp;s=61247f24ab66d22e412c2c41a7432fb3" alt="路易斯·鲁维亚莱斯因亲吻詹妮弗·赫莫索而对性侵犯定罪上诉失败"&gt;&lt;/p&gt;
+&lt;p&gt;西班牙最高法院维持 2025 年 2 月的裁决“她决定接触的自由受到损害”。西班牙最高法院维持了路易斯·鲁维亚莱斯 (Luis Rubiales) 因在 2023 年 8 月世界杯决赛后未经西班牙前锋詹妮弗·埃尔莫索 (Jennifer Hermoso) 允许而亲吻西班牙前锋詹妮弗·埃尔莫索 (Jennifer Hermoso) 的性侵犯定罪。这位西班牙足协 (RFEF) 前主席对 2025 年 2 月的法院裁决提出上诉，该裁决中他被判犯有性侵犯罪，但最终被无罪释放。&lt;/p&gt;
+&lt;p&gt;原标题：Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso&lt;/p&gt;
+&lt;p&gt;来源：The Guardian&lt;/p&gt;</description>
       <category>世界杯</category>
+      <media:content url="https://i.guim.co.uk/img/media/412f016a4cc1a7b137505ed94b0e7444f903e371/696_297_4625_3702/master/4625.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=61247f24ab66d22e412c2c41a7432fb3" medium="image" type="image/jpeg" />
+      <media:thumbnail url="https://i.guim.co.uk/img/media/412f016a4cc1a7b137505ed94b0e7444f903e371/696_297_4625_3702/master/4625.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=61247f24ab66d22e412c2c41a7432fb3" />
+      <enclosure url="https://i.guim.co.uk/img/media/412f016a4cc1a7b137505ed94b0e7444f903e371/696_297_4625_3702/master/4625.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=61247f24ab66d22e412c2c41a7432fb3" type="image/jpeg" length="0" />
     </item>
     <item>
       <title>卡塔尔冬季世界杯已经过去四年了，沙特阿拉伯将会是什么样子？</title>
       <link>https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="true">https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&amp;at_campaign=rss</guid>
       <pubDate>Tue, 22 Dec 2026 15:33:06 +0000</pubDate>
-      <description>2022 年世界杯与之前的世界杯有所不同 - 但 2034 年我们能期待什么呢？
-原标题：It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?
-来源：BBC Sport</description>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg" alt="卡塔尔冬季世界杯已经过去四年了，沙特阿拉伯将会是什么样子？"&gt;&lt;/p&gt;
+&lt;p&gt;2022 年世界杯与之前的世界杯有所不同 - 但 2034 年我们能期待什么呢？&lt;/p&gt;
+&lt;p&gt;原标题：It&amp;#x27;s four years since a winter World Cup in Qatar - what will Saudi Arabia be like?&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
       <category>世界杯</category>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb88/live/df744170-fe21-11f1-8a12-ff4890b186c7.jpg" type="image/jpeg" length="0" />
     </item>
@@ -113,11 +131,13 @@
       <link>https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&amp;at_campaign=rss</link>
       <guid isPermaLink="true">https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&amp;at_campaign=rss</guid>
       <pubDate>Tue, 08 Dec 2026 11:33:47 +0000</pubDate>
-      <description>我们的“Ask Me Anything”团队会告诉您在女足世界杯抽签前需要了解的所有信息。
-原标题：When is the Women's World Cup draw and how does it work?
-来源：BBC Sport</description>
+      <description>&lt;p&gt;&lt;img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg" alt="女足世界杯抽签何时进行以及如何进行？"&gt;&lt;/p&gt;
+&lt;p&gt;我们的“Ask Me Anything”团队会告诉您在女足世界杯抽签前需要了解的所有信息。&lt;/p&gt;
+&lt;p&gt;原标题：When is the Women&amp;#x27;s World Cup draw and how does it work?&lt;/p&gt;
+&lt;p&gt;来源：BBC Sport&lt;/p&gt;</description>
       <category>比赛</category>
       <category>世界杯</category>
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg" />
       <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg" type="image/jpeg" length="0" />
     </item>
@@ -126,8 +146,8 @@
       <link>https://m.hupu.com/bbs/644436486.html</link>
       <guid isPermaLink="true">https://m.hupu.com/bbs/644436486.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:35:00 +0000</pubDate>
-      <description>原标题：Roger Milla in World Cup
-来源：虎扑国际足球</description>
+      <description>&lt;p&gt;原标题：Roger Milla in World Cup&lt;/p&gt;
+&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
       <category>世界杯</category>
     </item>
     <item>
@@ -135,8 +155,8 @@
       <link>https://m.hupu.com/bbs/643738535.html</link>
       <guid isPermaLink="true">https://m.hupu.com/bbs/643738535.html</guid>
       <pubDate>Sat, 07 Nov 2026 13:59:00 +0000</pubDate>
-      <description>这段模拟生涯留下877次出场、544球、319次助攻。球队荣誉：世界杯×1、意甲冠军×1、德国杯×2、德甲冠军×9、欧冠×4、西甲冠军×3。个人成就：欧洲金童×1、英超金靴×1、联赛年度最佳球员×13、德甲金靴×9、金球奖×8、西甲金靴×2。以上为游戏模拟结果。
-来源：虎扑国际足球</description>
+      <description>&lt;p&gt;这段模拟生涯留下877次出场、544球、319次助攻。球队荣誉：世界杯×1、意甲冠军×1、德国杯×2、德甲冠军×9、欧冠×4、西甲冠军×3。个人成就：欧洲金童×1、英超金靴×1、联赛年度最佳球员×13、德甲金靴×9、金球奖×8、西甲金靴×2。以上为游戏模拟结果。&lt;/p&gt;
+&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
       <category>德甲</category>
       <category>欧战</category>
       <category>西甲</category>
@@ -150,7 +170,7 @@
       <link>https://m.hupu.com/bbs/641056692.html</link>
       <guid isPermaLink="true">https://m.hupu.com/bbs/641056692.html</guid>
       <pubDate>Sun, 19 Jul 2026 23:40:00 +0000</pubDate>
-      <description>来源：虎扑国际足球</description>
+      <description>&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
       <category>世界杯</category>
     </item>
     <item>
@@ -158,7 +178,7 @@
       <link>https://m.hupu.com/bbs/641053897.html</link>
       <guid isPermaLink="true">https://m.hupu.com/bbs/641053897.html</guid>
       <pubDate>Sun, 19 Jul 2026 22:11:00 +0000</pubDate>
-      <description>来源：虎扑国际足球</description>
+      <description>&lt;p&gt;来源：虎扑国际足球&lt;/p&gt;</description>
       <category>世界杯</category>
     </item>
   </channel>
