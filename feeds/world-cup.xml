@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/world-cup.xml</link>
     <description>世界杯新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:55:48 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:03:01 +0800</lastBuildDate>
     <generator>football-rss (generate.py)</generator>
     <item>
       <title>马卡：亚马尔弟弟成迪拜广告主角，广告牌是蕾哈娜的5倍大</title>
@@ -48,26 +48,6 @@
       <enclosure url="https://i3.hoopchina.com.cn//newsPost/84d37cc4d471479b956ad4a2bd8b4b14_w_720_h_480_.jpg?x-oss-process=image/format,png" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>🎖️USWNT球员排名：2027年世界杯美国球员名单中前50名</title>
-      <link>https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup</link>
-      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50819818/uswnt-ranked-top-50-americans-2027-womens-world-cup</guid>
-      <pubDate>Sun, 27 Dec 2026 05:50:53 -0500</pubDate>
-      <description>&lt;p&gt;随着女足世界杯的临近，我们深入研究了 USWNT 的球员阵容，并对美国前 50 名球员进行了排名。&lt;/p&gt;
-&lt;p&gt;原标题：🎖️Ranking USWNT players: Top 50 Americans in the player pool for 2027 World Cup&lt;/p&gt;
-&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
-      <category>世界杯</category>
-    </item>
-    <item>
-      <title>USMNT 的麦克格林如何在“我一生中最糟糕的一天”世界杯冷落后恢复元气</title>
-      <link>https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship</link>
-      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship</guid>
-      <pubDate>Sun, 27 Dec 2026 04:43:35 -0500</pubDate>
-      <description>&lt;p&gt;中场球员杰克·麦克格林错过了美国国家队 2026 年世界杯的阵容，但他告诉 ESPN，转会斯托克城如何重振了他的职业生涯。&lt;/p&gt;
-&lt;p&gt;原标题：How USMNT&amp;#x27;s McGlynn bounced back after &amp;#x27;worst day of my life&amp;#x27; World Cup snub&lt;/p&gt;
-&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
-      <category>世界杯</category>
-    </item>
-    <item>
       <title>英超联赛比以往任何时候都更加紧张，但瓜迪奥拉的永恒革命被错过了乔纳森·威尔逊</title>
       <link>https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football</link>
       <guid isPermaLink="true">https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football</guid>
@@ -81,16 +61,6 @@
       <media:content url="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=94496c857c8dda5930a557b91ab58d51" medium="image" type="image/jpeg" />
       <media:thumbnail url="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=94496c857c8dda5930a557b91ab58d51" />
       <enclosure url="https://i.guim.co.uk/img/media/1ace3fff0e5aa823270de1bf3c10f87abc9f2ba6/632_182_4302_3442/master/4302.jpg?width=700&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=94496c857c8dda5930a557b91ab58d51" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>2026年全球50名最佳女足运动员排名！</title>
-      <link>https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026</link>
-      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026</guid>
-      <pubDate>Fri, 25 Dec 2026 03:37:17 -0500</pubDate>
-      <description>&lt;p&gt;距离女足世界杯仅剩六个月，我们在由著名教练、体育总监和分析师组成的专家投票小组的帮助下对世界上最好的球员进行了排名。&lt;/p&gt;
-&lt;p&gt;原标题：The 50 best women&amp;#x27;s soccer players in the world for 2026, ranked!&lt;/p&gt;
-&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
-      <category>世界杯</category>
     </item>
     <item>
       <title>谁将成为 2027 年足球的赢家和输家？ BBC体育预测</title>

@@ -5,7 +5,7 @@
     <link>https://raw.githubusercontent.com/Cici0225/football-rss/main/feeds/la-liga.xml</link>
     <description>西甲联赛新闻</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:55:48 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:03:01 +0800</lastBuildDate>
     <generator>football-rss (generate.py)</generator>
     <item>
       <title>皇马跟队：弗洛伦蒂诺最袒护穆帅 安帅得到的支持更少却赢得更多</title>
@@ -164,18 +164,6 @@
       <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/60/B6/280x210/crop/-/rBUBsmsxARWAU5uLAAo9nj8Kw3w223.jpg" type="image/jpeg" length="0" />
     </item>
     <item>
-      <title>埃斯帕特：在巴萨这样的更衣室里压力很大</title>
-      <link>https://www.dongqiudi.com/articles/6787852.html</link>
-      <guid isPermaLink="true">https://www.dongqiudi.com/articles/6787852.html</guid>
-      <pubDate>Sun, 27 Dec 2026 20:07:49 +0800</pubDate>
-      <description>&lt;p&gt;&lt;img src="https://bdimg7.qunliao.info/fastdfs7/M00/F3/F1/280x210/crop/-/rBUC6Gsw_5WAP6XFAAEVMlxXOz4904.jpg" alt="埃斯帕特：在巴萨这样的更衣室里压力很大"&gt;&lt;/p&gt;
-&lt;p&gt;来源：懂球帝西甲&lt;/p&gt;</description>
-      <category>西甲</category>
-      <media:content url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/F1/280x210/crop/-/rBUC6Gsw_5WAP6XFAAEVMlxXOz4904.jpg" medium="image" type="image/jpeg" />
-      <media:thumbnail url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/F1/280x210/crop/-/rBUC6Gsw_5WAP6XFAAEVMlxXOz4904.jpg" />
-      <enclosure url="https://bdimg7.qunliao.info/fastdfs7/M00/F3/F1/280x210/crop/-/rBUC6Gsw_5WAP6XFAAEVMlxXOz4904.jpg" type="image/jpeg" length="0" />
-    </item>
-    <item>
       <title>FM独家：马竞也有意雷恩左后卫纳吉达，曼联将面临激烈竞争</title>
       <link>https://m.hupu.com/bbs/644963050</link>
       <guid isPermaLink="true">https://m.hupu.com/bbs/644963050</guid>
@@ -306,29 +294,6 @@
       <media:content url="https://i5.hoopchina.com.cn/newsPost/4bc91ccc6d6a4866a07255acd287a786_w_680_h_383_.png?x-oss-process=image/format,png" medium="image" type="image/png" />
       <media:thumbnail url="https://i5.hoopchina.com.cn/newsPost/4bc91ccc6d6a4866a07255acd287a786_w_680_h_383_.png?x-oss-process=image/format,png" />
       <enclosure url="https://i5.hoopchina.com.cn/newsPost/4bc91ccc6d6a4866a07255acd287a786_w_680_h_383_.png?x-oss-process=image/format,png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>2026 年底足球最热门球队：谁能阻止皇家马德里或巴塞罗那？</title>
-      <link>https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona</link>
-      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona</guid>
-      <pubDate>Sun, 27 Dec 2026 05:09:30 -0500</pubDate>
-      <description>&lt;p&gt;现在世界足坛还有比皇马更热门的球队吗？比尔·康纳利通过数据分析告诉我们圣诞节期间状态最好的欧洲球队。&lt;/p&gt;
-&lt;p&gt;原标题：Soccer&amp;#x27;s hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?&lt;/p&gt;
-&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
-      <category>西甲</category>
-    </item>
-    <item>
-      <title>转会传闻、新闻：如果维尼修斯·儒尼奥离开，皇马想要哈兰德和奥利塞</title>
-      <link>https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius</link>
-      <guid isPermaLink="true">https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius</guid>
-      <pubDate>Sun, 27 Dec 2026 05:07:22 -0500</pubDate>
-      <description>&lt;p&gt;如果维尼修斯·儒尼奥尔离开伯纳乌，皇马可能会转向曼城前锋埃尔林·哈兰德或拜仁慕尼黑边锋迈克尔·奥利斯。 Transfer Talk 有最新的。&lt;/p&gt;
-&lt;p&gt;原标题：Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves&lt;/p&gt;
-&lt;p&gt;来源：ESPN&lt;/p&gt;</description>
-      <category>德甲</category>
-      <category>西甲</category>
-      <category>英超</category>
-      <category>转会</category>
     </item>
     <item>
       <title>热刺582天没拿过英超点球；是英格兰四级别联赛唯一球队</title>
