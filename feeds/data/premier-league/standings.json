@@ -2,7 +2,7 @@
  "league": "英超",
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
- "generatedAt": "2026-12-28T00:52:47.998795+08:00",
+ "generatedAt": "2026-12-28T05:10:17.564253+08:00",
  "groups": [
   {
    "name": "",
@@ -11,14 +11,14 @@
      "rank": 1,
      "teamEn": "Arsenal",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-     "played": 16,
+     "played": 17,
      "wins": 11,
-     "ties": 4,
+     "ties": 5,
      "losses": 1,
-     "goalsFor": 28,
-     "goalsAgainst": 14,
+     "goalsFor": 29,
+     "goalsAgainst": 15,
      "goalDiff": 14,
-     "points": 37,
+     "points": 38,
      "teamZh": "阿森纳"
     },
     {
@@ -179,13 +179,13 @@
      "rank": 13,
      "teamEn": "Nottm Forest",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-     "played": 16,
+     "played": 17,
      "wins": 4,
      "ties": 6,
-     "losses": 6,
+     "losses": 7,
      "goalsFor": 17,
-     "goalsAgainst": 21,
-     "goalDiff": -4,
+     "goalsAgainst": 23,
+     "goalDiff": -6,
      "points": 18,
      "teamZh": "诺丁汉森林"
     },
@@ -233,6 +233,20 @@
     },
     {
      "rank": 17,
+     "teamEn": "Man Utd",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+     "played": 17,
+     "wins": 3,
+     "ties": 5,
+     "losses": 9,
+     "goalsFor": 23,
+     "goalsAgainst": 35,
+     "goalDiff": -12,
+     "points": 14,
+     "teamZh": "曼联"
+    },
+    {
+     "rank": 18,
      "teamEn": "Fulham",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
      "played": 17,
@@ -246,7 +260,21 @@
      "teamZh": "富勒姆"
     },
     {
-     "rank": 18,
+     "rank": 19,
+     "teamEn": "C Palace",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+     "played": 17,
+     "wins": 3,
+     "ties": 4,
+     "losses": 10,
+     "goalsFor": 23,
+     "goalsAgainst": 39,
+     "goalDiff": -16,
+     "points": 13,
+     "teamZh": "水晶宫"
+    },
+    {
+     "rank": 20,
      "teamEn": "Ipswich",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
      "played": 17,
@@ -258,34 +286,6 @@
      "goalDiff": -17,
      "points": 13,
      "teamZh": "伊普斯维奇"
-    },
-    {
-     "rank": 19,
-     "teamEn": "C Palace",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-     "played": 16,
-     "wins": 3,
-     "ties": 3,
-     "losses": 10,
-     "goalsFor": 22,
-     "goalsAgainst": 38,
-     "goalDiff": -16,
-     "points": 12,
-     "teamZh": "水晶宫"
-    },
-    {
-     "rank": 20,
-     "teamEn": "Man Utd",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-     "played": 16,
-     "wins": 2,
-     "ties": 5,
-     "losses": 9,
-     "goalsFor": 21,
-     "goalsAgainst": 35,
-     "goalDiff": -14,
-     "points": 11,
-     "teamZh": "曼联"
     }
    ]
   }

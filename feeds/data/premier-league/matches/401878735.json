@@ -3,60 +3,470 @@
  "leagueSlug": "premier-league",
  "eventId": "401878735",
  "kickoff": "2026-12-27T19:00Z",
- "state": "pre",
- "statusText": "12/27 - 2:00 PM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Selhurst Park",
  "city": "London · England",
- "attendance": null,
+ "attendance": 0,
  "home": {
   "nameZh": "水晶宫",
   "nameEn": "C Palace",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-  "score": null,
-  "linescores": []
+  "score": 1,
+  "linescores": [
+   0,
+   1
+  ]
  },
  "away": {
   "nameZh": "阿森纳",
   "nameEn": "Arsenal",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-  "score": null,
-  "linescores": []
+  "score": 1,
+  "linescores": [
+   0,
+   1
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "9'",
+   "type": "黄牌",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "Chris Richards"
+   ],
+   "playersEn": [
+    "Chris Richards"
+   ]
+  },
+  {
+   "clock": "45'+1'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "48'",
+   "type": "黄牌",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "Darío Osorio"
+   ],
+   "playersEn": [
+    "Darío Osorio"
+   ]
+  },
+  {
+   "clock": "48'",
+   "type": "黄牌",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "Ben White"
+   ],
+   "playersEn": [
+    "Ben White"
+   ]
+  },
+  {
+   "clock": "50'",
+   "type": "黄牌",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "Riccardo Calafiori"
+   ],
+   "playersEn": [
+    "Riccardo Calafiori"
+   ]
+  },
+  {
+   "clock": "54'",
+   "type": "黄牌",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "Max Dowman"
+   ],
+   "playersEn": [
+    "Max Dowman"
+   ]
+  },
+  {
+   "clock": "56'",
+   "type": "换人",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "Jurriën Timber",
+    "Ben White"
+   ],
+   "playersEn": [
+    "Jurriën Timber",
+    "Ben White"
+   ]
+  },
+  {
+   "clock": "56'",
+   "type": "换人",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "Piero Hincapié",
+    "Riccardo Calafiori"
+   ],
+   "playersEn": [
+    "Piero Hincapié",
+    "Riccardo Calafiori"
+   ]
+  },
+  {
+   "clock": "57'",
+   "type": "换人",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "Noni Madueke",
+    "Max Dowman"
+   ],
+   "playersEn": [
+    "Noni Madueke",
+    "Max Dowman"
+   ]
+  },
+  {
+   "clock": "67'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "Jørgen Strand Larsen",
+    "Eddie Nketiah"
+   ],
+   "playersEn": [
+    "Jørgen Strand Larsen",
+    "Eddie Nketiah"
+   ]
+  },
+  {
+   "clock": "70'",
+   "type": "换人",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "Eberechi Eze",
+    "Christos Tzolis"
+   ],
+   "playersEn": [
+    "Eberechi Eze",
+    "Christos Tzolis"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "进球",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "Kai Havertz",
+    "Martin Ødegaard"
+   ],
+   "playersEn": [
+    "Kai Havertz",
+    "Martin Ødegaard"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "Start Delay",
+   "teamZh": "阿森纳",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "73'",
+   "type": "End Delay",
+   "teamZh": "阿森纳",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "80'",
+   "type": "Goal - Header",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "Axel Disasi",
+    "Daichi Kamada"
+   ],
+   "playersEn": [
+    "Axel Disasi",
+    "Daichi Kamada"
+   ]
+  },
+  {
+   "clock": "86'",
+   "type": "换人",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "Viktor Gyökeres",
+    "Kai Havertz"
+   ],
+   "playersEn": [
+    "Viktor Gyökeres",
+    "Kai Havertz"
+   ]
+  },
+  {
+   "clock": "87'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "Zavier Gozo",
+    "Darío Osorio"
+   ],
+   "playersEn": [
+    "Zavier Gozo",
+    "Darío Osorio"
+   ]
+  },
+  {
+   "clock": "87'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "Jefferson Lerma",
+    "Jaydee Canvot"
+   ],
+   "playersEn": [
+    "Jefferson Lerma",
+    "Jaydee Canvot"
+   ]
+  },
+  {
+   "clock": "90'+3'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "Evann Guessand",
+    "Yéremy Pino"
+   ],
+   "playersEn": [
+    "Evann Guessand",
+    "Yéremy Pino"
+   ]
+  },
+  {
+   "clock": "90'+6'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "33.5%",
+   "away": "66.5%",
+   "homePct": 34
+  },
+  {
+   "label": "射门",
+   "home": "6",
+   "away": "9",
+   "homePct": 40
+  },
+  {
+   "label": "射正",
+   "home": "1",
+   "away": "7",
+   "homePct": 12
+  },
+  {
+   "label": "射正率",
+   "home": "20%",
+   "away": "80%",
+   "homePct": 20
+  },
+  {
+   "label": "被封堵射门",
+   "home": "4",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "角球",
+   "home": "1",
+   "away": "9",
+   "homePct": 10
+  },
+  {
+   "label": "越位",
+   "home": "3",
+   "away": "2",
+   "homePct": 60
+  },
+  {
+   "label": "犯规",
+   "home": "14",
+   "away": "13",
+   "homePct": 52
+  },
+  {
+   "label": "黄牌",
+   "home": "2",
+   "away": "3",
+   "homePct": 40
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "6",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "230",
+   "away": "487",
+   "homePct": 32
+  },
+  {
+   "label": "传球总数",
+   "home": "296",
+   "away": "567",
+   "homePct": 34
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "90%",
+   "homePct": 47
+  },
+  {
+   "label": "成功传中",
+   "home": "1",
+   "away": "3",
+   "homePct": 25
+  },
+  {
+   "label": "传中总数",
+   "home": "5",
+   "away": "26",
+   "homePct": 16
+  },
+  {
+   "label": "传中成功率",
+   "home": "20%",
+   "away": "10%",
+   "homePct": 67
+  },
+  {
+   "label": "成功长传",
+   "home": "20",
+   "away": "26",
+   "homePct": 43
+  },
+  {
+   "label": "长传总数",
+   "home": "54",
+   "away": "41",
+   "homePct": 57
+  },
+  {
+   "label": "长传成功率",
+   "home": "40%",
+   "away": "60%",
+   "homePct": 40
+  },
+  {
+   "label": "成功抢断",
+   "home": "10",
+   "away": "12",
+   "homePct": 45
+  },
+  {
+   "label": "抢断总数",
+   "home": "15",
+   "away": "13",
+   "homePct": 54
+  },
+  {
+   "label": "抢断成功率",
+   "home": "70%",
+   "away": "90%",
+   "homePct": 44
+  },
+  {
+   "label": "拦截",
+   "home": "6",
+   "away": "4",
+   "homePct": 60
+  },
+  {
+   "label": "成功解围",
+   "home": "40",
+   "away": "24",
+   "homePct": 62
+  },
+  {
+   "label": "解围总数",
+   "home": "40",
+   "away": "24",
+   "homePct": 62
+  }
+ ],
  "best": [
   {
    "teamZh": "水晶宫",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "Jean-Philippe Mateta",
-     "playerEn": "Jean-Philippe Mateta",
-     "value": "Matches: 8, Goals: 5"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "Daichi Kamada",
-     "playerEn": "Daichi Kamada",
-     "value": "Matches: 16, Assists: 3"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "Yéremy Pino",
-     "playerEn": "Yéremy Pino",
-     "value": "22"
+     "playerZh": "Eddie Nketiah",
+     "playerEn": "Eddie Nketiah",
+     "value": "2"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Chris Richards",
-     "playerEn": "Chris Richards",
-     "value": "609"
+     "playerZh": "Daichi Kamada",
+     "playerEn": "Daichi Kamada",
+     "value": "39"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Anan Khalaili",
+     "playerEn": "Anan Khalaili",
+     "value": "16"
     },
     {
      "label": "扑救最多",
      "playerZh": "Dean Henderson",
      "playerEn": "Dean Henderson",
-     "value": "52"
+     "value": "6"
     }
    ]
   },
@@ -64,39 +474,960 @@
    "teamZh": "阿森纳",
    "items": [
     {
-     "label": "Goals",
+     "label": "射门最多",
      "playerZh": "Kai Havertz",
      "playerEn": "Kai Havertz",
-     "value": "Matches: 16, Goals: 6"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "Declan Rice",
-     "playerEn": "Declan Rice",
-     "value": "Matches: 15, Assists: 6"
-    },
-    {
-     "label": "射门最多",
-     "playerZh": "Noni Madueke",
-     "playerEn": "Noni Madueke",
-     "value": "29"
+     "value": "3"
     },
     {
      "label": "成功传球最多",
      "playerZh": "Declan Rice",
      "playerEn": "Declan Rice",
-     "value": "852"
+     "value": "86"
     },
     {
-     "label": "扑救最多",
-     "playerZh": "David Raya",
-     "playerEn": "David Raya",
-     "value": "36"
+     "label": "防守贡献最多",
+     "playerZh": "William Saliba",
+     "playerEn": "William Saliba",
+     "value": "13"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "水晶宫",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "nameZh": "Dean Henderson",
+     "nameEn": "Dean Henderson",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 6,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Axel Disasi",
+     "nameEn": "Axel Disasi",
+     "jersey": "5",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jaydee Canvot",
+     "nameEn": "Jaydee Canvot",
+     "jersey": "6",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Jefferson Lerma",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Chris Richards",
+     "nameEn": "Chris Richards",
+     "jersey": "26",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Daichi Kamada",
+     "nameEn": "Daichi Kamada",
+     "jersey": "18",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Adam Wharton",
+     "nameEn": "Adam Wharton",
+     "jersey": "20",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Tyrick Mitchell",
+     "nameEn": "Tyrick Mitchell",
+     "jersey": "3",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Anan Khalaili",
+     "nameEn": "Anan Khalaili",
+     "jersey": "25",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Eddie Nketiah",
+     "nameEn": "Eddie Nketiah",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Jørgen Strand Larsen",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 2,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Yéremy Pino",
+     "nameEn": "Yéremy Pino",
+     "jersey": "10",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Evann Guessand",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Darío Osorio",
+     "nameEn": "Darío Osorio",
+     "jersey": "24",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Zavier Gozo",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dwight McNeil",
+     "nameEn": "Dwight McNeil",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Jørgen Strand Larsen",
+     "nameEn": "Jørgen Strand Larsen",
+     "jersey": "22",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dean Benamar",
+     "nameEn": "Dean Benamar",
+     "jersey": "54",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Will Hughes",
+     "nameEn": "Will Hughes",
+     "jersey": "19",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Zavier Gozo",
+     "nameEn": "Zavier Gozo",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Evann Guessand",
+     "nameEn": "Evann Guessand",
+     "jersey": "29",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Óscar Mingueza",
+     "nameEn": "Óscar Mingueza",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Jefferson Lerma",
+     "nameEn": "Jefferson Lerma",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Walter Benítez",
+     "nameEn": "Walter Benítez",
+     "jersey": "44",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  },
+  {
+   "teamZh": "阿森纳",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "nameZh": "David Raya",
+     "nameEn": "David Raya",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Gabriel Magalhães",
+     "nameEn": "Gabriel Magalhães",
+     "jersey": "6",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "William Saliba",
+     "nameEn": "William Saliba",
+     "jersey": "2",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Riccardo Calafiori",
+     "nameEn": "Riccardo Calafiori",
+     "jersey": "33",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Piero Hincapié",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ben White",
+     "nameEn": "Ben White",
+     "jersey": "4",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Jurriën Timber",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Declan Rice",
+     "nameEn": "Declan Rice",
+     "jersey": "41",
+     "position": "中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Mikel Merino",
+     "nameEn": "Mikel Merino",
+     "jersey": "23",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 4,
+     "foulsSuffered": 5,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Martin Ødegaard",
+     "nameEn": "Martin Ødegaard",
+     "jersey": "8",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Kai Havertz",
+     "nameEn": "Kai Havertz",
+     "jersey": "29",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Viktor Gyökeres",
+     "goals": 1,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 3,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Christos Tzolis",
+     "nameEn": "Christos Tzolis",
+     "jersey": "17",
+     "position": "左前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Eberechi Eze",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Max Dowman",
+     "nameEn": "Max Dowman",
+     "jersey": "56",
+     "position": "右前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Noni Madueke",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 1,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Piero Hincapié",
+     "nameEn": "Piero Hincapié",
+     "jersey": "5",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Eberechi Eze",
+     "nameEn": "Eberechi Eze",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Martín Zubimendi",
+     "nameEn": "Martín Zubimendi",
+     "jersey": "36",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Bruno Guimarães",
+     "nameEn": "Bruno Guimarães",
+     "jersey": "39",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Noni Madueke",
+     "nameEn": "Noni Madueke",
+     "jersey": "20",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ezri Konsa",
+     "nameEn": "Ezri Konsa",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Viktor Gyökeres",
+     "nameEn": "Viktor Gyökeres",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jurriën Timber",
+     "nameEn": "Jurriën Timber",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Illan Meslier",
+     "nameEn": "Illan Meslier",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "水晶宫",
@@ -216,6 +1547,423 @@
    "awayScore": "5"
   }
  ],
- "commentary": [],
- "generatedAt": "2026-12-28T00:52:47.998795+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "1'",
+   "text": "Offside, Arsenal. Christos Tzolis is caught offside."
+  },
+  {
+   "clock": "1'",
+   "text": "Offside, Crystal Palace. Eddie Nketiah is caught offside."
+  },
+  {
+   "clock": "2'",
+   "text": "Offside, Arsenal. Max Dowman is caught offside."
+  },
+  {
+   "clock": "5'",
+   "text": "Attempt blocked. Darío Osorio (Crystal Palace) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "5'",
+   "text": "Handball by Adam Wharton (Crystal Palace)."
+  },
+  {
+   "clock": "9'",
+   "text": "Foul by Chris Richards (Crystal Palace)."
+  },
+  {
+   "clock": "9'",
+   "text": "Christos Tzolis (Arsenal) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "9'",
+   "text": "Chris Richards (Crystal Palace) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "10'",
+   "text": "Foul by Anan Khalaili (Crystal Palace)."
+  },
+  {
+   "clock": "10'",
+   "text": "Christos Tzolis (Arsenal) wins a free kick on the left wing."
+  },
+  {
+   "clock": "12'",
+   "text": "Adam Wharton (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "12'",
+   "text": "Foul by Mikel Merino (Arsenal)."
+  },
+  {
+   "clock": "16'",
+   "text": "Corner, Arsenal. Conceded by Jaydee Canvot."
+  },
+  {
+   "clock": "16'",
+   "text": "Attempt saved. Declan Rice (Arsenal) right footed shot from outside the box is saved in the centre of the goal by Dean Henderson (Crystal Palace)."
+  },
+  {
+   "clock": "17'",
+   "text": "Foul by Darío Osorio (Crystal Palace)."
+  },
+  {
+   "clock": "17'",
+   "text": "Riccardo Calafiori (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "18'",
+   "text": "Yéremy Pino (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "18'",
+   "text": "Foul by Martin Ødegaard (Arsenal)."
+  },
+  {
+   "clock": "20'",
+   "text": "Tyrick Mitchell (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "20'",
+   "text": "Foul by Mikel Merino (Arsenal)."
+  },
+  {
+   "clock": "24'",
+   "text": "Foul by Darío Osorio (Crystal Palace)."
+  },
+  {
+   "clock": "24'",
+   "text": "Riccardo Calafiori (Arsenal) wins a free kick on the left wing."
+  },
+  {
+   "clock": "26'",
+   "text": "Attempt missed. Yéremy Pino (Crystal Palace) right footed shot from the centre of the box misses to the left. Assisted by Darío Osorio."
+  },
+  {
+   "clock": "27'",
+   "text": "Foul by Anan Khalaili (Crystal Palace)."
+  },
+  {
+   "clock": "27'",
+   "text": "Mikel Merino (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "29'",
+   "text": "Attempt missed. Max Dowman (Arsenal) left footed shot from outside the box misses to the left. Assisted by Ben White."
+  },
+  {
+   "clock": "31'",
+   "text": "Foul by Darío Osorio (Crystal Palace)."
+  },
+  {
+   "clock": "31'",
+   "text": "Max Dowman (Arsenal) wins a free kick on the right wing."
+  },
+  {
+   "clock": "32'",
+   "text": "Offside, Crystal Palace. Anan Khalaili is caught offside."
+  },
+  {
+   "clock": "33'",
+   "text": "Adam Wharton (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "33'",
+   "text": "Foul by Mikel Merino (Arsenal)."
+  },
+  {
+   "clock": "34'",
+   "text": "Attempt saved. Max Dowman (Arsenal) left footed shot from the centre of the box is saved in the centre of the goal by Dean Henderson (Crystal Palace). Assisted by Declan Rice."
+  },
+  {
+   "clock": "35'",
+   "text": "Foul by Jaydee Canvot (Crystal Palace)."
+  },
+  {
+   "clock": "35'",
+   "text": "Max Dowman (Arsenal) wins a free kick on the right wing."
+  },
+  {
+   "clock": "37'",
+   "text": "Corner, Arsenal. Conceded by Chris Richards."
+  },
+  {
+   "clock": "38'",
+   "text": "Attempt saved. Ben White (Arsenal) header from the left side of the box is saved in the top centre of the goal by Dean Henderson (Crystal Palace)."
+  },
+  {
+   "clock": "38'",
+   "text": "Corner, Arsenal. Conceded by Dean Henderson."
+  },
+  {
+   "clock": "39'",
+   "text": "Corner, Arsenal. Conceded by Anan Khalaili."
+  },
+  {
+   "clock": "44'",
+   "text": "Attempt blocked. Eddie Nketiah (Crystal Palace) right footed shot from the centre of the box is blocked. Assisted by Darío Osorio."
+  },
+  {
+   "clock": "45'",
+   "text": "Attempt saved. Christos Tzolis (Arsenal) right footed shot from a difficult angle on the left is saved in the centre of the goal by Dean Henderson (Crystal Palace). Assisted by Martin Ødegaard."
+  },
+  {
+   "clock": "45'",
+   "text": "Anan Khalaili (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'",
+   "text": "Foul by Mikel Merino (Arsenal)."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Foul by Eddie Nketiah (Crystal Palace)."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Gabriel Magalhães (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "First Half ends, Crystal Palace 0, Arsenal 0."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Crystal Palace 0, Arsenal 0."
+  },
+  {
+   "clock": "46'",
+   "text": "Daichi Kamada (Crystal Palace) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "46'",
+   "text": "Foul by Martin Ødegaard (Arsenal)."
+  },
+  {
+   "clock": "48'",
+   "text": "Yéremy Pino (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "48'",
+   "text": "Foul by Ben White (Arsenal)."
+  },
+  {
+   "clock": "48'",
+   "text": "Darío Osorio (Crystal Palace) is shown the yellow card."
+  },
+  {
+   "clock": "48'",
+   "text": "Ben White (Arsenal) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "50'",
+   "text": "Anan Khalaili (Crystal Palace) wins a free kick on the right wing."
+  },
+  {
+   "clock": "50'",
+   "text": "Foul by Riccardo Calafiori (Arsenal)."
+  },
+  {
+   "clock": "50'",
+   "text": "Riccardo Calafiori (Arsenal) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "52'",
+   "text": "Corner, Crystal Palace. Conceded by Ben White."
+  },
+  {
+   "clock": "53'",
+   "text": "Foul by Axel Disasi (Crystal Palace)."
+  },
+  {
+   "clock": "53'",
+   "text": "Mikel Merino (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "54'",
+   "text": "Foul by Daichi Kamada (Crystal Palace)."
+  },
+  {
+   "clock": "54'",
+   "text": "Mikel Merino (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "54'",
+   "text": "Max Dowman (Arsenal) has gone down, but the referee deems it simulation."
+  },
+  {
+   "clock": "54'",
+   "text": "Max Dowman (Arsenal) is shown the yellow card."
+  },
+  {
+   "clock": "55'",
+   "text": "Offside, Crystal Palace. Eddie Nketiah is caught offside."
+  },
+  {
+   "clock": "55'",
+   "text": "Attempt blocked. Eddie Nketiah (Crystal Palace) left footed shot from the left side of the box is blocked. Assisted by Daichi Kamada."
+  },
+  {
+   "clock": "56'",
+   "text": "Substitution, Arsenal. Jurriën Timber replaces Ben White."
+  },
+  {
+   "clock": "56'",
+   "text": "Substitution, Arsenal. Piero Hincapié replaces Riccardo Calafiori."
+  },
+  {
+   "clock": "57'",
+   "text": "Substitution, Arsenal. Noni Madueke replaces Max Dowman."
+  },
+  {
+   "clock": "63'",
+   "text": "Darío Osorio (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "63'",
+   "text": "Foul by Christos Tzolis (Arsenal)."
+  },
+  {
+   "clock": "65'",
+   "text": "Attempt blocked. Daichi Kamada (Crystal Palace) right footed shot from outside the box is blocked. Assisted by Jaydee Canvot."
+  },
+  {
+   "clock": "67'",
+   "text": "Substitution, Crystal Palace. Jørgen Strand Larsen replaces Eddie Nketiah."
+  },
+  {
+   "clock": "68'",
+   "text": "Foul by Yéremy Pino (Crystal Palace)."
+  },
+  {
+   "clock": "68'",
+   "text": "Mikel Merino (Arsenal) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "70'",
+   "text": "Substitution, Arsenal. Eberechi Eze replaces Christos Tzolis."
+  },
+  {
+   "clock": "71'",
+   "text": "Goal! Crystal Palace 0, Arsenal 1. Kai Havertz (Arsenal) left footed shot from the centre of the box to the bottom right corner. Assisted by Martin Ødegaard with a through ball.Goal confirmed following VAR Review."
+  },
+  {
+   "clock": "74'",
+   "text": "Foul by Axel Disasi (Crystal Palace)."
+  },
+  {
+   "clock": "74'",
+   "text": "Mikel Merino (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "74'",
+   "text": "Attempt saved. Kai Havertz (Arsenal) left footed shot from the centre of the box is saved in the bottom left corner by Dean Henderson (Crystal Palace). Assisted by Mikel Merino with a through ball."
+  },
+  {
+   "clock": "74'",
+   "text": "Attempt missed. Noni Madueke (Arsenal) header from the right side of the six yard box is too high. Assisted by Piero Hincapié with a cross."
+  },
+  {
+   "clock": "79'",
+   "text": "Darío Osorio (Crystal Palace) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "79'",
+   "text": "Foul by Eberechi Eze (Arsenal)."
+  },
+  {
+   "clock": "80'",
+   "text": "Goal! Crystal Palace 1, Arsenal 1. Axel Disasi (Crystal Palace) header from the centre of the box to the top left corner. Assisted by Daichi Kamada with a cross following a set piece situation."
+  },
+  {
+   "clock": "82'",
+   "text": "Attempt saved. Kai Havertz (Arsenal) right footed shot from the right side of the box is saved in the bottom right corner by Dean Henderson (Crystal Palace). Assisted by Eberechi Eze."
+  },
+  {
+   "clock": "82'",
+   "text": "Corner, Arsenal. Conceded by Dean Henderson."
+  },
+  {
+   "clock": "83'",
+   "text": "Corner, Arsenal. Conceded by Anan Khalaili."
+  },
+  {
+   "clock": "83'",
+   "text": "Corner, Arsenal. Conceded by Anan Khalaili."
+  },
+  {
+   "clock": "85'",
+   "text": "Corner, Arsenal. Conceded by Tyrick Mitchell."
+  },
+  {
+   "clock": "85'",
+   "text": "Corner, Arsenal. Conceded by Anan Khalaili."
+  },
+  {
+   "clock": "86'",
+   "text": "Substitution, Arsenal. Viktor Gyökeres replaces Kai Havertz."
+  },
+  {
+   "clock": "87'",
+   "text": "Adam Wharton (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "87'",
+   "text": "Foul by Piero Hincapié (Arsenal)."
+  },
+  {
+   "clock": "87'",
+   "text": "Substitution, Crystal Palace. Zavier Gozo replaces Darío Osorio."
+  },
+  {
+   "clock": "87'",
+   "text": "Substitution, Crystal Palace. Jefferson Lerma replaces Jaydee Canvot."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 5 minutes of added time."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Substitution, Crystal Palace. Evann Guessand replaces Yéremy Pino."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Foul by Adam Wharton (Crystal Palace)."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Martin Ødegaard (Arsenal) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Tyrick Mitchell (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Foul by Noni Madueke (Arsenal)."
+  },
+  {
+   "clock": "90'+6'",
+   "text": "Second Half ends, Crystal Palace 1, Arsenal 1."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Crystal Palace 1, Arsenal 1."
+  }
+ ],
+ "generatedAt": "2026-12-28T05:10:17.564253+08:00"
 }

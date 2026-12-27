@@ -1,0 +1,221 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401879188",
+ "kickoff": "2026-12-30T19:30Z",
+ "state": "pre",
+ "statusText": "12/30 - 2:30 PM EST",
+ "venue": "Old Trafford",
+ "city": "Manchester · England",
+ "attendance": null,
+ "home": {
+  "nameZh": "曼联",
+  "nameEn": "Man Utd",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "桑德兰",
+  "nameEn": "Sunderland",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "曼联",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "Bruno Fernandes",
+     "playerEn": "Bruno Fernandes",
+     "value": "Matches: 15, Goals: 7"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "Bruno Fernandes",
+     "playerEn": "Bruno Fernandes",
+     "value": "Matches: 15, Assists: 4"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "Bruno Fernandes",
+     "playerEn": "Bruno Fernandes",
+     "value": "55"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Bruno Fernandes",
+     "playerEn": "Bruno Fernandes",
+     "value": "694"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Senne Lammens",
+     "playerEn": "Senne Lammens",
+     "value": "52"
+    }
+   ]
+  },
+  {
+   "teamZh": "桑德兰",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "Wilson Isidor",
+     "playerEn": "Wilson Isidor",
+     "value": "Matches: 14, Goals: 3"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "Trai Hume",
+     "playerEn": "Trai Hume",
+     "value": "Matches: 16, Assists: 4"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "Wilson Isidor",
+     "playerEn": "Wilson Isidor",
+     "value": "20"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Granit Xhaka",
+     "playerEn": "Granit Xhaka",
+     "value": "455"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Robin Roefs",
+     "playerEn": "Robin Roefs",
+     "value": "43"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "曼联",
+   "games": [
+    {
+     "date": "2026-12-02T20:15Z",
+     "opponentZh": "纽卡斯尔",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-05T16:35Z",
+     "opponentZh": "考文垂",
+     "score": "3-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-08T20:00Z",
+     "opponentZh": "莱比锡红牛",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T19:00Z",
+     "opponentZh": "水晶宫",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T16:30Z",
+     "opponentZh": "阿森纳",
+     "score": "3-2",
+     "result": "负",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "桑德兰",
+   "games": [
+    {
+     "date": "2026-12-10T20:00Z",
+     "opponentZh": "AC米兰",
+     "score": "3-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-13T14:00Z",
+     "opponentZh": "诺丁汉森林",
+     "score": "2-2",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-16T19:30Z",
+     "opponentZh": "水晶宫",
+     "score": "1-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T14:00Z",
+     "opponentZh": "水晶宫",
+     "score": "2-2",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponentZh": "埃弗顿",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-05-09T14:00:00Z",
+   "homeZh": "桑德兰",
+   "awayZh": "曼联",
+   "homeScore": "0",
+   "awayScore": "0"
+  },
+  {
+   "date": "2025-10-04T14:00:00Z",
+   "homeZh": "曼联",
+   "awayZh": "桑德兰",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2017-04-09T12:30:00Z",
+   "homeZh": "桑德兰",
+   "awayZh": "曼联",
+   "homeScore": "0",
+   "awayScore": "3"
+  },
+  {
+   "date": "2016-12-26T15:00:00Z",
+   "homeZh": "曼联",
+   "awayZh": "桑德兰",
+   "homeScore": "3",
+   "awayScore": "1"
+  },
+  {
+   "date": "2016-02-13T12:45:00Z",
+   "homeZh": "桑德兰",
+   "awayZh": "曼联",
+   "homeScore": "2",
+   "awayScore": "1"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-28T05:10:17.564253+08:00"
+}

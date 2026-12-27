@@ -2,7 +2,7 @@
  "league": "英超",
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
- "generatedAt": "2026-12-28T00:52:47.998795+08:00",
+ "generatedAt": "2026-12-28T05:10:17.564253+08:00",
  "matches": [
   {
    "eventId": "401878737",
@@ -159,13 +159,13 @@
   {
    "eventId": "401879195",
    "kickoff": "2026-12-27T16:30Z",
-   "state": "in",
-   "statusText": "24'",
+   "state": "post",
+   "statusText": "已结束",
    "home": {
     "nameZh": "曼联",
     "nameEn": "Man Utd",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "score": 0
+    "score": 2
    },
    "away": {
     "nameZh": "诺丁汉森林",
@@ -178,19 +178,19 @@
   {
    "eventId": "401878735",
    "kickoff": "2026-12-27T19:00Z",
-   "state": "pre",
-   "statusText": "未开始",
+   "state": "post",
+   "statusText": "已结束",
    "home": {
     "nameZh": "水晶宫",
     "nameEn": "C Palace",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-    "score": null
+    "score": 1
    },
    "away": {
     "nameZh": "阿森纳",
     "nameEn": "Arsenal",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "score": null
+    "score": 1
    },
    "detailPath": "data/premier-league/matches/401878735.json"
   },
@@ -268,7 +268,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/premier-league/matches/401878730.json"
   },
   {
    "eventId": "401879193",
@@ -287,7 +287,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/premier-league/matches/401879193.json"
   },
   {
    "eventId": "401879191",
@@ -306,7 +306,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/premier-league/matches/401879191.json"
   },
   {
    "eventId": "401879188",
@@ -325,7 +325,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/premier-league/matches/401879188.json"
   },
   {
    "eventId": "401879187",
@@ -344,7 +344,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/premier-league/matches/401879187.json"
   },
   {
    "eventId": "401879194",
@@ -363,7 +363,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/premier-league/matches/401879194.json"
   },
   {
    "eventId": "401879189",
@@ -382,7 +382,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/premier-league/matches/401879189.json"
   },
   {
    "eventId": "401879182",

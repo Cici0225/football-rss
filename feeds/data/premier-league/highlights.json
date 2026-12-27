@@ -2,9 +2,19 @@
  "league": "英超",
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
- "generatedAt": "2026-12-28T00:52:47.998795+08:00",
+ "generatedAt": "2026-12-28T05:10:17.564253+08:00",
  "channelName": "英超联赛（B站官方）",
  "videos": [
+  {
+   "bvid": "BV1Ey2nzdEfz",
+   "title": "曼联进球 但多尔古越位在先❌️",
+   "cover": "https://i1.hdslb.com/bfs/archive/70788575fb55a7cee2ebe9f8116a75135534c983.jpg",
+   "author": "英超联赛",
+   "duration": "0:15",
+   "publishedAt": "2026-12-27T17:23:39+00:00",
+   "url": "https://www.bilibili.com/video/BV1Ey2nzdEfz",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ey2nzdEfz&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
   {
    "bvid": "BV1uLU6zNEJK",
    "title": "加克波一条龙，措利斯处子球【第16轮进球合集】",
@@ -27,7 +37,7 @@
   }
  ],
  "round": {
-  "totalGoals": 18,
+  "totalGoals": 22,
   "matches": [
    {
     "eventId": "401878737",
@@ -277,16 +287,60 @@
    {
     "eventId": "401879195",
     "kickoff": "2026-12-27T16:30Z",
-    "state": "in",
+    "state": "post",
     "homeZh": "曼联",
     "homeEn": "Man Utd",
     "awayZh": "诺丁汉森林",
     "awayEn": "Nottm Forest",
     "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-    "homeScore": 0,
+    "homeScore": 2,
     "awayScore": 0,
-    "goals": []
+    "goals": [
+     {
+      "clock": "47'",
+      "scorerZh": "Youri Tielemans",
+      "scorerEn": "Youri Tielemans",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "51'",
+      "scorerZh": "Marcus Rashford",
+      "scorerEn": "Marcus Rashford",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401878735",
+    "kickoff": "2026-12-27T19:00Z",
+    "state": "post",
+    "homeZh": "水晶宫",
+    "homeEn": "C Palace",
+    "awayZh": "阿森纳",
+    "awayEn": "Arsenal",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "homeScore": 1,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "71'",
+      "scorerZh": "Kai Havertz",
+      "scorerEn": "Kai Havertz",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "80'",
+      "scorerZh": "Axel Disasi",
+      "scorerEn": "Axel Disasi",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
    }
   ]
  }

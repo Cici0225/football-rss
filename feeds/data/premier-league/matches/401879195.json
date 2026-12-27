@@ -3,18 +3,19 @@
  "leagueSlug": "premier-league",
  "eventId": "401879195",
  "kickoff": "2026-12-27T16:30Z",
- "state": "in",
- "statusText": "24'",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Old Trafford",
  "city": "Manchester · England",
- "attendance": null,
+ "attendance": 74118,
  "home": {
   "nameZh": "曼联",
   "nameEn": "Man Utd",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-  "score": 0,
+  "score": 2,
   "linescores": [
-   0
+   0,
+   2
   ]
  },
  "away": {
@@ -23,6 +24,7 @@
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
   "score": 0,
   "linescores": [
+   0,
    0
   ]
  },
@@ -33,61 +35,267 @@
    "teamZh": "",
    "playersZh": [],
    "playersEn": []
+  },
+  {
+   "clock": "28'",
+   "type": "黄牌",
+   "teamZh": "曼联",
+   "playersZh": [
+    "Bruno Fernandes"
+   ],
+   "playersEn": [
+    "Bruno Fernandes"
+   ]
+  },
+  {
+   "clock": "45'+2'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "换人",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "Neco Williams",
+    "Daniel Muñoz"
+   ],
+   "playersEn": [
+    "Neco Williams",
+    "Daniel Muñoz"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "47'",
+   "type": "进球",
+   "teamZh": "曼联",
+   "playersZh": [
+    "Youri Tielemans"
+   ],
+   "playersEn": [
+    "Youri Tielemans"
+   ]
+  },
+  {
+   "clock": "49'",
+   "type": "黄牌",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "Liam Delap"
+   ],
+   "playersEn": [
+    "Liam Delap"
+   ]
+  },
+  {
+   "clock": "51'",
+   "type": "进球",
+   "teamZh": "曼联",
+   "playersZh": [
+    "Marcus Rashford",
+    "Bruno Fernandes"
+   ],
+   "playersEn": [
+    "Marcus Rashford",
+    "Bruno Fernandes"
+   ]
+  },
+  {
+   "clock": "54'",
+   "type": "黄牌",
+   "teamZh": "曼联",
+   "playersZh": [
+    "Harry Maguire"
+   ],
+   "playersEn": [
+    "Harry Maguire"
+   ]
+  },
+  {
+   "clock": "54'",
+   "type": "黄牌",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "Ousmane Diomande"
+   ],
+   "playersEn": [
+    "Ousmane Diomande"
+   ]
+  },
+  {
+   "clock": "65'",
+   "type": "换人",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "Igor Jesus",
+    "Dan Ndoye"
+   ],
+   "playersEn": [
+    "Igor Jesus",
+    "Dan Ndoye"
+   ]
+  },
+  {
+   "clock": "66'",
+   "type": "换人",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "James McAtee",
+    "Xaver Schlager"
+   ],
+   "playersEn": [
+    "James McAtee",
+    "Xaver Schlager"
+   ]
+  },
+  {
+   "clock": "66'",
+   "type": "换人",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "Nikola Milenkovic",
+    "Jair Cunha"
+   ],
+   "playersEn": [
+    "Nikola Milenkovic",
+    "Jair Cunha"
+   ]
+  },
+  {
+   "clock": "69'",
+   "type": "换人",
+   "teamZh": "曼联",
+   "playersZh": [
+    "Diogo Dalot",
+    "Patrick Dorgu"
+   ],
+   "playersEn": [
+    "Diogo Dalot",
+    "Patrick Dorgu"
+   ]
+  },
+  {
+   "clock": "78'",
+   "type": "换人",
+   "teamZh": "曼联",
+   "playersZh": [
+    "Ayden Heaven",
+    "Noussair Mazraoui"
+   ],
+   "playersEn": [
+    "Ayden Heaven",
+    "Noussair Mazraoui"
+   ]
+  },
+  {
+   "clock": "79'",
+   "type": "换人",
+   "teamZh": "曼联",
+   "playersZh": [
+    "Andrey Santos",
+    "Bryan Mbeumo"
+   ],
+   "playersEn": [
+    "Andrey Santos",
+    "Bryan Mbeumo"
+   ]
+  },
+  {
+   "clock": "88'",
+   "type": "换人",
+   "teamZh": "曼联",
+   "playersZh": [
+    "Shea Lacey",
+    "Marcus Rashford"
+   ],
+   "playersEn": [
+    "Shea Lacey",
+    "Marcus Rashford"
+   ]
+  },
+  {
+   "clock": "88'",
+   "type": "换人",
+   "teamZh": "曼联",
+   "playersZh": [
+    "Joshua Zirkzee",
+    "Youri Tielemans"
+   ],
+   "playersEn": [
+    "Joshua Zirkzee",
+    "Youri Tielemans"
+   ]
+  },
+  {
+   "clock": "90'+6'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
   }
  ],
  "teamStats": [
   {
    "label": "控球率",
-   "home": "71.1%",
-   "away": "28.9%",
-   "homePct": 71
+   "home": "55.1%",
+   "away": "44.9%",
+   "homePct": 55
   },
   {
    "label": "射门",
-   "home": "6",
-   "away": "1",
-   "homePct": 86
+   "home": "16",
+   "away": "13",
+   "homePct": 55
   },
   {
    "label": "射正",
-   "home": "1",
-   "away": "1",
-   "homePct": 50
+   "home": "3",
+   "away": "4",
+   "homePct": 43
   },
   {
    "label": "射正率",
    "home": "20%",
-   "away": "100%",
-   "homePct": 17
+   "away": "30%",
+   "homePct": 40
   },
   {
    "label": "被封堵射门",
-   "home": "3",
-   "away": "0",
-   "homePct": 100
+   "home": "7",
+   "away": "1",
+   "homePct": 88
   },
   {
    "label": "角球",
-   "home": "4",
-   "away": "0",
-   "homePct": 100
+   "home": "7",
+   "away": "2",
+   "homePct": 78
   },
   {
    "label": "越位",
-   "home": "0",
-   "away": "0",
-   "homePct": 50
+   "home": "3",
+   "away": "1",
+   "homePct": 75
   },
   {
    "label": "犯规",
-   "home": "0",
-   "away": "3",
-   "homePct": 0
+   "home": "9",
+   "away": "14",
+   "homePct": 39
   },
   {
    "label": "黄牌",
-   "home": "0",
-   "away": "0",
+   "home": "2",
+   "away": "2",
    "homePct": 50
   },
   {
@@ -98,9 +306,9 @@
   },
   {
    "label": "扑救",
-   "home": "1",
+   "home": "3",
    "away": "2",
-   "homePct": 33
+   "homePct": 60
   },
   {
    "label": "点球",
@@ -116,51 +324,51 @@
   },
   {
    "label": "成功传球",
-   "home": "173",
-   "away": "66",
-   "homePct": 72
+   "home": "426",
+   "away": "342",
+   "homePct": 55
   },
   {
    "label": "传球总数",
-   "home": "201",
-   "away": "85",
-   "homePct": 70
+   "home": "528",
+   "away": "423",
+   "homePct": 56
   },
   {
    "label": "传球成功率",
-   "home": "90%",
+   "home": "80%",
    "away": "80%",
-   "homePct": 53
+   "homePct": 50
   },
   {
    "label": "成功传中",
-   "home": "3",
-   "away": "0",
-   "homePct": 100
+   "home": "5",
+   "away": "7",
+   "homePct": 42
   },
   {
    "label": "传中总数",
-   "home": "11",
-   "away": "0",
-   "homePct": 100
+   "home": "15",
+   "away": "18",
+   "homePct": 45
   },
   {
    "label": "传中成功率",
    "home": "30%",
-   "away": "0%",
-   "homePct": 100
+   "away": "40%",
+   "homePct": 43
   },
   {
    "label": "成功长传",
-   "home": "3",
-   "away": "3",
-   "homePct": 50
+   "home": "12",
+   "away": "15",
+   "homePct": 44
   },
   {
    "label": "长传总数",
-   "home": "12",
-   "away": "11",
-   "homePct": 52
+   "home": "44",
+   "away": "44",
+   "homePct": 50
   },
   {
    "label": "长传成功率",
@@ -170,39 +378,39 @@
   },
   {
    "label": "成功抢断",
-   "home": "4",
-   "away": "7",
-   "homePct": 36
+   "home": "11",
+   "away": "14",
+   "homePct": 44
   },
   {
    "label": "抢断总数",
-   "home": "4",
-   "away": "9",
-   "homePct": 31
+   "home": "16",
+   "away": "23",
+   "homePct": 41
   },
   {
    "label": "抢断成功率",
-   "home": "100%",
-   "away": "80%",
-   "homePct": 56
+   "home": "70%",
+   "away": "60%",
+   "homePct": 54
   },
   {
    "label": "拦截",
-   "home": "3",
-   "away": "3",
-   "homePct": 50
+   "home": "10",
+   "away": "11",
+   "homePct": 48
   },
   {
    "label": "成功解围",
-   "home": "4",
-   "away": "18",
-   "homePct": 18
+   "home": "21",
+   "away": "34",
+   "homePct": 38
   },
   {
    "label": "解围总数",
-   "home": "4",
-   "away": "18",
-   "homePct": 18
+   "home": "21",
+   "away": "34",
+   "homePct": 38
   }
  ],
  "best": [
@@ -211,27 +419,27 @@
    "items": [
     {
      "label": "射门最多",
-     "playerZh": "Harry Maguire",
-     "playerEn": "Harry Maguire",
-     "value": "2"
+     "playerZh": "Mason Mount",
+     "playerEn": "Mason Mount",
+     "value": "3"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Luke Shaw",
-     "playerEn": "Luke Shaw",
-     "value": "26"
+     "playerZh": "Kobbie Mainoo",
+     "playerEn": "Kobbie Mainoo",
+     "value": "59"
     },
     {
      "label": "防守贡献最多",
-     "playerZh": "Patrick Dorgu",
-     "playerEn": "Patrick Dorgu",
-     "value": "3"
+     "playerZh": "Kobbie Mainoo",
+     "playerEn": "Kobbie Mainoo",
+     "value": "10"
     },
     {
      "label": "扑救最多",
      "playerZh": "Senne Lammens",
      "playerEn": "Senne Lammens",
-     "value": "1"
+     "value": "3"
     }
    ]
   },
@@ -240,21 +448,21 @@
    "items": [
     {
      "label": "射门最多",
-     "playerZh": "Dan Ndoye",
-     "playerEn": "Dan Ndoye",
-     "value": "1"
+     "playerZh": "Morgan Gibbs-White",
+     "playerEn": "Morgan Gibbs-White",
+     "value": "5"
     },
     {
      "label": "成功传球最多",
      "playerZh": "Murillo",
      "playerEn": "Murillo",
-     "value": "10"
+     "value": "55"
     },
     {
      "label": "防守贡献最多",
      "playerZh": "Ousmane Diomande",
      "playerEn": "Ousmane Diomande",
-     "value": "10"
+     "value": "16"
     },
     {
      "label": "扑救最多",
@@ -288,7 +496,7 @@
      "offsides": 0,
      "yellow": 0,
      "red": 0,
-     "saves": 1,
+     "saves": 3,
      "goalsConceded": 0,
      "ownGoals": 0,
      "appearances": 1
@@ -306,7 +514,7 @@
      "assists": 0,
      "shots": 0,
      "shotsOnTarget": 0,
-     "fouls": 0,
+     "fouls": 1,
      "foulsSuffered": 0,
      "offsides": 0,
      "yellow": 0,
@@ -332,7 +540,7 @@
      "fouls": 0,
      "foulsSuffered": 0,
      "offsides": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "saves": 0,
      "goalsConceded": 0,
@@ -346,15 +554,15 @@
      "position": "左后卫",
      "starter": true,
      "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
+     "subbedOut": true,
+     "subForZh": "Diogo Dalot",
      "goals": 0,
      "assists": 0,
      "shots": 0,
      "shotsOnTarget": 0,
      "fouls": 0,
-     "foulsSuffered": 2,
-     "offsides": 0,
+     "foulsSuffered": 5,
+     "offsides": 1,
      "yellow": 0,
      "red": 0,
      "saves": 0,
@@ -369,13 +577,13 @@
      "position": "右后卫",
      "starter": true,
      "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
+     "subbedOut": true,
+     "subForZh": "Ayden Heaven",
      "goals": 0,
      "assists": 0,
-     "shots": 1,
+     "shots": 2,
      "shotsOnTarget": 0,
-     "fouls": 0,
+     "fouls": 2,
      "foulsSuffered": 0,
      "offsides": 0,
      "yellow": 0,
@@ -395,11 +603,34 @@
      "subbedOut": false,
      "subForZh": "",
      "goals": 0,
+     "assists": 1,
+     "shots": 3,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Kobbie Mainoo",
+     "nameEn": "Kobbie Mainoo",
+     "jersey": "37",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
      "assists": 0,
      "shots": 0,
      "shotsOnTarget": 0,
      "fouls": 0,
-     "foulsSuffered": 1,
+     "foulsSuffered": 2,
      "offsides": 0,
      "yellow": 0,
      "red": 0,
@@ -412,40 +643,17 @@
      "nameZh": "Youri Tielemans",
      "nameEn": "Youri Tielemans",
      "jersey": "18",
-     "position": "左前卫",
-     "starter": true,
-     "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
-     "goals": 0,
-     "assists": 0,
-     "shots": 1,
-     "shotsOnTarget": 0,
-     "fouls": 0,
-     "foulsSuffered": 0,
-     "offsides": 0,
-     "yellow": 0,
-     "red": 0,
-     "saves": 0,
-     "goalsConceded": 0,
-     "ownGoals": 0,
-     "appearances": 1
-    },
-    {
-     "nameZh": "Kobbie Mainoo",
-     "nameEn": "Kobbie Mainoo",
-     "jersey": "37",
      "position": "右前卫",
      "starter": true,
      "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
-     "goals": 0,
+     "subbedOut": true,
+     "subForZh": "Joshua Zirkzee",
+     "goals": 1,
      "assists": 0,
-     "shots": 0,
-     "shotsOnTarget": 0,
-     "fouls": 0,
-     "foulsSuffered": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 3,
+     "foulsSuffered": 1,
      "offsides": 0,
      "yellow": 0,
      "red": 0,
@@ -461,15 +669,15 @@
      "position": "前锋",
      "starter": true,
      "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
-     "goals": 0,
+     "subbedOut": true,
+     "subForZh": "Shea Lacey",
+     "goals": 1,
      "assists": 0,
-     "shots": 1,
-     "shotsOnTarget": 1,
+     "shots": 2,
+     "shotsOnTarget": 2,
      "fouls": 0,
-     "foulsSuffered": 0,
-     "offsides": 0,
+     "foulsSuffered": 1,
+     "offsides": 2,
      "yellow": 0,
      "red": 0,
      "saves": 0,
@@ -488,9 +696,9 @@
      "subForZh": "",
      "goals": 0,
      "assists": 0,
-     "shots": 1,
+     "shots": 3,
      "shotsOnTarget": 0,
-     "fouls": 0,
+     "fouls": 2,
      "foulsSuffered": 0,
      "offsides": 0,
      "yellow": 0,
@@ -507,6 +715,52 @@
      "position": "右前腰",
      "starter": true,
      "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Andrey Santos",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ayden Heaven",
+     "nameEn": "Ayden Heaven",
+     "jersey": "26",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Joshua Zirkzee",
+     "nameEn": "Joshua Zirkzee",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
      "subbedOut": false,
      "subForZh": "",
      "goals": 0,
@@ -524,58 +778,12 @@
      "appearances": 1
     },
     {
-     "nameZh": "Ayden Heaven",
-     "nameEn": "Ayden Heaven",
-     "jersey": "26",
-     "position": "",
-     "starter": false,
-     "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
-     "goals": 0,
-     "assists": 0,
-     "shots": 0,
-     "shotsOnTarget": 0,
-     "fouls": 0,
-     "foulsSuffered": 0,
-     "offsides": 0,
-     "yellow": 0,
-     "red": 0,
-     "saves": 0,
-     "goalsConceded": 0,
-     "ownGoals": 0,
-     "appearances": 0
-    },
-    {
-     "nameZh": "Joshua Zirkzee",
-     "nameEn": "Joshua Zirkzee",
-     "jersey": "11",
-     "position": "",
-     "starter": false,
-     "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
-     "goals": 0,
-     "assists": 0,
-     "shots": 0,
-     "shotsOnTarget": 0,
-     "fouls": 0,
-     "foulsSuffered": 0,
-     "offsides": 0,
-     "yellow": 0,
-     "red": 0,
-     "saves": 0,
-     "goalsConceded": 0,
-     "ownGoals": 0,
-     "appearances": 0
-    },
-    {
      "nameZh": "Shea Lacey",
      "nameEn": "Shea Lacey",
      "jersey": "31",
      "position": "",
      "starter": false,
-     "subbedIn": false,
+     "subbedIn": true,
      "subbedOut": false,
      "subForZh": "",
      "goals": 0,
@@ -590,7 +798,7 @@
      "saves": 0,
      "goalsConceded": 0,
      "ownGoals": 0,
-     "appearances": 0
+     "appearances": 1
     },
     {
      "nameZh": "Reece Munro",
@@ -644,7 +852,7 @@
      "jersey": "17",
      "position": "",
      "starter": false,
-     "subbedIn": false,
+     "subbedIn": true,
      "subbedOut": false,
      "subForZh": "",
      "goals": 0,
@@ -659,7 +867,7 @@
      "saves": 0,
      "goalsConceded": 0,
      "ownGoals": 0,
-     "appearances": 0
+     "appearances": 1
     },
     {
      "nameZh": "Amad Diallo",
@@ -690,12 +898,12 @@
      "jersey": "2",
      "position": "",
      "starter": false,
-     "subbedIn": false,
+     "subbedIn": true,
      "subbedOut": false,
      "subForZh": "",
      "goals": 0,
      "assists": 0,
-     "shots": 0,
+     "shots": 2,
      "shotsOnTarget": 0,
      "fouls": 0,
      "foulsSuffered": 0,
@@ -705,7 +913,7 @@
      "saves": 0,
      "goalsConceded": 0,
      "ownGoals": 0,
-     "appearances": 0
+     "appearances": 1
     },
     {
      "nameZh": "Karl Darlow",
@@ -755,7 +963,7 @@
      "yellow": 0,
      "red": 0,
      "saves": 2,
-     "goalsConceded": 0,
+     "goalsConceded": 2,
      "ownGoals": 0,
      "appearances": 1
     },
@@ -772,13 +980,13 @@
      "assists": 0,
      "shots": 0,
      "shotsOnTarget": 0,
-     "fouls": 0,
+     "fouls": 3,
      "foulsSuffered": 0,
      "offsides": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "saves": 0,
-     "goalsConceded": 0,
+     "goalsConceded": 2,
      "ownGoals": 0,
      "appearances": 1
     },
@@ -793,15 +1001,15 @@
      "subForZh": "",
      "goals": 0,
      "assists": 0,
-     "shots": 0,
+     "shots": 2,
      "shotsOnTarget": 0,
-     "fouls": 0,
+     "fouls": 2,
      "foulsSuffered": 0,
      "offsides": 0,
      "yellow": 0,
      "red": 0,
      "saves": 0,
-     "goalsConceded": 0,
+     "goalsConceded": 2,
      "ownGoals": 0,
      "appearances": 1
     },
@@ -812,8 +1020,8 @@
      "position": "右中卫",
      "starter": true,
      "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
+     "subbedOut": true,
+     "subForZh": "Nikola Milenkovic",
      "goals": 0,
      "assists": 0,
      "shots": 0,
@@ -824,7 +1032,7 @@
      "yellow": 0,
      "red": 0,
      "saves": 0,
-     "goalsConceded": 0,
+     "goalsConceded": 2,
      "ownGoals": 0,
      "appearances": 1
     },
@@ -835,19 +1043,19 @@
      "position": "左中前卫",
      "starter": true,
      "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
+     "subbedOut": true,
+     "subForZh": "James McAtee",
      "goals": 0,
      "assists": 0,
      "shots": 0,
      "shotsOnTarget": 0,
-     "fouls": 0,
+     "fouls": 1,
      "foulsSuffered": 0,
      "offsides": 0,
      "yellow": 0,
      "red": 0,
      "saves": 0,
-     "goalsConceded": 0,
+     "goalsConceded": 2,
      "ownGoals": 0,
      "appearances": 1
     },
@@ -862,15 +1070,15 @@
      "subForZh": "",
      "goals": 0,
      "assists": 0,
-     "shots": 0,
-     "shotsOnTarget": 0,
-     "fouls": 1,
-     "foulsSuffered": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 2,
+     "foulsSuffered": 1,
      "offsides": 0,
      "yellow": 0,
      "red": 0,
      "saves": 0,
-     "goalsConceded": 0,
+     "goalsConceded": 2,
      "ownGoals": 0,
      "appearances": 1
     },
@@ -885,15 +1093,15 @@
      "subForZh": "",
      "goals": 0,
      "assists": 0,
-     "shots": 0,
+     "shots": 1,
      "shotsOnTarget": 0,
-     "fouls": 0,
+     "fouls": 1,
      "foulsSuffered": 0,
      "offsides": 0,
      "yellow": 0,
      "red": 0,
      "saves": 0,
-     "goalsConceded": 0,
+     "goalsConceded": 2,
      "ownGoals": 0,
      "appearances": 1
     },
@@ -904,15 +1112,15 @@
      "position": "右前卫",
      "starter": true,
      "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
+     "subbedOut": true,
+     "subForZh": "Neco Williams",
      "goals": 0,
      "assists": 0,
      "shots": 0,
      "shotsOnTarget": 0,
-     "fouls": 0,
+     "fouls": 1,
      "foulsSuffered": 0,
-     "offsides": 0,
+     "offsides": 1,
      "yellow": 0,
      "red": 0,
      "saves": 0,
@@ -931,15 +1139,15 @@
      "subForZh": "",
      "goals": 0,
      "assists": 0,
-     "shots": 0,
-     "shotsOnTarget": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
      "fouls": 1,
-     "foulsSuffered": 0,
+     "foulsSuffered": 2,
      "offsides": 0,
-     "yellow": 0,
+     "yellow": 1,
      "red": 0,
      "saves": 0,
-     "goalsConceded": 0,
+     "goalsConceded": 2,
      "ownGoals": 0,
      "appearances": 1
     },
@@ -954,15 +1162,15 @@
      "subForZh": "",
      "goals": 0,
      "assists": 0,
-     "shots": 0,
-     "shotsOnTarget": 0,
+     "shots": 5,
+     "shotsOnTarget": 1,
      "fouls": 0,
-     "foulsSuffered": 0,
+     "foulsSuffered": 2,
      "offsides": 0,
      "yellow": 0,
      "red": 0,
      "saves": 0,
-     "goalsConceded": 0,
+     "goalsConceded": 2,
      "ownGoals": 0,
      "appearances": 1
     },
@@ -973,13 +1181,36 @@
      "position": "中锋",
      "starter": true,
      "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
+     "subbedOut": true,
+     "subForZh": "Igor Jesus",
      "goals": 0,
      "assists": 0,
      "shots": 1,
      "shotsOnTarget": 1,
      "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Nikola Milenkovic",
+     "nameEn": "Nikola Milenkovic",
+     "jersey": "31",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
      "foulsSuffered": 0,
      "offsides": 0,
      "yellow": 0,
@@ -990,35 +1221,12 @@
      "appearances": 1
     },
     {
-     "nameZh": "Nikola Milenkovic",
-     "nameEn": "Nikola Milenkovic",
-     "jersey": "31",
-     "position": "",
-     "starter": false,
-     "subbedIn": false,
-     "subbedOut": false,
-     "subForZh": "",
-     "goals": 0,
-     "assists": 0,
-     "shots": 0,
-     "shotsOnTarget": 0,
-     "fouls": 0,
-     "foulsSuffered": 0,
-     "offsides": 0,
-     "yellow": 0,
-     "red": 0,
-     "saves": 0,
-     "goalsConceded": 0,
-     "ownGoals": 0,
-     "appearances": 0
-    },
-    {
      "nameZh": "James McAtee",
      "nameEn": "James McAtee",
      "jersey": "24",
      "position": "",
      "starter": false,
-     "subbedIn": false,
+     "subbedIn": true,
      "subbedOut": false,
      "subForZh": "",
      "goals": 0,
@@ -1033,7 +1241,7 @@
      "saves": 0,
      "goalsConceded": 0,
      "ownGoals": 0,
-     "appearances": 0
+     "appearances": 1
     },
     {
      "nameZh": "John Victor",
@@ -1064,22 +1272,22 @@
      "jersey": "3",
      "position": "",
      "starter": false,
-     "subbedIn": false,
+     "subbedIn": true,
      "subbedOut": false,
      "subForZh": "",
      "goals": 0,
      "assists": 0,
      "shots": 0,
      "shotsOnTarget": 0,
-     "fouls": 0,
-     "foulsSuffered": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
      "offsides": 0,
      "yellow": 0,
      "red": 0,
      "saves": 0,
-     "goalsConceded": 0,
+     "goalsConceded": 2,
      "ownGoals": 0,
-     "appearances": 0
+     "appearances": 1
     },
     {
      "nameZh": "Callum Hudson-Odoi",
@@ -1156,22 +1364,22 @@
      "jersey": "11",
      "position": "",
      "starter": false,
-     "subbedIn": false,
+     "subbedIn": true,
      "subbedOut": false,
      "subForZh": "",
      "goals": 0,
      "assists": 0,
      "shots": 0,
      "shotsOnTarget": 0,
-     "fouls": 0,
-     "foulsSuffered": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
      "offsides": 0,
      "yellow": 0,
      "red": 0,
      "saves": 0,
      "goalsConceded": 0,
      "ownGoals": 0,
-     "appearances": 0
+     "appearances": 1
     },
     {
      "nameZh": "Ola Aina",
@@ -1394,7 +1602,367 @@
   {
    "clock": "23'",
    "text": "Patrick Dorgu (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "24'",
+   "text": "Ibrahim Sangaré (Nottingham Forest) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "24'",
+   "text": "Foul by Youri Tielemans (Manchester United)."
+  },
+  {
+   "clock": "25'",
+   "text": "Liam Delap (Nottingham Forest) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "25'",
+   "text": "Foul by Luke Shaw (Manchester United)."
+  },
+  {
+   "clock": "27'",
+   "text": "Dan Ndoye (Nottingham Forest) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "27'",
+   "text": "Foul by Bruno Fernandes (Manchester United)."
+  },
+  {
+   "clock": "28'",
+   "text": "Bruno Fernandes (Manchester United) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "29'",
+   "text": "Attempt missed. Noussair Mazraoui (Manchester United) right footed shot from outside the box is too high. Assisted by Mason Mount."
+  },
+  {
+   "clock": "32'",
+   "text": "Offside, Nottingham Forest. Daniel Muñoz is caught offside."
+  },
+  {
+   "clock": "33'",
+   "text": "Foul by Murillo (Nottingham Forest)."
+  },
+  {
+   "clock": "33'",
+   "text": "Bruno Fernandes (Manchester United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "36'",
+   "text": "Offside, Manchester United. Patrick Dorgu is caught offside."
+  },
+  {
+   "clock": "38'",
+   "text": "Attempt missed. Liam Delap (Nottingham Forest) header from the centre of the box misses to the left. Assisted by Daniel Muñoz with a cross."
+  },
+  {
+   "clock": "39'",
+   "text": "Morgan Gibbs-White (Nottingham Forest) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "39'",
+   "text": "Foul by Noussair Mazraoui (Manchester United)."
+  },
+  {
+   "clock": "40'",
+   "text": "Foul by Murillo (Nottingham Forest)."
+  },
+  {
+   "clock": "40'",
+   "text": "Bryan Mbeumo (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "43'",
+   "text": "Corner, Manchester United. Conceded by Daniel Muñoz."
+  },
+  {
+   "clock": "44'",
+   "text": "Liam Delap (Nottingham Forest) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "44'",
+   "text": "Foul by Noussair Mazraoui (Manchester United)."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Foul by Daniel Muñoz (Nottingham Forest)."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Patrick Dorgu (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Foul by Luca Netz (Nottingham Forest)."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Bryan Mbeumo (Manchester United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "First Half ends, Manchester United 0, Nottingham Forest 0."
+  },
+  {
+   "clock": "45'",
+   "text": "Substitution, Nottingham Forest. Neco Williams replaces Daniel Muñoz."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Manchester United 0, Nottingham Forest 0."
+  },
+  {
+   "clock": "46'",
+   "text": "Foul by Xaver Schlager (Nottingham Forest)."
+  },
+  {
+   "clock": "46'",
+   "text": "Kobbie Mainoo (Manchester United) wins a free kick on the left wing."
+  },
+  {
+   "clock": "47'",
+   "text": "Attempt blocked. Bruno Fernandes (Manchester United) right footed shot from outside the box is blocked. Assisted by Marcus Rashford."
+  },
+  {
+   "clock": "47'",
+   "text": "Corner, Manchester United. Conceded by Murillo."
+  },
+  {
+   "clock": "47'",
+   "text": "Attempt blocked. Mason Mount (Manchester United) right footed shot from the centre of the box is blocked. Assisted by Bruno Fernandes with a cross."
+  },
+  {
+   "clock": "47'",
+   "text": "Goal! Manchester United 1, Nottingham Forest 0. Youri Tielemans (Manchester United) left footed shot from a difficult angle on the left to the top left corner following a corner."
+  },
+  {
+   "clock": "49'",
+   "text": "Foul by Neco Williams (Nottingham Forest)."
+  },
+  {
+   "clock": "49'",
+   "text": "Patrick Dorgu (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "49'",
+   "text": "Liam Delap (Nottingham Forest) is shown the yellow card."
+  },
+  {
+   "clock": "50'",
+   "text": "Attempt blocked. Bruno Fernandes (Manchester United) right footed shot from the left side of the box is blocked. Assisted by Bryan Mbeumo with a cross."
+  },
+  {
+   "clock": "50'",
+   "text": "Corner, Manchester United. Conceded by Neco Williams."
+  },
+  {
+   "clock": "51'",
+   "text": "Goal! Manchester United 2, Nottingham Forest 0. Marcus Rashford (Manchester United) right footed shot from outside the box to the bottom left corner. Assisted by Bruno Fernandes following a corner."
+  },
+  {
+   "clock": "52'",
+   "text": "Morgan Gibbs-White (Nottingham Forest) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "52'",
+   "text": "Foul by Youri Tielemans (Manchester United)."
+  },
+  {
+   "clock": "53'",
+   "text": "Foul by Ousmane Diomande (Nottingham Forest)."
+  },
+  {
+   "clock": "53'",
+   "text": "Patrick Dorgu (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "54'",
+   "text": "Harry Maguire (Manchester United) is shown the yellow card."
+  },
+  {
+   "clock": "54'",
+   "text": "Ousmane Diomande (Nottingham Forest) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "56'",
+   "text": "Attempt missed. Morgan Gibbs-White (Nottingham Forest) right footed shot from the centre of the box is high and wide to the left. Assisted by Dan Ndoye with a cross following a fast break."
+  },
+  {
+   "clock": "59'",
+   "text": "Neco Williams (Nottingham Forest) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "59'",
+   "text": "Foul by Mason Mount (Manchester United)."
+  },
+  {
+   "clock": "60'",
+   "text": "Attempt missed. Luca Netz (Nottingham Forest) left footed shot from the left side of the box is high and wide to the right. Assisted by Neco Williams with a cross."
+  },
+  {
+   "clock": "62'",
+   "text": "Offside, Manchester United. Marcus Rashford is caught offside."
+  },
+  {
+   "clock": "63'",
+   "text": "Corner, Nottingham Forest. Conceded by Patrick Dorgu."
+  },
+  {
+   "clock": "63'",
+   "text": "Attempt saved. Liam Delap (Nottingham Forest) header from the left side of the six yard box is saved in the centre of the goal by Senne Lammens (Manchester United). Assisted by Xaver Schlager with a cross."
+  },
+  {
+   "clock": "63'",
+   "text": "Attempt blocked. Morgan Gibbs-White (Nottingham Forest) right footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "64'",
+   "text": "Attempt missed. Murillo (Nottingham Forest) left footed shot from outside the box is high and wide to the left. Assisted by Xaver Schlager."
+  },
+  {
+   "clock": "65'",
+   "text": "Foul by Ousmane Diomande (Nottingham Forest)."
+  },
+  {
+   "clock": "65'",
+   "text": "Marcus Rashford (Manchester United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "65'",
+   "text": "Substitution, Nottingham Forest. Igor Jesus replaces Dan Ndoye."
+  },
+  {
+   "clock": "66'",
+   "text": "Substitution, Nottingham Forest. James McAtee replaces Xaver Schlager."
+  },
+  {
+   "clock": "66'",
+   "text": "Substitution, Nottingham Forest. Nikola Milenkovic replaces Jair Cunha."
+  },
+  {
+   "clock": "67'",
+   "text": "Igor Jesus (Nottingham Forest) wins a free kick on the right wing."
+  },
+  {
+   "clock": "67'",
+   "text": "Foul by Youri Tielemans (Manchester United)."
+  },
+  {
+   "clock": "68'",
+   "text": "Attempt missed. Murillo (Nottingham Forest) header from a difficult angle on the left is just a bit too high. Assisted by Morgan Gibbs-White with a cross following a set piece situation."
+  },
+  {
+   "clock": "69'",
+   "text": "Substitution, Manchester United. Diogo Dalot replaces Patrick Dorgu because of an injury."
+  },
+  {
+   "clock": "70'",
+   "text": "Attempt missed. Morgan Gibbs-White (Nottingham Forest) right footed shot from the left side of the box is high and wide to the right."
+  },
+  {
+   "clock": "72'",
+   "text": "Attempt missed. Morgan Gibbs-White (Nottingham Forest) right footed shot from outside the box is high and wide to the right. Assisted by James McAtee."
+  },
+  {
+   "clock": "74'",
+   "text": "Igor Jesus (Nottingham Forest) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "74'",
+   "text": "Foul by Mason Mount (Manchester United)."
+  },
+  {
+   "clock": "75'",
+   "text": "Foul by Ibrahim Sangaré (Nottingham Forest)."
+  },
+  {
+   "clock": "75'",
+   "text": "Youri Tielemans (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "76'",
+   "text": "Attempt missed. Diogo Dalot (Manchester United) right footed shot from outside the box is close, but misses to the right. Assisted by Mason Mount."
+  },
+  {
+   "clock": "78'",
+   "text": "Attempt missed. Diogo Dalot (Manchester United) left footed shot from outside the box is close, but misses to the right. Assisted by Bruno Fernandes."
+  },
+  {
+   "clock": "78'",
+   "text": "Substitution, Manchester United. Ayden Heaven replaces Noussair Mazraoui because of an injury."
+  },
+  {
+   "clock": "79'",
+   "text": "Substitution, Manchester United. Andrey Santos replaces Bryan Mbeumo."
+  },
+  {
+   "clock": "82'",
+   "text": "Attempt blocked. Liam Delap (Nottingham Forest) right footed shot from the centre of the box is blocked. Assisted by Morgan Gibbs-White."
+  },
+  {
+   "clock": "82'",
+   "text": "Corner, Nottingham Forest. Conceded by Harry Maguire."
+  },
+  {
+   "clock": "82'",
+   "text": "Attempt missed. Morgan Gibbs-White (Nottingham Forest) header from the centre of the box misses to the left. Assisted by James McAtee with a cross following a corner."
+  },
+  {
+   "clock": "86'",
+   "text": "Offside, Manchester United. Marcus Rashford is caught offside."
+  },
+  {
+   "clock": "87'",
+   "text": "Foul by Ousmane Diomande (Nottingham Forest)."
+  },
+  {
+   "clock": "87'",
+   "text": "Kobbie Mainoo (Manchester United) wins a free kick on the left wing."
+  },
+  {
+   "clock": "88'",
+   "text": "Substitution, Manchester United. Shea Lacey replaces Marcus Rashford."
+  },
+  {
+   "clock": "88'",
+   "text": "Substitution, Manchester United. Joshua Zirkzee replaces Youri Tielemans."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 5 minutes of added time."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Attempt blocked. Bruno Fernandes (Manchester United) right footed shot from the right side of the box is blocked. Assisted by Diogo Dalot."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Attempt missed. Mason Mount (Manchester United) right footed shot from outside the box is high and wide to the right. Assisted by Kobbie Mainoo."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Foul by Igor Jesus (Nottingham Forest)."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Ayden Heaven (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Attempt saved. Ibrahim Sangaré (Nottingham Forest) right footed shot from outside the box is saved in the bottom left corner by Senne Lammens (Manchester United)."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Second Half ends, Manchester United 2, Nottingham Forest 0."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Manchester United 2, Nottingham Forest 0."
   }
  ],
- "generatedAt": "2026-12-28T00:52:47.998795+08:00"
+ "generatedAt": "2026-12-28T05:10:17.564253+08:00"
 }

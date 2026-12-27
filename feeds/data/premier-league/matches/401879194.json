@@ -1,0 +1,221 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401879194",
+ "kickoff": "2026-12-30T20:15Z",
+ "state": "pre",
+ "statusText": "12/30 - 3:15 PM EST",
+ "venue": "Villa Park",
+ "city": "Birmingham · England",
+ "attendance": null,
+ "home": {
+  "nameZh": "阿斯顿维拉",
+  "nameEn": "Aston Villa",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "利物浦",
+  "nameEn": "Liverpool",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "阿斯顿维拉",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "Nicolas Jackson",
+     "playerEn": "Nicolas Jackson",
+     "value": "Matches: 16, Goals: 10"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "Johan Manzambi",
+     "playerEn": "Johan Manzambi",
+     "value": "Matches: 14, Assists: 8"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "Nicolas Jackson",
+     "playerEn": "Nicolas Jackson",
+     "value": "40"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Victor Lindelöf",
+     "playerEn": "Victor Lindelöf",
+     "value": "734"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Zion Suzuki",
+     "playerEn": "Zion Suzuki",
+     "value": "50"
+    }
+   ]
+  },
+  {
+   "teamZh": "利物浦",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "Alexander Isak",
+     "playerEn": "Alexander Isak",
+     "value": "Matches: 16, Goals: 7"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "Florian Wirtz",
+     "playerEn": "Florian Wirtz",
+     "value": "Matches: 17, Assists: 6"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "Alexander Isak",
+     "playerEn": "Alexander Isak",
+     "value": "49"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Jérémy Jacquet",
+     "playerEn": "Jérémy Jacquet",
+     "value": "850"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Alisson Becker",
+     "playerEn": "Alisson Becker",
+     "value": "49"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "阿斯顿维拉",
+   "games": [
+    {
+     "date": "2026-12-05T15:00Z",
+     "opponentZh": "水晶宫",
+     "score": "3-3",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-08T20:00Z",
+     "opponentZh": "巴黎圣日耳曼",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T16:30Z",
+     "opponentZh": "考文垂",
+     "score": "6-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-21T20:00Z",
+     "opponentZh": "切尔西",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-26T12:30Z",
+     "opponentZh": "利兹联",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    }
+   ]
+  },
+  {
+   "teamZh": "利物浦",
+   "games": [
+    {
+     "date": "2026-12-09T20:00Z",
+     "opponentZh": "波尔图",
+     "score": "2-1",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T15:00Z",
+     "opponentZh": "利兹联",
+     "score": "0-0",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-16T20:00Z",
+     "opponentZh": "AFC Bournemouth",
+     "score": "4-2",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T17:30Z",
+     "opponentZh": "热刺",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-26T17:30Z",
+     "opponentZh": "赫尔城",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-05-15T19:00:00Z",
+   "homeZh": "阿斯顿维拉",
+   "awayZh": "利物浦",
+   "homeScore": "4",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-11-01T20:00:00Z",
+   "homeZh": "利物浦",
+   "awayZh": "阿斯顿维拉",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2025-02-19T19:30:00Z",
+   "homeZh": "阿斯顿维拉",
+   "awayZh": "利物浦",
+   "homeScore": "2",
+   "awayScore": "2"
+  },
+  {
+   "date": "2024-11-09T20:00:00Z",
+   "homeZh": "利物浦",
+   "awayZh": "阿斯顿维拉",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2024-05-13T19:00:00Z",
+   "homeZh": "阿斯顿维拉",
+   "awayZh": "利物浦",
+   "homeScore": "3",
+   "awayScore": "3"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-28T05:10:17.564253+08:00"
+}
