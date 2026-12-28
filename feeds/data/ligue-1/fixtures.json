@@ -2,6 +2,102 @@
  "league": "法甲",
  "leagueSlug": "ligue-1",
  "leagueCode": "fra.1",
- "generatedAt": "2026-12-28T05:10:17.564253+08:00",
- "matches": []
+ "generatedAt": "2026-12-28T10:29:24.625040+08:00",
+ "matches": [
+  {
+   "eventId": "401876367",
+   "kickoff": "2027-01-02T16:00Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "布雷斯特",
+    "nameEn": "Brest",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "马赛",
+    "nameEn": "Marseille",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401876363",
+   "kickoff": "2027-01-02T20:00Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "摩纳哥",
+    "nameEn": "Monaco",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "尼斯",
+    "nameEn": "Nice",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401876364",
+   "kickoff": "2027-01-02T20:00Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "洛里昂",
+    "nameEn": "Lorient",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "欧塞尔",
+    "nameEn": "Auxerre",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401876361",
+   "kickoff": "2027-01-02T20:00Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "图卢兹",
+    "nameEn": "Toulouse",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "昂热",
+    "nameEn": "Angers",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401876360",
+   "kickoff": "2027-01-02T20:00Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "特鲁瓦",
+    "nameEn": "Troyes",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "雷恩",
+    "nameEn": "Rennes",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+    "score": null
+   },
+   "detailPath": null
+  }
+ ]
 }

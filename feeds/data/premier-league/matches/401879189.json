@@ -142,13 +142,6 @@
    "teamZh": "切尔西",
    "games": [
     {
-     "date": "2026-11-27T20:00Z",
-     "opponentZh": "诺丁汉森林",
-     "score": "3-2",
-     "result": "负",
-     "home": false
-    },
-    {
      "date": "2026-12-02T19:30Z",
      "opponentZh": "水晶宫",
      "score": "2-1",
@@ -175,6 +168,13 @@
      "score": "2-0",
      "result": "负",
      "home": true
+    },
+    {
+     "date": "2026-12-27T14:00Z",
+     "opponentZh": "考文垂",
+     "score": "3-1",
+     "result": "胜",
+     "home": false
     }
    ]
   }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T05:10:17.564253+08:00"
+ "generatedAt": "2026-12-28T10:29:24.625040+08:00"
 }

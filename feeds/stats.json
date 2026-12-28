@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-28T05:10:17.564253+08:00",
+  "generated_at": "2026-12-28T10:29:24.625040+08:00",
   "sources": {
     "虎扑足球": 35,
     "虎扑国际足球": 49,
-    "懂球帝头条": 15,
-    "懂球帝国际": 14,
-    "懂球帝英超": 13,
-    "懂球帝西甲": 14,
-    "懂球帝意甲": 13,
-    "懂球帝德甲": 13,
+    "懂球帝头条": 14,
+    "懂球帝国际": 10,
+    "懂球帝英超": 5,
+    "懂球帝西甲": 1,
+    "懂球帝意甲": 1,
+    "懂球帝德甲": 10,
     "BBC Sport": 70,
     "Sky Sports": 20,
     "Sky Sports 英超": 20,
     "The Guardian": 63,
-    "ESPN": 19
+    "ESPN": "失败: no element found: line 1, column 0"
   },
-  "raw": 358,
-  "blocked_chinese_football": 8,
-  "after_dedup": 308,
+  "raw": 298,
+  "blocked_chinese_football": 9,
+  "after_dedup": 261,
   "bodies": {
-    "full_chinese": 88,
-    "summary_fallback": 140
+    "full_chinese": 63,
+    "summary_fallback": 164
   },
   "feeds": {
     "全部": 200,
     "英超": 100,
-    "西甲": 34,
-    "意甲": 21,
-    "德甲": 25,
-    "法甲": 4,
-    "欧战": 6,
+    "西甲": 25,
+    "意甲": 17,
+    "德甲": 22,
+    "法甲": 6,
+    "欧战": 8,
     "欧洲杯": 0,
     "世界杯": 14,
-    "转会": 38,
-    "比赛": 100
+    "转会": 39,
+    "比赛": 87
   },
   "data": {
     "英超": {
@@ -42,10 +42,10 @@
       "players": 60,
       "highlightVideos": 3,
       "roundMatches": 10,
-      "matchDetails": 20
+      "matchDetails": 13
     },
     "西甲": {
-      "fixtures": 0,
+      "fixtures": 4,
       "standingsGroups": 1,
       "players": 60,
       "highlightVideos": 8,
@@ -53,10 +53,10 @@
       "matchDetails": 0
     },
     "意甲": {
-      "fixtures": 0,
+      "fixtures": 5,
       "standingsGroups": 1,
       "players": 60,
-      "highlightVideos": 6,
+      "highlightVideos": 5,
       "roundMatches": 10,
       "matchDetails": 0
     },
@@ -69,7 +69,7 @@
       "matchDetails": 0
     },
     "法甲": {
-      "fixtures": 0,
+      "fixtures": 5,
       "standingsGroups": 1,
       "players": 60,
       "highlightVideos": 1,
@@ -111,10 +111,10 @@
   },
   "translation": {
     "mode": "Google + MyMemory",
-    "new": 0,
-    "cache_hits": 296,
+    "new": 90,
+    "cache_hits": 238,
     "kept_original": 1,
     "quota_exhausted": true,
-    "calls": 2
+    "calls": 92
   }
 }

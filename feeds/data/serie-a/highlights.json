@@ -2,7 +2,7 @@
  "league": "意甲",
  "leagueSlug": "serie-a",
  "leagueCode": "ita.1",
- "generatedAt": "2026-12-28T05:10:17.564253+08:00",
+ "generatedAt": "2026-12-28T10:29:24.625040+08:00",
  "channelName": "意甲联赛SerieA（B站官方）",
  "videos": [
   {
@@ -54,16 +54,6 @@
    "publishedAt": "2026-11-24T12:00:00+00:00",
    "url": "https://www.bilibili.com/video/BV13WydzgEXy",
    "embedUrl": "https://player.bilibili.com/player.html?bvid=BV13WydzgEXy&page=1&autoplay=0&danmaku=0&high_quality=1"
-  },
-  {
-   "bvid": "BV16bWi6aEwk",
-   "title": "2026/27赛季第11轮 全场次集锦",
-   "cover": "https://i0.hdslb.com/bfs/archive/df241fb545fb3ecd28a43be525e889c396463f39.jpg",
-   "author": "意甲联赛SerieA",
-   "duration": "5:5",
-   "publishedAt": "2026-11-13T10:06:22+00:00",
-   "url": "https://www.bilibili.com/video/BV16bWi6aEwk",
-   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV16bWi6aEwk&page=1&autoplay=0&danmaku=0&high_quality=1"
   }
  ],
  "round": {

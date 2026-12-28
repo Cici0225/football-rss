@@ -142,13 +142,6 @@
    "teamZh": "阿森纳",
    "games": [
     {
-     "date": "2026-12-02T20:15Z",
-     "opponentZh": "布伦特福德",
-     "score": "1-1",
-     "result": "平",
-     "home": false
-    },
-    {
      "date": "2026-12-06T16:30Z",
      "opponentZh": "热刺",
      "score": "1-1",
@@ -175,6 +168,13 @@
      "score": "3-2",
      "result": "胜",
      "home": true
+    },
+    {
+     "date": "2026-12-27T19:00Z",
+     "opponentZh": "水晶宫",
+     "score": "1-1",
+     "result": "平",
+     "home": false
     }
    ]
   }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T05:10:17.564253+08:00"
+ "generatedAt": "2026-12-28T10:29:24.625040+08:00"
 }
