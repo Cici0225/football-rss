@@ -30,33 +30,33 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Bruno Fernandes",
+     "playerZh": "布鲁诺·费尔南德斯",
      "playerEn": "Bruno Fernandes",
-     "value": "Matches: 15, Goals: 7"
+     "value": "Matches: 16, Goals: 7"
     },
     {
      "label": "Assists",
-     "playerZh": "Bruno Fernandes",
+     "playerZh": "布鲁诺·费尔南德斯",
      "playerEn": "Bruno Fernandes",
-     "value": "Matches: 15, Assists: 4"
+     "value": "Matches: 16, Assists: 5"
     },
     {
      "label": "射门最多",
-     "playerZh": "Bruno Fernandes",
+     "playerZh": "布鲁诺·费尔南德斯",
      "playerEn": "Bruno Fernandes",
-     "value": "55"
+     "value": "58"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Bruno Fernandes",
+     "playerZh": "布鲁诺·费尔南德斯",
      "playerEn": "Bruno Fernandes",
-     "value": "694"
+     "value": "747"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Senne Lammens",
+     "playerZh": "塞内·拉门斯",
      "playerEn": "Senne Lammens",
-     "value": "52"
+     "value": "55"
     }
    ]
   },
@@ -65,31 +65,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Wilson Isidor",
+     "playerZh": "威尔逊·伊西多尔",
      "playerEn": "Wilson Isidor",
      "value": "Matches: 14, Goals: 3"
     },
     {
      "label": "Assists",
-     "playerZh": "Trai Hume",
+     "playerZh": "特莱·休姆",
      "playerEn": "Trai Hume",
      "value": "Matches: 16, Assists: 4"
     },
     {
      "label": "射门最多",
-     "playerZh": "Wilson Isidor",
+     "playerZh": "威尔逊·伊西多尔",
      "playerEn": "Wilson Isidor",
      "value": "20"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Granit Xhaka",
+     "playerZh": "格兰尼特·扎卡",
      "playerEn": "Granit Xhaka",
      "value": "455"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Robin Roefs",
+     "playerZh": "罗宾·罗夫斯",
      "playerEn": "Robin Roefs",
      "value": "43"
     }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

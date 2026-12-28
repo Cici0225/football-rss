@@ -30,33 +30,33 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Jack Rudoni",
+     "playerZh": "杰克·鲁多尼",
      "playerEn": "Jack Rudoni",
      "value": "Matches: 16, Goals: 4"
     },
     {
      "label": "Assists",
-     "playerZh": "Jack Rudoni",
-     "playerEn": "Jack Rudoni",
-     "value": "Matches: 16, Assists: 3"
+     "playerZh": "布兰登·托马斯·阿桑特",
+     "playerEn": "Brandon Thomas-Asante",
+     "value": "Matches: 17, Assists: 3"
     },
     {
      "label": "射门最多",
-     "playerZh": "Brandon Thomas-Asante",
+     "playerZh": "布兰登·托马斯·阿桑特",
      "playerEn": "Brandon Thomas-Asante",
      "value": "28"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Matt Grimes",
+     "playerZh": "马特·格莱姆斯",
      "playerEn": "Matt Grimes",
      "value": "491"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Carl Rushworth",
+     "playerZh": "卡尔·拉什沃斯",
      "playerEn": "Carl Rushworth",
-     "value": "46"
+     "value": "47"
     }
    ]
   },
@@ -65,31 +65,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Keane Lewis-Potter",
+     "playerZh": "基恩·刘易斯·波特",
      "playerEn": "Keane Lewis-Potter",
      "value": "Matches: 17, Goals: 5"
     },
     {
      "label": "Assists",
-     "playerZh": "Jaidon Anthony",
+     "playerZh": "杰登·安东尼",
      "playerEn": "Jaidon Anthony",
      "value": "Matches: 16, Assists: 4"
     },
     {
      "label": "射门最多",
-     "playerZh": "Keane Lewis-Potter",
+     "playerZh": "基恩·刘易斯·波特",
      "playerEn": "Keane Lewis-Potter",
      "value": "32"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Vitaly Janelt",
+     "playerZh": "维塔利·贾内特",
      "playerEn": "Vitaly Janelt",
      "value": "583"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Caoimhín Kelleher",
+     "playerZh": "考伊欣·凯莱赫",
      "playerEn": "Caoimhín Kelleher",
      "value": "56"
     }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

@@ -30,31 +30,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Thierno Barry",
+     "playerZh": "蒂埃诺·巴里",
      "playerEn": "Thierno Barry",
      "value": "Matches: 17, Goals: 7"
     },
     {
      "label": "Assists",
-     "playerZh": "Thierno Barry",
+     "playerZh": "蒂埃诺·巴里",
      "playerEn": "Thierno Barry",
      "value": "Matches: 17, Assists: 2"
     },
     {
      "label": "射门最多",
-     "playerZh": "Thierno Barry",
+     "playerZh": "蒂埃诺·巴里",
      "playerEn": "Thierno Barry",
      "value": "50"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "James Garner",
+     "playerZh": "詹姆斯·加纳",
      "playerEn": "James Garner",
      "value": "684"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Jordan Pickford",
+     "playerZh": "乔丹·皮克福德",
      "playerEn": "Jordan Pickford",
      "value": "48"
     }
@@ -65,31 +65,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Erling Haaland",
+     "playerZh": "埃尔林·哈兰德",
      "playerEn": "Erling Haaland",
      "value": "Matches: 17, Goals: 16"
     },
     {
      "label": "Assists",
-     "playerZh": "Josko Gvardiol",
+     "playerZh": "乔斯科·格瓦尔迪奥尔",
      "playerEn": "Josko Gvardiol",
      "value": "Matches: 17, Assists: 6"
     },
     {
      "label": "射门最多",
-     "playerZh": "Erling Haaland",
+     "playerZh": "埃尔林·哈兰德",
      "playerEn": "Erling Haaland",
      "value": "62"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Rúben Dias",
+     "playerZh": "鲁本·迪亚斯",
      "playerEn": "Rúben Dias",
      "value": "1191"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Gianluigi Donnarumma",
+     "playerZh": "吉安路易吉·多纳鲁马",
      "playerEn": "Gianluigi Donnarumma",
      "value": "43"
     }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

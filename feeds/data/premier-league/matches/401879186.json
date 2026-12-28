@@ -30,31 +30,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "James Maddison",
+     "playerZh": "詹姆斯·麦迪逊",
      "playerEn": "James Maddison",
      "value": "Matches: 12, Goals: 5"
     },
     {
      "label": "Assists",
-     "playerZh": "Mohammed Kudus",
+     "playerZh": "穆罕默德·库杜斯",
      "playerEn": "Mohammed Kudus",
      "value": "Matches: 16, Assists: 4"
     },
     {
      "label": "射门最多",
-     "playerZh": "Dominic Solanke",
+     "playerZh": "多米尼克·索兰克",
      "playerEn": "Dominic Solanke",
      "value": "30"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Jan Paul van Hecke",
+     "playerZh": "扬·保罗·范赫克",
      "playerEn": "Jan Paul van Hecke",
      "value": "1186"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Antonín Kinsky",
+     "playerZh": "安东尼·金斯基",
      "playerEn": "Antonín Kinsky",
      "value": "45"
     }
@@ -65,31 +65,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Pascal Gross",
+     "playerZh": "帕斯卡·格罗斯",
      "playerEn": "Pascal Gross",
      "value": "Matches: 17, Goals: 6"
     },
     {
      "label": "Assists",
-     "playerZh": "Maxim De Cuyper",
+     "playerZh": "马克西姆·德库珀",
      "playerEn": "Maxim De Cuyper",
      "value": "Matches: 17, Assists: 6"
     },
     {
      "label": "射门最多",
-     "playerZh": "Diego Gómez",
+     "playerZh": "迭戈·戈麦斯",
      "playerEn": "Diego Gómez",
      "value": "47"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Luka Vuskovic",
+     "playerZh": "卢卡·武斯科维奇",
      "playerEn": "Luka Vuskovic",
      "value": "967"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Bart Verbruggen",
+     "playerZh": "巴特·维尔布鲁根",
      "playerEn": "Bart Verbruggen",
      "value": "45"
     }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

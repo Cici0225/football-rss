@@ -30,31 +30,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Rodrigo Muniz",
+     "playerZh": "罗德里戈·穆尼兹",
      "playerEn": "Rodrigo Muniz",
      "value": "Matches: 15, Goals: 4"
     },
     {
      "label": "Assists",
-     "playerZh": "Sander Berge",
+     "playerZh": "桑德伯格",
      "playerEn": "Sander Berge",
      "value": "Matches: 17, Assists: 1"
     },
     {
      "label": "射门最多",
-     "playerZh": "Gonzalo García",
+     "playerZh": "贡萨洛·加西亚",
      "playerEn": "Gonzalo García",
      "value": "27"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Calvin Bassey",
+     "playerZh": "卡尔文·贝西",
      "playerEn": "Calvin Bassey",
      "value": "915"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Bernd Leno",
+     "playerZh": "贝恩德·莱诺",
      "playerEn": "Bernd Leno",
      "value": "47"
     }
@@ -65,31 +65,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Kai Havertz",
+     "playerZh": "凯·哈弗茨",
      "playerEn": "Kai Havertz",
-     "value": "Matches: 16, Goals: 6"
+     "value": "Matches: 17, Goals: 7"
     },
     {
      "label": "Assists",
-     "playerZh": "Declan Rice",
+     "playerZh": "德克兰·赖斯",
      "playerEn": "Declan Rice",
-     "value": "Matches: 15, Assists: 6"
+     "value": "Matches: 16, Assists: 6"
     },
     {
      "label": "射门最多",
-     "playerZh": "Noni Madueke",
+     "playerZh": "诺丽玛杜克",
      "playerEn": "Noni Madueke",
-     "value": "29"
+     "value": "30"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Declan Rice",
+     "playerZh": "德克兰·赖斯",
      "playerEn": "Declan Rice",
-     "value": "852"
+     "value": "938"
     },
     {
      "label": "扑救最多",
-     "playerZh": "David Raya",
+     "playerZh": "大卫·拉亚",
      "playerEn": "David Raya",
      "value": "36"
     }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

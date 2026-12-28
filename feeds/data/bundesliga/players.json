@@ -3,11 +3,11 @@
  "leagueSlug": "bundesliga",
  "leagueCode": "ger.1",
  "season": "2026-27 德甲",
- "generatedAt": "2026-12-28T10:29:24.625040+08:00",
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00",
  "goals": [
   {
    "rank": 1,
-   "playerZh": "Patrik Schick",
+   "playerZh": "帕特里克·希克",
    "playerEn": "Patrik Schick",
    "jersey": "14",
    "teamZh": "勒沃库森",
@@ -19,7 +19,7 @@
   },
   {
    "rank": 2,
-   "playerZh": "Niclas Füllkrug",
+   "playerZh": "尼克拉斯·菲尔克鲁格",
    "playerEn": "Niclas Füllkrug",
    "jersey": "10",
    "teamZh": "云达不来梅",
@@ -31,7 +31,7 @@
   },
   {
    "rank": 3,
-   "playerZh": "Phillip Tietz",
+   "playerZh": "菲利普·蒂茨",
    "playerEn": "Phillip Tietz",
    "jersey": "9",
    "teamZh": "美因茨",
@@ -43,7 +43,7 @@
   },
   {
    "rank": 4,
-   "playerZh": "Igor Matanovic",
+   "playerZh": "伊戈尔·马塔诺维奇",
    "playerEn": "Igor Matanovic",
    "jersey": "31",
    "teamZh": "弗赖堡",
@@ -55,7 +55,7 @@
   },
   {
    "rank": 5,
-   "playerZh": "Younes Ebnoutalib",
+   "playerZh": "尤尼斯·埃布努塔利布",
    "playerEn": "Younes Ebnoutalib",
    "jersey": "11",
    "teamZh": "法兰克福",
@@ -67,7 +67,7 @@
   },
   {
    "rank": 6,
-   "playerZh": "Michael Gregoritsch",
+   "playerZh": "迈克尔·格雷戈里奇",
    "playerEn": "Michael Gregoritsch",
    "jersey": "11",
    "teamZh": "奥格斯堡",
@@ -79,7 +79,7 @@
   },
   {
    "rank": 7,
-   "playerZh": "Christopher Nkunku",
+   "playerZh": "克里斯托弗·恩昆库",
    "playerEn": "Christopher Nkunku",
    "jersey": "28",
    "teamZh": "莱比锡红牛",
@@ -91,7 +91,7 @@
   },
   {
    "rank": 8,
-   "playerZh": "Felix Nmecha",
+   "playerZh": "菲利克斯·恩梅查",
    "playerEn": "Felix Nmecha",
    "jersey": "8",
    "teamZh": "多特蒙德",
@@ -103,7 +103,7 @@
   },
   {
    "rank": 9,
-   "playerZh": "Said El Mala",
+   "playerZh": "赛义德·埃尔·马拉",
    "playerEn": "Said El Mala",
    "jersey": "10",
    "teamZh": "科隆",
@@ -115,7 +115,7 @@
   },
   {
    "rank": 10,
-   "playerZh": "Yuito Suzuki",
+   "playerZh": "铃木佑人",
    "playerEn": "Yuito Suzuki",
    "jersey": "14",
    "teamZh": "弗赖堡",
@@ -127,7 +127,7 @@
   },
   {
    "rank": 11,
-   "playerZh": "Michael Olise",
+   "playerZh": "迈克尔·奥利斯",
    "playerEn": "Michael Olise",
    "jersey": "17",
    "teamZh": "拜仁慕尼黑",
@@ -139,7 +139,7 @@
   },
   {
    "rank": 12,
-   "playerZh": "Jonathan Burkardt",
+   "playerZh": "乔纳森·布尔卡特",
    "playerEn": "Jonathan Burkardt",
    "jersey": "9",
    "teamZh": "法兰克福",
@@ -151,7 +151,7 @@
   },
   {
    "rank": 13,
-   "playerZh": "Rômulo",
+   "playerZh": "罗慕洛",
    "playerEn": "Rômulo",
    "jersey": "40",
    "teamZh": "莱比锡红牛",
@@ -163,7 +163,7 @@
   },
   {
    "rank": 14,
-   "playerZh": "Afonso Moreira",
+   "playerZh": "阿方索·莫雷拉",
    "playerEn": "Afonso Moreira",
    "jersey": "9",
    "teamZh": "勒沃库森",
@@ -175,7 +175,7 @@
   },
   {
    "rank": 15,
-   "playerZh": "Antonio Nusa",
+   "playerZh": "安东尼奥·努萨",
    "playerEn": "Antonio Nusa",
    "jersey": "7",
    "teamZh": "莱比锡红牛",
@@ -187,7 +187,7 @@
   },
   {
    "rank": 16,
-   "playerZh": "Adam Daghim",
+   "playerZh": "亚当·达吉姆",
    "playerEn": "Adam Daghim",
    "jersey": "14",
    "teamZh": "霍芬海姆",
@@ -199,7 +199,7 @@
   },
   {
    "rank": 17,
-   "playerZh": "Stefano Marino",
+   "playerZh": "斯特凡诺·马里诺",
    "playerEn": "Stefano Marino",
    "jersey": "30",
    "teamZh": "SC Paderborn 07",
@@ -211,7 +211,7 @@
   },
   {
    "rank": 18,
-   "playerZh": "Ermedin Demirovic",
+   "playerZh": "埃尔梅丁·德米罗维奇",
    "playerEn": "Ermedin Demirovic",
    "jersey": "9",
    "teamZh": "斯图加特",
@@ -223,7 +223,7 @@
   },
   {
    "rank": 19,
-   "playerZh": "Adam Hlozek",
+   "playerZh": "亚当·赫洛泽克",
    "playerEn": "Adam Hlozek",
    "jersey": "10",
    "teamZh": "霍芬海姆",
@@ -235,7 +235,7 @@
   },
   {
    "rank": 20,
-   "playerZh": "Maurice Krattenmacher",
+   "playerZh": "莫里斯·克拉滕马赫",
    "playerEn": "Maurice Krattenmacher",
    "jersey": "7",
    "teamZh": "SV Elversberg",
@@ -247,7 +247,7 @@
   },
   {
    "rank": 21,
-   "playerZh": "Serhou Guirassy",
+   "playerZh": "塞尔胡·吉拉西",
    "playerEn": "Serhou Guirassy",
    "jersey": "9",
    "teamZh": "多特蒙德",
@@ -259,7 +259,7 @@
   },
   {
    "rank": 22,
-   "playerZh": "Francis-Ikechukwu Onyeka",
+   "playerZh": "弗朗西斯·伊克楚库·奥涅卡",
    "playerEn": "Francis-Ikechukwu Onyeka",
    "jersey": "40",
    "teamZh": "SV Elversberg",
@@ -271,7 +271,7 @@
   },
   {
    "rank": 23,
-   "playerZh": "Luis Díaz",
+   "playerZh": "路易斯·迪亚斯",
    "playerEn": "Luis Díaz",
    "jersey": "14",
    "teamZh": "拜仁慕尼黑",
@@ -283,7 +283,7 @@
   },
   {
    "rank": 24,
-   "playerZh": "Maximilian Eggestein",
+   "playerZh": "马克西米利安·埃格斯坦",
    "playerEn": "Maximilian Eggestein",
    "jersey": "8",
    "teamZh": "弗赖堡",
@@ -295,7 +295,7 @@
   },
   {
    "rank": 25,
-   "playerZh": "Fabian Rieder",
+   "playerZh": "法比安·里德尔",
    "playerEn": "Fabian Rieder",
    "jersey": "32",
    "teamZh": "奥格斯堡",
@@ -307,7 +307,7 @@
   },
   {
    "rank": 26,
-   "playerZh": "Wael Mohya",
+   "playerZh": "韦尔·莫希亚",
    "playerEn": "Wael Mohya",
    "jersey": "36",
    "teamZh": "门兴格拉德巴赫",
@@ -319,7 +319,7 @@
   },
   {
    "rank": 27,
-   "playerZh": "Eren Dinkci",
+   "playerZh": "埃伦·丁克奇",
    "playerEn": "Eren Dinkci",
    "jersey": "18",
    "teamZh": "云达不来梅",
@@ -331,7 +331,7 @@
   },
   {
    "rank": 28,
-   "playerZh": "Anthony Caci",
+   "playerZh": "安东尼·卡西",
    "playerEn": "Anthony Caci",
    "jersey": "19",
    "teamZh": "美因茨",
@@ -343,7 +343,7 @@
   },
   {
    "rank": 29,
-   "playerZh": "Marius Bulter",
+   "playerZh": "马吕斯·布尔特",
    "playerEn": "Marius Bulter",
    "jersey": "30",
    "teamZh": "科隆",
@@ -355,7 +355,7 @@
   },
   {
    "rank": 30,
-   "playerZh": "Fábio Silva",
+   "playerZh": "法比奥·席尔瓦",
    "playerEn": "Fábio Silva",
    "jersey": "21",
    "teamZh": "多特蒙德",
@@ -369,7 +369,7 @@
  "assists": [
   {
    "rank": 1,
-   "playerZh": "Antonio Nusa",
+   "playerZh": "安东尼奥·努萨",
    "playerEn": "Antonio Nusa",
    "jersey": "7",
    "teamZh": "莱比锡红牛",
@@ -381,7 +381,7 @@
   },
   {
    "rank": 2,
-   "playerZh": "Harry Kane",
+   "playerZh": "哈里·凯恩",
    "playerEn": "Harry Kane",
    "jersey": "9",
    "teamZh": "拜仁慕尼黑",
@@ -393,7 +393,7 @@
   },
   {
    "rank": 3,
-   "playerZh": "Fabian Rieder",
+   "playerZh": "法比安·里德尔",
    "playerEn": "Fabian Rieder",
    "jersey": "32",
    "teamZh": "奥格斯堡",
@@ -405,7 +405,7 @@
   },
   {
    "rank": 4,
-   "playerZh": "Marco Grüll",
+   "playerZh": "马可·格鲁尔",
    "playerEn": "Marco Grüll",
    "jersey": "17",
    "teamZh": "云达不来梅",
@@ -417,7 +417,7 @@
   },
   {
    "rank": 5,
-   "playerZh": "Ibrahim Maza",
+   "playerZh": "易卜拉欣·马扎",
    "playerEn": "Ibrahim Maza",
    "jersey": "30",
    "teamZh": "勒沃库森",
@@ -429,7 +429,7 @@
   },
   {
    "rank": 6,
-   "playerZh": "Albert Grønbaek",
+   "playerZh": "阿尔伯特·格伦贝克",
    "playerEn": "Albert Grønbaek",
    "jersey": "11",
    "teamZh": "Hamburg SV",
@@ -441,7 +441,7 @@
   },
   {
    "rank": 7,
-   "playerZh": "Brajan Gruda",
+   "playerZh": "布拉詹·格鲁达",
    "playerEn": "Brajan Gruda",
    "jersey": "10",
    "teamZh": "莱比锡红牛",
@@ -453,7 +453,7 @@
   },
   {
    "rank": 8,
-   "playerZh": "Aleix García",
+   "playerZh": "阿莱克斯·加西亚",
    "playerEn": "Aleix García",
    "jersey": "24",
    "teamZh": "勒沃库森",
@@ -465,7 +465,7 @@
   },
   {
    "rank": 9,
-   "playerZh": "Miguel Gutiérrez",
+   "playerZh": "米格尔·古铁雷斯",
    "playerEn": "Miguel Gutiérrez",
    "jersey": "3",
    "teamZh": "勒沃库森",
@@ -477,7 +477,7 @@
   },
   {
    "rank": 10,
-   "playerZh": "Lukas Petkov",
+   "playerZh": "卢卡斯·佩特科夫",
    "playerEn": "Lukas Petkov",
    "jersey": "25",
    "teamZh": "SV Elversberg",
@@ -489,7 +489,7 @@
   },
   {
    "rank": 11,
-   "playerZh": "Sheraldo Becker",
+   "playerZh": "谢拉尔多·贝克尔",
    "playerEn": "Sheraldo Becker",
    "jersey": "23",
    "teamZh": "美因茨",
@@ -501,7 +501,7 @@
   },
   {
    "rank": 12,
-   "playerZh": "Tidiam Gomis",
+   "playerZh": "蒂迪亚姆·戈米斯",
    "playerEn": "Tidiam Gomis",
    "jersey": "27",
    "teamZh": "莱比锡红牛",
@@ -513,7 +513,7 @@
   },
   {
    "rank": 13,
-   "playerZh": "Tom Bischof",
+   "playerZh": "汤姆·比肖夫",
    "playerEn": "Tom Bischof",
    "jersey": "8",
    "teamZh": "拜仁慕尼黑",
@@ -525,7 +525,7 @@
   },
   {
    "rank": 14,
-   "playerZh": "Fisnik Asllani",
+   "playerZh": "菲斯尼克·阿斯拉尼",
    "playerEn": "Fisnik Asllani",
    "jersey": "11",
    "teamZh": "霍芬海姆",
@@ -537,7 +537,7 @@
   },
   {
    "rank": 15,
-   "playerZh": "Derry Scherhant",
+   "playerZh": "德里·谢汉特",
    "playerEn": "Derry Scherhant",
    "jersey": "7",
    "teamZh": "弗赖堡",
@@ -549,7 +549,7 @@
   },
   {
    "rank": 16,
-   "playerZh": "Matthias Ginter",
+   "playerZh": "马蒂亚斯·金特尔",
    "playerEn": "Matthias Ginter",
    "jersey": "28",
    "teamZh": "弗赖堡",
@@ -561,7 +561,7 @@
   },
   {
    "rank": 17,
-   "playerZh": "Nadiem Amiri",
+   "playerZh": "纳迪姆·阿米里",
    "playerEn": "Nadiem Amiri",
    "jersey": "10",
    "teamZh": "美因茨",
@@ -573,7 +573,7 @@
   },
   {
    "rank": 18,
-   "playerZh": "Maximilian Beier",
+   "playerZh": "马克西米利安·贝尔",
    "playerEn": "Maximilian Beier",
    "jersey": "14",
    "teamZh": "多特蒙德",
@@ -585,7 +585,7 @@
   },
   {
    "rank": 19,
-   "playerZh": "Chuki",
+   "playerZh": "中贵",
    "playerEn": "Chuki",
    "jersey": "20",
    "teamZh": "云达不来梅",
@@ -597,7 +597,7 @@
   },
   {
    "rank": 20,
-   "playerZh": "Linton Maina",
+   "playerZh": "林顿·迈纳",
    "playerEn": "Linton Maina",
    "jersey": "37",
    "teamZh": "科隆",
@@ -609,7 +609,7 @@
   },
   {
    "rank": 21,
-   "playerZh": "Anthony Caci",
+   "playerZh": "安东尼·卡西",
    "playerEn": "Anthony Caci",
    "jersey": "19",
    "teamZh": "美因茨",
@@ -621,7 +621,7 @@
   },
   {
    "rank": 22,
-   "playerZh": "Said El Mala",
+   "playerZh": "赛义德·埃尔·马拉",
    "playerEn": "Said El Mala",
    "jersey": "10",
    "teamZh": "科隆",
@@ -633,7 +633,7 @@
   },
   {
    "rank": 23,
-   "playerZh": "Niklas Beste",
+   "playerZh": "尼克拉斯·贝斯特",
    "playerEn": "Niklas Beste",
    "jersey": "19",
    "teamZh": "弗赖堡",
@@ -645,7 +645,7 @@
   },
   {
    "rank": 24,
-   "playerZh": "Joey Veerman",
+   "playerZh": "乔伊·维尔曼",
    "playerEn": "Joey Veerman",
    "jersey": "25",
    "teamZh": "多特蒙德",
@@ -657,7 +657,7 @@
   },
   {
    "rank": 25,
-   "playerZh": "Malik Tillman",
+   "playerZh": "马利克·蒂尔曼",
    "playerEn": "Malik Tillman",
    "jersey": "10",
    "teamZh": "勒沃库森",
@@ -669,7 +669,7 @@
   },
   {
    "rank": 26,
-   "playerZh": "Michael Olise",
+   "playerZh": "迈克尔·奥利斯",
    "playerEn": "Michael Olise",
    "jersey": "17",
    "teamZh": "拜仁慕尼黑",
@@ -681,7 +681,7 @@
   },
   {
    "rank": 27,
-   "playerZh": "Christopher Nkunku",
+   "playerZh": "克里斯托弗·恩昆库",
    "playerEn": "Christopher Nkunku",
    "jersey": "28",
    "teamZh": "莱比锡红牛",
@@ -693,7 +693,7 @@
   },
   {
    "rank": 28,
-   "playerZh": "Vincenzo Grifo",
+   "playerZh": "文森佐·格里福",
    "playerEn": "Vincenzo Grifo",
    "jersey": "32",
    "teamZh": "弗赖堡",
@@ -705,7 +705,7 @@
   },
   {
    "rank": 29,
-   "playerZh": "Borna Sosa",
+   "playerZh": "博尔纳索萨",
    "playerEn": "Borna Sosa",
    "jersey": "3",
    "teamZh": "科隆",
@@ -717,7 +717,7 @@
   },
   {
    "rank": 30,
-   "playerZh": "Can Uzun",
+   "playerZh": "坎乌尊",
    "playerEn": "Can Uzun",
    "jersey": "42",
    "teamZh": "法兰克福",

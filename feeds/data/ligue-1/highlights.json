@@ -2,7 +2,7 @@
  "league": "法甲",
  "leagueSlug": "ligue-1",
  "leagueCode": "fra.1",
- "generatedAt": "2026-12-28T10:29:24.625040+08:00",
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00",
  "channelName": "法国足球甲级联赛（B站官方）",
  "videos": [
   {
@@ -34,14 +34,14 @@
     "goals": [
      {
       "clock": "49'",
-      "scorerZh": "Ismail Diallo",
+      "scorerZh": "伊斯梅尔·迪亚洛",
       "scorerEn": "Ismail Diallo",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "79'",
-      "scorerZh": "Christ Tapé",
+      "scorerZh": "克里斯塔佩",
       "scorerEn": "Christ Tapé",
       "side": "home",
       "kind": "乌龙球"
@@ -63,14 +63,14 @@
     "goals": [
      {
       "clock": "10'",
-      "scorerZh": "Vitinha",
+      "scorerZh": "维蒂尼亚",
       "scorerEn": "Vitinha",
       "side": "home",
       "kind": "点球"
      },
      {
       "clock": "42'",
-      "scorerZh": "Quentin Ndjantou",
+      "scorerZh": "昆汀·恩詹图",
       "scorerEn": "Quentin Ndjantou",
       "side": "home",
       "kind": "进球"
@@ -92,7 +92,7 @@
     "goals": [
      {
       "clock": "45'+1'",
-      "scorerZh": "Amine El Ouazzani",
+      "scorerZh": "阿明·埃尔·瓦扎尼",
       "scorerEn": "Amine El Ouazzani",
       "side": "home",
       "kind": "进球"
@@ -114,7 +114,7 @@
     "goals": [
      {
       "clock": "90'+10'",
-      "scorerZh": "Kandet Diawara",
+      "scorerZh": "坎代·迪亚瓦拉",
       "scorerEn": "Kandet Diawara",
       "side": "away",
       "kind": "点球"
@@ -136,14 +136,14 @@
     "goals": [
      {
       "clock": "18'",
-      "scorerZh": "Josh Maja",
+      "scorerZh": "乔什·马贾",
       "scorerEn": "Josh Maja",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "70'",
-      "scorerZh": "Ismail Bouneb",
+      "scorerZh": "伊斯梅尔·布内卜",
       "scorerEn": "Ismail Bouneb",
       "side": "home",
       "kind": "进球"
@@ -165,21 +165,21 @@
     "goals": [
      {
       "clock": "13'",
-      "scorerZh": "Florian Sotoca",
+      "scorerZh": "弗洛里安·索托卡",
       "scorerEn": "Florian Sotoca",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "53'",
-      "scorerZh": "Samson Baidoo",
+      "scorerZh": "萨姆森·拜杜",
       "scorerEn": "Samson Baidoo",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "64'",
-      "scorerZh": "Jonathan Clauss",
+      "scorerZh": "乔纳森·克劳斯",
       "scorerEn": "Jonathan Clauss",
       "side": "home",
       "kind": "进球"
@@ -201,14 +201,14 @@
     "goals": [
      {
       "clock": "84'",
-      "scorerZh": "Noah Mbamba",
+      "scorerZh": "诺亚·姆班巴",
       "scorerEn": "Noah Mbamba",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "90'",
-      "scorerZh": "Gabin Bernardeau",
+      "scorerZh": "加宾·贝尔纳多",
       "scorerEn": "Gabin Bernardeau",
       "side": "home",
       "kind": "点球"
@@ -230,42 +230,42 @@
     "goals": [
      {
       "clock": "25'",
-      "scorerZh": "Eliezer Mayenda",
+      "scorerZh": "埃利泽·马延达",
       "scorerEn": "Eliezer Mayenda",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "29'",
-      "scorerZh": "Folarin Balogun",
+      "scorerZh": "福拉林·巴洛贡",
       "scorerEn": "Folarin Balogun",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "45'+3'",
-      "scorerZh": "Esteban Lepaul",
+      "scorerZh": "埃斯特万·勒保罗",
       "scorerEn": "Esteban Lepaul",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "67'",
-      "scorerZh": "Folarin Balogun",
+      "scorerZh": "福拉林·巴洛贡",
       "scorerEn": "Folarin Balogun",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "73'",
-      "scorerZh": "Arnaud Nordin",
+      "scorerZh": "阿诺·诺丁",
       "scorerEn": "Arnaud Nordin",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "78'",
-      "scorerZh": "Boulaye Dia",
+      "scorerZh": "布拉耶迪亚",
       "scorerEn": "Boulaye Dia",
       "side": "home",
       "kind": "进球"
@@ -287,21 +287,21 @@
     "goals": [
      {
       "clock": "18'",
-      "scorerZh": "Amine Gouiri",
+      "scorerZh": "阿明·古伊里",
       "scorerEn": "Amine Gouiri",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "27'",
-      "scorerZh": "Zachary Athekame",
+      "scorerZh": "扎卡里·阿泰卡梅",
       "scorerEn": "Zachary Athekame",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "35'",
-      "scorerZh": "Amine Gouiri",
+      "scorerZh": "阿明·古伊里",
       "scorerEn": "Amine Gouiri",
       "side": "away",
       "kind": "点球"

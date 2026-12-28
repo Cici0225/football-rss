@@ -30,33 +30,33 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Jean-Philippe Mateta",
+     "playerZh": "让-菲利普·马塔塔",
      "playerEn": "Jean-Philippe Mateta",
      "value": "Matches: 8, Goals: 5"
     },
     {
      "label": "Assists",
-     "playerZh": "Daichi Kamada",
+     "playerZh": "镰田大地",
      "playerEn": "Daichi Kamada",
-     "value": "Matches: 16, Assists: 3"
+     "value": "Matches: 17, Assists: 4"
     },
     {
      "label": "射门最多",
-     "playerZh": "Yéremy Pino",
+     "playerZh": "耶里米·皮诺",
      "playerEn": "Yéremy Pino",
-     "value": "22"
+     "value": "23"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Chris Richards",
+     "playerZh": "克里斯·理查兹",
      "playerEn": "Chris Richards",
-     "value": "609"
+     "value": "633"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Dean Henderson",
+     "playerZh": "迪恩·亨德森",
      "playerEn": "Dean Henderson",
-     "value": "52"
+     "value": "58"
     }
    ]
   },
@@ -65,31 +65,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Marcus Tavernier",
+     "playerZh": "马库斯·塔维尼尔",
      "playerEn": "Marcus Tavernier",
      "value": "Matches: 17, Goals: 6"
     },
     {
      "label": "Assists",
-     "playerZh": "Evanilson",
+     "playerZh": "埃文尼尔森",
      "playerEn": "Evanilson",
      "value": "Matches: 17, Assists: 5"
     },
     {
      "label": "射门最多",
-     "playerZh": "Rayan",
+     "playerZh": "拉延",
      "playerEn": "Rayan",
      "value": "45"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "António Silva",
+     "playerZh": "安东尼奥·席尔瓦",
      "playerEn": "António Silva",
      "value": "871"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Djordje Petrovic",
+     "playerZh": "乔尔杰·彼得罗维奇",
      "playerEn": "Djordje Petrovic",
      "value": "34"
     }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

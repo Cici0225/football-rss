@@ -69,8 +69,8 @@
    "type": "进球",
    "teamZh": "切尔西",
    "playersZh": [
-    "João Pedro",
-    "Malo Gusto"
+    "若昂·佩德罗",
+    "马洛·古斯托"
    ],
    "playersEn": [
     "João Pedro",
@@ -110,7 +110,7 @@
    "type": "黄牌",
    "teamZh": "切尔西",
    "playersZh": [
-    "Malo Gusto"
+    "马洛·古斯托"
    ],
    "playersEn": [
     "Malo Gusto"
@@ -121,8 +121,8 @@
    "type": "进球",
    "teamZh": "切尔西",
    "playersZh": [
-    "João Pedro",
-    "Cole Palmer"
+    "若昂·佩德罗",
+    "科尔·帕尔默"
    ],
    "playersEn": [
     "João Pedro",
@@ -134,8 +134,8 @@
    "type": "换人",
    "teamZh": "考文垂",
    "playersZh": [
-    "Brandon Thomas-Asante",
-    "Sidiki Cherif"
+    "布兰登·托马斯·阿桑特",
+    "西迪基·谢里夫"
    ],
    "playersEn": [
     "Brandon Thomas-Asante",
@@ -161,8 +161,8 @@
    "type": "进球",
    "teamZh": "切尔西",
    "playersZh": [
-    "João Pedro",
-    "Morgan Rogers"
+    "若昂·佩德罗",
+    "摩根·罗杰斯"
    ],
    "playersEn": [
     "João Pedro",
@@ -202,8 +202,8 @@
    "type": "换人",
    "teamZh": "切尔西",
    "playersZh": [
-    "Danny Welbeck",
-    "João Pedro"
+    "丹尼维尔贝克",
+    "若昂·佩德罗"
    ],
    "playersEn": [
     "Danny Welbeck",
@@ -215,8 +215,8 @@
    "type": "换人",
    "teamZh": "考文垂",
    "playersZh": [
-    "Caleb Yirenkyi",
-    "Victor Torp"
+    "卡莱布·伊伦基",
+    "维克托·托普"
    ],
    "playersEn": [
     "Caleb Yirenkyi",
@@ -228,8 +228,8 @@
    "type": "换人",
    "teamZh": "考文垂",
    "playersZh": [
-    "Jay Da Silva",
-    "Aurèle Amenda"
+    "杰·达席尔瓦",
+    "奥雷勒·阿门达"
    ],
    "playersEn": [
     "Jay Da Silva",
@@ -241,8 +241,8 @@
    "type": "换人",
    "teamZh": "考文垂",
    "playersZh": [
-    "Ephron Mason-Clark",
-    "Yann Gboho"
+    "艾弗伦·梅森·克拉克",
+    "扬·格博霍"
    ],
    "playersEn": [
     "Ephron Mason-Clark",
@@ -254,8 +254,8 @@
    "type": "换人",
    "teamZh": "切尔西",
    "playersZh": [
-    "Wesley Fofana",
-    "Malo Gusto"
+    "韦斯利·福法纳",
+    "马洛·古斯托"
    ],
    "playersEn": [
     "Wesley Fofana",
@@ -267,8 +267,8 @@
    "type": "换人",
    "teamZh": "切尔西",
    "playersZh": [
-    "Romeo Lavia",
-    "Moisés Caicedo"
+    "罗密欧·拉维亚",
+    "莫伊塞斯·凯塞多"
    ],
    "playersEn": [
     "Romeo Lavia",
@@ -280,8 +280,8 @@
    "type": "进球",
    "teamZh": "考文垂",
    "playersZh": [
-    "Ephron Mason-Clark",
-    "Brandon Thomas-Asante"
+    "艾弗伦·梅森·克拉克",
+    "布兰登·托马斯·阿桑特"
    ],
    "playersEn": [
     "Ephron Mason-Clark",
@@ -307,7 +307,7 @@
    "type": "黄牌",
    "teamZh": "切尔西",
    "playersZh": [
-    "Maxence Lacroix"
+    "马克森斯·拉克鲁瓦"
    ],
    "playersEn": [
     "Maxence Lacroix"
@@ -318,7 +318,7 @@
    "type": "黄牌",
    "teamZh": "考文垂",
    "playersZh": [
-    "Gustavo Hamer"
+    "古斯塔沃·哈默"
    ],
    "playersEn": [
     "Gustavo Hamer"
@@ -329,7 +329,7 @@
    "type": "黄牌",
    "teamZh": "切尔西",
    "playersZh": [
-    "Romeo Lavia"
+    "罗密欧·拉维亚"
    ],
    "playersEn": [
     "Romeo Lavia"
@@ -340,8 +340,8 @@
    "type": "换人",
    "teamZh": "切尔西",
    "playersZh": [
-    "Valentín Barco",
-    "Jordan Henderson"
+    "瓦伦丁·巴尔科",
+    "乔丹·亨德森"
    ],
    "playersEn": [
     "Valentín Barco",
@@ -353,8 +353,8 @@
    "type": "换人",
    "teamZh": "切尔西",
    "playersZh": [
-    "Geovany Quenda",
-    "Cole Palmer"
+    "乔万尼·昆达",
+    "科尔·帕尔默"
    ],
    "playersEn": [
     "Geovany Quenda",
@@ -366,7 +366,7 @@
    "type": "黄牌",
    "teamZh": "考文垂",
    "playersZh": [
-    "Caleb Yirenkyi"
+    "卡莱布·伊伦基"
    ],
    "playersEn": [
     "Caleb Yirenkyi"
@@ -556,25 +556,25 @@
    "items": [
     {
      "label": "射门最多",
-     "playerZh": "Aurèle Amenda",
+     "playerZh": "奥雷勒·阿门达",
      "playerEn": "Aurèle Amenda",
      "value": "3"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Gustavo Hamer",
+     "playerZh": "古斯塔沃·哈默",
      "playerEn": "Gustavo Hamer",
      "value": "36"
     },
     {
      "label": "防守贡献最多",
-     "playerZh": "Bobby Thomas",
+     "playerZh": "鲍比·托马斯",
      "playerEn": "Bobby Thomas",
      "value": "13"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Carl Rushworth",
+     "playerZh": "卡尔·拉什沃斯",
      "playerEn": "Carl Rushworth",
      "value": "1"
     }
@@ -585,25 +585,25 @@
    "items": [
     {
      "label": "射门最多",
-     "playerZh": "Pedro Neto",
+     "playerZh": "佩德罗·内托",
      "playerEn": "Pedro Neto",
      "value": "4"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Maxence Lacroix",
+     "playerZh": "马克森斯·拉克鲁瓦",
      "playerEn": "Maxence Lacroix",
      "value": "87"
     },
     {
      "label": "防守贡献最多",
-     "playerZh": "Pep Chavarría",
+     "playerZh": "佩普·查瓦里亚",
      "playerEn": "Pep Chavarría",
      "value": "12"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Emiliano Martínez",
+     "playerZh": "埃米利亚诺·马丁内斯",
      "playerEn": "Emiliano Martínez",
      "value": "4"
     }
@@ -616,7 +616,7 @@
    "formation": "3-4-2-1",
    "players": [
     {
-     "nameZh": "Carl Rushworth",
+     "nameZh": "卡尔·拉什沃斯",
      "nameEn": "Carl Rushworth",
      "jersey": "19",
      "position": "门将",
@@ -639,7 +639,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Bobby Thomas",
+     "nameZh": "鲍比·托马斯",
      "nameEn": "Bobby Thomas",
      "jersey": "4",
      "position": "中后卫",
@@ -662,7 +662,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Ethan Pinnock",
+     "nameZh": "伊森·平诺克",
      "nameEn": "Ethan Pinnock",
      "jersey": "2",
      "position": "左中卫",
@@ -685,14 +685,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Aurèle Amenda",
+     "nameZh": "奥雷勒·阿门达",
      "nameEn": "Aurèle Amenda",
      "jersey": "24",
      "position": "右中卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Jay Da Silva",
+     "subForZh": "杰·达席尔瓦",
      "goals": 0,
      "assists": 0,
      "shots": 3,
@@ -708,7 +708,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Gustavo Hamer",
+     "nameZh": "古斯塔沃·哈默",
      "nameEn": "Gustavo Hamer",
      "jersey": "38",
      "position": "左中前卫",
@@ -731,14 +731,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Victor Torp",
+     "nameZh": "维克托·托普",
      "nameEn": "Victor Torp",
      "jersey": "29",
      "position": "右中前卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Caleb Yirenkyi",
+     "subForZh": "卡莱布·伊伦基",
      "goals": 0,
      "assists": 0,
      "shots": 3,
@@ -754,7 +754,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Stephen Mfuni",
+     "nameZh": "史蒂芬·姆富尼",
      "nameEn": "Stephen Mfuni",
      "jersey": "12",
      "position": "左前卫",
@@ -777,7 +777,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Milan van Ewijk",
+     "nameZh": "米兰·范·埃韦克",
      "nameEn": "Milan van Ewijk",
      "jersey": "27",
      "position": "右前卫",
@@ -800,14 +800,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Sidiki Cherif",
+     "nameZh": "西迪基·谢里夫",
      "nameEn": "Sidiki Cherif",
      "jersey": "49",
      "position": "前锋",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Brandon Thomas-Asante",
+     "subForZh": "布兰登·托马斯·阿桑特",
      "goals": 0,
      "assists": 0,
      "shots": 0,
@@ -823,14 +823,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Yann Gboho",
+     "nameZh": "扬·格博霍",
      "nameEn": "Yann Gboho",
      "jersey": "34",
      "position": "中锋",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Ephron Mason-Clark",
+     "subForZh": "艾弗伦·梅森·克拉克",
      "goals": 0,
      "assists": 0,
      "shots": 1,
@@ -846,7 +846,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Tatsuhiro Sakamoto",
+     "nameZh": "坂本龙宏",
      "nameEn": "Tatsuhiro Sakamoto",
      "jersey": "7",
      "position": "中锋",
@@ -869,7 +869,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Brandon Thomas-Asante",
+     "nameZh": "布兰登·托马斯·阿桑特",
      "nameEn": "Brandon Thomas-Asante",
      "jersey": "23",
      "position": "",
@@ -892,7 +892,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Jack Rudoni",
+     "nameZh": "杰克·鲁多尼",
      "nameEn": "Jack Rudoni",
      "jersey": "5",
      "position": "",
@@ -915,7 +915,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Joel Latibeaudiere",
+     "nameZh": "乔尔·拉蒂博迪埃",
      "nameEn": "Joel Latibeaudiere",
      "jersey": "22",
      "position": "",
@@ -938,7 +938,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Frank Onyeka",
+     "nameZh": "弗兰克·奥涅卡",
      "nameEn": "Frank Onyeka",
      "jersey": "16",
      "position": "",
@@ -961,7 +961,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Matt Grimes",
+     "nameZh": "马特·格莱姆斯",
      "nameEn": "Matt Grimes",
      "jersey": "6",
      "position": "",
@@ -984,7 +984,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Daniel Bentley",
+     "nameZh": "丹尼尔·本特利",
      "nameEn": "Daniel Bentley",
      "jersey": "25",
      "position": "",
@@ -1007,7 +1007,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Ephron Mason-Clark",
+     "nameZh": "艾弗伦·梅森·克拉克",
      "nameEn": "Ephron Mason-Clark",
      "jersey": "10",
      "position": "",
@@ -1030,7 +1030,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Jay Da Silva",
+     "nameZh": "杰·达席尔瓦",
      "nameEn": "Jay Da Silva",
      "jersey": "3",
      "position": "",
@@ -1053,7 +1053,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Caleb Yirenkyi",
+     "nameZh": "卡莱布·伊伦基",
      "nameEn": "Caleb Yirenkyi",
      "jersey": "8",
      "position": "",
@@ -1082,7 +1082,7 @@
    "formation": "4-2-3-1",
    "players": [
     {
-     "nameZh": "Emiliano Martínez",
+     "nameZh": "埃米利亚诺·马丁内斯",
      "nameEn": "Emiliano Martínez",
      "jersey": "1",
      "position": "门将",
@@ -1105,7 +1105,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Maxence Lacroix",
+     "nameZh": "马克森斯·拉克鲁瓦",
      "nameEn": "Maxence Lacroix",
      "jersey": "5",
      "position": "左中卫",
@@ -1128,7 +1128,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Josh Acheampong",
+     "nameZh": "乔什·阿奇姆蓬",
      "nameEn": "Josh Acheampong",
      "jersey": "34",
      "position": "右中卫",
@@ -1151,7 +1151,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Pep Chavarría",
+     "nameZh": "佩普·查瓦里亚",
      "nameEn": "Pep Chavarría",
      "jersey": "29",
      "position": "左后卫",
@@ -1174,14 +1174,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Malo Gusto",
+     "nameZh": "马洛·古斯托",
      "nameEn": "Malo Gusto",
      "jersey": "27",
      "position": "右后卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Wesley Fofana",
+     "subForZh": "韦斯利·福法纳",
      "goals": 0,
      "assists": 1,
      "shots": 0,
@@ -1197,7 +1197,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Morgan Rogers",
+     "nameZh": "摩根·罗杰斯",
      "nameEn": "Morgan Rogers",
      "jersey": "17",
      "position": "前腰",
@@ -1220,14 +1220,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Moisés Caicedo",
+     "nameZh": "莫伊塞斯·凯塞多",
      "nameEn": "Moisés Caicedo",
      "jersey": "25",
      "position": "左前卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Romeo Lavia",
+     "subForZh": "罗密欧·拉维亚",
      "goals": 0,
      "assists": 0,
      "shots": 0,
@@ -1243,14 +1243,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Jordan Henderson",
+     "nameZh": "乔丹·亨德森",
      "nameEn": "Jordan Henderson",
      "jersey": "14",
      "position": "右前卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Valentín Barco",
+     "subForZh": "瓦伦丁·巴尔科",
      "goals": 0,
      "assists": 0,
      "shots": 0,
@@ -1266,14 +1266,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "João Pedro",
+     "nameZh": "若昂·佩德罗",
      "nameEn": "João Pedro",
      "jersey": "9",
      "position": "前锋",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Danny Welbeck",
+     "subForZh": "丹尼维尔贝克",
      "goals": 3,
      "assists": 0,
      "shots": 4,
@@ -1289,7 +1289,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Pedro Neto",
+     "nameZh": "佩德罗·内托",
      "nameEn": "Pedro Neto",
      "jersey": "7",
      "position": "左前腰",
@@ -1312,14 +1312,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Cole Palmer",
+     "nameZh": "科尔·帕尔默",
      "nameEn": "Cole Palmer",
      "jersey": "10",
      "position": "右前腰",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Geovany Quenda",
+     "subForZh": "乔万尼·昆达",
      "goals": 0,
      "assists": 1,
      "shots": 3,
@@ -1335,7 +1335,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Geovany Quenda",
+     "nameZh": "乔万尼·昆达",
      "nameEn": "Geovany Quenda",
      "jersey": "23",
      "position": "",
@@ -1358,7 +1358,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Danny Welbeck",
+     "nameZh": "丹尼维尔贝克",
      "nameEn": "Danny Welbeck",
      "jersey": "18",
      "position": "",
@@ -1381,7 +1381,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Estêvão",
+     "nameZh": "埃斯特旺",
      "nameEn": "Estêvão",
      "jersey": "41",
      "position": "",
@@ -1404,7 +1404,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Jamie Gittens",
+     "nameZh": "杰米·吉滕斯",
      "nameEn": "Jamie Gittens",
      "jersey": "11",
      "position": "",
@@ -1427,7 +1427,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Valentín Barco",
+     "nameZh": "瓦伦丁·巴尔科",
      "nameEn": "Valentín Barco",
      "jersey": "4",
      "position": "",
@@ -1450,7 +1450,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Romeo Lavia",
+     "nameZh": "罗密欧·拉维亚",
      "nameEn": "Romeo Lavia",
      "jersey": "45",
      "position": "",
@@ -1473,7 +1473,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Reggie Watson",
+     "nameZh": "雷吉·沃森",
      "nameEn": "Reggie Watson",
      "jersey": "31",
      "position": "",
@@ -1496,7 +1496,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Mike Penders",
+     "nameZh": "迈克·彭德斯",
      "nameEn": "Mike Penders",
      "jersey": "39",
      "position": "",
@@ -1519,7 +1519,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Wesley Fofana",
+     "nameZh": "韦斯利·福法纳",
      "nameEn": "Wesley Fofana",
      "jersey": "3",
      "position": "",
@@ -2084,5 +2084,5 @@
    "text": "Match ends, Coventry City 1, Chelsea 3."
   }
  ],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

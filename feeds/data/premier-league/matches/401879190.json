@@ -30,31 +30,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Oliver McBurnie",
+     "playerZh": "奥利弗·麦克伯尼",
      "playerEn": "Oliver McBurnie",
      "value": "Matches: 14, Goals: 7"
     },
     {
      "label": "Assists",
-     "playerZh": "Mohamed Belloumi",
+     "playerZh": "穆罕默德·贝鲁米",
      "playerEn": "Mohamed Belloumi",
      "value": "Matches: 16, Assists: 3"
     },
     {
      "label": "射门最多",
-     "playerZh": "Mohamed Belloumi",
+     "playerZh": "穆罕默德·贝鲁米",
      "playerEn": "Mohamed Belloumi",
      "value": "40"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Semi Ajayi",
+     "playerZh": "塞米阿贾伊",
      "playerEn": "Semi Ajayi",
      "value": "322"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Konstantinos Tzolakis",
+     "playerZh": "康斯坦丁诺斯·佐拉基斯",
      "playerEn": "Konstantinos Tzolakis",
      "value": "74"
     }
@@ -65,31 +65,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Dominic Calvert-Lewin",
+     "playerZh": "多米尼克·卡尔弗特-勒温",
      "playerEn": "Dominic Calvert-Lewin",
      "value": "Matches: 17, Goals: 9"
     },
     {
      "label": "Assists",
-     "playerZh": "Tarik Muharemovic",
+     "playerZh": "塔里克·穆哈雷莫维奇",
      "playerEn": "Tarik Muharemovic",
      "value": "Matches: 17, Assists: 2"
     },
     {
      "label": "射门最多",
-     "playerZh": "Dominic Calvert-Lewin",
+     "playerZh": "多米尼克·卡尔弗特-勒温",
      "playerEn": "Dominic Calvert-Lewin",
      "value": "39"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Tarik Muharemovic",
+     "playerZh": "塔里克·穆哈雷莫维奇",
      "playerEn": "Tarik Muharemovic",
      "value": "909"
     },
     {
      "label": "扑救最多",
-     "playerZh": "James Trafford",
+     "playerZh": "詹姆斯·特拉福德",
      "playerEn": "James Trafford",
      "value": "56"
     }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

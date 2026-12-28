@@ -41,7 +41,7 @@
    "type": "黄牌",
    "teamZh": "曼联",
    "playersZh": [
-    "Bruno Fernandes"
+    "布鲁诺·费尔南德斯"
    ],
    "playersEn": [
     "Bruno Fernandes"
@@ -59,8 +59,8 @@
    "type": "换人",
    "teamZh": "诺丁汉森林",
    "playersZh": [
-    "Neco Williams",
-    "Daniel Muñoz"
+    "内科·威廉姆斯",
+    "丹尼尔·穆尼奥斯"
    ],
    "playersEn": [
     "Neco Williams",
@@ -79,7 +79,7 @@
    "type": "进球",
    "teamZh": "曼联",
    "playersZh": [
-    "Youri Tielemans"
+    "尤里·蒂勒曼斯"
    ],
    "playersEn": [
     "Youri Tielemans"
@@ -90,7 +90,7 @@
    "type": "黄牌",
    "teamZh": "诺丁汉森林",
    "playersZh": [
-    "Liam Delap"
+    "利亚姆·德拉普"
    ],
    "playersEn": [
     "Liam Delap"
@@ -101,8 +101,8 @@
    "type": "进球",
    "teamZh": "曼联",
    "playersZh": [
-    "Marcus Rashford",
-    "Bruno Fernandes"
+    "马库斯·拉什福德",
+    "布鲁诺·费尔南德斯"
    ],
    "playersEn": [
     "Marcus Rashford",
@@ -114,7 +114,7 @@
    "type": "黄牌",
    "teamZh": "曼联",
    "playersZh": [
-    "Harry Maguire"
+    "哈里·马奎尔"
    ],
    "playersEn": [
     "Harry Maguire"
@@ -125,7 +125,7 @@
    "type": "黄牌",
    "teamZh": "诺丁汉森林",
    "playersZh": [
-    "Ousmane Diomande"
+    "奥斯曼·迪奥曼德"
    ],
    "playersEn": [
     "Ousmane Diomande"
@@ -136,8 +136,8 @@
    "type": "换人",
    "teamZh": "诺丁汉森林",
    "playersZh": [
-    "Igor Jesus",
-    "Dan Ndoye"
+    "伊戈尔·热苏斯",
+    "丹·恩多耶"
    ],
    "playersEn": [
     "Igor Jesus",
@@ -149,8 +149,8 @@
    "type": "换人",
    "teamZh": "诺丁汉森林",
    "playersZh": [
-    "James McAtee",
-    "Xaver Schlager"
+    "詹姆斯·麦卡蒂",
+    "克萨维尔·施拉格"
    ],
    "playersEn": [
     "James McAtee",
@@ -162,8 +162,8 @@
    "type": "换人",
    "teamZh": "诺丁汉森林",
    "playersZh": [
-    "Nikola Milenkovic",
-    "Jair Cunha"
+    "尼古拉·米伦科维奇",
+    "贾尔库尼亚"
    ],
    "playersEn": [
     "Nikola Milenkovic",
@@ -175,8 +175,8 @@
    "type": "换人",
    "teamZh": "曼联",
    "playersZh": [
-    "Diogo Dalot",
-    "Patrick Dorgu"
+    "迪奥戈·达洛特",
+    "帕特里克·多古"
    ],
    "playersEn": [
     "Diogo Dalot",
@@ -188,8 +188,8 @@
    "type": "换人",
    "teamZh": "曼联",
    "playersZh": [
-    "Ayden Heaven",
-    "Noussair Mazraoui"
+    "艾登天堂",
+    "努赛尔·马兹拉维"
    ],
    "playersEn": [
     "Ayden Heaven",
@@ -201,8 +201,8 @@
    "type": "换人",
    "teamZh": "曼联",
    "playersZh": [
-    "Andrey Santos",
-    "Bryan Mbeumo"
+    "安德烈·桑托斯",
+    "布莱恩·姆博莫"
    ],
    "playersEn": [
     "Andrey Santos",
@@ -214,8 +214,8 @@
    "type": "换人",
    "teamZh": "曼联",
    "playersZh": [
-    "Shea Lacey",
-    "Marcus Rashford"
+    "谢伊·莱西",
+    "马库斯·拉什福德"
    ],
    "playersEn": [
     "Shea Lacey",
@@ -227,8 +227,8 @@
    "type": "换人",
    "teamZh": "曼联",
    "playersZh": [
-    "Joshua Zirkzee",
-    "Youri Tielemans"
+    "约书亚·齐克泽",
+    "尤里·蒂勒曼斯"
    ],
    "playersEn": [
     "Joshua Zirkzee",
@@ -419,25 +419,25 @@
    "items": [
     {
      "label": "射门最多",
-     "playerZh": "Mason Mount",
+     "playerZh": "梅森山",
      "playerEn": "Mason Mount",
      "value": "3"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Kobbie Mainoo",
+     "playerZh": "科比·麦努",
      "playerEn": "Kobbie Mainoo",
      "value": "59"
     },
     {
      "label": "防守贡献最多",
-     "playerZh": "Kobbie Mainoo",
+     "playerZh": "科比·麦努",
      "playerEn": "Kobbie Mainoo",
      "value": "10"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Senne Lammens",
+     "playerZh": "塞内·拉门斯",
      "playerEn": "Senne Lammens",
      "value": "3"
     }
@@ -448,25 +448,25 @@
    "items": [
     {
      "label": "射门最多",
-     "playerZh": "Morgan Gibbs-White",
+     "playerZh": "摩根·吉布斯·怀特",
      "playerEn": "Morgan Gibbs-White",
      "value": "5"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Murillo",
+     "playerZh": "穆里略",
      "playerEn": "Murillo",
      "value": "55"
     },
     {
      "label": "防守贡献最多",
-     "playerZh": "Ousmane Diomande",
+     "playerZh": "奥斯曼·迪奥曼德",
      "playerEn": "Ousmane Diomande",
      "value": "16"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Matz Sels",
+     "playerZh": "马茨·塞尔斯",
      "playerEn": "Matz Sels",
      "value": "2"
     }
@@ -479,7 +479,7 @@
    "formation": "4-2-3-1",
    "players": [
     {
-     "nameZh": "Senne Lammens",
+     "nameZh": "塞内·拉门斯",
      "nameEn": "Senne Lammens",
      "jersey": "1",
      "position": "门将",
@@ -502,7 +502,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Luke Shaw",
+     "nameZh": "卢克·肖",
      "nameEn": "Luke Shaw",
      "jersey": "23",
      "position": "左中卫",
@@ -525,7 +525,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Harry Maguire",
+     "nameZh": "哈里·马奎尔",
      "nameEn": "Harry Maguire",
      "jersey": "5",
      "position": "右中卫",
@@ -548,14 +548,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Patrick Dorgu",
+     "nameZh": "帕特里克·多古",
      "nameEn": "Patrick Dorgu",
      "jersey": "13",
      "position": "左后卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Diogo Dalot",
+     "subForZh": "迪奥戈·达洛特",
      "goals": 0,
      "assists": 0,
      "shots": 0,
@@ -571,14 +571,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Noussair Mazraoui",
+     "nameZh": "努赛尔·马兹拉维",
      "nameEn": "Noussair Mazraoui",
      "jersey": "3",
      "position": "右后卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Ayden Heaven",
+     "subForZh": "艾登天堂",
      "goals": 0,
      "assists": 0,
      "shots": 2,
@@ -594,7 +594,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Bruno Fernandes",
+     "nameZh": "布鲁诺·费尔南德斯",
      "nameEn": "Bruno Fernandes",
      "jersey": "8",
      "position": "前腰",
@@ -617,7 +617,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Kobbie Mainoo",
+     "nameZh": "科比·麦努",
      "nameEn": "Kobbie Mainoo",
      "jersey": "37",
      "position": "左前卫",
@@ -640,14 +640,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Youri Tielemans",
+     "nameZh": "尤里·蒂勒曼斯",
      "nameEn": "Youri Tielemans",
      "jersey": "18",
      "position": "右前卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Joshua Zirkzee",
+     "subForZh": "约书亚·齐克泽",
      "goals": 1,
      "assists": 0,
      "shots": 2,
@@ -663,14 +663,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Marcus Rashford",
+     "nameZh": "马库斯·拉什福德",
      "nameEn": "Marcus Rashford",
      "jersey": "9",
      "position": "前锋",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Shea Lacey",
+     "subForZh": "谢伊·莱西",
      "goals": 1,
      "assists": 0,
      "shots": 2,
@@ -686,7 +686,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Mason Mount",
+     "nameZh": "梅森山",
      "nameEn": "Mason Mount",
      "jersey": "7",
      "position": "左前腰",
@@ -709,14 +709,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Bryan Mbeumo",
+     "nameZh": "布莱恩·姆博莫",
      "nameEn": "Bryan Mbeumo",
      "jersey": "19",
      "position": "右前腰",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Andrey Santos",
+     "subForZh": "安德烈·桑托斯",
      "goals": 0,
      "assists": 0,
      "shots": 0,
@@ -732,7 +732,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Ayden Heaven",
+     "nameZh": "艾登天堂",
      "nameEn": "Ayden Heaven",
      "jersey": "26",
      "position": "",
@@ -755,7 +755,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Joshua Zirkzee",
+     "nameZh": "约书亚·齐克泽",
      "nameEn": "Joshua Zirkzee",
      "jersey": "11",
      "position": "",
@@ -778,7 +778,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Shea Lacey",
+     "nameZh": "谢伊·莱西",
      "nameEn": "Shea Lacey",
      "jersey": "31",
      "position": "",
@@ -801,7 +801,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Reece Munro",
+     "nameZh": "里斯·蒙罗",
      "nameEn": "Reece Munro",
      "jersey": "55",
      "position": "",
@@ -824,7 +824,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Tyler Fletcher",
+     "nameZh": "泰勒·弗莱彻",
      "nameEn": "Tyler Fletcher",
      "jersey": "39",
      "position": "",
@@ -847,7 +847,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Andrey Santos",
+     "nameZh": "安德烈·桑托斯",
      "nameEn": "Andrey Santos",
      "jersey": "17",
      "position": "",
@@ -870,7 +870,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Amad Diallo",
+     "nameZh": "阿马德·迪亚洛",
      "nameEn": "Amad Diallo",
      "jersey": "16",
      "position": "",
@@ -893,7 +893,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Diogo Dalot",
+     "nameZh": "迪奥戈·达洛特",
      "nameEn": "Diogo Dalot",
      "jersey": "2",
      "position": "",
@@ -916,7 +916,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Karl Darlow",
+     "nameZh": "卡尔·达洛",
      "nameEn": "Karl Darlow",
      "jersey": "12",
      "position": "",
@@ -945,7 +945,7 @@
    "formation": "3-4-2-1",
    "players": [
     {
-     "nameZh": "Matz Sels",
+     "nameZh": "马茨·塞尔斯",
      "nameEn": "Matz Sels",
      "jersey": "26",
      "position": "门将",
@@ -968,7 +968,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Ousmane Diomande",
+     "nameZh": "奥斯曼·迪奥曼德",
      "nameEn": "Ousmane Diomande",
      "jersey": "2",
      "position": "中后卫",
@@ -991,7 +991,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Murillo",
+     "nameZh": "穆里略",
      "nameEn": "Murillo",
      "jersey": "5",
      "position": "左中卫",
@@ -1014,14 +1014,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Jair Cunha",
+     "nameZh": "贾尔库尼亚",
      "nameEn": "Jair Cunha",
      "jersey": "23",
      "position": "右中卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Nikola Milenkovic",
+     "subForZh": "尼古拉·米伦科维奇",
      "goals": 0,
      "assists": 0,
      "shots": 0,
@@ -1037,14 +1037,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Xaver Schlager",
+     "nameZh": "克萨维尔·施拉格",
      "nameEn": "Xaver Schlager",
      "jersey": "21",
      "position": "左中前卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "James McAtee",
+     "subForZh": "詹姆斯·麦卡蒂",
      "goals": 0,
      "assists": 0,
      "shots": 0,
@@ -1060,7 +1060,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Ibrahim Sangaré",
+     "nameZh": "易卜拉欣·桑加雷",
      "nameEn": "Ibrahim Sangaré",
      "jersey": "6",
      "position": "右中前卫",
@@ -1083,7 +1083,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Luca Netz",
+     "nameZh": "卢卡·内茨",
      "nameEn": "Luca Netz",
      "jersey": "25",
      "position": "左前卫",
@@ -1106,14 +1106,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Daniel Muñoz",
+     "nameZh": "丹尼尔·穆尼奥斯",
      "nameEn": "Daniel Muñoz",
      "jersey": "27",
      "position": "右前卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Neco Williams",
+     "subForZh": "内科·威廉姆斯",
      "goals": 0,
      "assists": 0,
      "shots": 0,
@@ -1129,7 +1129,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Liam Delap",
+     "nameZh": "利亚姆·德拉普",
      "nameEn": "Liam Delap",
      "jersey": "19",
      "position": "前锋",
@@ -1152,7 +1152,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Morgan Gibbs-White",
+     "nameZh": "摩根·吉布斯·怀特",
      "nameEn": "Morgan Gibbs-White",
      "jersey": "10",
      "position": "中锋",
@@ -1175,14 +1175,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Dan Ndoye",
+     "nameZh": "丹·恩多耶",
      "nameEn": "Dan Ndoye",
      "jersey": "14",
      "position": "中锋",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Igor Jesus",
+     "subForZh": "伊戈尔·热苏斯",
      "goals": 0,
      "assists": 0,
      "shots": 1,
@@ -1198,7 +1198,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Nikola Milenkovic",
+     "nameZh": "尼古拉·米伦科维奇",
      "nameEn": "Nikola Milenkovic",
      "jersey": "31",
      "position": "",
@@ -1221,7 +1221,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "James McAtee",
+     "nameZh": "詹姆斯·麦卡蒂",
      "nameEn": "James McAtee",
      "jersey": "24",
      "position": "",
@@ -1244,7 +1244,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "John Victor",
+     "nameZh": "约翰·维克多",
      "nameEn": "John Victor",
      "jersey": "12",
      "position": "",
@@ -1267,7 +1267,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Neco Williams",
+     "nameZh": "内科·威廉姆斯",
      "nameEn": "Neco Williams",
      "jersey": "3",
      "position": "",
@@ -1290,7 +1290,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Callum Hudson-Odoi",
+     "nameZh": "卡勒姆·哈德森-奥多伊",
      "nameEn": "Callum Hudson-Odoi",
      "jersey": "7",
      "position": "",
@@ -1313,7 +1313,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Arnaud Kalimuendo",
+     "nameZh": "阿诺·卡里穆恩多",
      "nameEn": "Arnaud Kalimuendo",
      "jersey": "15",
      "position": "",
@@ -1336,7 +1336,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Ryan Yates",
+     "nameZh": "瑞安·耶茨",
      "nameEn": "Ryan Yates",
      "jersey": "22",
      "position": "",
@@ -1359,7 +1359,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Igor Jesus",
+     "nameZh": "伊戈尔·热苏斯",
      "nameEn": "Igor Jesus",
      "jersey": "11",
      "position": "",
@@ -1382,7 +1382,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Ola Aina",
+     "nameZh": "奥拉·艾纳",
      "nameEn": "Ola Aina",
      "jersey": "34",
      "position": "",
@@ -1964,5 +1964,5 @@
    "text": "Match ends, Manchester United 2, Nottingham Forest 0."
   }
  ],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

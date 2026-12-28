@@ -41,7 +41,7 @@
    "type": "黄牌",
    "teamZh": "水晶宫",
    "playersZh": [
-    "Chris Richards"
+    "克里斯·理查兹"
    ],
    "playersEn": [
     "Chris Richards"
@@ -66,7 +66,7 @@
    "type": "黄牌",
    "teamZh": "水晶宫",
    "playersZh": [
-    "Darío Osorio"
+    "达里奥·奥索里奥"
    ],
    "playersEn": [
     "Darío Osorio"
@@ -77,7 +77,7 @@
    "type": "黄牌",
    "teamZh": "阿森纳",
    "playersZh": [
-    "Ben White"
+    "本·怀特"
    ],
    "playersEn": [
     "Ben White"
@@ -88,7 +88,7 @@
    "type": "黄牌",
    "teamZh": "阿森纳",
    "playersZh": [
-    "Riccardo Calafiori"
+    "里卡多·卡拉菲奥里"
    ],
    "playersEn": [
     "Riccardo Calafiori"
@@ -99,7 +99,7 @@
    "type": "黄牌",
    "teamZh": "阿森纳",
    "playersZh": [
-    "Max Dowman"
+    "马克斯·道曼"
    ],
    "playersEn": [
     "Max Dowman"
@@ -110,8 +110,8 @@
    "type": "换人",
    "teamZh": "阿森纳",
    "playersZh": [
-    "Jurriën Timber",
-    "Ben White"
+    "朱里恩木材公司",
+    "本·怀特"
    ],
    "playersEn": [
     "Jurriën Timber",
@@ -123,8 +123,8 @@
    "type": "换人",
    "teamZh": "阿森纳",
    "playersZh": [
-    "Piero Hincapié",
-    "Riccardo Calafiori"
+    "皮耶罗·欣卡皮耶",
+    "里卡多·卡拉菲奥里"
    ],
    "playersEn": [
     "Piero Hincapié",
@@ -136,8 +136,8 @@
    "type": "换人",
    "teamZh": "阿森纳",
    "playersZh": [
-    "Noni Madueke",
-    "Max Dowman"
+    "诺丽玛杜克",
+    "马克斯·道曼"
    ],
    "playersEn": [
     "Noni Madueke",
@@ -149,8 +149,8 @@
    "type": "换人",
    "teamZh": "水晶宫",
    "playersZh": [
-    "Jørgen Strand Larsen",
-    "Eddie Nketiah"
+    "约尔根·斯特兰德·拉森",
+    "埃迪·恩凯蒂亚"
    ],
    "playersEn": [
     "Jørgen Strand Larsen",
@@ -162,8 +162,8 @@
    "type": "换人",
    "teamZh": "阿森纳",
    "playersZh": [
-    "Eberechi Eze",
-    "Christos Tzolis"
+    "埃贝雷奇·埃兹",
+    "克里斯托·佐利斯"
    ],
    "playersEn": [
     "Eberechi Eze",
@@ -175,8 +175,8 @@
    "type": "进球",
    "teamZh": "阿森纳",
    "playersZh": [
-    "Kai Havertz",
-    "Martin Ødegaard"
+    "凯·哈弗茨",
+    "马丁·厄德高"
    ],
    "playersEn": [
     "Kai Havertz",
@@ -202,8 +202,8 @@
    "type": "Goal - Header",
    "teamZh": "水晶宫",
    "playersZh": [
-    "Axel Disasi",
-    "Daichi Kamada"
+    "阿克塞尔·迪萨西",
+    "镰田大地"
    ],
    "playersEn": [
     "Axel Disasi",
@@ -215,8 +215,8 @@
    "type": "换人",
    "teamZh": "阿森纳",
    "playersZh": [
-    "Viktor Gyökeres",
-    "Kai Havertz"
+    "维克托·吉克雷斯",
+    "凯·哈弗茨"
    ],
    "playersEn": [
     "Viktor Gyökeres",
@@ -228,8 +228,8 @@
    "type": "换人",
    "teamZh": "水晶宫",
    "playersZh": [
-    "Zavier Gozo",
-    "Darío Osorio"
+    "扎维尔·戈佐",
+    "达里奥·奥索里奥"
    ],
    "playersEn": [
     "Zavier Gozo",
@@ -241,8 +241,8 @@
    "type": "换人",
    "teamZh": "水晶宫",
    "playersZh": [
-    "Jefferson Lerma",
-    "Jaydee Canvot"
+    "杰斐逊·勒玛",
+    "杰迪·坎沃特"
    ],
    "playersEn": [
     "Jefferson Lerma",
@@ -254,8 +254,8 @@
    "type": "换人",
    "teamZh": "水晶宫",
    "playersZh": [
-    "Evann Guessand",
-    "Yéremy Pino"
+    "埃文·盖桑",
+    "耶里米·皮诺"
    ],
    "playersEn": [
     "Evann Guessand",
@@ -446,25 +446,25 @@
    "items": [
     {
      "label": "射门最多",
-     "playerZh": "Eddie Nketiah",
+     "playerZh": "埃迪·恩凯蒂亚",
      "playerEn": "Eddie Nketiah",
      "value": "2"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Daichi Kamada",
+     "playerZh": "镰田大地",
      "playerEn": "Daichi Kamada",
      "value": "39"
     },
     {
      "label": "防守贡献最多",
-     "playerZh": "Anan Khalaili",
+     "playerZh": "阿南·卡莱利",
      "playerEn": "Anan Khalaili",
      "value": "16"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Dean Henderson",
+     "playerZh": "迪恩·亨德森",
      "playerEn": "Dean Henderson",
      "value": "6"
     }
@@ -475,19 +475,19 @@
    "items": [
     {
      "label": "射门最多",
-     "playerZh": "Kai Havertz",
+     "playerZh": "凯·哈弗茨",
      "playerEn": "Kai Havertz",
      "value": "3"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Declan Rice",
+     "playerZh": "德克兰·赖斯",
      "playerEn": "Declan Rice",
      "value": "86"
     },
     {
      "label": "防守贡献最多",
-     "playerZh": "William Saliba",
+     "playerZh": "威廉·萨利巴",
      "playerEn": "William Saliba",
      "value": "13"
     }
@@ -500,7 +500,7 @@
    "formation": "3-4-2-1",
    "players": [
     {
-     "nameZh": "Dean Henderson",
+     "nameZh": "迪恩·亨德森",
      "nameEn": "Dean Henderson",
      "jersey": "1",
      "position": "门将",
@@ -523,7 +523,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Axel Disasi",
+     "nameZh": "阿克塞尔·迪萨西",
      "nameEn": "Axel Disasi",
      "jersey": "5",
      "position": "中后卫",
@@ -546,14 +546,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Jaydee Canvot",
+     "nameZh": "杰迪·坎沃特",
      "nameEn": "Jaydee Canvot",
      "jersey": "6",
      "position": "左中卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Jefferson Lerma",
+     "subForZh": "杰斐逊·勒玛",
      "goals": 0,
      "assists": 0,
      "shots": 0,
@@ -569,7 +569,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Chris Richards",
+     "nameZh": "克里斯·理查兹",
      "nameEn": "Chris Richards",
      "jersey": "26",
      "position": "右中卫",
@@ -592,7 +592,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Daichi Kamada",
+     "nameZh": "镰田大地",
      "nameEn": "Daichi Kamada",
      "jersey": "18",
      "position": "左中前卫",
@@ -615,7 +615,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Adam Wharton",
+     "nameZh": "亚当·沃顿",
      "nameEn": "Adam Wharton",
      "jersey": "20",
      "position": "右中前卫",
@@ -638,7 +638,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Tyrick Mitchell",
+     "nameZh": "泰里克·米切尔",
      "nameEn": "Tyrick Mitchell",
      "jersey": "3",
      "position": "左前卫",
@@ -661,7 +661,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Anan Khalaili",
+     "nameZh": "阿南·卡莱利",
      "nameEn": "Anan Khalaili",
      "jersey": "25",
      "position": "右前卫",
@@ -684,14 +684,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Eddie Nketiah",
+     "nameZh": "埃迪·恩凯蒂亚",
      "nameEn": "Eddie Nketiah",
      "jersey": "9",
      "position": "前锋",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Jørgen Strand Larsen",
+     "subForZh": "约尔根·斯特兰德·拉森",
      "goals": 0,
      "assists": 0,
      "shots": 2,
@@ -707,14 +707,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Yéremy Pino",
+     "nameZh": "耶里米·皮诺",
      "nameEn": "Yéremy Pino",
      "jersey": "10",
      "position": "中锋",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Evann Guessand",
+     "subForZh": "埃文·盖桑",
      "goals": 0,
      "assists": 0,
      "shots": 1,
@@ -730,14 +730,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Darío Osorio",
+     "nameZh": "达里奥·奥索里奥",
      "nameEn": "Darío Osorio",
      "jersey": "24",
      "position": "中锋",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Zavier Gozo",
+     "subForZh": "扎维尔·戈佐",
      "goals": 0,
      "assists": 0,
      "shots": 1,
@@ -753,7 +753,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Dwight McNeil",
+     "nameZh": "德怀特·麦克尼尔",
      "nameEn": "Dwight McNeil",
      "jersey": "11",
      "position": "",
@@ -776,7 +776,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Jørgen Strand Larsen",
+     "nameZh": "约尔根·斯特兰德·拉森",
      "nameEn": "Jørgen Strand Larsen",
      "jersey": "22",
      "position": "",
@@ -799,7 +799,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Dean Benamar",
+     "nameZh": "迪安·贝纳马尔",
      "nameEn": "Dean Benamar",
      "jersey": "54",
      "position": "",
@@ -822,7 +822,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Will Hughes",
+     "nameZh": "威尔·休斯",
      "nameEn": "Will Hughes",
      "jersey": "19",
      "position": "",
@@ -845,7 +845,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Zavier Gozo",
+     "nameZh": "扎维尔·戈佐",
      "nameEn": "Zavier Gozo",
      "jersey": "12",
      "position": "",
@@ -868,7 +868,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Evann Guessand",
+     "nameZh": "埃文·盖桑",
      "nameEn": "Evann Guessand",
      "jersey": "29",
      "position": "",
@@ -891,7 +891,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Óscar Mingueza",
+     "nameZh": "奥斯卡·明格萨",
      "nameEn": "Óscar Mingueza",
      "jersey": "30",
      "position": "",
@@ -914,7 +914,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Jefferson Lerma",
+     "nameZh": "杰斐逊·勒玛",
      "nameEn": "Jefferson Lerma",
      "jersey": "8",
      "position": "",
@@ -937,7 +937,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Walter Benítez",
+     "nameZh": "沃尔特·贝尼特斯",
      "nameEn": "Walter Benítez",
      "jersey": "44",
      "position": "",
@@ -966,7 +966,7 @@
    "formation": "4-3-3",
    "players": [
     {
-     "nameZh": "David Raya",
+     "nameZh": "大卫·拉亚",
      "nameEn": "David Raya",
      "jersey": "1",
      "position": "门将",
@@ -989,7 +989,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Gabriel Magalhães",
+     "nameZh": "加布里埃尔·马加良斯",
      "nameEn": "Gabriel Magalhães",
      "jersey": "6",
      "position": "左中卫",
@@ -1012,7 +1012,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "William Saliba",
+     "nameZh": "威廉·萨利巴",
      "nameEn": "William Saliba",
      "jersey": "2",
      "position": "右中卫",
@@ -1035,14 +1035,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Riccardo Calafiori",
+     "nameZh": "里卡多·卡拉菲奥里",
      "nameEn": "Riccardo Calafiori",
      "jersey": "33",
      "position": "左后卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Piero Hincapié",
+     "subForZh": "皮耶罗·欣卡皮耶",
      "goals": 0,
      "assists": 0,
      "shots": 0,
@@ -1058,14 +1058,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Ben White",
+     "nameZh": "本·怀特",
      "nameEn": "Ben White",
      "jersey": "4",
      "position": "右后卫",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Jurriën Timber",
+     "subForZh": "朱里恩木材公司",
      "goals": 0,
      "assists": 0,
      "shots": 1,
@@ -1081,7 +1081,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Declan Rice",
+     "nameZh": "德克兰·赖斯",
      "nameEn": "Declan Rice",
      "jersey": "41",
      "position": "中前卫",
@@ -1104,7 +1104,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Mikel Merino",
+     "nameZh": "米克尔·梅里诺",
      "nameEn": "Mikel Merino",
      "jersey": "23",
      "position": "左前卫",
@@ -1127,7 +1127,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Martin Ødegaard",
+     "nameZh": "马丁·厄德高",
      "nameEn": "Martin Ødegaard",
      "jersey": "8",
      "position": "右前卫",
@@ -1150,14 +1150,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Kai Havertz",
+     "nameZh": "凯·哈弗茨",
      "nameEn": "Kai Havertz",
      "jersey": "29",
      "position": "前锋",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Viktor Gyökeres",
+     "subForZh": "维克托·吉克雷斯",
      "goals": 1,
      "assists": 0,
      "shots": 3,
@@ -1173,14 +1173,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Christos Tzolis",
+     "nameZh": "克里斯托·佐利斯",
      "nameEn": "Christos Tzolis",
      "jersey": "17",
      "position": "左前锋",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Eberechi Eze",
+     "subForZh": "埃贝雷奇·埃兹",
      "goals": 0,
      "assists": 0,
      "shots": 1,
@@ -1196,14 +1196,14 @@
      "appearances": 1
     },
     {
-     "nameZh": "Max Dowman",
+     "nameZh": "马克斯·道曼",
      "nameEn": "Max Dowman",
      "jersey": "56",
      "position": "右前锋",
      "starter": true,
      "subbedIn": false,
      "subbedOut": true,
-     "subForZh": "Noni Madueke",
+     "subForZh": "诺丽玛杜克",
      "goals": 0,
      "assists": 0,
      "shots": 2,
@@ -1219,7 +1219,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Piero Hincapié",
+     "nameZh": "皮耶罗·欣卡皮耶",
      "nameEn": "Piero Hincapié",
      "jersey": "5",
      "position": "",
@@ -1242,7 +1242,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Eberechi Eze",
+     "nameZh": "埃贝雷奇·埃兹",
      "nameEn": "Eberechi Eze",
      "jersey": "10",
      "position": "",
@@ -1265,7 +1265,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Martín Zubimendi",
+     "nameZh": "马丁·祖比门迪",
      "nameEn": "Martín Zubimendi",
      "jersey": "36",
      "position": "",
@@ -1288,7 +1288,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Bruno Guimarães",
+     "nameZh": "布鲁诺·吉马良斯",
      "nameEn": "Bruno Guimarães",
      "jersey": "39",
      "position": "",
@@ -1311,7 +1311,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Noni Madueke",
+     "nameZh": "诺丽玛杜克",
      "nameEn": "Noni Madueke",
      "jersey": "20",
      "position": "",
@@ -1334,7 +1334,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Ezri Konsa",
+     "nameZh": "埃兹里·孔萨",
      "nameEn": "Ezri Konsa",
      "jersey": "15",
      "position": "",
@@ -1357,7 +1357,7 @@
      "appearances": 0
     },
     {
-     "nameZh": "Viktor Gyökeres",
+     "nameZh": "维克托·吉克雷斯",
      "nameEn": "Viktor Gyökeres",
      "jersey": "14",
      "position": "",
@@ -1380,7 +1380,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Jurriën Timber",
+     "nameZh": "朱里恩木材公司",
      "nameEn": "Jurriën Timber",
      "jersey": "12",
      "position": "",
@@ -1403,7 +1403,7 @@
      "appearances": 1
     },
     {
-     "nameZh": "Illan Meslier",
+     "nameZh": "伊兰·梅斯利尔",
      "nameEn": "Illan Meslier",
      "jersey": "30",
      "position": "",
@@ -1965,5 +1965,5 @@
    "text": "Match ends, Crystal Palace 1, Arsenal 1."
   }
  ],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

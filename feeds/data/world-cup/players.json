@@ -3,11 +3,11 @@
  "leagueSlug": "world-cup",
  "leagueCode": "fifa.world",
  "season": "2026 世界杯",
- "generatedAt": "2026-12-28T10:29:24.625040+08:00",
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00",
  "goals": [
   {
    "rank": 1,
-   "playerZh": "Kylian Mbappé",
+   "playerZh": "基利安·姆巴佩",
    "playerEn": "Kylian Mbappé",
    "jersey": "10",
    "teamZh": "法国",
@@ -19,7 +19,7 @@
   },
   {
    "rank": 2,
-   "playerZh": "Lionel Messi",
+   "playerZh": "莱昂内尔·梅西",
    "playerEn": "Lionel Messi",
    "jersey": "10",
    "teamZh": "阿根廷",
@@ -31,7 +31,7 @@
   },
   {
    "rank": 3,
-   "playerZh": "Jude Bellingham",
+   "playerZh": "裘德·贝林厄姆",
    "playerEn": "Jude Bellingham",
    "jersey": "10",
    "teamZh": "英格兰",
@@ -43,7 +43,7 @@
   },
   {
    "rank": 4,
-   "playerZh": "Erling Haaland",
+   "playerZh": "埃尔林·哈兰德",
    "playerEn": "Erling Haaland",
    "jersey": "9",
    "teamZh": "挪威",
@@ -55,7 +55,7 @@
   },
   {
    "rank": 5,
-   "playerZh": "Ousmane Dembélé",
+   "playerZh": "奥斯曼·登贝莱",
    "playerEn": "Ousmane Dembélé",
    "jersey": "7",
    "teamZh": "法国",
@@ -67,7 +67,7 @@
   },
   {
    "rank": 6,
-   "playerZh": "Harry Kane",
+   "playerZh": "哈里·凯恩",
    "playerEn": "Harry Kane",
    "jersey": "9",
    "teamZh": "英格兰",
@@ -79,7 +79,7 @@
   },
   {
    "rank": 7,
-   "playerZh": "Mikel Oyarzabal",
+   "playerZh": "米克尔·奥亚扎巴尔",
    "playerEn": "Mikel Oyarzabal",
    "jersey": "21",
    "teamZh": "西班牙",
@@ -91,7 +91,7 @@
   },
   {
    "rank": 8,
-   "playerZh": "Vinícius Júnior",
+   "playerZh": "维尼修斯·儒尼奥尔",
    "playerEn": "Vinícius Júnior",
    "jersey": "7",
    "teamZh": "巴西",
@@ -103,7 +103,7 @@
   },
   {
    "rank": 9,
-   "playerZh": "Julián Quiñones",
+   "playerZh": "朱利安·奎诺内斯",
    "playerEn": "Julián Quiñones",
    "jersey": "16",
    "teamZh": "墨西哥",
@@ -115,7 +115,7 @@
   },
   {
    "rank": 10,
-   "playerZh": "Ismaïla Sarr",
+   "playerZh": "伊斯梅拉·萨尔",
    "playerEn": "Ismaïla Sarr",
    "jersey": "18",
    "teamZh": "塞内加尔",
@@ -127,7 +127,7 @@
   },
   {
    "rank": 11,
-   "playerZh": "Bradley Barcola",
+   "playerZh": "布拉德利·巴克拉",
    "playerEn": "Bradley Barcola",
    "jersey": "12",
    "teamZh": "法国",
@@ -139,7 +139,7 @@
   },
   {
    "rank": 12,
-   "playerZh": "Bukayo Saka",
+   "playerZh": "布卡约·萨卡",
    "playerEn": "Bukayo Saka",
    "jersey": "7",
    "teamZh": "英格兰",
@@ -151,7 +151,7 @@
   },
   {
    "rank": 13,
-   "playerZh": "Lautaro Martínez",
+   "playerZh": "劳塔罗·马丁内斯",
    "playerEn": "Lautaro Martínez",
    "jersey": "22",
    "teamZh": "阿根廷",
@@ -163,7 +163,7 @@
   },
   {
    "rank": 14,
-   "playerZh": "Romelu Lukaku",
+   "playerZh": "罗梅卢·卢卡库",
    "playerEn": "Romelu Lukaku",
    "jersey": "9",
    "teamZh": "比利时",
@@ -175,7 +175,7 @@
   },
   {
    "rank": 15,
-   "playerZh": "Cristiano Ronaldo",
+   "playerZh": "克里斯蒂亚诺·罗纳尔多",
    "playerEn": "Cristiano Ronaldo",
    "jersey": "7",
    "teamZh": "葡萄牙",
@@ -187,7 +187,7 @@
   },
   {
    "rank": 16,
-   "playerZh": "Jonathan David",
+   "playerZh": "乔纳森·大卫",
    "playerEn": "Jonathan David",
    "jersey": "10",
    "teamZh": "加拿大",
@@ -199,7 +199,7 @@
   },
   {
    "rank": 17,
-   "playerZh": "Ismael Saibari",
+   "playerZh": "伊斯梅尔·赛巴里",
    "playerEn": "Ismael Saibari",
    "jersey": "11",
    "teamZh": "摩洛哥",
@@ -211,7 +211,7 @@
   },
   {
    "rank": 18,
-   "playerZh": "Charles De Ketelaere",
+   "playerZh": "查尔斯·德·克特拉雷",
    "playerEn": "Charles De Ketelaere",
    "jersey": "17",
    "teamZh": "比利时",
@@ -223,7 +223,7 @@
   },
   {
    "rank": 19,
-   "playerZh": "Matheus Cunha",
+   "playerZh": "马修斯·库尼亚",
    "playerEn": "Matheus Cunha",
    "jersey": "9",
    "teamZh": "巴西",
@@ -235,7 +235,7 @@
   },
   {
    "rank": 20,
-   "playerZh": "Cody Gakpo",
+   "playerZh": "科迪·加克波",
    "playerEn": "Cody Gakpo",
    "jersey": "11",
    "teamZh": "荷兰",
@@ -247,7 +247,7 @@
   },
   {
    "rank": 21,
-   "playerZh": "Yoane Wissa",
+   "playerZh": "尤恩·维萨",
    "playerEn": "Yoane Wissa",
    "jersey": "20",
    "teamZh": "刚果民主共和国",
@@ -259,7 +259,7 @@
   },
   {
    "rank": 22,
-   "playerZh": "Kai Havertz",
+   "playerZh": "凯·哈弗茨",
    "playerEn": "Kai Havertz",
    "jersey": "7",
    "teamZh": "德国",
@@ -271,7 +271,7 @@
   },
   {
    "rank": 23,
-   "playerZh": "Raúl Jiménez",
+   "playerZh": "劳尔·希门尼斯",
    "playerEn": "Raúl Jiménez",
    "jersey": "9",
    "teamZh": "墨西哥",
@@ -283,7 +283,7 @@
   },
   {
    "rank": 24,
-   "playerZh": "Folarin Balogun",
+   "playerZh": "福拉林·巴洛贡",
    "playerEn": "Folarin Balogun",
    "jersey": "20",
    "teamZh": "美国",
@@ -295,7 +295,7 @@
   },
   {
    "rank": 25,
-   "playerZh": "Brian Brobbey",
+   "playerZh": "布赖恩·布罗比",
    "playerEn": "Brian Brobbey",
    "jersey": "19",
    "teamZh": "荷兰",
@@ -307,7 +307,7 @@
   },
   {
    "rank": 26,
-   "playerZh": "Johan Manzambi",
+   "playerZh": "约翰·曼赞比",
    "playerEn": "Johan Manzambi",
    "jersey": "9",
    "teamZh": "瑞士",
@@ -319,7 +319,7 @@
   },
   {
    "rank": 27,
-   "playerZh": "Deniz Undav",
+   "playerZh": "德尼兹·昂达夫",
    "playerEn": "Deniz Undav",
    "jersey": "26",
    "teamZh": "德国",
@@ -331,7 +331,7 @@
   },
   {
    "rank": 28,
-   "playerZh": "Elijah Just",
+   "playerZh": "伊利亚·贾斯特",
    "playerEn": "Elijah Just",
    "jersey": "11",
    "teamZh": "新西兰",
@@ -343,7 +343,7 @@
   },
   {
    "rank": 29,
-   "playerZh": "Mikel Merino",
+   "playerZh": "米克尔·梅里诺",
    "playerEn": "Mikel Merino",
    "jersey": "6",
    "teamZh": "西班牙",
@@ -355,7 +355,7 @@
   },
   {
    "rank": 30,
-   "playerZh": "Enzo Fernández",
+   "playerZh": "恩佐·费尔南德斯",
    "playerEn": "Enzo Fernández",
    "jersey": "24",
    "teamZh": "阿根廷",
@@ -369,7 +369,7 @@
  "assists": [
   {
    "rank": 1,
-   "playerZh": "Michael Olise",
+   "playerZh": "迈克尔·奥利斯",
    "playerEn": "Michael Olise",
    "jersey": "11",
    "teamZh": "法国",
@@ -381,7 +381,7 @@
   },
   {
    "rank": 2,
-   "playerZh": "Lionel Messi",
+   "playerZh": "莱昂内尔·梅西",
    "playerEn": "Lionel Messi",
    "jersey": "10",
    "teamZh": "阿根廷",
@@ -393,7 +393,7 @@
   },
   {
    "rank": 3,
-   "playerZh": "Kylian Mbappé",
+   "playerZh": "基利安·姆巴佩",
    "playerEn": "Kylian Mbappé",
    "jersey": "10",
    "teamZh": "法国",
@@ -405,7 +405,7 @@
   },
   {
    "rank": 4,
-   "playerZh": "Brahim Díaz",
+   "playerZh": "卜拉欣·迪亚斯",
    "playerEn": "Brahim Díaz",
    "jersey": "10",
    "teamZh": "摩洛哥",
@@ -417,7 +417,7 @@
   },
   {
    "rank": 5,
-   "playerZh": "Martin Ødegaard",
+   "playerZh": "马丁·厄德高",
    "playerEn": "Martin Ødegaard",
    "jersey": "10",
    "teamZh": "挪威",
@@ -429,7 +429,7 @@
   },
   {
    "rank": 6,
-   "playerZh": "Bruno Guimarães",
+   "playerZh": "布鲁诺·吉马良斯",
    "playerEn": "Bruno Guimarães",
    "jersey": "8",
    "teamZh": "巴西",
@@ -441,7 +441,7 @@
   },
   {
    "rank": 7,
-   "playerZh": "Bukayo Saka",
+   "playerZh": "布卡约·萨卡",
    "playerEn": "Bukayo Saka",
    "jersey": "7",
    "teamZh": "英格兰",
@@ -453,7 +453,7 @@
   },
   {
    "rank": 8,
-   "playerZh": "Anthony Gordon",
+   "playerZh": "安东尼·戈登",
    "playerEn": "Anthony Gordon",
    "jersey": "18",
    "teamZh": "英格兰",
@@ -465,7 +465,7 @@
   },
   {
    "rank": 9,
-   "playerZh": "Andreas Schjelderup",
+   "playerZh": "安德烈亚斯·谢尔德鲁普",
    "playerEn": "Andreas Schjelderup",
    "jersey": "21",
    "teamZh": "挪威",
@@ -477,7 +477,7 @@
   },
   {
    "rank": 10,
-   "playerZh": "Roberto Alvarado",
+   "playerZh": "罗伯托·阿尔瓦拉多",
    "playerEn": "Roberto Alvarado",
    "jersey": "25",
    "teamZh": "墨西哥",
@@ -489,7 +489,7 @@
   },
   {
    "rank": 11,
-   "playerZh": "Florian Wirtz",
+   "playerZh": "弗洛里安·维尔茨",
    "playerEn": "Florian Wirtz",
    "jersey": "17",
    "teamZh": "德国",
@@ -501,7 +501,7 @@
   },
   {
    "rank": 12,
-   "playerZh": "Alexander Isak",
+   "playerZh": "亚历山大·伊萨克",
    "playerEn": "Alexander Isak",
    "jersey": "9",
    "teamZh": "瑞典",
@@ -513,7 +513,7 @@
   },
   {
    "rank": 13,
-   "playerZh": "Marc Cucurella",
+   "playerZh": "马克·库库雷拉",
    "playerEn": "Marc Cucurella",
    "jersey": "24",
    "teamZh": "西班牙",
@@ -525,7 +525,7 @@
   },
   {
    "rank": 14,
-   "playerZh": "Ousmane Dembélé",
+   "playerZh": "奥斯曼·登贝莱",
    "playerEn": "Ousmane Dembélé",
    "jersey": "7",
    "teamZh": "法国",
@@ -537,7 +537,7 @@
   },
   {
    "rank": 15,
-   "playerZh": "Dani Olmo",
+   "playerZh": "丹尼·奥尔莫",
    "playerEn": "Dani Olmo",
    "jersey": "10",
    "teamZh": "西班牙",
@@ -549,7 +549,7 @@
   },
   {
    "rank": 16,
-   "playerZh": "Declan Rice",
+   "playerZh": "德克兰·赖斯",
    "playerEn": "Declan Rice",
    "jersey": "4",
    "teamZh": "英格兰",
@@ -561,7 +561,7 @@
   },
   {
    "rank": 17,
-   "playerZh": "Achraf Hakimi",
+   "playerZh": "阿什拉夫·哈基米",
    "playerEn": "Achraf Hakimi",
    "jersey": "2",
    "teamZh": "摩洛哥",
@@ -573,7 +573,7 @@
   },
   {
    "rank": 18,
-   "playerZh": "Leandro Trossard",
+   "playerZh": "莱安德罗·特罗萨德",
    "playerEn": "Leandro Trossard",
    "jersey": "10",
    "teamZh": "比利时",
@@ -585,7 +585,7 @@
   },
   {
    "rank": 19,
-   "playerZh": "Breel Embolo",
+   "playerZh": "布雷尔·恩博洛",
    "playerEn": "Breel Embolo",
    "jersey": "7",
    "teamZh": "瑞士",
@@ -597,7 +597,7 @@
   },
   {
    "rank": 20,
-   "playerZh": "Patrick Berg",
+   "playerZh": "帕特里克·伯格",
    "playerEn": "Patrick Berg",
    "jersey": "6",
    "teamZh": "挪威",
@@ -609,7 +609,7 @@
   },
   {
    "rank": 21,
-   "playerZh": "Nicolas Raskin",
+   "playerZh": "尼古拉斯·拉斯金",
    "playerEn": "Nicolas Raskin",
    "jersey": "23",
    "teamZh": "比利时",
@@ -621,7 +621,7 @@
   },
   {
    "rank": 22,
-   "playerZh": "Hans Vanaken",
+   "playerZh": "汉斯·瓦纳肯",
    "playerEn": "Hans Vanaken",
    "jersey": "20",
    "teamZh": "比利时",
@@ -633,7 +633,7 @@
   },
   {
    "rank": 23,
-   "playerZh": "Mohamed Salah",
+   "playerZh": "穆罕默德·萨拉赫",
    "playerEn": "Mohamed Salah",
    "jersey": "10",
    "teamZh": "埃及",
@@ -645,7 +645,7 @@
   },
   {
    "rank": 24,
-   "playerZh": "Julio Enciso",
+   "playerZh": "胡里奥·恩西索",
    "playerEn": "Julio Enciso",
    "jersey": "19",
    "teamZh": "巴拉圭",
@@ -657,7 +657,7 @@
   },
   {
    "rank": 25,
-   "playerZh": "Denzel Dumfries",
+   "playerZh": "丹泽尔·邓弗里斯",
    "playerEn": "Denzel Dumfries",
    "jersey": "22",
    "teamZh": "荷兰",
@@ -669,7 +669,7 @@
   },
   {
    "rank": 26,
-   "playerZh": "Viktor Gyökeres",
+   "playerZh": "维克托·吉克雷斯",
    "playerEn": "Viktor Gyökeres",
    "jersey": "17",
    "teamZh": "瑞典",
@@ -681,7 +681,7 @@
   },
   {
    "rank": 27,
-   "playerZh": "Joshua Kimmich",
+   "playerZh": "约书亚·金米奇",
    "playerEn": "Joshua Kimmich",
    "jersey": "6",
    "teamZh": "德国",
@@ -693,7 +693,7 @@
   },
   {
    "rank": 28,
-   "playerZh": "Ryan Gravenberch",
+   "playerZh": "瑞安·格雷文伯奇",
    "playerEn": "Ryan Gravenberch",
    "jersey": "8",
    "teamZh": "荷兰",
@@ -705,7 +705,7 @@
   },
   {
    "rank": 29,
-   "playerZh": "Crysencio Summerville",
+   "playerZh": "克里森西奥·萨默维尔",
    "playerEn": "Crysencio Summerville",
    "jersey": "24",
    "teamZh": "荷兰",
@@ -717,7 +717,7 @@
   },
   {
    "rank": 30,
-   "playerZh": "Johan Manzambi",
+   "playerZh": "约翰·曼赞比",
    "playerEn": "Johan Manzambi",
    "jersey": "9",
    "teamZh": "瑞士",

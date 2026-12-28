@@ -2,7 +2,7 @@
  "league": "欧联",
  "leagueSlug": "europa-league",
  "leagueCode": "uefa.europa",
- "generatedAt": "2026-12-28T10:29:24.625040+08:00",
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00",
  "channelName": "爱奇艺体育 / 哔哩哔哩足球赛事（B站）",
  "videos": [],
  "round": {
@@ -23,35 +23,35 @@
     "goals": [
      {
       "clock": "22'",
-      "scorerZh": "Adam Hlozek",
+      "scorerZh": "亚当·赫洛泽克",
       "scorerEn": "Adam Hlozek",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "29'",
-      "scorerZh": "Fisnik Asllani",
+      "scorerZh": "菲斯尼克·阿斯拉尼",
       "scorerEn": "Fisnik Asllani",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "43'",
-      "scorerZh": "Fisnik Asllani",
+      "scorerZh": "菲斯尼克·阿斯拉尼",
       "scorerEn": "Fisnik Asllani",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "55'",
-      "scorerZh": "Fisnik Asllani",
+      "scorerZh": "菲斯尼克·阿斯拉尼",
       "scorerEn": "Fisnik Asllani",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "90'+2'",
-      "scorerZh": "Ali Maamar",
+      "scorerZh": "阿里·马马尔",
       "scorerEn": "Ali Maamar",
       "side": "home",
       "kind": "进球"
@@ -73,35 +73,35 @@
     "goals": [
      {
       "clock": "6'",
-      "scorerZh": "Carlos França",
+      "scorerZh": "卡洛斯·弗兰萨",
       "scorerEn": "Carlos França",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "32'",
-      "scorerZh": "Noé Lebreton",
+      "scorerZh": "诺埃·勒布雷顿",
       "scorerEn": "Noé Lebreton",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "35'",
-      "scorerZh": "Carlos França",
+      "scorerZh": "卡洛斯·弗兰萨",
       "scorerEn": "Carlos França",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "72'",
-      "scorerZh": "Kaj Sierhuis",
+      "scorerZh": "卡吉·西尔休斯",
       "scorerEn": "Kaj Sierhuis",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "89'",
-      "scorerZh": "Bryan Linssen",
+      "scorerZh": "布莱恩·林森",
       "scorerEn": "Bryan Linssen",
       "side": "away",
       "kind": "进球"
@@ -123,7 +123,7 @@
     "goals": [
      {
       "clock": "82'",
-      "scorerZh": "Bendegúz Kovács",
+      "scorerZh": "本德古兹·科瓦奇",
       "scorerEn": "Bendegúz Kovács",
       "side": "home",
       "kind": "进球"
@@ -145,42 +145,42 @@
     "goals": [
      {
       "clock": "1'",
-      "scorerZh": "Jeff Ekhator",
+      "scorerZh": "杰夫·艾卡托",
       "scorerEn": "Jeff Ekhator",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "7'",
-      "scorerZh": "Nico González",
+      "scorerZh": "尼科·冈萨雷斯",
       "scorerEn": "Nico González",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "32'",
-      "scorerZh": "Randal Kolo Muani",
+      "scorerZh": "兰德尔·科洛·穆阿尼",
       "scorerEn": "Randal Kolo Muani",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "53'",
-      "scorerZh": "Jeff Ekhator",
+      "scorerZh": "杰夫·艾卡托",
       "scorerEn": "Jeff Ekhator",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "80'",
-      "scorerZh": "Randal Kolo Muani",
+      "scorerZh": "兰德尔·科洛·穆阿尼",
       "scorerEn": "Randal Kolo Muani",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "87'",
-      "scorerZh": "João Victor",
+      "scorerZh": "若昂·维克托",
       "scorerEn": "João Victor",
       "side": "home",
       "kind": "进球"
@@ -202,28 +202,28 @@
     "goals": [
      {
       "clock": "16'",
-      "scorerZh": "Jørgen Strand Larsen",
+      "scorerZh": "约尔根·斯特兰德·拉森",
       "scorerEn": "Jørgen Strand Larsen",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "22'",
-      "scorerZh": "Ousmane Sow",
+      "scorerZh": "奥斯曼·索乌",
       "scorerEn": "Ousmane Sow",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "45'+5'",
-      "scorerZh": "Kajetan Szmyt",
+      "scorerZh": "卡杰坦·斯米特",
       "scorerEn": "Kajetan Szmyt",
       "side": "home",
       "kind": "点球"
      },
      {
       "clock": "64'",
-      "scorerZh": "Eddie Nketiah",
+      "scorerZh": "埃迪·恩凯蒂亚",
       "scorerEn": "Eddie Nketiah",
       "side": "away",
       "kind": "进球"
@@ -245,21 +245,21 @@
     "goals": [
      {
       "clock": "12'",
-      "scorerZh": "Gonçalo Ramos",
+      "scorerZh": "贡萨洛·拉莫斯",
       "scorerEn": "Gonçalo Ramos",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "34'",
-      "scorerZh": "Ardon Jashari",
+      "scorerZh": "阿尔登·贾沙里",
       "scorerEn": "Ardon Jashari",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "38'",
-      "scorerZh": "Francesco Camarda",
+      "scorerZh": "弗朗西斯科·卡玛达",
       "scorerEn": "Francesco Camarda",
       "side": "home",
       "kind": "进球"
@@ -281,35 +281,35 @@
     "goals": [
      {
       "clock": "7'",
-      "scorerZh": "Junior Kroupi",
+      "scorerZh": "朱尼尔·克鲁皮",
       "scorerEn": "Junior Kroupi",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "17'",
-      "scorerZh": "Christophe Kabongo",
+      "scorerZh": "克里斯托夫·卡邦戈",
       "scorerEn": "Christophe Kabongo",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "40'",
-      "scorerZh": "Amine Adli",
+      "scorerZh": "胺阿德利",
       "scorerEn": "Amine Adli",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "46'",
-      "scorerZh": "Filip Prebsl",
+      "scorerZh": "菲利普·普雷布塞尔",
       "scorerEn": "Filip Prebsl",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "66'",
-      "scorerZh": "Tobiás Paliscák",
+      "scorerZh": "托比亚斯·帕利斯卡克",
       "scorerEn": "Tobiás Paliscák",
       "side": "away",
       "kind": "进球"
@@ -331,28 +331,28 @@
     "goals": [
      {
       "clock": "18'",
-      "scorerZh": "Afonso Moreira",
+      "scorerZh": "阿方索·莫雷拉",
       "scorerEn": "Afonso Moreira",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "55'",
-      "scorerZh": "Christian Kofane",
+      "scorerZh": "克里斯蒂安·科法内",
       "scorerEn": "Christian Kofane",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "86'",
-      "scorerZh": "Jarell Quansah",
+      "scorerZh": "贾雷尔·夸萨",
       "scorerEn": "Jarell Quansah",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "90'+1'",
-      "scorerZh": "Jarell Quansah",
+      "scorerZh": "贾雷尔·夸萨",
       "scorerEn": "Jarell Quansah",
       "side": "home",
       "kind": "进球"
@@ -374,49 +374,49 @@
     "goals": [
      {
       "clock": "6'",
-      "scorerZh": "Vangelis Pavlidis",
+      "scorerZh": "范吉利斯·帕夫利迪斯",
       "scorerEn": "Vangelis Pavlidis",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "12'",
-      "scorerZh": "Claudio Echeverri",
+      "scorerZh": "克劳迪奥·埃切维里",
       "scorerEn": "Claudio Echeverri",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "29'",
-      "scorerZh": "Alexander Bah",
+      "scorerZh": "亚历山大·巴",
       "scorerEn": "Alexander Bah",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "49'",
-      "scorerZh": "Fredrik Aursnes",
+      "scorerZh": "弗雷德里克·奥斯内斯",
       "scorerEn": "Fredrik Aursnes",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "52'",
-      "scorerZh": "Andreas Schjelderup",
+      "scorerZh": "安德烈亚斯·谢尔德鲁普",
       "scorerEn": "Andreas Schjelderup",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "66'",
-      "scorerZh": "Taxiarchis Fountas",
+      "scorerZh": "塔克夏奇斯喷泉",
       "scorerEn": "Taxiarchis Fountas",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "82'",
-      "scorerZh": "Dodi Lukébakio",
+      "scorerZh": "多迪·卢克巴基奥",
       "scorerEn": "Dodi Lukébakio",
       "side": "home",
       "kind": "进球"
@@ -438,21 +438,21 @@
     "goals": [
      {
       "clock": "5'",
-      "scorerZh": "Nathan Zohoré",
+      "scorerZh": "内森·佐霍雷",
       "scorerEn": "Nathan Zohoré",
       "side": "home",
       "kind": "乌龙球"
      },
      {
       "clock": "37'",
-      "scorerZh": "Lenny Joseph",
+      "scorerZh": "莱尼·约瑟夫",
       "scorerEn": "Lenny Joseph",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "56'",
-      "scorerZh": "Toon Raemaekers",
+      "scorerZh": "香椿雷马克",
       "scorerEn": "Toon Raemaekers",
       "side": "home",
       "kind": "乌龙球"
@@ -474,42 +474,42 @@
     "goals": [
      {
       "clock": "7'",
-      "scorerZh": "Serginho",
+      "scorerZh": "塞尔吉尼奥",
       "scorerEn": "Serginho",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "21'",
-      "scorerZh": "Thomas Lehne Olsen",
+      "scorerZh": "托马斯·雷内·奥尔森",
       "scorerEn": "Thomas Lehne Olsen",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "49'",
-      "scorerZh": "El Mehdi El Moubarik",
+      "scorerZh": "埃尔迈赫迪埃尔穆巴里克",
       "scorerEn": "El Mehdi El Moubarik",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "71'",
-      "scorerZh": "Ylldren Ibrahimaj",
+      "scorerZh": "伊尔德伦·易卜拉希玛",
       "scorerEn": "Ylldren Ibrahimaj",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "76'",
-      "scorerZh": "Gustav Nyheim",
+      "scorerZh": "古斯塔夫·尼海姆",
       "scorerEn": "Gustav Nyheim",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "89'",
-      "scorerZh": "Kristian Dimitrov",
+      "scorerZh": "克里斯蒂安·季米特洛夫",
       "scorerEn": "Kristian Dimitrov",
       "side": "home",
       "kind": "进球"
@@ -531,28 +531,28 @@
     "goals": [
      {
       "clock": "22'",
-      "scorerZh": "Guilherme Smith",
+      "scorerZh": "吉列姆·史密斯",
       "scorerEn": "Guilherme Smith",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "33'",
-      "scorerZh": "Kail Boudache",
+      "scorerZh": "凯尔·布​​达什",
       "scorerEn": "Kail Boudache",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "62'",
-      "scorerZh": "Corentin Tolisso",
+      "scorerZh": "科朗坦·托利索",
       "scorerEn": "Corentin Tolisso",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "83'",
-      "scorerZh": "Massiré Sylla",
+      "scorerZh": "马西雷·西拉",
       "scorerEn": "Massiré Sylla",
       "side": "away",
       "kind": "进球"
@@ -574,7 +574,7 @@
     "goals": [
      {
       "clock": "43'",
-      "scorerZh": "Nikolas Veratschnig",
+      "scorerZh": "尼古拉斯·韦拉奇尼格",
       "scorerEn": "Nikolas Veratschnig",
       "side": "home",
       "kind": "进球"
@@ -596,35 +596,35 @@
     "goals": [
      {
       "clock": "43'",
-      "scorerZh": "Jorge Aguirre",
+      "scorerZh": "豪尔赫·阿吉雷",
       "scorerEn": "Jorge Aguirre",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "67'",
-      "scorerZh": "Malik Abubakari",
+      "scorerZh": "马利克·阿布巴卡里",
       "scorerEn": "Malik Abubakari",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "73'",
-      "scorerZh": "Lucas Paes",
+      "scorerZh": "卢卡斯·佩斯",
       "scorerEn": "Lucas Paes",
       "side": "home",
       "kind": "乌龙球"
      },
      {
       "clock": "75'",
-      "scorerZh": "Takefusa Kubo",
+      "scorerZh": "久保建房",
       "scorerEn": "Takefusa Kubo",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "86'",
-      "scorerZh": "Orri Óskarsson",
+      "scorerZh": "奥里·奥斯卡森",
       "scorerEn": "Orri Óskarsson",
       "side": "home",
       "kind": "进球"

@@ -30,31 +30,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Leif Davis",
+     "playerZh": "莱夫·戴维斯",
      "playerEn": "Leif Davis",
      "value": "Matches: 17, Goals: 3"
     },
     {
      "label": "Assists",
-     "playerZh": "Julio Enciso",
+     "playerZh": "胡里奥·恩西索",
      "playerEn": "Julio Enciso",
      "value": "Matches: 17, Assists: 3"
     },
     {
      "label": "射门最多",
-     "playerZh": "Julio Enciso",
+     "playerZh": "胡里奥·恩西索",
      "playerEn": "Julio Enciso",
      "value": "49"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Issa Diop",
+     "playerZh": "伊萨·迪奥普",
      "playerEn": "Issa Diop",
      "value": "713"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Christian Walton",
+     "playerZh": "克里斯蒂安·沃尔顿",
      "playerEn": "Christian Walton",
      "value": "44"
     }
@@ -65,33 +65,33 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Morgan Rogers",
-     "playerEn": "Morgan Rogers",
-     "value": "Matches: 16, Goals: 6"
+     "playerZh": "若昂·佩德罗",
+     "playerEn": "João Pedro",
+     "value": "Matches: 8, Goals: 8"
     },
     {
      "label": "Assists",
-     "playerZh": "Pedro Neto",
+     "playerZh": "佩德罗·内托",
      "playerEn": "Pedro Neto",
-     "value": "Matches: 16, Assists: 5"
+     "value": "Matches: 17, Assists: 5"
     },
     {
      "label": "射门最多",
-     "playerZh": "Cole Palmer",
+     "playerZh": "科尔·帕尔默",
      "playerEn": "Cole Palmer",
-     "value": "43"
+     "value": "46"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Levi Colwill",
+     "playerZh": "利维·科尔威尔",
      "playerEn": "Levi Colwill",
      "value": "772"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Emiliano Martínez",
+     "playerZh": "埃米利亚诺·马丁内斯",
      "playerEn": "Emiliano Martínez",
-     "value": "41"
+     "value": "45"
     }
    ]
   }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

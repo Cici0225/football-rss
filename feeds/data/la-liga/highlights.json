@@ -2,7 +2,7 @@
  "league": "西甲",
  "leagueSlug": "la-liga",
  "leagueCode": "esp.1",
- "generatedAt": "2026-12-28T10:29:24.625040+08:00",
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00",
  "channelName": "LALIGA西甲联赛（B站官方）",
  "videos": [
   {
@@ -104,28 +104,28 @@
     "goals": [
      {
       "clock": "14'",
-      "scorerZh": "Robbie Ure",
+      "scorerZh": "罗比·尤尔",
       "scorerEn": "Robbie Ure",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "34'",
-      "scorerZh": "Rubén Vargas",
+      "scorerZh": "鲁本·巴尔加斯",
       "scorerEn": "Rubén Vargas",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "83'",
-      "scorerZh": "Giorgi Kochorashvili",
+      "scorerZh": "乔治·科乔拉什维利",
       "scorerEn": "Giorgi Kochorashvili",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "90'",
-      "scorerZh": "Marc Scuri",
+      "scorerZh": "马克·斯库里",
       "scorerEn": "Marc Scuri",
       "side": "home",
       "kind": "进球"
@@ -147,14 +147,14 @@
     "goals": [
      {
       "clock": "9'",
-      "scorerZh": "Roberto Fernández",
+      "scorerZh": "罗伯托·费尔南德斯",
       "scorerEn": "Roberto Fernández",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "45'+1'",
-      "scorerZh": "Copete",
+      "scorerZh": "科佩特",
       "scorerEn": "Copete",
       "side": "away",
       "kind": "乌龙球"
@@ -176,28 +176,28 @@
     "goals": [
      {
       "clock": "5'",
-      "scorerZh": "Aimar Oroz",
+      "scorerZh": "艾马尔·奥罗兹",
       "scorerEn": "Aimar Oroz",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "8'",
-      "scorerZh": "Carlos Romero",
+      "scorerZh": "卡洛斯·罗梅罗",
       "scorerEn": "Carlos Romero",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "31'",
-      "scorerZh": "Georges Mikautadze",
+      "scorerZh": "乔治斯·米卡乌塔泽",
       "scorerEn": "Georges Mikautadze",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "35'",
-      "scorerZh": "Georges Mikautadze",
+      "scorerZh": "乔治斯·米卡乌塔泽",
       "scorerEn": "Georges Mikautadze",
       "side": "away",
       "kind": "进球"
@@ -219,21 +219,21 @@
     "goals": [
      {
       "clock": "1'",
-      "scorerZh": "Raphinha",
+      "scorerZh": "拉菲尼亚",
       "scorerEn": "Raphinha",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "5'",
-      "scorerZh": "Raphinha",
+      "scorerZh": "拉菲尼亚",
       "scorerEn": "Raphinha",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "51'",
-      "scorerZh": "João Cancelo",
+      "scorerZh": "若奥·坎塞洛",
       "scorerEn": "João Cancelo",
       "side": "home",
       "kind": "进球"
@@ -255,35 +255,35 @@
     "goals": [
      {
       "clock": "3'",
-      "scorerZh": "Adrián Niño",
+      "scorerZh": "阿德里安·尼诺",
       "scorerEn": "Adrián Niño",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "23'",
-      "scorerZh": "Alfonso Herrero",
+      "scorerZh": "阿方索·埃雷罗",
       "scorerEn": "Alfonso Herrero",
       "side": "home",
       "kind": "乌龙球"
      },
      {
       "clock": "50'",
-      "scorerZh": "Adrià Pedrosa",
+      "scorerZh": "阿德里亚·佩德罗萨",
       "scorerEn": "Adrià Pedrosa",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "52'",
-      "scorerZh": "Jorge de Frutos",
+      "scorerZh": "豪尔赫·德·弗鲁托斯",
       "scorerEn": "Jorge de Frutos",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "82'",
-      "scorerZh": "Adrián Niño",
+      "scorerZh": "阿德里安·尼诺",
       "scorerEn": "Adrián Niño",
       "side": "away",
       "kind": "进球"
@@ -305,14 +305,14 @@
     "goals": [
      {
       "clock": "45'+2'",
-      "scorerZh": "Marcos Llorente",
+      "scorerZh": "马科斯·略伦特",
       "scorerEn": "Marcos Llorente",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "84'",
-      "scorerZh": "Dávid Hancko",
+      "scorerZh": "大卫·汉科",
       "scorerEn": "Dávid Hancko",
       "side": "away",
       "kind": "进球"
@@ -334,14 +334,14 @@
     "goals": [
      {
       "clock": "59'",
-      "scorerZh": "Toni Martínez",
+      "scorerZh": "托尼·马丁内斯",
       "scorerEn": "Toni Martínez",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "71'",
-      "scorerZh": "Lucas Boyé",
+      "scorerZh": "卢卡斯·博耶",
       "scorerEn": "Lucas Boyé",
       "side": "home",
       "kind": "进球"
@@ -363,7 +363,7 @@
     "goals": [
      {
       "clock": "90'+1'",
-      "scorerZh": "Enes Ünal",
+      "scorerZh": "埃内斯·乌纳尔",
       "scorerEn": "Enes Ünal",
       "side": "home",
       "kind": "点球"
@@ -385,21 +385,21 @@
     "goals": [
      {
       "clock": "20'",
-      "scorerZh": "Kylian Mbappé",
+      "scorerZh": "基利安·姆巴佩",
       "scorerEn": "Kylian Mbappé",
       "side": "away",
       "kind": "点球"
      },
      {
       "clock": "65'",
-      "scorerZh": "Kylian Mbappé",
+      "scorerZh": "基利安·姆巴佩",
       "scorerEn": "Kylian Mbappé",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "78'",
-      "scorerZh": "Jude Bellingham",
+      "scorerZh": "裘德·贝林厄姆",
       "scorerEn": "Jude Bellingham",
       "side": "away",
       "kind": "进球"
@@ -421,21 +421,21 @@
     "goals": [
      {
       "clock": "10'",
-      "scorerZh": "Nelson Deossa",
+      "scorerZh": "纳尔逊·德奥萨",
       "scorerEn": "Nelson Deossa",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "49'",
-      "scorerZh": "Robert Navarro",
+      "scorerZh": "罗伯特·纳瓦罗",
       "scorerEn": "Robert Navarro",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "66'",
-      "scorerZh": "Nico Williams",
+      "scorerZh": "尼科·威廉姆斯",
       "scorerEn": "Nico Williams",
       "side": "home",
       "kind": "进球"

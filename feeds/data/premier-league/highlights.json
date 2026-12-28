@@ -2,9 +2,19 @@
  "league": "英超",
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
- "generatedAt": "2026-12-28T10:29:24.625040+08:00",
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00",
  "channelName": "英超联赛（B站官方）",
  "videos": [
+  {
+   "bvid": "BV1MM2czSEdy",
+   "title": "拉什福德世界波，佩德罗戴帽【第17轮进球合集】",
+   "cover": "https://i0.hdslb.com/bfs/archive/14f5e6fdde4be1414cb52eaea3dc2ccba4397360.jpg",
+   "author": "英超联赛",
+   "duration": "4:38",
+   "publishedAt": "2026-12-28T11:48:00+00:00",
+   "url": "https://www.bilibili.com/video/BV1MM2czSEdy",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1MM2czSEdy&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
   {
    "bvid": "BV1Ey2nzdEfz",
    "title": "曼联进球 但多尔古越位在先❌️",
@@ -54,14 +64,14 @@
     "goals": [
      {
       "clock": "16'",
-      "scorerZh": "Nicolas Jackson",
+      "scorerZh": "尼古拉斯·杰克逊",
       "scorerEn": "Nicolas Jackson",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "28'",
-      "scorerZh": "Ilia Gruev",
+      "scorerZh": "伊利亚·格鲁耶夫",
       "scorerEn": "Ilia Gruev",
       "side": "home",
       "kind": "乌龙球"
@@ -83,14 +93,14 @@
     "goals": [
      {
       "clock": "41'",
-      "scorerZh": "Nilson Angulo",
+      "scorerZh": "尼尔森·安古洛",
       "scorerEn": "Nilson Angulo",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "70'",
-      "scorerZh": "Noah Sadiki",
+      "scorerZh": "诺亚·萨迪基",
       "scorerEn": "Noah Sadiki",
       "side": "away",
       "kind": "进球"
@@ -112,28 +122,28 @@
     "goals": [
      {
       "clock": "6'",
-      "scorerZh": "Jack Hinshelwood",
+      "scorerZh": "杰克·欣谢尔伍德",
       "scorerEn": "Jack Hinshelwood",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "50'",
-      "scorerZh": "Jack Hinshelwood",
+      "scorerZh": "杰克·欣谢尔伍德",
       "scorerEn": "Jack Hinshelwood",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "57'",
-      "scorerZh": "Charalambos Kostoulas",
+      "scorerZh": "查拉兰博斯·科斯托拉斯",
       "scorerEn": "Charalambos Kostoulas",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "90'",
-      "scorerZh": "Yasin Ayari",
+      "scorerZh": "亚辛·阿亚里",
       "scorerEn": "Yasin Ayari",
       "side": "away",
       "kind": "进球"
@@ -169,7 +179,7 @@
     "goals": [
      {
       "clock": "12'",
-      "scorerZh": "James Maddison",
+      "scorerZh": "詹姆斯·麦迪逊",
       "scorerEn": "James Maddison",
       "side": "home",
       "kind": "进球"
@@ -191,14 +201,14 @@
     "goals": [
      {
       "clock": "45'+1'",
-      "scorerZh": "Alexis Mac Allister",
+      "scorerZh": "亚历克西斯·麦克·阿利斯特",
       "scorerEn": "Alexis Mac Allister",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "60'",
-      "scorerZh": "John Egan",
+      "scorerZh": "约翰·伊根",
       "scorerEn": "John Egan",
       "side": "home",
       "kind": "进球"
@@ -220,21 +230,21 @@
     "goals": [
      {
       "clock": "17'",
-      "scorerZh": "Erling Haaland",
+      "scorerZh": "埃尔林·哈兰德",
       "scorerEn": "Erling Haaland",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "41'",
-      "scorerZh": "Jacob Murphy",
+      "scorerZh": "雅各布·墨菲",
       "scorerEn": "Jacob Murphy",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "44'",
-      "scorerZh": "Jérémy Doku",
+      "scorerZh": "杰里米·多库",
       "scorerEn": "Jérémy Doku",
       "side": "away",
       "kind": "进球"
@@ -256,28 +266,28 @@
     "goals": [
      {
       "clock": "7'",
-      "scorerZh": "João Pedro",
+      "scorerZh": "若昂·佩德罗",
       "scorerEn": "João Pedro",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "56'",
-      "scorerZh": "João Pedro",
+      "scorerZh": "若昂·佩德罗",
       "scorerEn": "João Pedro",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "62'",
-      "scorerZh": "João Pedro",
+      "scorerZh": "若昂·佩德罗",
       "scorerEn": "João Pedro",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "76'",
-      "scorerZh": "Ephron Mason-Clark",
+      "scorerZh": "艾弗伦·梅森·克拉克",
       "scorerEn": "Ephron Mason-Clark",
       "side": "home",
       "kind": "进球"
@@ -299,14 +309,14 @@
     "goals": [
      {
       "clock": "47'",
-      "scorerZh": "Youri Tielemans",
+      "scorerZh": "尤里·蒂勒曼斯",
       "scorerEn": "Youri Tielemans",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "51'",
-      "scorerZh": "Marcus Rashford",
+      "scorerZh": "马库斯·拉什福德",
       "scorerEn": "Marcus Rashford",
       "side": "home",
       "kind": "进球"
@@ -328,14 +338,14 @@
     "goals": [
      {
       "clock": "71'",
-      "scorerZh": "Kai Havertz",
+      "scorerZh": "凯·哈弗茨",
       "scorerEn": "Kai Havertz",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "80'",
-      "scorerZh": "Axel Disasi",
+      "scorerZh": "阿克塞尔·迪萨西",
       "scorerEn": "Axel Disasi",
       "side": "home",
       "kind": "进球"

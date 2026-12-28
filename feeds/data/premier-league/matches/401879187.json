@@ -30,31 +30,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Harvey Barnes",
+     "playerZh": "哈维·巴恩斯",
      "playerEn": "Harvey Barnes",
      "value": "Matches: 17, Goals: 8"
     },
     {
      "label": "Assists",
-     "playerZh": "Jacob Murphy",
+     "playerZh": "雅各布·墨菲",
      "playerEn": "Jacob Murphy",
      "value": "Matches: 16, Assists: 4"
     },
     {
      "label": "射门最多",
-     "playerZh": "Harvey Barnes",
+     "playerZh": "哈维·巴恩斯",
      "playerEn": "Harvey Barnes",
      "value": "43"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Malick Thiaw",
+     "playerZh": "马利克·蒂奥",
      "playerEn": "Malick Thiaw",
      "value": "634"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Lukás Hornícek",
+     "playerZh": "卢卡斯·霍尼切克",
      "playerEn": "Lukás Hornícek",
      "value": "57"
     }
@@ -65,33 +65,33 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Liam Delap",
+     "playerZh": "利亚姆·德拉普",
      "playerEn": "Liam Delap",
-     "value": "Matches: 14, Goals: 5"
+     "value": "Matches: 15, Goals: 5"
     },
     {
      "label": "Assists",
-     "playerZh": "Morgan Gibbs-White",
+     "playerZh": "摩根·吉布斯·怀特",
      "playerEn": "Morgan Gibbs-White",
-     "value": "Matches: 15, Assists: 4"
+     "value": "Matches: 16, Assists: 4"
     },
     {
      "label": "射门最多",
-     "playerZh": "Liam Delap",
+     "playerZh": "利亚姆·德拉普",
      "playerEn": "Liam Delap",
-     "value": "38"
+     "value": "41"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Murillo",
+     "playerZh": "穆里略",
      "playerEn": "Murillo",
-     "value": "629"
+     "value": "684"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Matz Sels",
+     "playerZh": "马茨·塞尔斯",
      "playerEn": "Matz Sels",
-     "value": "34"
+     "value": "36"
     }
    ]
   }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

@@ -30,31 +30,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Nicolas Jackson",
+     "playerZh": "尼古拉斯·杰克逊",
      "playerEn": "Nicolas Jackson",
      "value": "Matches: 16, Goals: 10"
     },
     {
      "label": "Assists",
-     "playerZh": "Johan Manzambi",
+     "playerZh": "约翰·曼赞比",
      "playerEn": "Johan Manzambi",
      "value": "Matches: 14, Assists: 8"
     },
     {
      "label": "射门最多",
-     "playerZh": "Nicolas Jackson",
+     "playerZh": "尼古拉斯·杰克逊",
      "playerEn": "Nicolas Jackson",
      "value": "40"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Victor Lindelöf",
+     "playerZh": "维克托·林德洛夫",
      "playerEn": "Victor Lindelöf",
      "value": "734"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Zion Suzuki",
+     "playerZh": "铃木锡安",
      "playerEn": "Zion Suzuki",
      "value": "50"
     }
@@ -65,31 +65,31 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "Alexander Isak",
+     "playerZh": "亚历山大·伊萨克",
      "playerEn": "Alexander Isak",
      "value": "Matches: 16, Goals: 7"
     },
     {
      "label": "Assists",
-     "playerZh": "Florian Wirtz",
+     "playerZh": "弗洛里安·维尔茨",
      "playerEn": "Florian Wirtz",
      "value": "Matches: 17, Assists: 6"
     },
     {
      "label": "射门最多",
-     "playerZh": "Alexander Isak",
+     "playerZh": "亚历山大·伊萨克",
      "playerEn": "Alexander Isak",
      "value": "49"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "Jérémy Jacquet",
+     "playerZh": "杰里米·雅凯",
      "playerEn": "Jérémy Jacquet",
      "value": "850"
     },
     {
      "label": "扑救最多",
-     "playerZh": "Alisson Becker",
+     "playerZh": "艾莉森·贝克尔",
      "playerEn": "Alisson Becker",
      "value": "49"
     }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-28T10:29:24.625040+08:00"
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00"
 }

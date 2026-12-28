@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-12-28T10:29:24.625040+08:00",
+  "generated_at": "2026-12-28T21:45:54.568582+08:00",
   "sources": {
     "虎扑足球": 35,
     "虎扑国际足球": 49,
-    "懂球帝头条": 14,
-    "懂球帝国际": 10,
-    "懂球帝英超": 5,
-    "懂球帝西甲": 1,
-    "懂球帝意甲": 1,
+    "懂球帝头条": 13,
+    "懂球帝国际": 12,
+    "懂球帝英超": 6,
+    "懂球帝西甲": 11,
+    "懂球帝意甲": 11,
     "懂球帝德甲": 10,
-    "BBC Sport": 70,
+    "BBC Sport": 76,
     "Sky Sports": 20,
     "Sky Sports 英超": 20,
-    "The Guardian": 63,
+    "The Guardian": 58,
     "ESPN": "失败: no element found: line 1, column 0"
   },
-  "raw": 298,
-  "blocked_chinese_football": 9,
-  "after_dedup": 261,
+  "raw": 321,
+  "blocked_chinese_football": 10,
+  "after_dedup": 278,
   "bodies": {
-    "full_chinese": 63,
-    "summary_fallback": 164
+    "full_chinese": 195,
+    "summary_fallback": 32
   },
   "feeds": {
     "全部": 200,
     "英超": 100,
-    "西甲": 25,
-    "意甲": 17,
-    "德甲": 22,
-    "法甲": 6,
-    "欧战": 8,
+    "西甲": 37,
+    "意甲": 33,
+    "德甲": 18,
+    "法甲": 11,
+    "欧战": 6,
     "欧洲杯": 0,
-    "世界杯": 14,
-    "转会": 39,
-    "比赛": 87
+    "世界杯": 13,
+    "转会": 53,
+    "比赛": 67
   },
   "data": {
     "英超": {
       "fixtures": 21,
       "standingsGroups": 1,
       "players": 60,
-      "highlightVideos": 3,
+      "highlightVideos": 4,
       "roundMatches": 10,
       "matchDetails": 13
     },
@@ -111,10 +111,10 @@
   },
   "translation": {
     "mode": "Google + MyMemory",
-    "new": 90,
-    "cache_hits": 238,
-    "kept_original": 1,
-    "quota_exhausted": true,
-    "calls": 92
+    "new": 1238,
+    "cache_hits": 275,
+    "kept_original": 0,
+    "quota_exhausted": false,
+    "calls": 1241
   }
 }

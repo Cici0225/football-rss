@@ -2,7 +2,7 @@
  "league": "德甲",
  "leagueSlug": "bundesliga",
  "leagueCode": "ger.1",
- "generatedAt": "2026-12-28T10:29:24.625040+08:00",
+ "generatedAt": "2026-12-28T21:45:54.568582+08:00",
  "channelName": "德国足球甲级联赛（B站官方）",
  "videos": [
   {
@@ -104,14 +104,14 @@
     "goals": [
      {
       "clock": "13'",
-      "scorerZh": "Luis Díaz",
+      "scorerZh": "路易斯·迪亚斯",
       "scorerEn": "Luis Díaz",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "66'",
-      "scorerZh": "Dayot Upamecano",
+      "scorerZh": "达约特·乌帕梅卡诺",
       "scorerEn": "Dayot Upamecano",
       "side": "home",
       "kind": "进球"
@@ -133,35 +133,35 @@
     "goals": [
      {
       "clock": "11'",
-      "scorerZh": "Afonso Moreira",
+      "scorerZh": "阿方索·莫雷拉",
       "scorerEn": "Afonso Moreira",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "83'",
-      "scorerZh": "Patrik Schick",
+      "scorerZh": "帕特里克·希克",
       "scorerEn": "Patrik Schick",
       "side": "home",
       "kind": "点球"
      },
      {
       "clock": "88'",
-      "scorerZh": "Afonso Moreira",
+      "scorerZh": "阿方索·莫雷拉",
       "scorerEn": "Afonso Moreira",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "90'",
-      "scorerZh": "Malik Pimpong",
+      "scorerZh": "马利克·皮蓬",
       "scorerEn": "Malik Pimpong",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "90'+2'",
-      "scorerZh": "Nathan Tella",
+      "scorerZh": "内森·特拉",
       "scorerEn": "Nathan Tella",
       "side": "home",
       "kind": "进球"
@@ -183,35 +183,35 @@
     "goals": [
      {
       "clock": "20'",
-      "scorerZh": "Steffen Tigges",
+      "scorerZh": "史蒂芬·蒂格斯",
       "scorerEn": "Steffen Tigges",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "62'",
-      "scorerZh": "Michael Gregoritsch",
+      "scorerZh": "迈克尔·格雷戈里奇",
       "scorerEn": "Michael Gregoritsch",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "71'",
-      "scorerZh": "Jano Ter Horst",
+      "scorerZh": "贾诺·特尔·霍斯特",
       "scorerEn": "Jano Ter Horst",
       "side": "home",
       "kind": "乌龙球"
      },
      {
       "clock": "75'",
-      "scorerZh": "Alexis Claude-Maurice",
+      "scorerZh": "亚历克西斯·克劳德·莫里斯",
       "scorerEn": "Alexis Claude-Maurice",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "82'",
-      "scorerZh": "Marvin Pieringer",
+      "scorerZh": "马文·皮林格",
       "scorerEn": "Marvin Pieringer",
       "side": "away",
       "kind": "进球"
@@ -233,28 +233,28 @@
     "goals": [
      {
       "clock": "4'",
-      "scorerZh": "Phillip Tietz",
+      "scorerZh": "菲利普·蒂茨",
       "scorerEn": "Phillip Tietz",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "11'",
-      "scorerZh": "Stefan Posch",
+      "scorerZh": "斯特凡·波什",
       "scorerEn": "Stefan Posch",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "21'",
-      "scorerZh": "Said El Mala",
+      "scorerZh": "赛义德·埃尔·马拉",
       "scorerEn": "Said El Mala",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "65'",
-      "scorerZh": "Sebastian Sebulonsen",
+      "scorerZh": "塞巴斯蒂安·塞布隆森",
       "scorerEn": "Sebastian Sebulonsen",
       "side": "away",
       "kind": "进球"
@@ -276,14 +276,14 @@
     "goals": [
      {
       "clock": "49'",
-      "scorerZh": "Albert Grønbaek",
+      "scorerZh": "阿尔伯特·格伦贝克",
       "scorerEn": "Albert Grønbaek",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "52'",
-      "scorerZh": "Francis-Ikechukwu Onyeka",
+      "scorerZh": "弗朗西斯·伊克楚库·奥涅卡",
       "scorerEn": "Francis-Ikechukwu Onyeka",
       "side": "home",
       "kind": "进球"
@@ -305,14 +305,14 @@
     "goals": [
      {
       "clock": "10'",
-      "scorerZh": "Christopher Nkunku",
+      "scorerZh": "克里斯托弗·恩昆库",
       "scorerEn": "Christopher Nkunku",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "81'",
-      "scorerZh": "Christopher Nkunku",
+      "scorerZh": "克里斯托弗·恩昆库",
       "scorerEn": "Christopher Nkunku",
       "side": "home",
       "kind": "进球"
@@ -334,21 +334,21 @@
     "goals": [
      {
       "clock": "16'",
-      "scorerZh": "Yuito Suzuki",
+      "scorerZh": "铃木佑人",
       "scorerEn": "Yuito Suzuki",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "48'",
-      "scorerZh": "Maximilian Mittelstädt",
+      "scorerZh": "马克西米利安·米特尔斯塔特",
       "scorerEn": "Maximilian Mittelstädt",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "90'+4'",
-      "scorerZh": "Keisuke Goto",
+      "scorerZh": "后藤圭介",
       "scorerEn": "Keisuke Goto",
       "side": "home",
       "kind": "进球"
@@ -370,42 +370,42 @@
     "goals": [
      {
       "clock": "6'",
-      "scorerZh": "Adam Daghim",
+      "scorerZh": "亚当·达吉姆",
       "scorerEn": "Adam Daghim",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "14'",
-      "scorerZh": "Adam Hlozek",
+      "scorerZh": "亚当·赫洛泽克",
       "scorerEn": "Adam Hlozek",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "43'",
-      "scorerZh": "Adam Daghim",
+      "scorerZh": "亚当·达吉姆",
       "scorerEn": "Adam Daghim",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "64'",
-      "scorerZh": "Vladimír Coufal",
+      "scorerZh": "弗拉基米尔·库法尔",
       "scorerEn": "Vladimír Coufal",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "79'",
-      "scorerZh": "Leopold Querfeld",
+      "scorerZh": "利奥波德·奎菲尔德",
       "scorerEn": "Leopold Querfeld",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "90'",
-      "scorerZh": "Valentin Lässig",
+      "scorerZh": "瓦伦丁·莱西格",
       "scorerEn": "Valentin Lässig",
       "side": "away",
       "kind": "进球"
@@ -427,21 +427,21 @@
     "goals": [
      {
       "clock": "30'",
-      "scorerZh": "Hwang Hee-Chan",
+      "scorerZh": "黄熙灿",
       "scorerEn": "Hwang Hee-Chan",
       "side": "home",
       "kind": "进球"
      },
      {
       "clock": "50'",
-      "scorerZh": "Tim Kleindienst",
+      "scorerZh": "蒂姆·克莱因丁斯特",
       "scorerEn": "Tim Kleindienst",
       "side": "away",
       "kind": "进球"
      },
      {
       "clock": "90'+4'",
-      "scorerZh": "Mert Can Ayhan",
+      "scorerZh": "梅尔特·坎·艾汉",
       "scorerEn": "Mert Can Ayhan",
       "side": "home",
       "kind": "进球"
