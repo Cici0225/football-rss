@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-29T16:54:48.371972+08:00",
+  "generated_at": "2026-12-30T02:23:19.299397+08:00",
   "sources": {
     "虎扑足球": 35,
-    "虎扑国际足球": "失败: HTTP Error 403: Forbidden",
+    "虎扑国际足球": 49,
     "懂球帝头条": 13,
-    "懂球帝国际": 12,
-    "懂球帝英超": 12,
-    "懂球帝西甲": 13,
-    "懂球帝意甲": 13,
-    "懂球帝德甲": 12,
-    "BBC Sport": 83,
+    "懂球帝国际": 14,
+    "懂球帝英超": 13,
+    "懂球帝西甲": 15,
+    "懂球帝意甲": 14,
+    "懂球帝德甲": 13,
+    "BBC Sport": 84,
     "Sky Sports": 20,
     "Sky Sports 英超": 20,
     "The Guardian": 59,
     "ESPN": "失败: no element found: line 1, column 0"
   },
-  "raw": 292,
-  "blocked_chinese_football": 3,
-  "after_dedup": 239,
+  "raw": 349,
+  "blocked_chinese_football": 9,
+  "after_dedup": 296,
   "bodies": {
-    "full_chinese": 170,
-    "summary_fallback": 46
+    "full_chinese": 205,
+    "summary_fallback": 34
   },
   "feeds": {
     "全部": 200,
     "英超": 100,
-    "西甲": 31,
-    "意甲": 28,
-    "德甲": 24,
-    "法甲": 11,
-    "欧战": 8,
+    "西甲": 41,
+    "意甲": 34,
+    "德甲": 21,
+    "法甲": 9,
+    "欧战": 10,
     "欧洲杯": 1,
-    "世界杯": 13,
-    "转会": 53,
-    "比赛": 50
+    "世界杯": 17,
+    "转会": 52,
+    "比赛": 56
   },
   "data": {
     "英超": {
@@ -111,10 +111,10 @@
   },
   "translation": {
     "mode": "Google + MyMemory",
-    "new": 42,
-    "cache_hits": 827,
-    "kept_original": 1,
-    "quota_exhausted": true,
-    "calls": 44
+    "new": 240,
+    "cache_hits": 824,
+    "kept_original": 0,
+    "quota_exhausted": false,
+    "calls": 240
   }
 }
