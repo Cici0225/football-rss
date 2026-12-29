@@ -2,65 +2,8 @@
  "league": "英超",
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
- "generatedAt": "2026-12-29T07:34:05.304720+08:00",
+ "generatedAt": "2026-12-29T16:54:48.371972+08:00",
  "matches": [
-  {
-   "eventId": "401878736",
-   "kickoff": "2026-12-27T14:00Z",
-   "state": "post",
-   "statusText": "已结束",
-   "home": {
-    "nameZh": "考文垂",
-    "nameEn": "Coventry",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-    "score": 1
-   },
-   "away": {
-    "nameZh": "切尔西",
-    "nameEn": "Chelsea",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-    "score": 3
-   },
-   "detailPath": "data/premier-league/matches/401878736.json"
-  },
-  {
-   "eventId": "401879195",
-   "kickoff": "2026-12-27T16:30Z",
-   "state": "post",
-   "statusText": "已结束",
-   "home": {
-    "nameZh": "曼联",
-    "nameEn": "Man Utd",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "score": 2
-   },
-   "away": {
-    "nameZh": "诺丁汉森林",
-    "nameEn": "Nottm Forest",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-    "score": 0
-   },
-   "detailPath": "data/premier-league/matches/401879195.json"
-  },
-  {
-   "eventId": "401878735",
-   "kickoff": "2026-12-27T19:00Z",
-   "state": "post",
-   "statusText": "已结束",
-   "home": {
-    "nameZh": "水晶宫",
-    "nameEn": "C Palace",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-    "score": 1
-   },
-   "away": {
-    "nameZh": "阿森纳",
-    "nameEn": "Arsenal",
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "score": 1
-   },
-   "detailPath": "data/premier-league/matches/401878735.json"
-  },
   {
    "eventId": "401879190",
    "kickoff": "2026-12-29T19:30Z",
@@ -399,6 +342,44 @@
     "nameZh": "阿斯顿维拉",
     "nameEn": "Aston Villa",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401879183",
+   "kickoff": "2027-01-03T14:00Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "切尔西",
+    "nameEn": "Chelsea",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "纽卡斯尔",
+    "nameEn": "Newcastle",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401879180",
+   "kickoff": "2027-01-03T16:30Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "曼城",
+    "nameEn": "Man City",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "热刺",
+    "nameEn": "Spurs",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "score": null
    },
    "detailPath": null
