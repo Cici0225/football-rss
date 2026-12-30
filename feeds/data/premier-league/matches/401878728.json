@@ -1,0 +1,221 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401878728",
+ "kickoff": "2027-01-02T12:30Z",
+ "state": "pre",
+ "statusText": "1/2 - 7:30 AM EST",
+ "venue": "American Express Stadium",
+ "city": "Falmer · England",
+ "attendance": null,
+ "home": {
+  "nameZh": "布莱顿",
+  "nameEn": "Brighton",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "曼联",
+  "nameEn": "Man Utd",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "布莱顿",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "帕斯卡·格罗斯",
+     "playerEn": "Pascal Gross",
+     "value": "Matches: 18, Goals: 6"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "马克西姆·德库珀",
+     "playerEn": "Maxim De Cuyper",
+     "value": "Matches: 18, Assists: 6"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "迭戈·戈麦斯",
+     "playerEn": "Diego Gómez",
+     "value": "52"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "卢卡·武斯科维奇",
+     "playerEn": "Luka Vuskovic",
+     "value": "1011"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "巴特·维尔布鲁根",
+     "playerEn": "Bart Verbruggen",
+     "value": "47"
+    }
+   ]
+  },
+  {
+   "teamZh": "曼联",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "布鲁诺·费尔南德斯",
+     "playerEn": "Bruno Fernandes",
+     "value": "Matches: 16, Goals: 7"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "布鲁诺·费尔南德斯",
+     "playerEn": "Bruno Fernandes",
+     "value": "Matches: 16, Assists: 5"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "布鲁诺·费尔南德斯",
+     "playerEn": "Bruno Fernandes",
+     "value": "58"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "布鲁诺·费尔南德斯",
+     "playerEn": "Bruno Fernandes",
+     "value": "747"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "塞内·拉门斯",
+     "playerEn": "Senne Lammens",
+     "value": "55"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "布莱顿",
+   "games": [
+    {
+     "date": "2026-12-13T14:00Z",
+     "opponentZh": "埃弗顿",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-17T20:00Z",
+     "opponentZh": "帕纳辛奈科斯",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T14:00Z",
+     "opponentZh": "伊普斯维奇",
+     "score": "4-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponentZh": "富勒姆",
+     "score": "4-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-29T19:30Z",
+     "opponentZh": "热刺",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "曼联",
+   "games": [
+    {
+     "date": "2026-12-05T16:35Z",
+     "opponentZh": "考文垂",
+     "score": "3-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-08T20:00Z",
+     "opponentZh": "莱比锡红牛",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T19:00Z",
+     "opponentZh": "水晶宫",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T16:30Z",
+     "opponentZh": "阿森纳",
+     "score": "3-2",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-27T16:30Z",
+     "opponentZh": "诺丁汉森林",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-09-16T19:00:00Z",
+   "homeZh": "曼联",
+   "awayZh": "布莱顿",
+   "homeScore": "2",
+   "awayScore": "3"
+  },
+  {
+   "date": "2026-05-24T15:00:00Z",
+   "homeZh": "布莱顿",
+   "awayZh": "曼联",
+   "homeScore": "0",
+   "awayScore": "3"
+  },
+  {
+   "date": "2026-01-11T16:30:00Z",
+   "homeZh": "曼联",
+   "awayZh": "布莱顿",
+   "homeScore": "1",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-10-25T16:30:00Z",
+   "homeZh": "曼联",
+   "awayZh": "布莱顿",
+   "homeScore": "4",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-01-19T14:00:00Z",
+   "homeZh": "曼联",
+   "awayZh": "布莱顿",
+   "homeScore": "1",
+   "awayScore": "3"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+}

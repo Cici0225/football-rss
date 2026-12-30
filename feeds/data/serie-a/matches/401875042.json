@@ -1,0 +1,214 @@
+{
+ "league": "意甲",
+ "leagueSlug": "serie-a",
+ "eventId": "401875042",
+ "kickoff": "2027-01-02T14:00Z",
+ "state": "pre",
+ "statusText": "1/2 - 9:00 AM EST",
+ "venue": "Stadio Olimpico Grande Torino",
+ "city": "Torino · Italy",
+ "attendance": null,
+ "home": {
+  "nameZh": "都灵",
+  "nameEn": "Torino",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "威尼斯",
+  "nameEn": "Venezia",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "都灵",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "切·亚当斯",
+     "playerEn": "Ché Adams",
+     "value": "Matches: 14, Goals: 6"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "格维达斯·吉内蒂斯",
+     "playerEn": "Gvidas Gineitis",
+     "value": "Matches: 15, Assists: 5"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "乔瓦尼·西蒙尼",
+     "playerEn": "Giovanni Simeone",
+     "value": "31"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "萨乌尔·可可",
+     "playerEn": "Saúl Coco",
+     "value": "780"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "卢卡斯·佩里",
+     "playerEn": "Lucas Perri",
+     "value": "46"
+    }
+   ]
+  },
+  {
+   "teamZh": "威尼斯",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "阿科尔·亚当斯",
+     "playerEn": "Akor Adams",
+     "value": "Matches: 16, Goals: 3"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "安托万·埃诺",
+     "playerEn": "Antoine Hainaut",
+     "value": "Matches: 16, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "阿科尔·亚当斯",
+     "playerEn": "Akor Adams",
+     "value": "43"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "胡安·赫苏斯",
+     "playerEn": "Juan Jesus",
+     "value": "643"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "菲利普·斯坦科维奇",
+     "playerEn": "Filip Stankovic",
+     "value": "60"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "都灵",
+   "games": [
+    {
+     "date": "2026-11-21T19:45Z",
+     "opponentZh": "那不勒斯",
+     "score": "1-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-11-28T17:00Z",
+     "opponentZh": "拉齐奥",
+     "score": "2-1",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-06T11:30Z",
+     "opponentZh": "热那亚",
+     "score": "2-2",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-13T14:00Z",
+     "opponentZh": "Internazionale",
+     "score": "3-3",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T14:00Z",
+     "opponentZh": "卡利亚里",
+     "score": "1-0",
+     "result": "胜",
+     "home": true
+    }
+   ]
+  },
+  {
+   "teamZh": "威尼斯",
+   "games": [
+    {
+     "date": "2026-11-22T11:30Z",
+     "opponentZh": "尤文图斯",
+     "score": "4-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-11-27T19:45Z",
+     "opponentZh": "博洛尼亚",
+     "score": "0-0",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-07T17:30Z",
+     "opponentZh": "萨索洛",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T14:00Z",
+     "opponentZh": "卡利亚里",
+     "score": "0-0",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T14:00Z",
+     "opponentZh": "蒙扎",
+     "score": "2-1",
+     "result": "负",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2025-05-02T18:45:00Z",
+   "homeZh": "都灵",
+   "awayZh": "威尼斯",
+   "homeScore": "1",
+   "awayScore": "1"
+  },
+  {
+   "date": "2024-08-30T16:30:00Z",
+   "homeZh": "威尼斯",
+   "awayZh": "都灵",
+   "homeScore": "0",
+   "awayScore": "1"
+  },
+  {
+   "date": "2022-02-12T19:45:00Z",
+   "homeZh": "都灵",
+   "awayZh": "威尼斯",
+   "homeScore": "1",
+   "awayScore": "2"
+  },
+  {
+   "date": "2021-09-27T18:45:00Z",
+   "homeZh": "威尼斯",
+   "awayZh": "都灵",
+   "homeScore": "1",
+   "awayScore": "1"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+}

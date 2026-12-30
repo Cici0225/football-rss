@@ -1,0 +1,221 @@
+{
+ "league": "意甲",
+ "leagueSlug": "serie-a",
+ "eventId": "401875014",
+ "kickoff": "2027-01-02T14:00Z",
+ "state": "pre",
+ "statusText": "1/2 - 9:00 AM EST",
+ "venue": "Stadio Artemio Franchi",
+ "city": "Firenze · Italy",
+ "attendance": null,
+ "home": {
+  "nameZh": "佛罗伦萨",
+  "nameEn": "Fiorentina",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "拉齐奥",
+  "nameEn": "Lazio",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "佛罗伦萨",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "马特奥·佩莱格里诺",
+     "playerEn": "Mateo Pellegrino",
+     "value": "Matches: 16, Goals: 7"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "阿莱克斯·希门尼斯",
+     "playerEn": "Álex Jiménez",
+     "value": "Matches: 15, Assists: 4"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "佛朗哥·马斯坦托诺",
+     "playerEn": "Franco Mastantuono",
+     "value": "55"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "拉杜·德拉古辛",
+     "playerEn": "Radu Dragusin",
+     "value": "592"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "大卫·德赫亚",
+     "playerEn": "David de Gea",
+     "value": "49"
+    }
+   ]
+  },
+  {
+   "teamZh": "拉齐奥",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "蒂贾尼·诺斯林",
+     "playerEn": "Tijjani Noslin",
+     "value": "Matches: 15, Goals: 7"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "马蒂亚扎卡尼",
+     "playerEn": "Mattia Zaccagni",
+     "value": "Matches: 14, Assists: 7"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "马蒂亚扎卡尼",
+     "playerEn": "Mattia Zaccagni",
+     "value": "37"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "雷达·贝拉哈恩",
+     "playerEn": "Reda Belahyane",
+     "value": "799"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "克里斯托·曼达斯",
+     "playerEn": "Christos Mandas",
+     "value": "60"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "佛罗伦萨",
+   "games": [
+    {
+     "date": "2026-11-29T11:30Z",
+     "opponentZh": "乌迪内斯",
+     "score": "1-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-07T19:45Z",
+     "opponentZh": "卡利亚里",
+     "score": "3-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T17:00Z",
+     "opponentZh": "帕尔马",
+     "score": "1-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-16T20:00Z",
+     "opponentZh": "那不勒斯",
+     "score": "1-1",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T11:30Z",
+     "opponentZh": "博洛尼亚",
+     "score": "3-1",
+     "result": "负",
+     "home": true
+    }
+   ]
+  },
+  {
+   "teamZh": "拉齐奥",
+   "games": [
+    {
+     "date": "2026-11-28T17:00Z",
+     "opponentZh": "都灵",
+     "score": "2-1",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-06T14:00Z",
+     "opponentZh": "亚特兰大",
+     "score": "2-2",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T11:30Z",
+     "opponentZh": "罗马",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-18T17:30Z",
+     "opponentZh": "弗罗西诺内",
+     "score": "6-2",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-22T20:00Z",
+     "opponentZh": "Internazionale",
+     "score": "2-1",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-04-13T18:45:00Z",
+   "homeZh": "佛罗伦萨",
+   "awayZh": "拉齐奥",
+   "homeScore": "1",
+   "awayScore": "0"
+  },
+  {
+   "date": "2026-01-07T19:45:00Z",
+   "homeZh": "拉齐奥",
+   "awayZh": "佛罗伦萨",
+   "homeScore": "2",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-01-26T19:45:00Z",
+   "homeZh": "拉齐奥",
+   "awayZh": "佛罗伦萨",
+   "homeScore": "1",
+   "awayScore": "2"
+  },
+  {
+   "date": "2024-09-22T10:30:00Z",
+   "homeZh": "佛罗伦萨",
+   "awayZh": "拉齐奥",
+   "homeScore": "2",
+   "awayScore": "1"
+  },
+  {
+   "date": "2024-02-26T19:45:00Z",
+   "homeZh": "佛罗伦萨",
+   "awayZh": "拉齐奥",
+   "homeScore": "2",
+   "awayScore": "1"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+}

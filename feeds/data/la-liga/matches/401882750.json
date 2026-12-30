@@ -1,0 +1,221 @@
+{
+ "league": "西甲",
+ "leagueSlug": "la-liga",
+ "eventId": "401882750",
+ "kickoff": "2027-01-02T13:00Z",
+ "state": "pre",
+ "statusText": "1/2 - 8:00 AM EST",
+ "venue": "Estadio de Vallecas",
+ "city": "Madrid · Spain",
+ "attendance": null,
+ "home": {
+  "nameZh": "巴列卡诺",
+  "nameEn": "Rayo",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "马德里竞技",
+  "nameEn": "Atlético",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "巴列卡诺",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "塞尔吉奥·卡梅洛",
+     "playerEn": "Sergio Camello",
+     "value": "Matches: 16, Goals: 7"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "乌奈·洛佩斯",
+     "playerEn": "Unai López",
+     "value": "Matches: 16, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "塞尔吉奥·卡梅洛",
+     "playerEn": "Sergio Camello",
+     "value": "37"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "乌奈·洛佩斯",
+     "playerEn": "Unai López",
+     "value": "829"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "埃米尔·奥德罗",
+     "playerEn": "Emil Audero",
+     "value": "39"
+    }
+   ]
+  },
+  {
+   "teamZh": "马德里竞技",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "亚历杭德罗·格里马尔多",
+     "playerEn": "Alejandro Grimaldo",
+     "value": "Matches: 17, Goals: 8"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "朱利安·阿尔瓦雷斯",
+     "playerEn": "Julián Álvarez",
+     "value": "Matches: 12, Assists: 6"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "李康仁",
+     "playerEn": "Lee Kang-In",
+     "value": "37"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "大卫·汉科",
+     "playerEn": "Dávid Hancko",
+     "value": "1079"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "简·奥布拉克",
+     "playerEn": "Jan Oblak",
+     "value": "47"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "巴列卡诺",
+   "games": [
+    {
+     "date": "2026-12-01T20:00Z",
+     "opponentZh": "CE Europa",
+     "score": "4-4",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-05T15:15Z",
+     "opponentZh": "莱万特",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-09T19:00Z",
+     "opponentZh": "毕尔巴鄂竞技",
+     "score": "5-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T15:15Z",
+     "opponentZh": "比利亚雷亚尔",
+     "score": "2-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T13:00Z",
+     "opponentZh": "马拉加",
+     "score": "3-2",
+     "result": "胜",
+     "home": true
+    }
+   ]
+  },
+  {
+   "teamZh": "马德里竞技",
+   "games": [
+    {
+     "date": "2026-12-06T20:00Z",
+     "opponentZh": "皇家贝蒂斯",
+     "score": "6-5",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-09T20:00Z",
+     "opponentZh": "埃因霍温",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-13T13:00Z",
+     "opponentZh": "瓦伦西亚",
+     "score": "2-2",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-16T20:00Z",
+     "opponentZh": "Arosa",
+     "score": "5-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T15:15Z",
+     "opponentZh": "塞尔塔",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-02-15T15:15:00Z",
+   "homeZh": "巴列卡诺",
+   "awayZh": "马德里竞技",
+   "homeScore": "3",
+   "awayScore": "0"
+  },
+  {
+   "date": "2025-09-24T19:30:00Z",
+   "homeZh": "马德里竞技",
+   "awayZh": "巴列卡诺",
+   "homeScore": "3",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-04-24T19:30:00Z",
+   "homeZh": "马德里竞技",
+   "awayZh": "巴列卡诺",
+   "homeScore": "3",
+   "awayScore": "0"
+  },
+  {
+   "date": "2024-09-22T19:00:00Z",
+   "homeZh": "巴列卡诺",
+   "awayZh": "马德里竞技",
+   "homeScore": "1",
+   "awayScore": "1"
+  },
+  {
+   "date": "2024-01-31T20:00:00Z",
+   "homeZh": "马德里竞技",
+   "awayZh": "巴列卡诺",
+   "homeScore": "2",
+   "awayScore": "1"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+}

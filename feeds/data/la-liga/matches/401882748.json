@@ -1,0 +1,221 @@
+{
+ "league": "西甲",
+ "leagueSlug": "la-liga",
+ "eventId": "401882748",
+ "kickoff": "2027-01-02T17:30Z",
+ "state": "pre",
+ "statusText": "1/2 - 12:30 PM EST",
+ "venue": "Reale Arena",
+ "city": "San Sebastian · Spain",
+ "attendance": null,
+ "home": {
+  "nameZh": "皇家社会",
+  "nameEn": "Real Sociedad",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "奥萨苏纳",
+  "nameEn": "Osasuna",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "皇家社会",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "卢卡·苏西奇",
+     "playerEn": "Luka Sucic",
+     "value": "Matches: 17, Goals: 6"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "米克尔·奥亚扎巴尔",
+     "playerEn": "Mikel Oyarzabal",
+     "value": "Matches: 17, Assists: 5"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "米克尔·奥亚扎巴尔",
+     "playerEn": "Mikel Oyarzabal",
+     "value": "42"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "乔恩·马丁",
+     "playerEn": "Jon Martín",
+     "value": "841"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "亚历克斯·雷米罗",
+     "playerEn": "Álex Remiro",
+     "value": "59"
+    }
+   ]
+  },
+  {
+   "teamZh": "奥萨苏纳",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "安特·布迪米尔",
+     "playerEn": "Ante Budimir",
+     "value": "Matches: 17, Goals: 10"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "劳尔·莫罗",
+     "playerEn": "Raúl Moro",
+     "value": "Matches: 14, Assists: 2"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "安特·布迪米尔",
+     "playerEn": "Ante Budimir",
+     "value": "44"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "亚历杭德罗·卡蒂纳",
+     "playerEn": "Alejandro Catena",
+     "value": "617"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "塞尔吉奥·埃雷拉",
+     "playerEn": "Sergio Herrera",
+     "value": "25"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "皇家社会",
+   "games": [
+    {
+     "date": "2026-12-05T17:30Z",
+     "opponentZh": "比利亚雷亚尔",
+     "score": "3-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-10T20:00Z",
+     "opponentZh": "托雷恩塞",
+     "score": "3-2",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T17:30Z",
+     "opponentZh": "赫塔费",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-16T18:00Z",
+     "opponentZh": "Reus FC Reddis",
+     "score": "2-1",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-19T20:00Z",
+     "opponentZh": "巴塞罗那",
+     "score": "3-0",
+     "result": "负",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "奥萨苏纳",
+   "games": [
+    {
+     "date": "2026-12-03T20:00Z",
+     "opponentZh": "Amorebieta",
+     "score": "3-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-06T13:00Z",
+     "opponentZh": "埃尔切",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T20:00Z",
+     "opponentZh": "皇家马德里",
+     "score": "5-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-16T20:00Z",
+     "opponentZh": "Rayo Majadahonda",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-19T17:30Z",
+     "opponentZh": "比利亚雷亚尔",
+     "score": "3-1",
+     "result": "负",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-03-15T20:00:00Z",
+   "homeZh": "皇家社会",
+   "awayZh": "奥萨苏纳",
+   "homeScore": "3",
+   "awayScore": "1"
+  },
+  {
+   "date": "2026-01-13T20:00:00Z",
+   "homeZh": "皇家社会",
+   "awayZh": "奥萨苏纳",
+   "homeScore": "2",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-11-22T17:30:00Z",
+   "homeZh": "奥萨苏纳",
+   "awayZh": "皇家社会",
+   "homeScore": "1",
+   "awayScore": "3"
+  },
+  {
+   "date": "2025-02-06T18:30:00Z",
+   "homeZh": "皇家社会",
+   "awayZh": "奥萨苏纳",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2025-02-02T17:30:00Z",
+   "homeZh": "奥萨苏纳",
+   "awayZh": "皇家社会",
+   "homeScore": "2",
+   "awayScore": "1"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+}

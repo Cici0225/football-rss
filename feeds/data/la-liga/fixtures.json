@@ -2,7 +2,7 @@
  "league": "西甲",
  "leagueSlug": "la-liga",
  "leagueCode": "esp.1",
- "generatedAt": "2026-12-30T16:46:05.957600+08:00",
+ "generatedAt": "2026-12-31T02:10:26.789091+08:00",
  "matches": [
   {
    "eventId": "401882750",
@@ -21,7 +21,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/la-liga/matches/401882750.json"
   },
   {
    "eventId": "401882753",
@@ -40,7 +40,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/la-liga/matches/401882753.json"
   },
   {
    "eventId": "401882748",
@@ -59,7 +59,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/la-liga/matches/401882748.json"
   },
   {
    "eventId": "401882754",

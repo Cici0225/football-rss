@@ -1,0 +1,221 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401879185",
+ "kickoff": "2027-01-02T15:00Z",
+ "state": "pre",
+ "statusText": "1/2 - 10:00 AM EST",
+ "venue": "Emirates Stadium",
+ "city": "London · England",
+ "attendance": null,
+ "home": {
+  "nameZh": "阿森纳",
+  "nameEn": "Arsenal",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "伊普斯维奇",
+  "nameEn": "Ipswich",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "阿森纳",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "凯·哈弗茨",
+     "playerEn": "Kai Havertz",
+     "value": "Matches: 17, Goals: 7"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "德克兰·赖斯",
+     "playerEn": "Declan Rice",
+     "value": "Matches: 16, Assists: 6"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "诺丽玛杜克",
+     "playerEn": "Noni Madueke",
+     "value": "30"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "德克兰·赖斯",
+     "playerEn": "Declan Rice",
+     "value": "938"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "大卫·拉亚",
+     "playerEn": "David Raya",
+     "value": "36"
+    }
+   ]
+  },
+  {
+   "teamZh": "伊普斯维奇",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "莱夫·戴维斯",
+     "playerEn": "Leif Davis",
+     "value": "Matches: 17, Goals: 3"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "胡里奥·恩西索",
+     "playerEn": "Julio Enciso",
+     "value": "Matches: 17, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "胡里奥·恩西索",
+     "playerEn": "Julio Enciso",
+     "value": "49"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "伊萨·迪奥普",
+     "playerEn": "Issa Diop",
+     "value": "713"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "克里斯蒂安·沃尔顿",
+     "playerEn": "Christian Walton",
+     "value": "44"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "阿森纳",
+   "games": [
+    {
+     "date": "2026-12-06T16:30Z",
+     "opponentZh": "热刺",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-09T20:00Z",
+     "opponentZh": "皇家马德里",
+     "score": "4-2",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T14:00Z",
+     "opponentZh": "AFC Bournemouth",
+     "score": "4-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-20T16:30Z",
+     "opponentZh": "曼联",
+     "score": "3-2",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-27T19:00Z",
+     "opponentZh": "水晶宫",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "伊普斯维奇",
+   "games": [
+    {
+     "date": "2026-12-01T20:00Z",
+     "opponentZh": "考文垂",
+     "score": "2-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-05T15:00Z",
+     "opponentZh": "利兹联",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-12T15:00Z",
+     "opponentZh": "纽卡斯尔",
+     "score": "3-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-20T14:00Z",
+     "opponentZh": "布莱顿",
+     "score": "4-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponentZh": "布伦特福德",
+     "score": "0-0",
+     "result": "平",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-09-15T19:00:00Z",
+   "homeZh": "伊普斯维奇",
+   "awayZh": "阿森纳",
+   "homeScore": "2",
+   "awayScore": "4"
+  },
+  {
+   "date": "2025-04-20T13:00:00Z",
+   "homeZh": "伊普斯维奇",
+   "awayZh": "阿森纳",
+   "homeScore": "0",
+   "awayScore": "4"
+  },
+  {
+   "date": "2024-12-27T20:15:00Z",
+   "homeZh": "阿森纳",
+   "awayZh": "伊普斯维奇",
+   "homeScore": "1",
+   "awayScore": "0"
+  },
+  {
+   "date": "2011-01-25T19:45:00Z",
+   "homeZh": "阿森纳",
+   "awayZh": "伊普斯维奇",
+   "homeScore": "3",
+   "awayScore": "0"
+  },
+  {
+   "date": "2011-01-12T19:45:00Z",
+   "homeZh": "伊普斯维奇",
+   "awayZh": "阿森纳",
+   "homeScore": "1",
+   "awayScore": "0"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+}

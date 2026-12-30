@@ -1,0 +1,221 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401879178",
+ "kickoff": "2027-01-02T15:00Z",
+ "state": "pre",
+ "statusText": "1/2 - 10:00 AM EST",
+ "venue": "Stadium of Light",
+ "city": "Sunderland · England",
+ "attendance": null,
+ "home": {
+  "nameZh": "桑德兰",
+  "nameEn": "Sunderland",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "赫尔城",
+  "nameEn": "Hull",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "桑德兰",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "威尔逊·伊西多尔",
+     "playerEn": "Wilson Isidor",
+     "value": "Matches: 14, Goals: 3"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "特莱·休姆",
+     "playerEn": "Trai Hume",
+     "value": "Matches: 16, Assists: 4"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "威尔逊·伊西多尔",
+     "playerEn": "Wilson Isidor",
+     "value": "20"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "格兰尼特·扎卡",
+     "playerEn": "Granit Xhaka",
+     "value": "455"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "罗宾·罗夫斯",
+     "playerEn": "Robin Roefs",
+     "value": "43"
+    }
+   ]
+  },
+  {
+   "teamZh": "赫尔城",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "奥利弗·麦克伯尼",
+     "playerEn": "Oliver McBurnie",
+     "value": "Matches: 14, Goals: 7"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "穆罕默德·贝鲁米",
+     "playerEn": "Mohamed Belloumi",
+     "value": "Matches: 17, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "穆罕默德·贝鲁米",
+     "playerEn": "Mohamed Belloumi",
+     "value": "41"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "塞米阿贾伊",
+     "playerEn": "Semi Ajayi",
+     "value": "341"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "康斯坦丁诺斯·佐拉基斯",
+     "playerEn": "Konstantinos Tzolakis",
+     "value": "75"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "桑德兰",
+   "games": [
+    {
+     "date": "2026-12-10T20:00Z",
+     "opponentZh": "AC米兰",
+     "score": "3-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-13T14:00Z",
+     "opponentZh": "诺丁汉森林",
+     "score": "2-2",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-16T19:30Z",
+     "opponentZh": "水晶宫",
+     "score": "1-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T14:00Z",
+     "opponentZh": "水晶宫",
+     "score": "2-2",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-26T15:00Z",
+     "opponentZh": "埃弗顿",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "赫尔城",
+   "games": [
+    {
+     "date": "2026-12-05T15:00Z",
+     "opponentZh": "AFC Bournemouth",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-14T20:00Z",
+     "opponentZh": "热刺",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T15:00Z",
+     "opponentZh": "曼城",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-26T17:30Z",
+     "opponentZh": "利物浦",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-29T19:30Z",
+     "opponentZh": "利兹联",
+     "score": "5-0",
+     "result": "负",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-09-08T18:45:00Z",
+   "homeZh": "桑德兰",
+   "awayZh": "赫尔城",
+   "homeScore": "1",
+   "awayScore": "0"
+  },
+  {
+   "date": "2025-02-22T12:30:00Z",
+   "homeZh": "桑德兰",
+   "awayZh": "赫尔城",
+   "homeScore": "0",
+   "awayScore": "1"
+  },
+  {
+   "date": "2024-10-20T14:00:00Z",
+   "homeZh": "赫尔城",
+   "awayZh": "桑德兰",
+   "homeScore": "0",
+   "awayScore": "1"
+  },
+  {
+   "date": "2024-01-19T20:00:00Z",
+   "homeZh": "桑德兰",
+   "awayZh": "赫尔城",
+   "homeScore": "0",
+   "awayScore": "1"
+  },
+  {
+   "date": "2023-12-26T15:00:00Z",
+   "homeZh": "赫尔城",
+   "awayZh": "桑德兰",
+   "homeScore": "0",
+   "awayScore": "1"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+}

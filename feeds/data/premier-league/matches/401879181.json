@@ -1,0 +1,185 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401879181",
+ "kickoff": "2027-01-02T15:00Z",
+ "state": "pre",
+ "statusText": "1/2 - 10:00 AM EST",
+ "venue": "Anfield",
+ "city": "Liverpool · England",
+ "attendance": null,
+ "home": {
+  "nameZh": "利物浦",
+  "nameEn": "Liverpool",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "考文垂",
+  "nameEn": "Coventry",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "利物浦",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "亚历山大·伊萨克",
+     "playerEn": "Alexander Isak",
+     "value": "Matches: 16, Goals: 7"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "弗洛里安·维尔茨",
+     "playerEn": "Florian Wirtz",
+     "value": "Matches: 17, Assists: 6"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "亚历山大·伊萨克",
+     "playerEn": "Alexander Isak",
+     "value": "49"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "杰里米·雅凯",
+     "playerEn": "Jérémy Jacquet",
+     "value": "850"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "艾莉森·贝克尔",
+     "playerEn": "Alisson Becker",
+     "value": "49"
+    }
+   ]
+  },
+  {
+   "teamZh": "考文垂",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "杰克·鲁多尼",
+     "playerEn": "Jack Rudoni",
+     "value": "Matches: 16, Goals: 4"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "布兰登·托马斯·阿桑特",
+     "playerEn": "Brandon Thomas-Asante",
+     "value": "Matches: 17, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "布兰登·托马斯·阿桑特",
+     "playerEn": "Brandon Thomas-Asante",
+     "value": "28"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "马特·格莱姆斯",
+     "playerEn": "Matt Grimes",
+     "value": "491"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "卡尔·拉什沃斯",
+     "playerEn": "Carl Rushworth",
+     "value": "47"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "利物浦",
+   "games": [
+    {
+     "date": "2026-12-09T20:00Z",
+     "opponentZh": "波尔图",
+     "score": "2-1",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T15:00Z",
+     "opponentZh": "利兹联",
+     "score": "0-0",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-16T20:00Z",
+     "opponentZh": "AFC Bournemouth",
+     "score": "4-2",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T17:30Z",
+     "opponentZh": "热刺",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-26T17:30Z",
+     "opponentZh": "赫尔城",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "考文垂",
+   "games": [
+    {
+     "date": "2026-12-01T20:00Z",
+     "opponentZh": "伊普斯维奇",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-05T16:35Z",
+     "opponentZh": "曼联",
+     "score": "3-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-13T16:30Z",
+     "opponentZh": "阿斯顿维拉",
+     "score": "6-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T15:00Z",
+     "opponentZh": "AFC Bournemouth",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-27T14:00Z",
+     "opponentZh": "切尔西",
+     "score": "3-1",
+     "result": "负",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [],
+ "commentary": [],
+ "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+}

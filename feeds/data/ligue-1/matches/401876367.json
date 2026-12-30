@@ -1,0 +1,221 @@
+{
+ "league": "法甲",
+ "leagueSlug": "ligue-1",
+ "eventId": "401876367",
+ "kickoff": "2027-01-02T16:00Z",
+ "state": "pre",
+ "statusText": "1/2 - 11:00 AM EST",
+ "venue": "Stade Francis-Le Blé",
+ "city": "Brest · France",
+ "attendance": null,
+ "home": {
+  "nameZh": "布雷斯特",
+  "nameEn": "Brest",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "马赛",
+  "nameEn": "Marseille",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "布雷斯特",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "卢多维奇·阿约克",
+     "playerEn": "Ludovic Ajorque",
+     "value": "Matches: 14, Goals: 6"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "卡莫里·敦比亚",
+     "playerEn": "Kamory Doumbia",
+     "value": "Matches: 13, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "卢多维奇·阿约克",
+     "playerEn": "Ludovic Ajorque",
+     "value": "42"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "乔里斯·乔塔尔",
+     "playerEn": "Joris Chotard",
+     "value": "518"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "埃吉尔·塞尔维克",
+     "playerEn": "Egil Selvik",
+     "value": "41"
+    }
+   ]
+  },
+  {
+   "teamZh": "马赛",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "阿明·古伊里",
+     "playerEn": "Amine Gouiri",
+     "value": "Matches: 14, Goals: 11"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "阿明·古伊里",
+     "playerEn": "Amine Gouiri",
+     "value": "Matches: 14, Assists: 4"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "阿明·古伊里",
+     "playerEn": "Amine Gouiri",
+     "value": "36"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "CJ伊根莱利",
+     "playerEn": "CJ Egan-Riley",
+     "value": "901"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "杰弗里·德·朗格",
+     "playerEn": "Jeffrey de Lange",
+     "value": "61"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "布雷斯特",
+   "games": [
+    {
+     "date": "2026-11-21T19:45Z",
+     "opponentZh": "斯特拉斯堡",
+     "score": "1-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-11-27T19:45Z",
+     "opponentZh": "巴黎FC",
+     "score": "1-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-06T16:15Z",
+     "opponentZh": "雷恩",
+     "score": "4-3",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-12T19:45Z",
+     "opponentZh": "特鲁瓦",
+     "score": "1-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T17:00Z",
+     "opponentZh": "Chateaubriant",
+     "score": "1-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "马赛",
+   "games": [
+    {
+     "date": "2026-11-29T14:00Z",
+     "opponentZh": "AJ Auxerre",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-06T19:45Z",
+     "opponentZh": "尼斯",
+     "score": "1-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-10T17:45Z",
+     "opponentZh": "塞尔塔",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T19:45Z",
+     "opponentZh": "里昂",
+     "score": "2-1",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T13:45Z",
+     "opponentZh": "Castanet",
+     "score": "5-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-02-20T19:45:00Z",
+   "homeZh": "布雷斯特",
+   "awayZh": "马赛",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2025-11-08T16:00:00Z",
+   "homeZh": "马赛",
+   "awayZh": "布雷斯特",
+   "homeScore": "3",
+   "awayScore": "0"
+  },
+  {
+   "date": "2025-04-27T18:45:00Z",
+   "homeZh": "马赛",
+   "awayZh": "布雷斯特",
+   "homeScore": "4",
+   "awayScore": "1"
+  },
+  {
+   "date": "2024-08-17T15:00:00Z",
+   "homeZh": "布雷斯特",
+   "awayZh": "马赛",
+   "homeScore": "1",
+   "awayScore": "5"
+  },
+  {
+   "date": "2024-02-18T19:45:00Z",
+   "homeZh": "布雷斯特",
+   "awayZh": "马赛",
+   "homeScore": "1",
+   "awayScore": "0"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+}

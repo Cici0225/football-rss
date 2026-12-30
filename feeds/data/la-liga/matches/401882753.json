@@ -1,0 +1,221 @@
+{
+ "league": "西甲",
+ "leagueSlug": "la-liga",
+ "eventId": "401882753",
+ "kickoff": "2027-01-02T15:15Z",
+ "state": "pre",
+ "statusText": "1/2 - 10:15 AM EST",
+ "venue": "Estadi Ciutat de València",
+ "city": "Manises · Spain",
+ "attendance": null,
+ "home": {
+  "nameZh": "莱万特",
+  "nameEn": "Levante",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "瓦伦西亚",
+  "nameEn": "Valencia",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "莱万特",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "罗杰·布鲁格",
+     "playerEn": "Roger Brugué",
+     "value": "Matches: 16, Goals: 5"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "乔恩·安德·奥拉加斯蒂",
+     "playerEn": "Jon Ander Olasagasti",
+     "value": "Matches: 17, Assists: 2"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "伊万·罗梅罗",
+     "playerEn": "Iván Romero",
+     "value": "35"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "阿德里安·德拉富恩特",
+     "playerEn": "Adrián de la Fuente",
+     "value": "759"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "马修·瑞安",
+     "playerEn": "Mathew Ryan",
+     "value": "57"
+    }
+   ]
+  },
+  {
+   "teamZh": "瓦伦西亚",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "阿尔诺·丹朱玛",
+     "playerEn": "Arnaut Danjuma",
+     "value": "Matches: 16, Goals: 3"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "哈维·格拉",
+     "playerEn": "Javi Guerra",
+     "value": "Matches: 17, Assists: 5"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "阿尔诺·丹朱玛",
+     "playerEn": "Arnaut Danjuma",
+     "value": "28"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "佩佩卢",
+     "playerEn": "Pepelu",
+     "value": "657"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "斯托尔·迪米特里耶夫斯基",
+     "playerEn": "Stole Dimitrievski",
+     "value": "64"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "莱万特",
+   "games": [
+    {
+     "date": "2026-11-27T20:00Z",
+     "opponentZh": "桑坦德竞技",
+     "score": "3-1",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-01T18:00Z",
+     "opponentZh": "Antequera CF",
+     "score": "2-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-05T15:15Z",
+     "opponentZh": "巴列卡诺",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-12T13:00Z",
+     "opponentZh": "阿拉维斯",
+     "score": "3-3",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-20T17:30Z",
+     "opponentZh": "赫塔费",
+     "score": "1-0",
+     "result": "负",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "瓦伦西亚",
+   "games": [
+    {
+     "date": "2026-12-03T20:00Z",
+     "opponentZh": "Real Jaen CF",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-06T17:30Z",
+     "opponentZh": "赫塔费",
+     "score": "3-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-13T13:00Z",
+     "opponentZh": "马德里竞技",
+     "score": "2-2",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-16T20:00Z",
+     "opponentZh": "Sant Andreu",
+     "score": "2-1",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-19T15:15Z",
+     "opponentZh": "西班牙人",
+     "score": "2-0",
+     "result": "负",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-02-15T17:30:00Z",
+   "homeZh": "莱万特",
+   "awayZh": "瓦伦西亚",
+   "homeScore": "0",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-11-21T20:00:00Z",
+   "homeZh": "瓦伦西亚",
+   "awayZh": "莱万特",
+   "homeScore": "1",
+   "awayScore": "0"
+  },
+  {
+   "date": "2022-04-30T16:30:00Z",
+   "homeZh": "瓦伦西亚",
+   "awayZh": "莱万特",
+   "homeScore": "1",
+   "awayScore": "1"
+  },
+  {
+   "date": "2021-12-20T20:00:00Z",
+   "homeZh": "莱万特",
+   "awayZh": "瓦伦西亚",
+   "homeScore": "3",
+   "awayScore": "4"
+  },
+  {
+   "date": "2021-03-12T20:00:00Z",
+   "homeZh": "莱万特",
+   "awayZh": "瓦伦西亚",
+   "homeScore": "1",
+   "awayScore": "0"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+}
