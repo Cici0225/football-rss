@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-30T02:23:19.299397+08:00",
+  "generated_at": "2026-12-30T08:59:03.479806+08:00",
   "sources": {
     "虎扑足球": 35,
-    "虎扑国际足球": 49,
-    "懂球帝头条": 13,
-    "懂球帝国际": 14,
-    "懂球帝英超": 13,
-    "懂球帝西甲": 15,
-    "懂球帝意甲": 14,
-    "懂球帝德甲": 13,
-    "BBC Sport": 84,
+    "虎扑国际足球": "失败: HTTP Error 403: Forbidden",
+    "懂球帝头条": 15,
+    "懂球帝国际": 11,
+    "懂球帝英超": 10,
+    "懂球帝西甲": 11,
+    "懂球帝意甲": 11,
+    "懂球帝德甲": 12,
+    "BBC Sport": 76,
     "Sky Sports": 20,
     "Sky Sports 英超": 20,
     "The Guardian": 59,
     "ESPN": "失败: no element found: line 1, column 0"
   },
-  "raw": 349,
-  "blocked_chinese_football": 9,
-  "after_dedup": 296,
+  "raw": 280,
+  "blocked_chinese_football": 0,
+  "after_dedup": 242,
   "bodies": {
-    "full_chinese": 205,
-    "summary_fallback": 34
+    "full_chinese": 194,
+    "summary_fallback": 23
   },
   "feeds": {
     "全部": 200,
     "英超": 100,
-    "西甲": 41,
-    "意甲": 34,
+    "西甲": 25,
+    "意甲": 26,
     "德甲": 21,
-    "法甲": 9,
-    "欧战": 10,
-    "欧洲杯": 1,
-    "世界杯": 17,
-    "转会": 52,
-    "比赛": 56
+    "法甲": 7,
+    "欧战": 6,
+    "欧洲杯": 0,
+    "世界杯": 14,
+    "转会": 38,
+    "比赛": 72
   },
   "data": {
     "英超": {
       "fixtures": 20,
       "standingsGroups": 1,
       "players": 60,
-      "highlightVideos": 4,
-      "roundMatches": 10,
-      "matchDetails": 10
+      "highlightVideos": 5,
+      "roundMatches": 13,
+      "matchDetails": 11
     },
     "西甲": {
-      "fixtures": 9,
+      "fixtures": 10,
       "standingsGroups": 1,
       "players": 60,
       "highlightVideos": 8,
@@ -81,7 +81,7 @@
       "standingsGroups": 1,
       "players": 60,
       "highlightVideos": 0,
-      "roundMatches": 9,
+      "roundMatches": 0,
       "matchDetails": 0
     },
     "欧联": {
@@ -111,10 +111,10 @@
   },
   "translation": {
     "mode": "Google + MyMemory",
-    "new": 240,
-    "cache_hits": 824,
+    "new": 292,
+    "cache_hits": 774,
     "kept_original": 0,
     "quota_exhausted": false,
-    "calls": 240
+    "calls": 295
   }
 }

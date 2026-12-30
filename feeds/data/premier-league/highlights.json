@@ -2,9 +2,19 @@
  "league": "英超",
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
- "generatedAt": "2026-12-30T02:23:19.299397+08:00",
+ "generatedAt": "2026-12-30T08:59:03.479806+08:00",
  "channelName": "英超联赛（B站官方）",
  "videos": [
+  {
+   "bvid": "BV1Ky26ztESH",
+   "title": "进球如此简单",
+   "cover": "https://i1.hdslb.com/bfs/archive/c8817441371d878a465ec1a8509acee368e0d4e4.jpg",
+   "author": "英超联赛",
+   "duration": "0:13",
+   "publishedAt": "2026-12-30T00:35:06+00:00",
+   "url": "https://www.bilibili.com/video/BV1Ky26ztESH",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1Ky26ztESH&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
   {
    "bvid": "BV1MM2czSEdy",
    "title": "拉什福德世界波，佩德罗戴帽【第17轮进球合集】",
@@ -47,7 +57,7 @@
   }
  ],
  "round": {
-  "totalGoals": 22,
+  "totalGoals": 29,
   "matches": [
    {
     "eventId": "401878737",
@@ -351,6 +361,99 @@
       "kind": "进球"
      }
     ]
+   },
+   {
+    "eventId": "401879190",
+    "kickoff": "2026-12-29T19:30Z",
+    "state": "post",
+    "homeZh": "赫尔城",
+    "homeEn": "Hull",
+    "awayZh": "利兹联",
+    "awayEn": "Leeds",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "homeScore": 0,
+    "awayScore": 5,
+    "goals": [
+     {
+      "clock": "5'",
+      "scorerZh": "多米尼克·卡尔弗特-勒温",
+      "scorerEn": "Dominic Calvert-Lewin",
+      "side": "away",
+      "kind": "点球"
+     },
+     {
+      "clock": "37'",
+      "scorerZh": "詹姆斯·贾斯汀",
+      "scorerEn": "James Justin",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "40'",
+      "scorerZh": "尼科·埃尔维迪",
+      "scorerEn": "Nico Elvedi",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "80'",
+      "scorerZh": "安东·斯塔克",
+      "scorerEn": "Anton Stach",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "87'",
+      "scorerZh": "安东·斯塔克",
+      "scorerEn": "Anton Stach",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879186",
+    "kickoff": "2026-12-29T19:30Z",
+    "state": "post",
+    "homeZh": "热刺",
+    "homeEn": "Spurs",
+    "awayZh": "布莱顿",
+    "awayEn": "Brighton",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "homeScore": 1,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "4'",
+      "scorerZh": "奥马尔·马穆什",
+      "scorerEn": "Omar Marmoush",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "33'",
+      "scorerZh": "查拉兰博斯·科斯托拉斯",
+      "scorerEn": "Charalambos Kostoulas",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879192",
+    "kickoff": "2026-12-29T20:15Z",
+    "state": "post",
+    "homeZh": "埃弗顿",
+    "homeEn": "Everton",
+    "awayZh": "曼城",
+    "awayEn": "Man City",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "homeScore": 0,
+    "awayScore": 0,
+    "goals": []
    }
   ]
  }

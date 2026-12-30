@@ -3,60 +3,510 @@
  "leagueSlug": "premier-league",
  "eventId": "401879190",
  "kickoff": "2026-12-29T19:30Z",
- "state": "pre",
- "statusText": "12/29 - 2:30 PM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "The MKM Stadium",
  "city": "Hull · England",
- "attendance": null,
+ "attendance": 24468,
  "home": {
   "nameZh": "赫尔城",
   "nameEn": "Hull",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-  "score": null,
-  "linescores": []
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
  },
  "away": {
   "nameZh": "利兹联",
   "nameEn": "Leeds",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-  "score": null,
-  "linescores": []
+  "score": 5,
+  "linescores": [
+   3,
+   2
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "5'",
+   "type": "点球进球",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "多米尼克·卡尔弗特-勒温"
+   ],
+   "playersEn": [
+    "Dominic Calvert-Lewin"
+   ]
+  },
+  {
+   "clock": "25'",
+   "type": "黄牌",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "索巴·托马斯"
+   ],
+   "playersEn": [
+    "Sorba Thomas"
+   ]
+  },
+  {
+   "clock": "37'",
+   "type": "进球",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "詹姆斯·贾斯汀"
+   ],
+   "playersEn": [
+    "James Justin"
+   ]
+  },
+  {
+   "clock": "40'",
+   "type": "Goal - Header",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "尼科·埃尔维迪",
+    "肖恩·朗斯塔夫"
+   ],
+   "playersEn": [
+    "Nico Elvedi",
+    "Sean Longstaff"
+   ]
+  },
+  {
+   "clock": "45'+4'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "查理·休斯",
+    "索巴·托马斯"
+   ],
+   "playersEn": [
+    "Charlie Hughes",
+    "Sorba Thomas"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "穆罕默德·阿里·乔",
+    "伊利亚斯·安萨"
+   ],
+   "playersEn": [
+    "Mohamed-Ali Cho",
+    "Ilyas Ansah"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "50'",
+   "type": "黄牌",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "塞米阿贾伊"
+   ],
+   "playersEn": [
+    "Semi Ajayi"
+   ]
+  },
+  {
+   "clock": "50'",
+   "type": "Start Delay",
+   "teamZh": "利兹联",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "50'",
+   "type": "Start Delay",
+   "teamZh": "赫尔城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "52'",
+   "type": "End Delay",
+   "teamZh": "利兹联",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "52'",
+   "type": "End Delay",
+   "teamZh": "赫尔城",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "58'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "詹斯·赫赫托·达尔",
+    "穆罕默德·贝鲁米"
+   ],
+   "playersEn": [
+    "Jens Hjerto Dahl",
+    "Mohamed Belloumi"
+   ]
+  },
+  {
+   "clock": "61'",
+   "type": "换人",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "哈里·威尔逊",
+    "诺亚·奥卡福"
+   ],
+   "playersEn": [
+    "Harry Wilson",
+    "Noah Okafor"
+   ]
+  },
+  {
+   "clock": "61'",
+   "type": "换人",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "安东·斯塔克",
+    "田中青"
+   ],
+   "playersEn": [
+    "Anton Stach",
+    "Ao Tanaka"
+   ]
+  },
+  {
+   "clock": "67'",
+   "type": "换人",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "加布里埃尔·古德蒙森",
+    "詹姆斯·贾斯汀"
+   ],
+   "playersEn": [
+    "Gabriel Gudmundsson",
+    "James Justin"
+   ]
+  },
+  {
+   "clock": "67'",
+   "type": "换人",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "卢卡斯·恩梅查",
+    "多米尼克·卡尔弗特-勒温"
+   ],
+   "playersEn": [
+    "Lukas Nmecha",
+    "Dominic Calvert-Lewin"
+   ]
+  },
+  {
+   "clock": "69'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "卢卡斯·赫林顿",
+    "约翰·伊根"
+   ],
+   "playersEn": [
+    "Lucas Herrington",
+    "John Egan"
+   ]
+  },
+  {
+   "clock": "73'",
+   "type": "黄牌",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "马特·克鲁克斯"
+   ],
+   "playersEn": [
+    "Matt Crooks"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "克里斯托·莫扎基蒂斯",
+    "乔·格尔哈特"
+   ],
+   "playersEn": [
+    "Christos Mouzakitis",
+    "Joe Gelhardt"
+   ]
+  },
+  {
+   "clock": "79'",
+   "type": "换人",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "贾卡·比约尔",
+    "尼科·埃尔维迪"
+   ],
+   "playersEn": [
+    "Jaka Bijol",
+    "Nico Elvedi"
+   ]
+  },
+  {
+   "clock": "80'",
+   "type": "进球",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "安东·斯塔克",
+    "肖恩·朗斯塔夫"
+   ],
+   "playersEn": [
+    "Anton Stach",
+    "Sean Longstaff"
+   ]
+  },
+  {
+   "clock": "87'",
+   "type": "进球",
+   "teamZh": "利兹联",
+   "playersZh": [
+    "安东·斯塔克",
+    "哈里·威尔逊"
+   ],
+   "playersEn": [
+    "Anton Stach",
+    "Harry Wilson"
+   ]
+  },
+  {
+   "clock": "90'+4'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "28.9%",
+   "away": "71.1%",
+   "homePct": 29
+  },
+  {
+   "label": "射门",
+   "home": "2",
+   "away": "15",
+   "homePct": 12
+  },
+  {
+   "label": "射正",
+   "home": "2",
+   "away": "6",
+   "homePct": 25
+  },
+  {
+   "label": "射正率",
+   "home": "100%",
+   "away": "40%",
+   "homePct": 71
+  },
+  {
+   "label": "被封堵射门",
+   "home": "0",
+   "away": "4",
+   "homePct": 0
+  },
+  {
+   "label": "角球",
+   "home": "2",
+   "away": "7",
+   "homePct": 22
+  },
+  {
+   "label": "越位",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "犯规",
+   "home": "13",
+   "away": "4",
+   "homePct": 76
+  },
+  {
+   "label": "黄牌",
+   "home": "3",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "1",
+   "away": "2",
+   "homePct": 33
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "1",
+   "homePct": 0
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "207",
+   "away": "636",
+   "homePct": 25
+  },
+  {
+   "label": "传球总数",
+   "home": "291",
+   "away": "714",
+   "homePct": 29
+  },
+  {
+   "label": "传球成功率",
+   "home": "70%",
+   "away": "90%",
+   "homePct": 44
+  },
+  {
+   "label": "成功传中",
+   "home": "2",
+   "away": "8",
+   "homePct": 20
+  },
+  {
+   "label": "传中总数",
+   "home": "6",
+   "away": "23",
+   "homePct": 21
+  },
+  {
+   "label": "传中成功率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "成功长传",
+   "home": "15",
+   "away": "19",
+   "homePct": 44
+  },
+  {
+   "label": "长传总数",
+   "home": "59",
+   "away": "41",
+   "homePct": 59
+  },
+  {
+   "label": "长传成功率",
+   "home": "30%",
+   "away": "50%",
+   "homePct": 37
+  },
+  {
+   "label": "成功抢断",
+   "home": "9",
+   "away": "4",
+   "homePct": 69
+  },
+  {
+   "label": "抢断总数",
+   "home": "12",
+   "away": "9",
+   "homePct": 57
+  },
+  {
+   "label": "抢断成功率",
+   "home": "80%",
+   "away": "40%",
+   "homePct": 67
+  },
+  {
+   "label": "拦截",
+   "home": "10",
+   "away": "7",
+   "homePct": 59
+  },
+  {
+   "label": "成功解围",
+   "home": "25",
+   "away": "14",
+   "homePct": 64
+  },
+  {
+   "label": "解围总数",
+   "home": "25",
+   "away": "14",
+   "homePct": 64
+  }
+ ],
  "best": [
   {
    "teamZh": "赫尔城",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "奥利弗·麦克伯尼",
-     "playerEn": "Oliver McBurnie",
-     "value": "Matches: 14, Goals: 7"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "穆罕默德·贝鲁米",
-     "playerEn": "Mohamed Belloumi",
-     "value": "Matches: 16, Assists: 3"
-    },
-    {
      "label": "射门最多",
      "playerZh": "穆罕默德·贝鲁米",
      "playerEn": "Mohamed Belloumi",
-     "value": "40"
+     "value": "1"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "塞米阿贾伊",
-     "playerEn": "Semi Ajayi",
-     "value": "322"
+     "playerZh": "约翰·伊根",
+     "playerEn": "John Egan",
+     "value": "26"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "马特·克鲁克斯",
+     "playerEn": "Matt Crooks",
+     "value": "11"
     },
     {
      "label": "扑救最多",
      "playerZh": "康斯坦丁诺斯·佐拉基斯",
      "playerEn": "Konstantinos Tzolakis",
-     "value": "74"
+     "value": "1"
     }
    ]
   },
@@ -64,39 +514,966 @@
    "teamZh": "利兹联",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "多米尼克·卡尔弗特-勒温",
-     "playerEn": "Dominic Calvert-Lewin",
-     "value": "Matches: 17, Goals: 9"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "塔里克·穆哈雷莫维奇",
-     "playerEn": "Tarik Muharemovic",
-     "value": "Matches: 17, Assists: 2"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "多米尼克·卡尔弗特-勒温",
-     "playerEn": "Dominic Calvert-Lewin",
-     "value": "39"
+     "playerZh": "尼科·埃尔维迪",
+     "playerEn": "Nico Elvedi",
+     "value": "2"
     },
     {
      "label": "成功传球最多",
      "playerZh": "塔里克·穆哈雷莫维奇",
      "playerEn": "Tarik Muharemovic",
-     "value": "909"
+     "value": "108"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "塔里克·穆哈雷莫维奇",
+     "playerEn": "Tarik Muharemovic",
+     "value": "8"
     },
     {
      "label": "扑救最多",
      "playerZh": "詹姆斯·特拉福德",
      "playerEn": "James Trafford",
-     "value": "56"
+     "value": "2"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "赫尔城",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "康斯坦丁诺斯·佐拉基斯",
+     "nameEn": "Konstantinos Tzolakis",
+     "jersey": "19",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 1,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "约翰·伊根",
+     "nameEn": "John Egan",
+     "jersey": "15",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "卢卡斯·赫林顿",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "塞米阿贾伊",
+     "nameEn": "Semi Ajayi",
+     "jersey": "6",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "瑞恩·吉尔斯",
+     "nameEn": "Ryan Giles",
+     "jersey": "3",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "帕迪·麦克奈尔",
+     "nameEn": "Paddy McNair",
+     "jersey": "17",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "乔·格尔哈特",
+     "nameEn": "Joe Gelhardt",
+     "jersey": "11",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "克里斯托·莫扎基蒂斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马特·克鲁克斯",
+     "nameEn": "Matt Crooks",
+     "jersey": "25",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "雷根·斯莱特",
+     "nameEn": "Regan Slater",
+     "jersey": "27",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "伊利亚斯·安萨",
+     "nameEn": "Ilyas Ansah",
+     "jersey": "28",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "穆罕默德·阿里·乔",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "索巴·托马斯",
+     "nameEn": "Sorba Thomas",
+     "jersey": "7",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "查理·休斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "穆罕默德·贝鲁米",
+     "nameEn": "Mohamed Belloumi",
+     "jersey": "10",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "詹斯·赫赫托·达尔",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "狄龙·菲利普斯",
+     "nameEn": "Dillon Phillips",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "本·罗宾逊",
+     "nameEn": "Ben Robinson",
+     "jersey": "52",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "克里斯托·莫扎基蒂斯",
+     "nameEn": "Christos Mouzakitis",
+     "jersey": "36",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "查理·休斯",
+     "nameEn": "Charlie Hughes",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "穆罕默德·阿里·乔",
+     "nameEn": "Mohamed-Ali Cho",
+     "jersey": "50",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "詹斯·赫赫托·达尔",
+     "nameEn": "Jens Hjerto Dahl",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰克·巴特兰",
+     "nameEn": "Jack Butland",
+     "jersey": "1",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "阿卜杜勒卡迪尔·奥穆尔",
+     "nameEn": "Abdülkadir Ömür",
+     "jersey": "33",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "卢卡斯·赫林顿",
+     "nameEn": "Lucas Herrington",
+     "jersey": "22",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "利兹联",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "nameZh": "詹姆斯·特拉福德",
+     "nameEn": "James Trafford",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 2,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "尼科·埃尔维迪",
+     "nameEn": "Nico Elvedi",
+     "jersey": "30",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "贾卡·比约尔",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "塔里克·穆哈雷莫维奇",
+     "nameEn": "Tarik Muharemovic",
+     "jersey": "5",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "乔·罗登",
+     "nameEn": "Joe Rodon",
+     "jersey": "6",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "田中青",
+     "nameEn": "Ao Tanaka",
+     "jersey": "22",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "安东·斯塔克",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "伊森·安帕杜",
+     "nameEn": "Ethan Ampadu",
+     "jersey": "4",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "詹姆斯·贾斯汀",
+     "nameEn": "James Justin",
+     "jersey": "24",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "加布里埃尔·古德蒙森",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰登博格尔",
+     "nameEn": "Jayden Bogle",
+     "jersey": "2",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "多米尼克·卡尔弗特-勒温",
+     "nameEn": "Dominic Calvert-Lewin",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "卢卡斯·恩梅查",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "诺亚·奥卡福",
+     "nameEn": "Noah Okafor",
+     "jersey": "19",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "哈里·威尔逊",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "肖恩·朗斯塔夫",
+     "nameEn": "Sean Longstaff",
+     "jersey": "8",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 2,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "哈里·威尔逊",
+     "nameEn": "Harry Wilson",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "卢卡斯·恩梅查",
+     "nameEn": "Lukas Nmecha",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "加布里埃尔·古德蒙森",
+     "nameEn": "Gabriel Gudmundsson",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "丹尼尔·詹姆斯",
+     "nameEn": "Daniel James",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "伊利亚·格鲁耶夫",
+     "nameEn": "Ilia Gruev",
+     "jersey": "44",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "梅尔文·巴德",
+     "nameEn": "Melvin Bard",
+     "jersey": "26",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "贾卡·比约尔",
+     "nameEn": "Jaka Bijol",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "迈克尔·泽特勒",
+     "nameEn": "Michael Zetterer",
+     "jersey": "16",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "安东·斯塔克",
+     "nameEn": "Anton Stach",
+     "jersey": "18",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 2,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "赫尔城",
@@ -216,6 +1593,331 @@
    "awayScore": "1"
   }
  ],
- "commentary": [],
- "generatedAt": "2026-12-30T02:23:19.299397+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "2'",
+   "text": "Corner, Leeds United. Conceded by Paddy McNair."
+  },
+  {
+   "clock": "3'",
+   "text": "Penalty conceded by Matt Crooks (Hull City) with a handball in the penalty area."
+  },
+  {
+   "clock": "5'",
+   "text": "Goal! Hull City 0, Leeds United 1. Dominic Calvert-Lewin (Leeds United) converts the penalty with a right footed shot to the high centre of the goal."
+  },
+  {
+   "clock": "13'",
+   "text": "Attempt saved. Mohamed Belloumi (Hull City) right footed shot from the right side of the box is saved in the top centre of the goal by James Trafford (Leeds United)."
+  },
+  {
+   "clock": "15'",
+   "text": "Corner, Leeds United. Conceded by Ryan Giles."
+  },
+  {
+   "clock": "15'",
+   "text": "Attempt missed. Joe Rodon (Leeds United) right footed shot from the right side of the six yard box misses to the right. Assisted by James Justin with a cross following a corner."
+  },
+  {
+   "clock": "19'",
+   "text": "Foul by Sorba Thomas (Hull City)."
+  },
+  {
+   "clock": "19'",
+   "text": "Joe Rodon (Leeds United) wins a free kick on the right wing."
+  },
+  {
+   "clock": "25'",
+   "text": "Foul by Sorba Thomas (Hull City)."
+  },
+  {
+   "clock": "25'",
+   "text": "James Justin (Leeds United) wins a free kick on the left wing."
+  },
+  {
+   "clock": "25'",
+   "text": "Sorba Thomas (Hull City) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "26'",
+   "text": "Corner, Leeds United. Conceded by Konstantinos Tzolakis."
+  },
+  {
+   "clock": "29'",
+   "text": "Attempt blocked. Tarik Muharemovic (Leeds United) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "29'",
+   "text": "Corner, Leeds United. Conceded by Ryan Giles."
+  },
+  {
+   "clock": "30'",
+   "text": "Attempt missed. Ao Tanaka (Leeds United) left footed shot from outside the box is high and wide to the left following a corner."
+  },
+  {
+   "clock": "31'",
+   "text": "Attempt saved. Noah Okafor (Leeds United) left footed shot from the left side of the box is saved in the bottom left corner by Konstantinos Tzolakis (Hull City)."
+  },
+  {
+   "clock": "31'",
+   "text": "Corner, Leeds United. Conceded by Konstantinos Tzolakis."
+  },
+  {
+   "clock": "34'",
+   "text": "Foul by Sorba Thomas (Hull City)."
+  },
+  {
+   "clock": "34'",
+   "text": "James Justin (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "36'",
+   "text": "Foul by Mohamed Belloumi (Hull City)."
+  },
+  {
+   "clock": "36'",
+   "text": "Jayden Bogle (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "37'",
+   "text": "Attempt blocked. James Justin (Leeds United) right footed shot from the centre of the box is blocked. Assisted by Joe Rodon."
+  },
+  {
+   "clock": "37'",
+   "text": "Goal! Hull City 0, Leeds United 2. James Justin (Leeds United) right footed shot from very close range to the bottom left corner."
+  },
+  {
+   "clock": "39'",
+   "text": "Attempt blocked. Sean Longstaff (Leeds United) right footed shot from the right side of the box is blocked. Assisted by Jayden Bogle."
+  },
+  {
+   "clock": "39'",
+   "text": "Corner, Leeds United. Conceded by Regan Slater."
+  },
+  {
+   "clock": "40'",
+   "text": "Goal! Hull City 0, Leeds United 3. Nico Elvedi (Leeds United) header from the centre of the box to the top left corner. Assisted by Sean Longstaff with a cross following a corner."
+  },
+  {
+   "clock": "41'",
+   "text": "Foul by Joe Gelhardt (Hull City)."
+  },
+  {
+   "clock": "41'",
+   "text": "Ethan Ampadu (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "42'",
+   "text": "Corner, Leeds United. Conceded by Ryan Giles."
+  },
+  {
+   "clock": "43'",
+   "text": "Attempt blocked. Ao Tanaka (Leeds United) right footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "43'",
+   "text": "Mohamed Belloumi (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "43'",
+   "text": "Foul by Ao Tanaka (Leeds United)."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 3 minutes of added time."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Foul by Joe Gelhardt (Hull City)."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Sean Longstaff (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+4'",
+   "text": "First Half ends, Hull City 0, Leeds United 3."
+  },
+  {
+   "clock": "45'",
+   "text": "Substitution, Hull City. Charlie Hughes replaces Sorba Thomas."
+  },
+  {
+   "clock": "45'",
+   "text": "Substitution, Hull City. Mohamed-Ali Cho replaces Ilyas Ansah."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Hull City 0, Leeds United 3."
+  },
+  {
+   "clock": "47'",
+   "text": "Attempt missed. Noah Okafor (Leeds United) right footed shot from the left side of the box is high and wide to the right. Assisted by James Justin."
+  },
+  {
+   "clock": "49'",
+   "text": "Foul by Joe Gelhardt (Hull City)."
+  },
+  {
+   "clock": "49'",
+   "text": "Joe Rodon (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "50'",
+   "text": "Semi Ajayi (Hull City) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "50'",
+   "text": "Delay in match because of an injury Ethan Ampadu (Leeds United)."
+  },
+  {
+   "clock": "52'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "58'",
+   "text": "Substitution, Hull City. Jens Hjertø-Dahl replaces Mohamed Belloumi."
+  },
+  {
+   "clock": "59'",
+   "text": "Foul by Ryan Giles (Hull City)."
+  },
+  {
+   "clock": "59'",
+   "text": "Jayden Bogle (Leeds United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "61'",
+   "text": "Substitution, Leeds United. Harry Wilson replaces Noah Okafor."
+  },
+  {
+   "clock": "61'",
+   "text": "Substitution, Leeds United. Anton Stach replaces Ao Tanaka."
+  },
+  {
+   "clock": "65'",
+   "text": "Joe Gelhardt (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "65'",
+   "text": "Foul by Tarik Muharemovic (Leeds United)."
+  },
+  {
+   "clock": "67'",
+   "text": "Substitution, Leeds United. Gabriel Gudmundsson replaces James Justin."
+  },
+  {
+   "clock": "67'",
+   "text": "Substitution, Leeds United. Lukas Nmecha replaces Dominic Calvert-Lewin."
+  },
+  {
+   "clock": "68'",
+   "text": "Attempt missed. Lukas Nmecha (Leeds United) left footed shot from the centre of the box is too high. Assisted by Jayden Bogle."
+  },
+  {
+   "clock": "69'",
+   "text": "Substitution, Hull City. Lucas Herrington replaces John Egan."
+  },
+  {
+   "clock": "73'",
+   "text": "Foul by Matt Crooks (Hull City)."
+  },
+  {
+   "clock": "73'",
+   "text": "Anton Stach (Leeds United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "73'",
+   "text": "Matt Crooks (Hull City) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "75'",
+   "text": "Attempt missed. Nico Elvedi (Leeds United) header from the centre of the box is high and wide to the left. Assisted by Ethan Ampadu with a cross."
+  },
+  {
+   "clock": "76'",
+   "text": "Handball by Gabriel Gudmundsson (Leeds United)."
+  },
+  {
+   "clock": "76'",
+   "text": "Substitution, Hull City. Christos Mouzakitis replaces Joe Gelhardt."
+  },
+  {
+   "clock": "79'",
+   "text": "Foul by Jens Hjertø-Dahl (Hull City)."
+  },
+  {
+   "clock": "79'",
+   "text": "Anton Stach (Leeds United) wins a free kick on the right wing."
+  },
+  {
+   "clock": "79'",
+   "text": "Substitution, Leeds United. Jaka Bijol replaces Nico Elvedi."
+  },
+  {
+   "clock": "80'",
+   "text": "Goal! Hull City 0, Leeds United 4. Anton Stach (Leeds United) right footed shot from outside the box to the top right corner. Assisted by Sean Longstaff."
+  },
+  {
+   "clock": "82'",
+   "text": "Matt Crooks (Hull City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "82'",
+   "text": "Foul by Tarik Muharemovic (Leeds United)."
+  },
+  {
+   "clock": "83'",
+   "text": "Corner, Hull City. Conceded by Gabriel Gudmundsson."
+  },
+  {
+   "clock": "85'",
+   "text": "Attempt saved. Mohamed-Ali Cho (Hull City) left footed shot from the centre of the box is saved in the centre of the goal by James Trafford (Leeds United). Assisted by Ryan Giles with a cross."
+  },
+  {
+   "clock": "85'",
+   "text": "Foul by Regan Slater (Hull City)."
+  },
+  {
+   "clock": "85'",
+   "text": "Lukas Nmecha (Leeds United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "87'",
+   "text": "Goal! Hull City 0, Leeds United 5. Anton Stach (Leeds United) right footed shot from the centre of the box to the top right corner. Assisted by Harry Wilson with a cross."
+  },
+  {
+   "clock": "89'",
+   "text": "Foul by Lucas Herrington (Hull City)."
+  },
+  {
+   "clock": "89'",
+   "text": "Harry Wilson (Leeds United) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 3 minutes of added time."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Corner, Hull City. Conceded by Joe Rodon."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Second Half ends, Hull City 0, Leeds United 5."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Hull City 0, Leeds United 5."
+  }
+ ],
+ "generatedAt": "2026-12-30T08:59:03.479806+08:00"
 }

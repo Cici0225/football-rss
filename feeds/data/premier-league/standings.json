@@ -2,7 +2,7 @@
  "league": "英超",
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
- "generatedAt": "2026-12-30T02:23:19.299397+08:00",
+ "generatedAt": "2026-12-30T08:59:03.479806+08:00",
  "groups": [
   {
    "name": "",
@@ -25,32 +25,46 @@
      "rank": 2,
      "teamEn": "Man City",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-     "played": 17,
+     "played": 18,
      "wins": 10,
-     "ties": 4,
+     "ties": 5,
      "losses": 3,
      "goalsFor": 34,
      "goalsAgainst": 22,
      "goalDiff": 12,
-     "points": 34,
+     "points": 35,
      "teamZh": "曼城"
     },
     {
      "rank": 3,
      "teamEn": "Brighton",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-     "played": 17,
+     "played": 18,
      "wins": 10,
-     "ties": 3,
+     "ties": 4,
      "losses": 4,
-     "goalsFor": 36,
-     "goalsAgainst": 11,
+     "goalsFor": 37,
+     "goalsAgainst": 12,
      "goalDiff": 25,
-     "points": 33,
+     "points": 34,
      "teamZh": "布莱顿"
     },
     {
      "rank": 4,
+     "teamEn": "Leeds",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+     "played": 18,
+     "wins": 8,
+     "ties": 6,
+     "losses": 4,
+     "goalsFor": 27,
+     "goalsAgainst": 14,
+     "goalDiff": 13,
+     "points": 30,
+     "teamZh": "利兹联"
+    },
+    {
+     "rank": 5,
      "teamEn": "Liverpool",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
      "played": 17,
@@ -64,7 +78,7 @@
      "teamZh": "利物浦"
     },
     {
-     "rank": 5,
+     "rank": 6,
      "teamEn": "Aston Villa",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
      "played": 17,
@@ -76,20 +90,6 @@
      "goalDiff": 8,
      "points": 28,
      "teamZh": "阿斯顿维拉"
-    },
-    {
-     "rank": 6,
-     "teamEn": "Leeds",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-     "played": 17,
-     "wins": 7,
-     "ties": 6,
-     "losses": 4,
-     "goalsFor": 22,
-     "goalsAgainst": 14,
-     "goalDiff": 8,
-     "points": 27,
-     "teamZh": "利兹联"
     },
     {
      "rank": 7,
@@ -121,20 +121,6 @@
     },
     {
      "rank": 9,
-     "teamEn": "Hull",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-     "played": 17,
-     "wins": 6,
-     "ties": 7,
-     "losses": 4,
-     "goalsFor": 23,
-     "goalsAgainst": 17,
-     "goalDiff": 6,
-     "points": 25,
-     "teamZh": "赫尔城"
-    },
-    {
-     "rank": 10,
      "teamEn": "Newcastle",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
      "played": 17,
@@ -148,17 +134,31 @@
      "teamZh": "纽卡斯尔"
     },
     {
+     "rank": 10,
+     "teamEn": "Hull",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+     "played": 18,
+     "wins": 6,
+     "ties": 7,
+     "losses": 5,
+     "goalsFor": 23,
+     "goalsAgainst": 22,
+     "goalDiff": 1,
+     "points": 25,
+     "teamZh": "赫尔城"
+    },
+    {
      "rank": 11,
      "teamEn": "Spurs",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-     "played": 17,
+     "played": 18,
      "wins": 6,
-     "ties": 5,
+     "ties": 6,
      "losses": 6,
-     "goalsFor": 18,
-     "goalsAgainst": 17,
+     "goalsFor": 19,
+     "goalsAgainst": 18,
      "goalDiff": 1,
-     "points": 23,
+     "points": 24,
      "teamZh": "热刺"
     },
     {
@@ -177,6 +177,20 @@
     },
     {
      "rank": 13,
+     "teamEn": "Everton",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+     "played": 18,
+     "wins": 4,
+     "ties": 7,
+     "losses": 7,
+     "goalsFor": 18,
+     "goalsAgainst": 25,
+     "goalDiff": -7,
+     "points": 19,
+     "teamZh": "埃弗顿"
+    },
+    {
+     "rank": 14,
      "teamEn": "Nottm Forest",
      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
      "played": 17,
@@ -188,20 +202,6 @@
      "goalDiff": -6,
      "points": 18,
      "teamZh": "诺丁汉森林"
-    },
-    {
-     "rank": 14,
-     "teamEn": "Everton",
-     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-     "played": 17,
-     "wins": 4,
-     "ties": 6,
-     "losses": 7,
-     "goalsFor": 18,
-     "goalsAgainst": 25,
-     "goalDiff": -7,
-     "points": 18,
-     "teamZh": "埃弗顿"
     },
     {
      "rank": 15,
