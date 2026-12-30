@@ -3,7 +3,7 @@
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
  "season": "2026-27 英超",
- "generatedAt": "2026-12-30T08:59:03.479806+08:00",
+ "generatedAt": "2026-12-30T16:46:05.957600+08:00",
  "goals": [
   {
    "rank": 1,
@@ -13,12 +13,24 @@
    "teamZh": "曼城",
    "teamEn": "Manchester City",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "played": 17,
+   "played": 18,
    "goals": 16,
    "assists": 1
   },
   {
    "rank": 2,
+   "playerZh": "多米尼克·卡尔弗特-勒温",
+   "playerEn": "Dominic Calvert-Lewin",
+   "jersey": "9",
+   "teamZh": "利兹联",
+   "teamEn": "Leeds United",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "played": 18,
+   "goals": 10,
+   "assists": 2
+  },
+  {
+   "rank": 3,
    "playerZh": "尼古拉斯·杰克逊",
    "playerEn": "Nicolas Jackson",
    "jersey": "11",
@@ -28,18 +40,6 @@
    "played": 16,
    "goals": 10,
    "assists": 1
-  },
-  {
-   "rank": 3,
-   "playerZh": "多米尼克·卡尔弗特-勒温",
-   "playerEn": "Dominic Calvert-Lewin",
-   "jersey": "9",
-   "teamZh": "利兹联",
-   "teamEn": "Leeds United",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-   "played": 17,
-   "goals": 9,
-   "assists": 2
   },
   {
    "rank": 4,
@@ -85,7 +85,7 @@
    "teamZh": "埃弗顿",
    "teamEn": "Everton",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-   "played": 17,
+   "played": 18,
    "goals": 7,
    "assists": 2
   },
@@ -139,6 +139,30 @@
   },
   {
    "rank": 12,
+   "playerZh": "帕斯卡·格罗斯",
+   "playerEn": "Pascal Gross",
+   "jersey": "13",
+   "teamZh": "布莱顿",
+   "teamEn": "Brighton & Hove Albion",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "played": 18,
+   "goals": 6,
+   "assists": 5
+  },
+  {
+   "rank": 13,
+   "playerZh": "查拉兰博斯·科斯托拉斯",
+   "playerEn": "Charalambos Kostoulas",
+   "jersey": "19",
+   "teamZh": "布莱顿",
+   "teamEn": "Brighton & Hove Albion",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "played": 18,
+   "goals": 6,
+   "assists": 2
+  },
+  {
+   "rank": 14,
    "playerZh": "摩根·罗杰斯",
    "playerEn": "Morgan Rogers",
    "jersey": "17",
@@ -150,19 +174,7 @@
    "assists": 3
   },
   {
-   "rank": 13,
-   "playerZh": "帕斯卡·格罗斯",
-   "playerEn": "Pascal Gross",
-   "jersey": "13",
-   "teamZh": "布莱顿",
-   "teamEn": "Brighton & Hove Albion",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-   "played": 17,
-   "goals": 6,
-   "assists": 4
-  },
-  {
-   "rank": 14,
+   "rank": 15,
    "playerZh": "马库斯·塔维尼尔",
    "playerEn": "Marcus Tavernier",
    "jersey": "16",
@@ -174,7 +186,7 @@
    "assists": 1
   },
   {
-   "rank": 15,
+   "rank": 16,
    "playerZh": "埃文尼尔森",
    "playerEn": "Evanilson",
    "jersey": "9",
@@ -186,7 +198,7 @@
    "assists": 5
   },
   {
-   "rank": 16,
+   "rank": 17,
    "playerZh": "马丁·厄德高",
    "playerEn": "Martin Ødegaard",
    "jersey": "8",
@@ -198,7 +210,7 @@
    "assists": 2
   },
   {
-   "rank": 17,
+   "rank": 18,
    "playerZh": "布莱恩·姆博莫",
    "playerEn": "Bryan Mbeumo",
    "jersey": "19",
@@ -210,7 +222,7 @@
    "assists": 1
   },
   {
-   "rank": 18,
+   "rank": 19,
    "playerZh": "基恩·刘易斯·波特",
    "playerEn": "Keane Lewis-Potter",
    "jersey": "23",
@@ -220,18 +232,6 @@
    "played": 17,
    "goals": 5,
    "assists": 1
-  },
-  {
-   "rank": 19,
-   "playerZh": "查拉兰博斯·科斯托拉斯",
-   "playerEn": "Charalambos Kostoulas",
-   "jersey": "19",
-   "teamZh": "布莱顿",
-   "teamEn": "Brighton & Hove Albion",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-   "played": 17,
-   "goals": 5,
-   "assists": 2
   },
   {
    "rank": 20,
@@ -253,7 +253,7 @@
    "teamZh": "曼城",
    "teamEn": "Manchester City",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "played": 14,
+   "played": 15,
    "goals": 5,
    "assists": 2
   },
@@ -265,7 +265,7 @@
    "teamZh": "热刺",
    "teamEn": "Tottenham Hotspur",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-   "played": 12,
+   "played": 13,
    "goals": 5,
    "assists": 0
   },
@@ -277,7 +277,7 @@
    "teamZh": "布莱顿",
    "teamEn": "Brighton & Hove Albion",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-   "played": 11,
+   "played": 12,
    "goals": 5,
    "assists": 0
   },
@@ -301,12 +301,24 @@
    "teamZh": "埃弗顿",
    "teamEn": "Everton",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-   "played": 17,
+   "played": 18,
    "goals": 4,
    "assists": 1
   },
   {
    "rank": 26,
+   "playerZh": "迭戈·戈麦斯",
+   "playerEn": "Diego Gómez",
+   "jersey": "25",
+   "teamZh": "布莱顿",
+   "teamEn": "Brighton & Hove Albion",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "played": 18,
+   "goals": 4,
+   "assists": 4
+  },
+  {
+   "rank": 27,
    "playerZh": "科尔·帕尔默",
    "playerEn": "Cole Palmer",
    "jersey": "10",
@@ -318,19 +330,31 @@
    "assists": 4
   },
   {
-   "rank": 27,
-   "playerZh": "迭戈·戈麦斯",
-   "playerEn": "Diego Gómez",
-   "jersey": "25",
+   "rank": 28,
+   "playerZh": "穆罕默德·贝鲁米",
+   "playerEn": "Mohamed Belloumi",
+   "jersey": "10",
+   "teamZh": "赫尔城",
+   "teamEn": "Hull City",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "played": 17,
+   "goals": 4,
+   "assists": 3
+  },
+  {
+   "rank": 29,
+   "playerZh": "亚辛·阿亚里",
+   "playerEn": "Yasin Ayari",
+   "jersey": "26",
    "teamZh": "布莱顿",
    "teamEn": "Brighton & Hove Albion",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
    "played": 17,
    "goals": 4,
-   "assists": 4
+   "assists": 0
   },
   {
-   "rank": 28,
+   "rank": 30,
    "playerZh": "凯文·谢德",
    "playerEn": "Kevin Schade",
    "jersey": "7",
@@ -340,30 +364,6 @@
    "played": 17,
    "goals": 4,
    "assists": 0
-  },
-  {
-   "rank": 29,
-   "playerZh": "杰克·鲁多尼",
-   "playerEn": "Jack Rudoni",
-   "jersey": "5",
-   "teamZh": "考文垂",
-   "teamEn": "Coventry City",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-   "played": 16,
-   "goals": 4,
-   "assists": 3
-  },
-  {
-   "rank": 30,
-   "playerZh": "穆罕默德·贝鲁米",
-   "playerEn": "Mohamed Belloumi",
-   "jersey": "10",
-   "teamZh": "赫尔城",
-   "teamEn": "Hull City",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-   "played": 16,
-   "goals": 4,
-   "assists": 3
   }
  ],
  "assists": [
@@ -387,7 +387,7 @@
    "teamZh": "布莱顿",
    "teamEn": "Brighton & Hove Albion",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-   "played": 17,
+   "played": 18,
    "goals": 2,
    "assists": 6
   },
@@ -429,6 +429,18 @@
   },
   {
    "rank": 6,
+   "playerZh": "帕斯卡·格罗斯",
+   "playerEn": "Pascal Gross",
+   "jersey": "13",
+   "teamZh": "布莱顿",
+   "teamEn": "Brighton & Hove Albion",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "played": 18,
+   "goals": 6,
+   "assists": 5
+  },
+  {
+   "rank": 7,
    "playerZh": "埃文尼尔森",
    "playerEn": "Evanilson",
    "jersey": "9",
@@ -440,7 +452,7 @@
    "assists": 5
   },
   {
-   "rank": 7,
+   "rank": 8,
    "playerZh": "约翰·麦克金",
    "playerEn": "John McGinn",
    "jersey": "7",
@@ -452,7 +464,7 @@
    "assists": 5
   },
   {
-   "rank": 8,
+   "rank": 9,
    "playerZh": "佩德罗·内托",
    "playerEn": "Pedro Neto",
    "jersey": "7",
@@ -464,7 +476,7 @@
    "assists": 5
   },
   {
-   "rank": 9,
+   "rank": 10,
    "playerZh": "布鲁诺·费尔南德斯",
    "playerEn": "Bruno Fernandes",
    "jersey": "8",
@@ -476,7 +488,7 @@
    "assists": 5
   },
   {
-   "rank": 10,
+   "rank": 11,
    "playerZh": "布拉德利·巴克拉",
    "playerEn": "Bradley Barcola",
    "jersey": "29",
@@ -488,7 +500,7 @@
    "assists": 5
   },
   {
-   "rank": 11,
+   "rank": 12,
    "playerZh": "本·怀特",
    "playerEn": "Ben White",
    "jersey": "4",
@@ -500,19 +512,19 @@
    "assists": 5
   },
   {
-   "rank": 12,
-   "playerZh": "帕斯卡·格罗斯",
-   "playerEn": "Pascal Gross",
-   "jersey": "13",
+   "rank": 13,
+   "playerZh": "迭戈·戈麦斯",
+   "playerEn": "Diego Gómez",
+   "jersey": "25",
    "teamZh": "布莱顿",
    "teamEn": "Brighton & Hove Albion",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-   "played": 17,
-   "goals": 6,
+   "played": 18,
+   "goals": 4,
    "assists": 4
   },
   {
-   "rank": 13,
+   "rank": 14,
    "playerZh": "镰田大地",
    "playerEn": "Daichi Kamada",
    "jersey": "18",
@@ -524,25 +536,13 @@
    "assists": 4
   },
   {
-   "rank": 14,
+   "rank": 15,
    "playerZh": "科尔·帕尔默",
    "playerEn": "Cole Palmer",
    "jersey": "10",
    "teamZh": "切尔西",
    "teamEn": "Chelsea",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-   "played": 17,
-   "goals": 4,
-   "assists": 4
-  },
-  {
-   "rank": 15,
-   "playerZh": "迭戈·戈麦斯",
-   "playerEn": "Diego Gómez",
-   "jersey": "25",
-   "teamZh": "布莱顿",
-   "teamEn": "Brighton & Hove Albion",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
    "played": 17,
    "goals": 4,
    "assists": 4
@@ -585,6 +585,18 @@
   },
   {
    "rank": 19,
+   "playerZh": "安迪·罗伯逊",
+   "playerEn": "Andy Robertson",
+   "jersey": "3",
+   "teamZh": "热刺",
+   "teamEn": "Tottenham Hotspur",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+   "played": 16,
+   "goals": 0,
+   "assists": 4
+  },
+  {
+   "rank": 20,
    "playerZh": "杰登·安东尼",
    "playerEn": "Jaidon Anthony",
    "jersey": "19",
@@ -596,7 +608,7 @@
    "assists": 4
   },
   {
-   "rank": 20,
+   "rank": 21,
    "playerZh": "雅各布·墨菲",
    "playerEn": "Jacob Murphy",
    "jersey": "23",
@@ -605,18 +617,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
    "played": 16,
    "goals": 2,
-   "assists": 4
-  },
-  {
-   "rank": 21,
-   "playerZh": "安迪·罗伯逊",
-   "playerEn": "Andy Robertson",
-   "jersey": "3",
-   "teamZh": "热刺",
-   "teamEn": "Tottenham Hotspur",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-   "played": 15,
-   "goals": 0,
    "assists": 4
   },
   {
@@ -657,6 +657,18 @@
   },
   {
    "rank": 25,
+   "playerZh": "穆罕默德·贝鲁米",
+   "playerEn": "Mohamed Belloumi",
+   "jersey": "10",
+   "teamZh": "赫尔城",
+   "teamEn": "Hull City",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+   "played": 17,
+   "goals": 4,
+   "assists": 3
+  },
+  {
+   "rank": 26,
    "playerZh": "丹戈·瓦塔拉",
    "playerEn": "Dango Ouattara",
    "jersey": "11",
@@ -668,7 +680,7 @@
    "assists": 3
   },
   {
-   "rank": 26,
+   "rank": 27,
    "playerZh": "布兰登·托马斯·阿桑特",
    "playerEn": "Brandon Thomas-Asante",
    "jersey": "23",
@@ -680,7 +692,7 @@
    "assists": 3
   },
   {
-   "rank": 27,
+   "rank": 28,
    "playerZh": "杰克·鲁多尼",
    "playerEn": "Jack Rudoni",
    "jersey": "5",
@@ -692,7 +704,7 @@
    "assists": 3
   },
   {
-   "rank": 28,
+   "rank": 29,
    "playerZh": "耶里米·皮诺",
    "playerEn": "Yéremy Pino",
    "jersey": "10",
@@ -704,18 +716,6 @@
    "assists": 3
   },
   {
-   "rank": 29,
-   "playerZh": "穆罕默德·贝鲁米",
-   "playerEn": "Mohamed Belloumi",
-   "jersey": "10",
-   "teamZh": "赫尔城",
-   "teamEn": "Hull City",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-   "played": 16,
-   "goals": 4,
-   "assists": 3
-  },
-  {
    "rank": 30,
    "playerZh": "伊利曼·恩迪亚耶",
    "playerEn": "Iliman Ndiaye",
@@ -723,7 +723,7 @@
    "teamZh": "曼城",
    "teamEn": "Manchester City",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-   "played": 15,
+   "played": 16,
    "goals": 1,
    "assists": 3
   }

@@ -32,31 +32,31 @@
      "label": "Goals",
      "playerZh": "多米尼克·卡尔弗特-勒温",
      "playerEn": "Dominic Calvert-Lewin",
-     "value": "Matches: 17, Goals: 9"
+     "value": "Matches: 18, Goals: 10"
     },
     {
      "label": "Assists",
-     "playerZh": "塔里克·穆哈雷莫维奇",
-     "playerEn": "Tarik Muharemovic",
-     "value": "Matches: 17, Assists: 2"
+     "playerZh": "哈里·威尔逊",
+     "playerEn": "Harry Wilson",
+     "value": "Matches: 16, Assists: 3"
     },
     {
      "label": "射门最多",
      "playerZh": "多米尼克·卡尔弗特-勒温",
      "playerEn": "Dominic Calvert-Lewin",
-     "value": "39"
+     "value": "40"
     },
     {
      "label": "成功传球最多",
      "playerZh": "塔里克·穆哈雷莫维奇",
      "playerEn": "Tarik Muharemovic",
-     "value": "909"
+     "value": "1017"
     },
     {
      "label": "扑救最多",
      "playerZh": "詹姆斯·特拉福德",
      "playerEn": "James Trafford",
-     "value": "56"
+     "value": "58"
     }
    ]
   },
@@ -67,13 +67,13 @@
      "label": "Goals",
      "playerZh": "蒂埃诺·巴里",
      "playerEn": "Thierno Barry",
-     "value": "Matches: 17, Goals: 7"
+     "value": "Matches: 18, Goals: 7"
     },
     {
      "label": "Assists",
      "playerZh": "蒂埃诺·巴里",
      "playerEn": "Thierno Barry",
-     "value": "Matches: 17, Assists: 2"
+     "value": "Matches: 18, Assists: 2"
     },
     {
      "label": "射门最多",
@@ -85,13 +85,13 @@
      "label": "成功传球最多",
      "playerZh": "詹姆斯·加纳",
      "playerEn": "James Garner",
-     "value": "684"
+     "value": "732"
     },
     {
      "label": "扑救最多",
      "playerZh": "乔丹·皮克福德",
      "playerEn": "Jordan Pickford",
-     "value": "48"
+     "value": "50"
     }
    ]
   }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-30T08:59:03.479806+08:00"
+ "generatedAt": "2026-12-30T16:46:05.957600+08:00"
 }
