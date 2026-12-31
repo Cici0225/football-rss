@@ -30,33 +30,33 @@
    "items": [
     {
      "label": "Goals",
-     "playerZh": "马库斯·塔维尼尔",
-     "playerEn": "Marcus Tavernier",
-     "value": "Matches: 17, Goals: 6"
+     "playerZh": "埃文尼尔森",
+     "playerEn": "Evanilson",
+     "value": "Matches: 18, Goals: 6"
     },
     {
      "label": "Assists",
      "playerZh": "埃文尼尔森",
      "playerEn": "Evanilson",
-     "value": "Matches: 17, Assists: 5"
+     "value": "Matches: 18, Assists: 5"
     },
     {
      "label": "射门最多",
      "playerZh": "拉延",
      "playerEn": "Rayan",
-     "value": "45"
+     "value": "49"
     },
     {
      "label": "成功传球最多",
      "playerZh": "安东尼奥·席尔瓦",
      "playerEn": "António Silva",
-     "value": "871"
+     "value": "927"
     },
     {
      "label": "扑救最多",
      "playerZh": "乔尔杰·彼得罗维奇",
      "playerEn": "Djordje Petrovic",
-     "value": "34"
+     "value": "35"
     }
    ]
   },
@@ -67,19 +67,19 @@
      "label": "Goals",
      "playerZh": "尼古拉斯·杰克逊",
      "playerEn": "Nicolas Jackson",
-     "value": "Matches: 16, Goals: 10"
+     "value": "Matches: 17, Goals: 10"
     },
     {
      "label": "Assists",
      "playerZh": "约翰·曼赞比",
      "playerEn": "Johan Manzambi",
-     "value": "Matches: 14, Assists: 8"
+     "value": "Matches: 15, Assists: 8"
     },
     {
      "label": "射门最多",
      "playerZh": "尼古拉斯·杰克逊",
      "playerEn": "Nicolas Jackson",
-     "value": "40"
+     "value": "43"
     },
     {
      "label": "成功传球最多",
@@ -91,7 +91,7 @@
      "label": "扑救最多",
      "playerZh": "铃木锡安",
      "playerEn": "Zion Suzuki",
-     "value": "50"
+     "value": "55"
     }
    ]
   }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-31T08:43:20.778692+08:00"
+ "generatedAt": "2026-12-31T16:42:43.208280+08:00"
 }

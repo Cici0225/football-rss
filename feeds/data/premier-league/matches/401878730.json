@@ -204,12 +204,12 @@
    "type": "换人",
    "teamZh": "布伦特福德",
    "playersZh": [
-    "哈吉·马利克·迪乌夫",
-    "基恩·刘易斯·波特"
+    "马马杜·桑加雷",
+    "叶霍尔·亚莫留克"
    ],
    "playersEn": [
-    "El Hadji Malick Diouf",
-    "Keane Lewis-Potter"
+    "Mamadou Sangare",
+    "Yehor Yarmoliuk"
    ]
   },
   {
@@ -217,12 +217,12 @@
    "type": "换人",
    "teamZh": "布伦特福德",
    "playersZh": [
-    "马马杜·桑加雷",
-    "叶霍尔·亚莫留克"
+    "哈吉·马利克·迪乌夫",
+    "基恩·刘易斯·波特"
    ],
    "playersEn": [
-    "Mamadou Sangare",
-    "Yehor Yarmoliuk"
+    "El Hadji Malick Diouf",
+    "Keane Lewis-Potter"
    ]
   },
   {
@@ -1977,5 +1977,5 @@
    "text": "Match ends, Coventry City 1, Brentford 3."
   }
  ],
- "generatedAt": "2026-12-31T08:43:20.778692+08:00"
+ "generatedAt": "2026-12-31T16:42:43.208280+08:00"
 }

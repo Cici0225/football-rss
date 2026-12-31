@@ -102,13 +102,6 @@
   },
   {
    "clock": "37'",
-   "type": "Start Delay",
-   "teamZh": "阿斯顿维拉",
-   "playersZh": [],
-   "playersEn": []
-  },
-  {
-   "clock": "37'",
    "type": "End Delay",
    "teamZh": "利物浦",
    "playersZh": [],
@@ -117,6 +110,13 @@
   {
    "clock": "37'",
    "type": "End Delay",
+   "teamZh": "阿斯顿维拉",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "37'",
+   "type": "Start Delay",
    "teamZh": "阿斯顿维拉",
    "playersZh": [],
    "playersEn": []
@@ -2249,5 +2249,5 @@
    "text": "Match ends, Aston Villa 2, Liverpool 5."
   }
  ],
- "generatedAt": "2026-12-31T08:43:20.778692+08:00"
+ "generatedAt": "2026-12-31T16:42:43.208280+08:00"
 }

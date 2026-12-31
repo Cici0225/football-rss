@@ -32,31 +32,31 @@
      "label": "Goals",
      "playerZh": "利亚姆·德拉普",
      "playerEn": "Liam Delap",
-     "value": "Matches: 15, Goals: 5"
+     "value": "Matches: 16, Goals: 6"
     },
     {
      "label": "Assists",
      "playerZh": "摩根·吉布斯·怀特",
      "playerEn": "Morgan Gibbs-White",
-     "value": "Matches: 16, Assists: 4"
+     "value": "Matches: 17, Assists: 4"
     },
     {
      "label": "射门最多",
-     "playerZh": "利亚姆·德拉普",
-     "playerEn": "Liam Delap",
-     "value": "41"
+     "playerZh": "摩根·吉布斯·怀特",
+     "playerEn": "Morgan Gibbs-White",
+     "value": "44"
     },
     {
      "label": "成功传球最多",
      "playerZh": "穆里略",
      "playerEn": "Murillo",
-     "value": "684"
+     "value": "724"
     },
     {
      "label": "扑救最多",
      "playerZh": "马茨·塞尔斯",
      "playerEn": "Matz Sels",
-     "value": "36"
+     "value": "41"
     }
    ]
   },
@@ -67,13 +67,13 @@
      "label": "Goals",
      "playerZh": "罗德里戈·穆尼兹",
      "playerEn": "Rodrigo Muniz",
-     "value": "Matches: 15, Goals: 4"
+     "value": "Matches: 16, Goals: 4"
     },
     {
      "label": "Assists",
      "playerZh": "桑德伯格",
      "playerEn": "Sander Berge",
-     "value": "Matches: 17, Assists: 1"
+     "value": "Matches: 18, Assists: 1"
     },
     {
      "label": "射门最多",
@@ -85,13 +85,13 @@
      "label": "成功传球最多",
      "playerZh": "卡尔文·贝西",
      "playerEn": "Calvin Bassey",
-     "value": "915"
+     "value": "956"
     },
     {
      "label": "扑救最多",
      "playerZh": "贝恩德·莱诺",
      "playerEn": "Bernd Leno",
-     "value": "47"
+     "value": "52"
     }
    ]
   }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-31T08:43:20.778692+08:00"
+ "generatedAt": "2026-12-31T16:42:43.208280+08:00"
 }

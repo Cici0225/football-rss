@@ -32,31 +32,31 @@
      "label": "Goals",
      "playerZh": "亚历山大·伊萨克",
      "playerEn": "Alexander Isak",
-     "value": "Matches: 16, Goals: 7"
+     "value": "Matches: 17, Goals: 7"
     },
     {
      "label": "Assists",
      "playerZh": "弗洛里安·维尔茨",
      "playerEn": "Florian Wirtz",
-     "value": "Matches: 17, Assists: 6"
+     "value": "Matches: 18, Assists: 8"
     },
     {
      "label": "射门最多",
      "playerZh": "亚历山大·伊萨克",
      "playerEn": "Alexander Isak",
-     "value": "49"
+     "value": "53"
     },
     {
      "label": "成功传球最多",
      "playerZh": "杰里米·雅凯",
      "playerEn": "Jérémy Jacquet",
-     "value": "850"
+     "value": "910"
     },
     {
      "label": "扑救最多",
      "playerZh": "艾莉森·贝克尔",
      "playerEn": "Alisson Becker",
-     "value": "49"
+     "value": "55"
     }
    ]
   },
@@ -67,31 +67,31 @@
      "label": "Goals",
      "playerZh": "杰克·鲁多尼",
      "playerEn": "Jack Rudoni",
-     "value": "Matches: 16, Goals: 4"
+     "value": "Matches: 17, Goals: 5"
     },
     {
      "label": "Assists",
      "playerZh": "布兰登·托马斯·阿桑特",
      "playerEn": "Brandon Thomas-Asante",
-     "value": "Matches: 17, Assists: 3"
+     "value": "Matches: 18, Assists: 3"
     },
     {
      "label": "射门最多",
      "playerZh": "布兰登·托马斯·阿桑特",
      "playerEn": "Brandon Thomas-Asante",
-     "value": "28"
+     "value": "31"
     },
     {
      "label": "成功传球最多",
      "playerZh": "马特·格莱姆斯",
      "playerEn": "Matt Grimes",
-     "value": "491"
+     "value": "509"
     },
     {
      "label": "扑救最多",
      "playerZh": "卡尔·拉什沃斯",
      "playerEn": "Carl Rushworth",
-     "value": "47"
+     "value": "52"
     }
    ]
   }
@@ -181,5 +181,5 @@
  ],
  "headToHead": [],
  "commentary": [],
- "generatedAt": "2026-12-31T08:43:20.778692+08:00"
+ "generatedAt": "2026-12-31T16:42:43.208280+08:00"
 }

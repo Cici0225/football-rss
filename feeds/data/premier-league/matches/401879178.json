@@ -32,13 +32,13 @@
      "label": "Goals",
      "playerZh": "威尔逊·伊西多尔",
      "playerEn": "Wilson Isidor",
-     "value": "Matches: 14, Goals: 3"
+     "value": "Matches: 15, Goals: 3"
     },
     {
      "label": "Assists",
      "playerZh": "特莱·休姆",
      "playerEn": "Trai Hume",
-     "value": "Matches: 16, Assists: 4"
+     "value": "Matches: 17, Assists: 4"
     },
     {
      "label": "射门最多",
@@ -48,15 +48,15 @@
     },
     {
      "label": "成功传球最多",
-     "playerZh": "格兰尼特·扎卡",
-     "playerEn": "Granit Xhaka",
-     "value": "455"
+     "playerZh": "诺亚·萨迪基",
+     "playerEn": "Noah Sadiki",
+     "value": "478"
     },
     {
      "label": "扑救最多",
      "playerZh": "罗宾·罗夫斯",
      "playerEn": "Robin Roefs",
-     "value": "43"
+     "value": "45"
     }
    ]
   },
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-31T08:43:20.778692+08:00"
+ "generatedAt": "2026-12-31T16:42:43.208280+08:00"
 }
