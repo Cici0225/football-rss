@@ -1,0 +1,221 @@
+{
+ "league": "法甲",
+ "leagueSlug": "ligue-1",
+ "eventId": "401876364",
+ "kickoff": "2027-01-02T20:00Z",
+ "state": "pre",
+ "statusText": "1/2 - 3:00 PM EST",
+ "venue": "Stade du Moustoir - Yves Allainmat",
+ "city": "Lorient · France",
+ "attendance": null,
+ "home": {
+  "nameZh": "洛里昂",
+  "nameEn": "Lorient",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "欧塞尔",
+  "nameEn": "Auxerre",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "洛里昂",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "马马杜·科内",
+     "playerEn": "Mamadou Koné",
+     "value": "Matches: 13, Goals: 3"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "帕诺斯·卡塞里斯",
+     "playerEn": "Panos Katseris",
+     "value": "Matches: 5, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "马马杜·科内",
+     "playerEn": "Mamadou Koné",
+     "value": "24"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "诺亚·卡迪欧",
+     "playerEn": "Noah Cadiou",
+     "value": "709"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "伊冯·姆沃戈",
+     "playerEn": "Yvon Mvogo",
+     "value": "52"
+    }
+   ]
+  },
+  {
+   "teamZh": "AJ Auxerre",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "卡梅伦·阿彻",
+     "playerEn": "Cameron Archer",
+     "value": "Matches: 12, Goals: 7"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "罗曼·费弗尔",
+     "playerEn": "Romain Faivre",
+     "value": "Matches: 12, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "卡梅伦·阿彻",
+     "playerEn": "Cameron Archer",
+     "value": "25"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "凯文·达努瓦",
+     "playerEn": "Kévin Danois",
+     "value": "430"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "马马杜·迪奥普",
+     "playerEn": "Mamadou Diop",
+     "value": "24"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "洛里昂",
+   "games": [
+    {
+     "date": "2026-11-22T16:15Z",
+     "opponentZh": "雷恩",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-11-28T19:45Z",
+     "opponentZh": "巴黎圣日耳曼",
+     "score": "2-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-05T19:45Z",
+     "opponentZh": "斯特拉斯堡",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-13T14:00Z",
+     "opponentZh": "里尔",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-18T19:45Z",
+     "opponentZh": "Stade Bordelais",
+     "score": "5-1",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "AJ Auxerre",
+   "games": [
+    {
+     "date": "2026-11-21T19:45Z",
+     "opponentZh": "摩纳哥",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-11-29T14:00Z",
+     "opponentZh": "马赛",
+     "score": "2-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-05T16:15Z",
+     "opponentZh": "里尔",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-11T19:45Z",
+     "opponentZh": "图卢兹",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T17:00Z",
+     "opponentZh": "Union Cosnoise",
+     "score": "0-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-03-01T16:15:00Z",
+   "homeZh": "洛里昂",
+   "awayZh": "AJ Auxerre",
+   "homeScore": "2",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-08-17T15:15:00Z",
+   "homeZh": "AJ Auxerre",
+   "awayZh": "洛里昂",
+   "homeScore": "1",
+   "awayScore": "0"
+  },
+  {
+   "date": "2023-02-26T12:00:00Z",
+   "homeZh": "洛里昂",
+   "awayZh": "AJ Auxerre",
+   "homeScore": "0",
+   "awayScore": "1"
+  },
+  {
+   "date": "2022-09-16T19:00:00Z",
+   "homeZh": "AJ Auxerre",
+   "awayZh": "洛里昂",
+   "homeScore": "1",
+   "awayScore": "3"
+  },
+  {
+   "date": "2019-12-13T19:00:00Z",
+   "homeZh": "洛里昂",
+   "awayZh": "AJ Auxerre",
+   "homeScore": "1",
+   "awayScore": "0"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00"
+}

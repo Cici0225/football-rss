@@ -1,0 +1,221 @@
+{
+ "league": "法甲",
+ "leagueSlug": "ligue-1",
+ "eventId": "401876361",
+ "kickoff": "2027-01-02T20:00Z",
+ "state": "pre",
+ "statusText": "1/2 - 3:00 PM EST",
+ "venue": "Stadium Municipal de Toulouse",
+ "city": "Toulouse · France",
+ "attendance": null,
+ "home": {
+  "nameZh": "图卢兹",
+  "nameEn": "Toulouse",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "昂热",
+  "nameEn": "Angers",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "图卢兹",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "卡斯帕·滕施泰特",
+     "playerEn": "Casper Tengstedt",
+     "value": "Matches: 12, Goals: 6"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "小克里斯蒂安·卡塞雷斯",
+     "playerEn": "Cristian Cásseres Jr.",
+     "value": "Matches: 14, Assists: 6"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "卡斯帕·滕施泰特",
+     "playerEn": "Casper Tengstedt",
+     "value": "38"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "小克里斯蒂安·卡塞雷斯",
+     "playerEn": "Cristian Cásseres Jr.",
+     "value": "964"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "纪尧姆·雷斯特斯",
+     "playerEn": "Guillaume Restes",
+     "value": "39"
+    }
+   ]
+  },
+  {
+   "teamZh": "昂热",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "阿明·埃尔·瓦扎尼",
+     "playerEn": "Amine El Ouazzani",
+     "value": "Matches: 12, Goals: 6"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "布兰科·范登布门",
+     "playerEn": "Branco van den Boomen",
+     "value": "Matches: 14, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "阿明·斯拜",
+     "playerEn": "Amine Sbaï",
+     "value": "29"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "奥斯曼·卡马拉",
+     "playerEn": "Ousmane Camara",
+     "value": "630"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "安东尼·洛佩斯",
+     "playerEn": "Anthony Lopes",
+     "value": "56"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "图卢兹",
+   "games": [
+    {
+     "date": "2026-11-21T19:45Z",
+     "opponentZh": "朗斯",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-11-29T16:15Z",
+     "opponentZh": "雷恩",
+     "score": "3-2",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-04T19:45Z",
+     "opponentZh": "巴黎圣日耳曼",
+     "score": "2-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-11T19:45Z",
+     "opponentZh": "AJ Auxerre",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-18T17:00Z",
+     "opponentZh": "尼斯",
+     "score": "3-1",
+     "result": "负",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "昂热",
+   "games": [
+    {
+     "date": "2026-11-22T14:00Z",
+     "opponentZh": "巴黎FC",
+     "score": "4-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-11-28T16:15Z",
+     "opponentZh": "朗斯",
+     "score": "5-2",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-05T19:45Z",
+     "opponentZh": "摩纳哥",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-12T19:45Z",
+     "opponentZh": "斯特拉斯堡",
+     "score": "1-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-18T19:45Z",
+     "opponentZh": "Bayonne",
+     "score": "3-0",
+     "result": "负",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-02-08T16:15:00Z",
+   "homeZh": "昂热",
+   "awayZh": "图卢兹",
+   "homeScore": "1",
+   "awayScore": "0"
+  },
+  {
+   "date": "2026-01-10T14:30:00Z",
+   "homeZh": "昂热",
+   "awayZh": "图卢兹",
+   "homeScore": "1",
+   "awayScore": "1"
+  },
+  {
+   "date": "2025-11-23T16:15:00Z",
+   "homeZh": "图卢兹",
+   "awayZh": "昂热",
+   "homeScore": "0",
+   "awayScore": "1"
+  },
+  {
+   "date": "2025-03-02T16:15:00Z",
+   "homeZh": "昂热",
+   "awayZh": "图卢兹",
+   "homeScore": "0",
+   "awayScore": "4"
+  },
+  {
+   "date": "2024-10-20T15:00:00Z",
+   "homeZh": "图卢兹",
+   "awayZh": "昂热",
+   "homeScore": "1",
+   "awayScore": "1"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00"
+}

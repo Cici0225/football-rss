@@ -3,60 +3,538 @@
  "leagueSlug": "premier-league",
  "eventId": "401879189",
  "kickoff": "2026-12-30T20:15Z",
- "state": "pre",
- "statusText": "12/30 - 3:15 PM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Portman Road",
  "city": "Ipswich · England",
- "attendance": null,
+ "attendance": 29697,
  "home": {
   "nameZh": "伊普斯维奇",
   "nameEn": "Ipswich",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-  "score": null,
-  "linescores": []
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
  },
  "away": {
   "nameZh": "切尔西",
   "nameEn": "Chelsea",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-  "score": null,
-  "linescores": []
+  "score": 4,
+  "linescores": [
+   1,
+   3
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "5'",
+   "type": "Start Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "5'",
+   "type": "Start Delay",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "6'",
+   "type": "End Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "6'",
+   "type": "End Delay",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "31'",
+   "type": "黄牌",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "佩普·查瓦里亚"
+   ],
+   "playersEn": [
+    "Pep Chavarría"
+   ]
+  },
+  {
+   "clock": "37'",
+   "type": "Goal - Header",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "莫伊塞斯·凯塞多",
+    "马洛·古斯托"
+   ],
+   "playersEn": [
+    "Moisés Caicedo",
+    "Malo Gusto"
+   ]
+  },
+  {
+   "clock": "45'+2'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "50'",
+   "type": "进球",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "莫伊塞斯·凯塞多",
+    "摩根·罗杰斯"
+   ],
+   "playersEn": [
+    "Moisés Caicedo",
+    "Morgan Rogers"
+   ]
+  },
+  {
+   "clock": "53'",
+   "type": "黄牌",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "莫伊塞斯·凯塞多"
+   ],
+   "playersEn": [
+    "Moisés Caicedo"
+   ]
+  },
+  {
+   "clock": "56'",
+   "type": "换人",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "法塔乌·伊萨哈库",
+    "前田大善"
+   ],
+   "playersEn": [
+    "Fatawu Issahaku",
+    "Daizen Maeda"
+   ]
+  },
+  {
+   "clock": "56'",
+   "type": "换人",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "艾默生",
+    "丘巴·阿克波姆"
+   ],
+   "playersEn": [
+    "Emersonn",
+    "Chuba Akpom"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "换人",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "马塞利诺·努涅斯",
+    "胡里奥·恩西索"
+   ],
+   "playersEn": [
+    "Marcelino Núñez",
+    "Julio Enciso"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "换人",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "贾登·菲洛金",
+    "杰克·克拉克"
+   ],
+   "playersEn": [
+    "Jaden Philogene",
+    "Jack Clarke"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "换人",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "乔什·阿奇姆蓬",
+    "马洛·古斯托"
+   ],
+   "playersEn": [
+    "Josh Acheampong",
+    "Malo Gusto"
+   ]
+  },
+  {
+   "clock": "74'",
+   "type": "Start Delay",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "74'",
+   "type": "Start Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "74'",
+   "type": "End Delay",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "74'",
+   "type": "End Delay",
+   "teamZh": "切尔西",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "74'",
+   "type": "换人",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "弗洛伦蒂诺",
+    "萨萨·卢基奇"
+   ],
+   "playersEn": [
+    "Florentino",
+    "Sasa Lukic"
+   ]
+  },
+  {
+   "clock": "78'",
+   "type": "进球",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "摩根·罗杰斯",
+    "罗密欧·拉维亚"
+   ],
+   "playersEn": [
+    "Morgan Rogers",
+    "Romeo Lavia"
+   ]
+  },
+  {
+   "clock": "80'",
+   "type": "换人",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "若昂·佩德罗",
+    "奇扎拉姆·埃森瓦塔"
+   ],
+   "playersEn": [
+    "João Pedro",
+    "Chizaram Ezenwata"
+   ]
+  },
+  {
+   "clock": "80'",
+   "type": "换人",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "乔万尼·昆达",
+    "科尔·帕尔默"
+   ],
+   "playersEn": [
+    "Geovany Quenda",
+    "Cole Palmer"
+   ]
+  },
+  {
+   "clock": "82'",
+   "type": "黄牌",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "法塔乌·伊萨哈库"
+   ],
+   "playersEn": [
+    "Fatawu Issahaku"
+   ]
+  },
+  {
+   "clock": "83'",
+   "type": "Goal - Header",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "若昂·佩德罗"
+   ],
+   "playersEn": [
+    "João Pedro"
+   ]
+  },
+  {
+   "clock": "84'",
+   "type": "换人",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "乔丹·亨德森",
+    "莫伊塞斯·凯塞多"
+   ],
+   "playersEn": [
+    "Jordan Henderson",
+    "Moisés Caicedo"
+   ]
+  },
+  {
+   "clock": "84'",
+   "type": "换人",
+   "teamZh": "切尔西",
+   "playersZh": [
+    "杰米·吉滕斯",
+    "佩德罗·内托"
+   ],
+   "playersEn": [
+    "Jamie Gittens",
+    "Pedro Neto"
+   ]
+  },
+  {
+   "clock": "90'",
+   "type": "黄牌",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "马塞利诺·努涅斯"
+   ],
+   "playersEn": [
+    "Marcelino Núñez"
+   ]
+  },
+  {
+   "clock": "90'+5'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "34.3%",
+   "away": "65.7%",
+   "homePct": 34
+  },
+  {
+   "label": "射门",
+   "home": "4",
+   "away": "22",
+   "homePct": 15
+  },
+  {
+   "label": "射正",
+   "home": "1",
+   "away": "13",
+   "homePct": 7
+  },
+  {
+   "label": "射正率",
+   "home": "30%",
+   "away": "60%",
+   "homePct": 33
+  },
+  {
+   "label": "被封堵射门",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "角球",
+   "home": "1",
+   "away": "8",
+   "homePct": 11
+  },
+  {
+   "label": "越位",
+   "home": "5",
+   "away": "1",
+   "homePct": 83
+  },
+  {
+   "label": "犯规",
+   "home": "10",
+   "away": "8",
+   "homePct": 56
+  },
+  {
+   "label": "黄牌",
+   "home": "2",
+   "away": "2",
+   "homePct": 50
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "9",
+   "away": "1",
+   "homePct": 90
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "264",
+   "away": "564",
+   "homePct": 32
+  },
+  {
+   "label": "传球总数",
+   "home": "329",
+   "away": "619",
+   "homePct": 35
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "90%",
+   "homePct": 47
+  },
+  {
+   "label": "成功传中",
+   "home": "0",
+   "away": "4",
+   "homePct": 0
+  },
+  {
+   "label": "传中总数",
+   "home": "4",
+   "away": "23",
+   "homePct": 15
+  },
+  {
+   "label": "传中成功率",
+   "home": "0%",
+   "away": "20%",
+   "homePct": 0
+  },
+  {
+   "label": "成功长传",
+   "home": "20",
+   "away": "33",
+   "homePct": 38
+  },
+  {
+   "label": "长传总数",
+   "home": "54",
+   "away": "53",
+   "homePct": 50
+  },
+  {
+   "label": "长传成功率",
+   "home": "40%",
+   "away": "60%",
+   "homePct": 40
+  },
+  {
+   "label": "成功抢断",
+   "home": "8",
+   "away": "7",
+   "homePct": 53
+  },
+  {
+   "label": "抢断总数",
+   "home": "19",
+   "away": "12",
+   "homePct": 61
+  },
+  {
+   "label": "抢断成功率",
+   "home": "40%",
+   "away": "60%",
+   "homePct": 40
+  },
+  {
+   "label": "拦截",
+   "home": "9",
+   "away": "8",
+   "homePct": 53
+  },
+  {
+   "label": "成功解围",
+   "home": "29",
+   "away": "16",
+   "homePct": 64
+  },
+  {
+   "label": "解围总数",
+   "home": "29",
+   "away": "16",
+   "homePct": 64
+  }
+ ],
  "best": [
   {
    "teamZh": "伊普斯维奇",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "莱夫·戴维斯",
-     "playerEn": "Leif Davis",
-     "value": "Matches: 17, Goals: 3"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "胡里奥·恩西索",
-     "playerEn": "Julio Enciso",
-     "value": "Matches: 17, Assists: 3"
-    },
-    {
      "label": "射门最多",
      "playerZh": "胡里奥·恩西索",
      "playerEn": "Julio Enciso",
-     "value": "49"
+     "value": "2"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "伊萨·迪奥普",
-     "playerEn": "Issa Diop",
-     "value": "713"
+     "playerZh": "达拉·奥谢",
+     "playerEn": "Dara O'Shea",
+     "value": "37"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "阿卜杜勒·瓦塔拉",
+     "playerEn": "Abdoul Ouattara",
+     "value": "17"
     },
     {
      "label": "扑救最多",
      "playerZh": "克里斯蒂安·沃尔顿",
      "playerEn": "Christian Walton",
-     "value": "44"
+     "value": "9"
     }
    ]
   },
@@ -64,39 +542,966 @@
    "teamZh": "切尔西",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "若昂·佩德罗",
-     "playerEn": "João Pedro",
-     "value": "Matches: 8, Goals: 8"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "佩德罗·内托",
-     "playerEn": "Pedro Neto",
-     "value": "Matches: 17, Assists: 5"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "科尔·帕尔默",
-     "playerEn": "Cole Palmer",
-     "value": "46"
+     "playerZh": "奇扎拉姆·埃森瓦塔",
+     "playerEn": "Chizaram Ezenwata",
+     "value": "4"
     },
     {
      "label": "成功传球最多",
      "playerZh": "利维·科尔威尔",
      "playerEn": "Levi Colwill",
-     "value": "772"
+     "value": "117"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "马克森斯·拉克鲁瓦",
+     "playerEn": "Maxence Lacroix",
+     "value": "10"
     },
     {
      "label": "扑救最多",
      "playerZh": "埃米利亚诺·马丁内斯",
      "playerEn": "Emiliano Martínez",
-     "value": "45"
+     "value": "1"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "伊普斯维奇",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "克里斯蒂安·沃尔顿",
+     "nameEn": "Christian Walton",
+     "jersey": "28",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 9,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "达拉·奥谢",
+     "nameEn": "Dara O'Shea",
+     "jersey": "26",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "伊萨·迪奥普",
+     "nameEn": "Issa Diop",
+     "jersey": "6",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "莱夫·戴维斯",
+     "nameEn": "Leif Davis",
+     "jersey": "3",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 2,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "阿卜杜勒·瓦塔拉",
+     "nameEn": "Abdoul Ouattara",
+     "jersey": "42",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "胡里奥·恩西索",
+     "nameEn": "Julio Enciso",
+     "jersey": "10",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "马塞利诺·努涅斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "萨萨·卢基奇",
+     "nameEn": "Sasa Lukic",
+     "jersey": "23",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "弗洛伦蒂诺",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "亚佐尔·马图西瓦",
+     "nameEn": "Azor Matusiwa",
+     "jersey": "5",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "丘巴·阿克波姆",
+     "nameEn": "Chuba Akpom",
+     "jersey": "29",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "艾默生",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰克·克拉克",
+     "nameEn": "Jack Clarke",
+     "jersey": "47",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "贾登·菲洛金",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "前田大善",
+     "nameEn": "Daizen Maeda",
+     "jersey": "38",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "法塔乌·伊萨哈库",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "齐安·弗莱明",
+     "nameEn": "Zian Flemming",
+     "jersey": "9",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "谢尔彭",
+     "nameEn": "Kjell Scherpen",
+     "jersey": "37",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "马塞利诺·努涅斯",
+     "nameEn": "Marcelino Núñez",
+     "jersey": "32",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "贾登·菲洛金",
+     "nameEn": "Jaden Philogene",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "雅各布·格里夫斯",
+     "nameEn": "Jacob Greaves",
+     "jersey": "24",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "艾默生",
+     "nameEn": "Emersonn",
+     "jersey": "19",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "法塔乌·伊萨哈库",
+     "nameEn": "Fatawu Issahaku",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "弗洛伦蒂诺",
+     "nameEn": "Florentino",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "塞德里克·基普雷",
+     "nameEn": "Cedric Kipre",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  },
+  {
+   "teamZh": "切尔西",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "埃米利亚诺·马丁内斯",
+     "nameEn": "Emiliano Martínez",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 1,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "利维·科尔威尔",
+     "nameEn": "Levi Colwill",
+     "jersey": "6",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马克森斯·拉克鲁瓦",
+     "nameEn": "Maxence Lacroix",
+     "jersey": "5",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "佩普·查瓦里亚",
+     "nameEn": "Pep Chavarría",
+     "jersey": "29",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马洛·古斯托",
+     "nameEn": "Malo Gusto",
+     "jersey": "27",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "乔什·阿奇姆蓬",
+     "goals": 0,
+     "assists": 1,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 3,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "摩根·罗杰斯",
+     "nameEn": "Morgan Rogers",
+     "jersey": "17",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 1,
+     "shots": 3,
+     "shotsOnTarget": 3,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "罗密欧·拉维亚",
+     "nameEn": "Romeo Lavia",
+     "jersey": "45",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "莫伊塞斯·凯塞多",
+     "nameEn": "Moisés Caicedo",
+     "jersey": "25",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "乔丹·亨德森",
+     "goals": 2,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 2,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "奇扎拉姆·埃森瓦塔",
+     "nameEn": "Chizaram Ezenwata",
+     "jersey": "62",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "若昂·佩德罗",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "佩德罗·内托",
+     "nameEn": "Pedro Neto",
+     "jersey": "7",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "杰米·吉滕斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "科尔·帕尔默",
+     "nameEn": "Cole Palmer",
+     "jersey": "10",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "乔万尼·昆达",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "韦斯利·福法纳",
+     "nameEn": "Wesley Fofana",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "乔什·阿奇姆蓬",
+     "nameEn": "Josh Acheampong",
+     "jersey": "34",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "迈克·彭德斯",
+     "nameEn": "Mike Penders",
+     "jersey": "39",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "杰米·吉滕斯",
+     "nameEn": "Jamie Gittens",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "若昂·佩德罗",
+     "nameEn": "João Pedro",
+     "jersey": "9",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "乔丹·亨德森",
+     "nameEn": "Jordan Henderson",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "雷吉·沃森",
+     "nameEn": "Reggie Watson",
+     "jersey": "31",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "瓦伦丁·巴尔科",
+     "nameEn": "Valentín Barco",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "乔万尼·昆达",
+     "nameEn": "Geovany Quenda",
+     "jersey": "23",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "伊普斯维奇",
@@ -216,6 +1621,419 @@
    "awayScore": "0"
   }
  ],
- "commentary": [],
- "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "1'",
+   "text": "Foul by Roméo Lavia (Chelsea)."
+  },
+  {
+   "clock": "1'",
+   "text": "Jack Clarke (Ipswich Town) wins a free kick on the left wing."
+  },
+  {
+   "clock": "5'",
+   "text": "Attempt saved. Julio Enciso (Ipswich Town) left footed shot from outside the box is saved in the bottom right corner by Emiliano Martínez (Chelsea). Assisted by Daizen Maeda."
+  },
+  {
+   "clock": "5'",
+   "text": "Delay in match (Chelsea)."
+  },
+  {
+   "clock": "6'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "9'",
+   "text": "Offside, Ipswich Town. Leif Davis is caught offside."
+  },
+  {
+   "clock": "10'",
+   "text": "Corner, Ipswich Town. Conceded by Levi Colwill."
+  },
+  {
+   "clock": "14'",
+   "text": "Attempt missed. Cole Palmer (Chelsea) left footed shot from the centre of the box is close, but misses to the left."
+  },
+  {
+   "clock": "16'",
+   "text": "Attempt missed. Cole Palmer (Chelsea) left footed shot from the centre of the box is too high. Assisted by Pedro Neto."
+  },
+  {
+   "clock": "17'",
+   "text": "Offside, Chelsea. Malo Gusto is caught offside."
+  },
+  {
+   "clock": "19'",
+   "text": "Attempt blocked. Jack Clarke (Ipswich Town) right footed shot from outside the box is blocked. Assisted by Azor Matusiwa."
+  },
+  {
+   "clock": "19'",
+   "text": "Attempt saved. Morgan Rogers (Chelsea) left footed shot from outside the box is saved in the centre of the goal by Christian Walton (Ipswich Town). Assisted by Roméo Lavia."
+  },
+  {
+   "clock": "23'",
+   "text": "Abdoul Ouattara (Ipswich Town) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "23'",
+   "text": "Foul by Pedro Neto (Chelsea)."
+  },
+  {
+   "clock": "23'",
+   "text": "Offside, Ipswich Town. Dara O'Shea is caught offside."
+  },
+  {
+   "clock": "24'",
+   "text": "Attempt saved. Morgan Rogers (Chelsea) right footed shot from the left side of the box is saved in the centre of the goal by Christian Walton (Ipswich Town). Assisted by Pedro Neto."
+  },
+  {
+   "clock": "27'",
+   "text": "Daizen Maeda (Ipswich Town) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "27'",
+   "text": "Foul by Roméo Lavia (Chelsea)."
+  },
+  {
+   "clock": "29'",
+   "text": "Leif Davis (Ipswich Town) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "29'",
+   "text": "Foul by Cole Palmer (Chelsea)."
+  },
+  {
+   "clock": "30'",
+   "text": "Foul by Chuba Akpom (Ipswich Town)."
+  },
+  {
+   "clock": "30'",
+   "text": "Malo Gusto (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "31'",
+   "text": "Abdoul Ouattara (Ipswich Town) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "31'",
+   "text": "Foul by Pep Chavarría (Chelsea)."
+  },
+  {
+   "clock": "31'",
+   "text": "Pep Chavarría (Chelsea) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "32'",
+   "text": "Chuba Akpom (Ipswich Town) wins a free kick on the right wing."
+  },
+  {
+   "clock": "32'",
+   "text": "Foul by Pep Chavarría (Chelsea)."
+  },
+  {
+   "clock": "34'",
+   "text": "Offside, Ipswich Town. Sasa Lukic is caught offside."
+  },
+  {
+   "clock": "36'",
+   "text": "Corner, Chelsea. Conceded by Jack Clarke."
+  },
+  {
+   "clock": "36'",
+   "text": "Attempt blocked. Chizaram Ezenwata (Chelsea) right footed shot from the centre of the box is blocked. Assisted by Cole Palmer."
+  },
+  {
+   "clock": "36'",
+   "text": "Corner, Chelsea. Conceded by Daizen Maeda."
+  },
+  {
+   "clock": "37'",
+   "text": "Goal! Ipswich Town 0, Chelsea 1. Moisés Caicedo (Chelsea) header from the centre of the box to the bottom right corner. Assisted by Malo Gusto with a cross following a corner."
+  },
+  {
+   "clock": "39'",
+   "text": "Attempt missed. Chizaram Ezenwata (Chelsea) right footed shot from outside the box is high and wide to the right. Assisted by Cole Palmer."
+  },
+  {
+   "clock": "41'",
+   "text": "Chuba Akpom (Ipswich Town) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "41'",
+   "text": "Foul by Maxence Lacroix (Chelsea)."
+  },
+  {
+   "clock": "43'",
+   "text": "Attempt blocked. Roméo Lavia (Chelsea) right footed shot from more than 40 yards on the right wing is blocked. Assisted by Malo Gusto."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt saved. Cole Palmer (Chelsea) left footed shot from outside the box is saved in the centre of the goal by Christian Walton (Ipswich Town). Assisted by Chizaram Ezenwata."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt saved. Pedro Neto (Chelsea) right footed shot from the left side of the box is saved in the bottom left corner by Christian Walton (Ipswich Town)."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Corner, Chelsea. Conceded by Christian Walton."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Corner, Chelsea. Conceded by Daizen Maeda."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt blocked. Cole Palmer (Chelsea) left footed shot from outside the box is blocked. Assisted by Morgan Rogers."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Attempt missed. Pedro Neto (Chelsea) right footed shot from outside the box misses to the right following a corner."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "First Half ends, Ipswich Town 0, Chelsea 1."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Ipswich Town 0, Chelsea 1."
+  },
+  {
+   "clock": "46'",
+   "text": "Offside, Ipswich Town. Chuba Akpom is caught offside."
+  },
+  {
+   "clock": "47'",
+   "text": "Attempt saved. Pedro Neto (Chelsea) left footed shot from the left side of the six yard box is saved in the bottom left corner by Christian Walton (Ipswich Town). Assisted by Moisés Caicedo."
+  },
+  {
+   "clock": "48'",
+   "text": "Foul by Dara O'Shea (Ipswich Town)."
+  },
+  {
+   "clock": "48'",
+   "text": "Chizaram Ezenwata (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "49'",
+   "text": "Corner, Chelsea. Conceded by Abdoul Ouattara."
+  },
+  {
+   "clock": "50'",
+   "text": "Goal! Ipswich Town 0, Chelsea 2. Moisés Caicedo (Chelsea) right footed shot from the centre of the box to the centre of the goal. Assisted by Morgan Rogers following a corner."
+  },
+  {
+   "clock": "53'",
+   "text": "Daizen Maeda (Ipswich Town) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "53'",
+   "text": "Foul by Moisés Caicedo (Chelsea)."
+  },
+  {
+   "clock": "53'",
+   "text": "Moisés Caicedo (Chelsea) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "56'",
+   "text": "Substitution, Ipswich Town. Abdul Fatawu Issahaku replaces Daizen Maeda."
+  },
+  {
+   "clock": "56'",
+   "text": "Substitution, Ipswich Town. Emersonn replaces Chuba Akpom."
+  },
+  {
+   "clock": "58'",
+   "text": "Attempt saved. Roméo Lavia (Chelsea) right footed shot from outside the box is saved in the bottom right corner by Christian Walton (Ipswich Town). Assisted by Pedro Neto."
+  },
+  {
+   "clock": "58'",
+   "text": "Attempt missed. Chizaram Ezenwata (Chelsea) right footed shot from the centre of the box misses to the right."
+  },
+  {
+   "clock": "59'",
+   "text": "Attempt blocked. Julio Enciso (Ipswich Town) left footed shot from the centre of the box is blocked. Assisted by Jack Clarke."
+  },
+  {
+   "clock": "60'",
+   "text": "Foul by Leif Davis (Ipswich Town)."
+  },
+  {
+   "clock": "60'",
+   "text": "Malo Gusto (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "61'",
+   "text": "Attempt saved. Chizaram Ezenwata (Chelsea) right footed shot from outside the box is saved in the centre of the goal by Christian Walton (Ipswich Town)."
+  },
+  {
+   "clock": "61'",
+   "text": "Attempt saved. Malo Gusto (Chelsea) right footed shot from the right side of the box is saved in the bottom left corner by Christian Walton (Ipswich Town)."
+  },
+  {
+   "clock": "61'",
+   "text": "Corner, Chelsea. Conceded by Christian Walton."
+  },
+  {
+   "clock": "63'",
+   "text": "Foul by Jack Clarke (Ipswich Town)."
+  },
+  {
+   "clock": "63'",
+   "text": "Malo Gusto (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "65'",
+   "text": "Corner, Chelsea. Conceded by Issa Diop."
+  },
+  {
+   "clock": "66'",
+   "text": "Attempt saved. Maxence Lacroix (Chelsea) right footed shot from a difficult angle on the right is saved in the bottom right corner by Christian Walton (Ipswich Town)."
+  },
+  {
+   "clock": "66'",
+   "text": "Attempt blocked. Abdul Fatawu Issahaku (Ipswich Town) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "66'",
+   "text": "Offside, Ipswich Town. Leif Davis is caught offside."
+  },
+  {
+   "clock": "67'",
+   "text": "Corner, Chelsea. Conceded by Abdoul Ouattara."
+  },
+  {
+   "clock": "68'",
+   "text": "Attempt missed. Levi Colwill (Chelsea) header from the centre of the box misses to the left. Assisted by Malo Gusto with a cross following a corner."
+  },
+  {
+   "clock": "69'",
+   "text": "Foul by Emersonn (Ipswich Town)."
+  },
+  {
+   "clock": "69'",
+   "text": "Morgan Rogers (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "71'",
+   "text": "Substitution, Ipswich Town. Marcelino Núñez replaces Julio Enciso."
+  },
+  {
+   "clock": "71'",
+   "text": "Substitution, Ipswich Town. Jaden Philogene replaces Jack Clarke."
+  },
+  {
+   "clock": "71'",
+   "text": "Substitution, Chelsea. Josh Acheampong replaces Malo Gusto."
+  },
+  {
+   "clock": "72'",
+   "text": "Foul by Jaden Philogene (Ipswich Town)."
+  },
+  {
+   "clock": "72'",
+   "text": "Cole Palmer (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "74'",
+   "text": "Delay in match because of an injury Sasa Lukic (Ipswich Town)."
+  },
+  {
+   "clock": "74'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "74'",
+   "text": "Substitution, Ipswich Town. Florentino replaces Sasa Lukic because of an injury."
+  },
+  {
+   "clock": "78'",
+   "text": "Goal! Ipswich Town 0, Chelsea 3. Morgan Rogers (Chelsea) right footed shot from the left side of the box to the top right corner. Assisted by Roméo Lavia."
+  },
+  {
+   "clock": "80'",
+   "text": "Substitution, Chelsea. João Pedro replaces Chizaram Ezenwata."
+  },
+  {
+   "clock": "80'",
+   "text": "Substitution, Chelsea. Geovany Quenda replaces Cole Palmer."
+  },
+  {
+   "clock": "82'",
+   "text": "Foul by Abdul Fatawu Issahaku (Ipswich Town)."
+  },
+  {
+   "clock": "82'",
+   "text": "Morgan Rogers (Chelsea) wins a free kick on the left wing."
+  },
+  {
+   "clock": "82'",
+   "text": "Abdul Fatawu Issahaku (Ipswich Town) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "83'",
+   "text": "Goal! Ipswich Town 0, Chelsea 4. João Pedro (Chelsea) header from the right side of the six yard box to the high centre of the goal following a set piece situation."
+  },
+  {
+   "clock": "84'",
+   "text": "Substitution, Chelsea. Jordan Henderson replaces Moisés Caicedo."
+  },
+  {
+   "clock": "84'",
+   "text": "Substitution, Chelsea. Jamie Gittens replaces Pedro Neto."
+  },
+  {
+   "clock": "85'",
+   "text": "Foul by Emersonn (Ipswich Town)."
+  },
+  {
+   "clock": "85'",
+   "text": "Josh Acheampong (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'",
+   "text": "Foul by Marcelino Núñez (Ipswich Town)."
+  },
+  {
+   "clock": "90'",
+   "text": "João Pedro (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'",
+   "text": "Marcelino Núñez (Ipswich Town) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Fourth official has announced 4 minutes of added time."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Foul by Leif Davis (Ipswich Town)."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Geovany Quenda (Chelsea) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Second Half ends, Ipswich Town 0, Chelsea 4."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Ipswich Town 0, Chelsea 4."
+  }
+ ],
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00"
 }

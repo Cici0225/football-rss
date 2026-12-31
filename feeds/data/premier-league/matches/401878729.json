@@ -102,13 +102,6 @@
    "teamZh": "AFC Bournemouth",
    "games": [
     {
-     "date": "2026-12-10T20:00Z",
-     "opponentZh": "比尔森胜利",
-     "score": "3-2",
-     "result": "负",
-     "home": true
-    },
-    {
      "date": "2026-12-13T14:00Z",
      "opponentZh": "阿森纳",
      "score": "4-1",
@@ -135,19 +128,19 @@
      "score": "1-0",
      "result": "负",
      "home": false
+    },
+    {
+     "date": "2026-12-30T19:30Z",
+     "opponentZh": "水晶宫",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
     }
    ]
   },
   {
    "teamZh": "阿斯顿维拉",
    "games": [
-    {
-     "date": "2026-12-05T15:00Z",
-     "opponentZh": "水晶宫",
-     "score": "3-3",
-     "result": "平",
-     "home": true
-    },
     {
      "date": "2026-12-08T20:00Z",
      "opponentZh": "巴黎圣日耳曼",
@@ -174,6 +167,13 @@
      "opponentZh": "利兹联",
      "score": "2-0",
      "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-30T20:15Z",
+     "opponentZh": "利物浦",
+     "score": "5-2",
+     "result": "负",
      "home": true
     }
    ]
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00"
 }

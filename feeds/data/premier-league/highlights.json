@@ -2,7 +2,7 @@
  "league": "英超",
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
- "generatedAt": "2026-12-31T02:10:26.789091+08:00",
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00",
  "channelName": "英超联赛（B站官方）",
  "videos": [
   {
@@ -57,174 +57,8 @@
   }
  ],
  "round": {
-  "totalGoals": 29,
+  "totalGoals": 44,
   "matches": [
-   {
-    "eventId": "401878737",
-    "kickoff": "2026-12-26T12:30Z",
-    "state": "post",
-    "homeZh": "阿斯顿维拉",
-    "homeEn": "Aston Villa",
-    "awayZh": "利兹联",
-    "awayEn": "Leeds",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-    "homeScore": 2,
-    "awayScore": 0,
-    "goals": [
-     {
-      "clock": "16'",
-      "scorerZh": "尼古拉斯·杰克逊",
-      "scorerEn": "Nicolas Jackson",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "28'",
-      "scorerZh": "伊利亚·格鲁耶夫",
-      "scorerEn": "Ilia Gruev",
-      "side": "home",
-      "kind": "乌龙球"
-     }
-    ]
-   },
-   {
-    "eventId": "401879197",
-    "kickoff": "2026-12-26T15:00Z",
-    "state": "post",
-    "homeZh": "埃弗顿",
-    "homeEn": "Everton",
-    "awayZh": "桑德兰",
-    "awayEn": "Sunderland",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-    "homeScore": 0,
-    "awayScore": 2,
-    "goals": [
-     {
-      "clock": "41'",
-      "scorerZh": "尼尔森·安古洛",
-      "scorerEn": "Nilson Angulo",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "70'",
-      "scorerZh": "诺亚·萨迪基",
-      "scorerEn": "Noah Sadiki",
-      "side": "away",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401878734",
-    "kickoff": "2026-12-26T15:00Z",
-    "state": "post",
-    "homeZh": "富勒姆",
-    "homeEn": "Fulham",
-    "awayZh": "布莱顿",
-    "awayEn": "Brighton",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-    "homeScore": 0,
-    "awayScore": 4,
-    "goals": [
-     {
-      "clock": "6'",
-      "scorerZh": "杰克·欣谢尔伍德",
-      "scorerEn": "Jack Hinshelwood",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "50'",
-      "scorerZh": "杰克·欣谢尔伍德",
-      "scorerEn": "Jack Hinshelwood",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "57'",
-      "scorerZh": "查拉兰博斯·科斯托拉斯",
-      "scorerEn": "Charalambos Kostoulas",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "90'",
-      "scorerZh": "亚辛·阿亚里",
-      "scorerEn": "Yasin Ayari",
-      "side": "away",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401879196",
-    "kickoff": "2026-12-26T15:00Z",
-    "state": "post",
-    "homeZh": "伊普斯维奇",
-    "homeEn": "Ipswich",
-    "awayZh": "布伦特福德",
-    "awayEn": "Brentford",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-    "homeScore": 0,
-    "awayScore": 0,
-    "goals": []
-   },
-   {
-    "eventId": "401878731",
-    "kickoff": "2026-12-26T15:00Z",
-    "state": "post",
-    "homeZh": "热刺",
-    "homeEn": "Spurs",
-    "awayZh": "伯恩茅斯",
-    "awayEn": "Bournemouth",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-    "homeScore": 1,
-    "awayScore": 0,
-    "goals": [
-     {
-      "clock": "12'",
-      "scorerZh": "詹姆斯·麦迪逊",
-      "scorerEn": "James Maddison",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401878733",
-    "kickoff": "2026-12-26T17:30Z",
-    "state": "post",
-    "homeZh": "赫尔城",
-    "homeEn": "Hull",
-    "awayZh": "利物浦",
-    "awayEn": "Liverpool",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-    "homeScore": 1,
-    "awayScore": 1,
-    "goals": [
-     {
-      "clock": "45'+1'",
-      "scorerZh": "亚历克西斯·麦克·阿利斯特",
-      "scorerEn": "Alexis Mac Allister",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "60'",
-      "scorerZh": "约翰·伊根",
-      "scorerEn": "John Egan",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
    {
     "eventId": "401878732",
     "kickoff": "2026-12-26T20:00Z",
@@ -454,6 +288,293 @@
     "homeScore": 0,
     "awayScore": 0,
     "goals": []
+   },
+   {
+    "eventId": "401878730",
+    "kickoff": "2026-12-30T19:30Z",
+    "state": "post",
+    "homeZh": "考文垂",
+    "homeEn": "Coventry",
+    "awayZh": "布伦特福德",
+    "awayEn": "Brentford",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "homeScore": 1,
+    "awayScore": 3,
+    "goals": [
+     {
+      "clock": "5'",
+      "scorerZh": "杰登·安东尼",
+      "scorerEn": "Jaidon Anthony",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "27'",
+      "scorerZh": "杰克·鲁多尼",
+      "scorerEn": "Jack Rudoni",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "45'",
+      "scorerZh": "伊戈尔·蒂亚戈",
+      "scorerEn": "Igor Thiago",
+      "side": "away",
+      "kind": "点球"
+     },
+     {
+      "clock": "87'",
+      "scorerZh": "法比奥·卡瓦略",
+      "scorerEn": "Fábio Carvalho",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879193",
+    "kickoff": "2026-12-30T19:30Z",
+    "state": "post",
+    "homeZh": "水晶宫",
+    "homeEn": "C Palace",
+    "awayZh": "伯恩茅斯",
+    "awayEn": "Bournemouth",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "homeScore": 0,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "72'",
+      "scorerZh": "大卫·布鲁克斯",
+      "scorerEn": "David Brooks",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'+2'",
+      "scorerZh": "贾斯汀·克鲁伊维特",
+      "scorerEn": "Justin Kluivert",
+      "side": "away",
+      "kind": "点球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879191",
+    "kickoff": "2026-12-30T19:30Z",
+    "state": "post",
+    "homeZh": "富勒姆",
+    "homeEn": "Fulham",
+    "awayZh": "阿森纳",
+    "awayEn": "Arsenal",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "homeScore": 1,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "12'",
+      "scorerZh": "卡尔文·贝西",
+      "scorerEn": "Calvin Bassey",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "20'",
+      "scorerZh": "皮耶罗·欣卡皮耶",
+      "scorerEn": "Piero Hincapié",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "41'",
+      "scorerZh": "克里斯托·佐利斯",
+      "scorerEn": "Christos Tzolis",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879188",
+    "kickoff": "2026-12-30T19:30Z",
+    "state": "post",
+    "homeZh": "曼联",
+    "homeEn": "Man Utd",
+    "awayZh": "桑德兰",
+    "awayEn": "Sunderland",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "homeScore": 2,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "2'",
+      "scorerZh": "马库斯·拉什福德",
+      "scorerEn": "Marcus Rashford",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "67'",
+      "scorerZh": "布鲁诺·费尔南德斯",
+      "scorerEn": "Bruno Fernandes",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879187",
+    "kickoff": "2026-12-30T19:30Z",
+    "state": "post",
+    "homeZh": "纽卡斯尔",
+    "homeEn": "Newcastle",
+    "awayZh": "诺丁汉森林",
+    "awayEn": "Nottm Forest",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "homeScore": 2,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "10'",
+      "scorerZh": "哈维·巴恩斯",
+      "scorerEn": "Harvey Barnes",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "20'",
+      "scorerZh": "哈维·巴恩斯",
+      "scorerEn": "Harvey Barnes",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "49'",
+      "scorerZh": "利亚姆·德拉普",
+      "scorerEn": "Liam Delap",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "62'",
+      "scorerZh": "摩根·吉布斯·怀特",
+      "scorerEn": "Morgan Gibbs-White",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879194",
+    "kickoff": "2026-12-30T20:15Z",
+    "state": "post",
+    "homeZh": "阿斯顿维拉",
+    "homeEn": "Aston Villa",
+    "awayZh": "利物浦",
+    "awayEn": "Liverpool",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "homeScore": 2,
+    "awayScore": 5,
+    "goals": [
+     {
+      "clock": "21'",
+      "scorerZh": "保罗·托雷斯",
+      "scorerEn": "Pau Torres",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "26'",
+      "scorerZh": "约翰·麦克金",
+      "scorerEn": "John McGinn",
+      "side": "home",
+      "kind": "点球"
+     },
+     {
+      "clock": "45'+8'",
+      "scorerZh": "特雷·尼奥尼",
+      "scorerEn": "Trey Nyoni",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "62'",
+      "scorerZh": "亚历克西斯·麦克·阿利斯特",
+      "scorerEn": "Alexis Mac Allister",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "71'",
+      "scorerZh": "费德里科·基耶萨",
+      "scorerEn": "Federico Chiesa",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "87'",
+      "scorerZh": "刘易斯·库马斯",
+      "scorerEn": "Lewis Koumas",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "89'",
+      "scorerZh": "弗洛里安·维尔茨",
+      "scorerEn": "Florian Wirtz",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879189",
+    "kickoff": "2026-12-30T20:15Z",
+    "state": "post",
+    "homeZh": "伊普斯维奇",
+    "homeEn": "Ipswich",
+    "awayZh": "切尔西",
+    "awayEn": "Chelsea",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "homeScore": 0,
+    "awayScore": 4,
+    "goals": [
+     {
+      "clock": "37'",
+      "scorerZh": "莫伊塞斯·凯塞多",
+      "scorerEn": "Moisés Caicedo",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "50'",
+      "scorerZh": "莫伊塞斯·凯塞多",
+      "scorerEn": "Moisés Caicedo",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "78'",
+      "scorerZh": "摩根·罗杰斯",
+      "scorerEn": "Morgan Rogers",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "83'",
+      "scorerZh": "若昂·佩德罗",
+      "scorerEn": "João Pedro",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
    }
   ]
  }

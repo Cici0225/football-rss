@@ -102,13 +102,6 @@
    "teamZh": "诺丁汉森林",
    "games": [
     {
-     "date": "2026-12-02T19:30Z",
-     "opponentZh": "赫尔城",
-     "score": "1-1",
-     "result": "平",
-     "home": false
-    },
-    {
      "date": "2026-12-05T17:30Z",
      "opponentZh": "布莱顿",
      "score": "0-0",
@@ -135,19 +128,19 @@
      "score": "2-0",
      "result": "负",
      "home": false
+    },
+    {
+     "date": "2026-12-30T19:30Z",
+     "opponentZh": "纽卡斯尔",
+     "score": "2-2",
+     "result": "平",
+     "home": false
     }
    ]
   },
   {
    "teamZh": "富勒姆",
    "games": [
-    {
-     "date": "2026-12-03T20:00Z",
-     "opponentZh": "热刺",
-     "score": "1-1",
-     "result": "平",
-     "home": false
-    },
     {
      "date": "2026-12-06T14:00Z",
      "opponentZh": "埃弗顿",
@@ -173,6 +166,13 @@
      "date": "2026-12-26T15:00Z",
      "opponentZh": "布莱顿",
      "score": "4-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-30T19:30Z",
+     "opponentZh": "阿森纳",
+     "score": "2-1",
      "result": "负",
      "home": true
     }
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00"
 }

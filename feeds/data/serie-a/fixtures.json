@@ -2,7 +2,7 @@
  "league": "意甲",
  "leagueSlug": "serie-a",
  "leagueCode": "ita.1",
- "generatedAt": "2026-12-31T02:10:26.789091+08:00",
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00",
  "matches": [
   {
    "eventId": "401875057",
@@ -97,7 +97,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/serie-a/matches/401874986.json"
   },
   {
    "eventId": "401874793",
@@ -190,6 +190,63 @@
     "nameZh": "尤文图斯",
     "nameEn": "Juventus",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401875126",
+   "kickoff": "2027-01-05T17:30Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "热那亚",
+    "nameEn": "Genoa",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "蒙扎",
+    "nameEn": "Monza",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401875099",
+   "kickoff": "2027-01-05T17:30Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "威尼斯",
+    "nameEn": "Venezia",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "罗马",
+    "nameEn": "AS Roma",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401875034",
+   "kickoff": "2027-01-05T19:45Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "AC米兰",
+    "nameEn": "Milan",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "佛罗伦萨",
+    "nameEn": "Fiorentina",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
     "score": null
    },
    "detailPath": null

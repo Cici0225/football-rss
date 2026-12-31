@@ -1,0 +1,221 @@
+{
+ "league": "西甲",
+ "leagueSlug": "la-liga",
+ "eventId": "401882754",
+ "kickoff": "2027-01-02T20:00Z",
+ "state": "pre",
+ "statusText": "1/2 - 3:00 PM EST",
+ "venue": "RCDE Stadium",
+ "city": "Barcelona · Spain",
+ "attendance": null,
+ "home": {
+  "nameZh": "西班牙人",
+  "nameEn": "Espanyol",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "巴塞罗那",
+  "nameEn": "Barcelona",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "西班牙人",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "罗伯托·费尔南德斯",
+     "playerEn": "Roberto Fernández",
+     "value": "Matches: 17, Goals: 9"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "哈维埃尔南德斯",
+     "playerEn": "Javi Hernandez",
+     "value": "Matches: 17, Assists: 7"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "罗伯托·费尔南德斯",
+     "playerEn": "Roberto Fernández",
+     "value": "40"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "教育博览会",
+     "playerEn": "Edu Expósito",
+     "value": "578"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "安赫尔·福图尼奥",
+     "playerEn": "Ángel Fortuño",
+     "value": "44"
+    }
+   ]
+  },
+  {
+   "teamZh": "巴塞罗那",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "拉菲尼亚",
+     "playerEn": "Raphinha",
+     "value": "Matches: 17, Goals: 24"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "拉明·亚马尔",
+     "playerEn": "Lamine Yamal",
+     "value": "Matches: 15, Assists: 11"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "拉明·亚马尔",
+     "playerEn": "Lamine Yamal",
+     "value": "81"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "保罗·库巴西",
+     "playerEn": "Pau Cubarsí",
+     "value": "1283"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "琼·加西亚",
+     "playerEn": "Joan García",
+     "value": "38"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "西班牙人",
+   "games": [
+    {
+     "date": "2026-11-20T20:00Z",
+     "opponentZh": "毕尔巴鄂竞技",
+     "score": "1-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-11-30T20:00Z",
+     "opponentZh": "赫塔费",
+     "score": "0-0",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-04T20:00Z",
+     "opponentZh": "阿拉维斯",
+     "score": "2-2",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-14T20:00Z",
+     "opponentZh": "塞尔塔",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T15:15Z",
+     "opponentZh": "瓦伦西亚",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "巴塞罗那",
+   "games": [
+    {
+     "date": "2026-12-05T20:00Z",
+     "opponentZh": "塞尔塔",
+     "score": "4-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-08T20:00Z",
+     "opponentZh": "曼城",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T17:30Z",
+     "opponentZh": "马拉加",
+     "score": "6-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-15T20:00Z",
+     "opponentZh": "萨拉戈萨",
+     "score": "3-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-19T20:00Z",
+     "opponentZh": "皇家社会",
+     "score": "3-0",
+     "result": "胜",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-04-11T16:30:00Z",
+   "homeZh": "巴塞罗那",
+   "awayZh": "西班牙人",
+   "homeScore": "4",
+   "awayScore": "1"
+  },
+  {
+   "date": "2026-01-03T20:00:00Z",
+   "homeZh": "西班牙人",
+   "awayZh": "巴塞罗那",
+   "homeScore": "0",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-05-15T19:30:00Z",
+   "homeZh": "西班牙人",
+   "awayZh": "巴塞罗那",
+   "homeScore": "0",
+   "awayScore": "2"
+  },
+  {
+   "date": "2024-11-03T15:15:00Z",
+   "homeZh": "巴塞罗那",
+   "awayZh": "西班牙人",
+   "homeScore": "3",
+   "awayScore": "1"
+  },
+  {
+   "date": "2023-05-14T19:00:00Z",
+   "homeZh": "西班牙人",
+   "awayZh": "巴塞罗那",
+   "homeScore": "2",
+   "awayScore": "4"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00"
+}

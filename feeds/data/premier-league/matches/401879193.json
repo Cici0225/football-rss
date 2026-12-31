@@ -3,60 +3,560 @@
  "leagueSlug": "premier-league",
  "eventId": "401879193",
  "kickoff": "2026-12-30T19:30Z",
- "state": "pre",
- "statusText": "12/30 - 2:30 PM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Selhurst Park",
  "city": "London · England",
- "attendance": null,
+ "attendance": 0,
  "home": {
   "nameZh": "水晶宫",
   "nameEn": "C Palace",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-  "score": null,
-  "linescores": []
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
  },
  "away": {
   "nameZh": "伯恩茅斯",
   "nameEn": "Bournemouth",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-  "score": null,
-  "linescores": []
+  "score": 2,
+  "linescores": [
+   0,
+   2
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "5'",
+   "type": "黄牌",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "詹姆斯·希尔"
+   ],
+   "playersEn": [
+    "James Hill"
+   ]
+  },
+  {
+   "clock": "13'",
+   "type": "黄牌",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "阿克塞尔·迪萨西"
+   ],
+   "playersEn": [
+    "Axel Disasi"
+   ]
+  },
+  {
+   "clock": "16'",
+   "type": "Start Delay",
+   "teamZh": "水晶宫",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "16'",
+   "type": "Start Delay",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "18'",
+   "type": "End Delay",
+   "teamZh": "水晶宫",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "18'",
+   "type": "End Delay",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "26'",
+   "type": "黄牌",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "镰田大地"
+   ],
+   "playersEn": [
+    "Daichi Kamada"
+   ]
+  },
+  {
+   "clock": "41'",
+   "type": "Start Delay",
+   "teamZh": "水晶宫",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "41'",
+   "type": "Start Delay",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "44'",
+   "type": "End Delay",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "44'",
+   "type": "End Delay",
+   "teamZh": "水晶宫",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "换人",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "巴福德·迪亚基特",
+    "詹姆斯·希尔"
+   ],
+   "playersEn": [
+    "Bafodé Diakité",
+    "James Hill"
+   ]
+  },
+  {
+   "clock": "45'+4'",
+   "type": "黄牌",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "瑞安·克里斯蒂"
+   ],
+   "playersEn": [
+    "Ryan Christie"
+   ]
+  },
+  {
+   "clock": "45'+6'",
+   "type": "Start Delay",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+6'",
+   "type": "Start Delay",
+   "teamZh": "水晶宫",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+7'",
+   "type": "End Delay",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+7'",
+   "type": "End Delay",
+   "teamZh": "水晶宫",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+8'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "62'",
+   "type": "换人",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "大卫·布鲁克斯",
+    "拉延"
+   ],
+   "playersEn": [
+    "David Brooks",
+    "Rayan"
+   ]
+  },
+  {
+   "clock": "62'",
+   "type": "换人",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "亚历克斯·斯科特",
+    "瑞安·克里斯蒂"
+   ],
+   "playersEn": [
+    "Alex Scott",
+    "Ryan Christie"
+   ]
+  },
+  {
+   "clock": "63'",
+   "type": "换人",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "马库斯·塔维尼尔",
+    "朱尼尔·克鲁皮"
+   ],
+   "playersEn": [
+    "Marcus Tavernier",
+    "Junior Kroupi"
+   ]
+  },
+  {
+   "clock": "63'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "泰里克·米切尔",
+    "德怀特·麦克尼尔"
+   ],
+   "playersEn": [
+    "Tyrick Mitchell",
+    "Dwight McNeil"
+   ]
+  },
+  {
+   "clock": "63'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "埃迪·恩凯蒂亚",
+    "约尔根·斯特兰德·拉森"
+   ],
+   "playersEn": [
+    "Eddie Nketiah",
+    "Jørgen Strand Larsen"
+   ]
+  },
+  {
+   "clock": "70'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "威尔·休斯",
+    "亚当·沃顿"
+   ],
+   "playersEn": [
+    "Will Hughes",
+    "Adam Wharton"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "埃文·盖桑",
+    "达里奥·奥索里奥"
+   ],
+   "playersEn": [
+    "Evann Guessand",
+    "Darío Osorio"
+   ]
+  },
+  {
+   "clock": "72'",
+   "type": "进球",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "大卫·布鲁克斯"
+   ],
+   "playersEn": [
+    "David Brooks"
+   ]
+  },
+  {
+   "clock": "77'",
+   "type": "换人",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "阿尔瓦罗·罗德里格斯",
+    "埃文尼尔森"
+   ],
+   "playersEn": [
+    "Álvaro Rodríguez",
+    "Evanilson"
+   ]
+  },
+  {
+   "clock": "79'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "扎维尔·戈佐",
+    "阿南·卡莱利"
+   ],
+   "playersEn": [
+    "Zavier Gozo",
+    "Anan Khalaili"
+   ]
+  },
+  {
+   "clock": "90'+2'",
+   "type": "点球进球",
+   "teamZh": "AFC Bournemouth",
+   "playersZh": [
+    "贾斯汀·克鲁伊维特"
+   ],
+   "playersEn": [
+    "Justin Kluivert"
+   ]
+  },
+  {
+   "clock": "90'+3'",
+   "type": "黄牌",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "迪恩·亨德森"
+   ],
+   "playersEn": [
+    "Dean Henderson"
+   ]
+  },
+  {
+   "clock": "90'+5'",
+   "type": "黄牌",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "克里斯·理查兹"
+   ],
+   "playersEn": [
+    "Chris Richards"
+   ]
+  },
+  {
+   "clock": "90'+6'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "43.7%",
+   "away": "56.3%",
+   "homePct": 44
+  },
+  {
+   "label": "射门",
+   "home": "8",
+   "away": "20",
+   "homePct": 29
+  },
+  {
+   "label": "射正",
+   "home": "1",
+   "away": "6",
+   "homePct": 14
+  },
+  {
+   "label": "射正率",
+   "home": "10%",
+   "away": "30%",
+   "homePct": 25
+  },
+  {
+   "label": "被封堵射门",
+   "home": "2",
+   "away": "10",
+   "homePct": 17
+  },
+  {
+   "label": "角球",
+   "home": "3",
+   "away": "7",
+   "homePct": 30
+  },
+  {
+   "label": "越位",
+   "home": "2",
+   "away": "1",
+   "homePct": 67
+  },
+  {
+   "label": "犯规",
+   "home": "14",
+   "away": "11",
+   "homePct": 56
+  },
+  {
+   "label": "黄牌",
+   "home": "4",
+   "away": "2",
+   "homePct": 67
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "4",
+   "away": "1",
+   "homePct": 80
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "1",
+   "homePct": 0
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "249",
+   "away": "346",
+   "homePct": 42
+  },
+  {
+   "label": "传球总数",
+   "home": "358",
+   "away": "450",
+   "homePct": 44
+  },
+  {
+   "label": "传球成功率",
+   "home": "70%",
+   "away": "80%",
+   "homePct": 47
+  },
+  {
+   "label": "成功传中",
+   "home": "5",
+   "away": "6",
+   "homePct": 45
+  },
+  {
+   "label": "传中总数",
+   "home": "14",
+   "away": "28",
+   "homePct": 33
+  },
+  {
+   "label": "传中成功率",
+   "home": "40%",
+   "away": "20%",
+   "homePct": 67
+  },
+  {
+   "label": "成功长传",
+   "home": "24",
+   "away": "36",
+   "homePct": 40
+  },
+  {
+   "label": "长传总数",
+   "home": "69",
+   "away": "63",
+   "homePct": 52
+  },
+  {
+   "label": "长传成功率",
+   "home": "30%",
+   "away": "60%",
+   "homePct": 33
+  },
+  {
+   "label": "成功抢断",
+   "home": "11",
+   "away": "8",
+   "homePct": 58
+  },
+  {
+   "label": "抢断总数",
+   "home": "18",
+   "away": "11",
+   "homePct": 62
+  },
+  {
+   "label": "抢断成功率",
+   "home": "60%",
+   "away": "70%",
+   "homePct": 46
+  },
+  {
+   "label": "拦截",
+   "home": "12",
+   "away": "16",
+   "homePct": 43
+  },
+  {
+   "label": "成功解围",
+   "home": "39",
+   "away": "22",
+   "homePct": 64
+  },
+  {
+   "label": "解围总数",
+   "home": "39",
+   "away": "22",
+   "homePct": 64
+  }
+ ],
  "best": [
   {
    "teamZh": "水晶宫",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "让-菲利普·马塔塔",
-     "playerEn": "Jean-Philippe Mateta",
-     "value": "Matches: 8, Goals: 5"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "镰田大地",
-     "playerEn": "Daichi Kamada",
-     "value": "Matches: 17, Assists: 4"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "耶里米·皮诺",
-     "playerEn": "Yéremy Pino",
-     "value": "23"
+     "playerZh": "亚当·沃顿",
+     "playerEn": "Adam Wharton",
+     "value": "2"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "克里斯·理查兹",
-     "playerEn": "Chris Richards",
-     "value": "633"
+     "playerZh": "杰迪·坎沃特",
+     "playerEn": "Jaydee Canvot",
+     "value": "36"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "杰迪·坎沃特",
+     "playerEn": "Jaydee Canvot",
+     "value": "16"
     },
     {
      "label": "扑救最多",
      "playerZh": "迪恩·亨德森",
      "playerEn": "Dean Henderson",
-     "value": "58"
+     "value": "4"
     }
    ]
   },
@@ -64,39 +564,966 @@
    "teamZh": "AFC Bournemouth",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "马库斯·塔维尼尔",
-     "playerEn": "Marcus Tavernier",
-     "value": "Matches: 17, Goals: 6"
-    },
-    {
-     "label": "Assists",
+     "label": "射门最多",
      "playerZh": "埃文尼尔森",
      "playerEn": "Evanilson",
-     "value": "Matches: 17, Assists: 5"
-    },
-    {
-     "label": "射门最多",
-     "playerZh": "拉延",
-     "playerEn": "Rayan",
-     "value": "45"
+     "value": "4"
     },
     {
      "label": "成功传球最多",
      "playerZh": "安东尼奥·席尔瓦",
      "playerEn": "António Silva",
-     "value": "871"
+     "value": "56"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "安东尼奥·席尔瓦",
+     "playerEn": "António Silva",
+     "value": "16"
     },
     {
      "label": "扑救最多",
      "playerZh": "乔尔杰·彼得罗维奇",
      "playerEn": "Djordje Petrovic",
-     "value": "34"
+     "value": "1"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "水晶宫",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "nameZh": "迪恩·亨德森",
+     "nameEn": "Dean Henderson",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 4,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "阿克塞尔·迪萨西",
+     "nameEn": "Axel Disasi",
+     "jersey": "5",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰迪·坎沃特",
+     "nameEn": "Jaydee Canvot",
+     "jersey": "6",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "克里斯·理查兹",
+     "nameEn": "Chris Richards",
+     "jersey": "26",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "亚当·沃顿",
+     "nameEn": "Adam Wharton",
+     "jersey": "20",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "威尔·休斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "镰田大地",
+     "nameEn": "Daichi Kamada",
+     "jersey": "18",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "德怀特·麦克尼尔",
+     "nameEn": "Dwight McNeil",
+     "jersey": "11",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "泰里克·米切尔",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "阿南·卡莱利",
+     "nameEn": "Anan Khalaili",
+     "jersey": "25",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "扎维尔·戈佐",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "约尔根·斯特兰德·拉森",
+     "nameEn": "Jørgen Strand Larsen",
+     "jersey": "22",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "埃迪·恩凯蒂亚",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "耶里米·皮诺",
+     "nameEn": "Yéremy Pino",
+     "jersey": "10",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "达里奥·奥索里奥",
+     "nameEn": "Darío Osorio",
+     "jersey": "24",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "埃文·盖桑",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 4,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "威尔·休斯",
+     "nameEn": "Will Hughes",
+     "jersey": "19",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "奥斯卡·明格萨",
+     "nameEn": "Óscar Mingueza",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "扎维尔·戈佐",
+     "nameEn": "Zavier Gozo",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "埃迪·恩凯蒂亚",
+     "nameEn": "Eddie Nketiah",
+     "jersey": "9",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰斐逊·勒玛",
+     "nameEn": "Jefferson Lerma",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "沃尔特·贝尼特斯",
+     "nameEn": "Walter Benítez",
+     "jersey": "44",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "迪安·贝纳马尔",
+     "nameEn": "Dean Benamar",
+     "jersey": "54",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "泰里克·米切尔",
+     "nameEn": "Tyrick Mitchell",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "埃文·盖桑",
+     "nameEn": "Evann Guessand",
+     "jersey": "29",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "AFC Bournemouth",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "乔尔杰·彼得罗维奇",
+     "nameEn": "Djordje Petrovic",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 1,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "安东尼奥·席尔瓦",
+     "nameEn": "António Silva",
+     "jersey": "14",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "詹姆斯·希尔",
+     "nameEn": "James Hill",
+     "jersey": "5",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "巴福德·迪亚基特",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "胡里奥·索莱尔",
+     "nameEn": "Julio Soler",
+     "jersey": "6",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "刘易斯·库克",
+     "nameEn": "Lewis Cook",
+     "jersey": "4",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "朱尼尔·克鲁皮",
+     "nameEn": "Junior Kroupi",
+     "jersey": "22",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "马库斯·塔维尼尔",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "瑞安·克里斯蒂",
+     "nameEn": "Ryan Christie",
+     "jersey": "10",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "亚历克斯·斯科特",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "泰勒·亚当斯",
+     "nameEn": "Tyler Adams",
+     "jersey": "12",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "埃文尼尔森",
+     "nameEn": "Evanilson",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "阿尔瓦罗·罗德里格斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "贾斯汀·克鲁伊维特",
+     "nameEn": "Justin Kluivert",
+     "jersey": "19",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 2,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "拉延",
+     "nameEn": "Rayan",
+     "jersey": "37",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "大卫·布鲁克斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 3,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "韦利科·米洛萨夫列维奇",
+     "nameEn": "Veljko Milosavljevic",
+     "jersey": "44",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "大卫·布鲁克斯",
+     "nameEn": "David Brooks",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "巴福德·迪亚基特",
+     "nameEn": "Bafodé Diakité",
+     "jersey": "18",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马库斯·塔维尼尔",
+     "nameEn": "Marcus Tavernier",
+     "jersey": "16",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "米歇尔·迪格雷戈里奥",
+     "nameEn": "Michele Di Gregorio",
+     "jersey": "20",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "阿尔瓦罗·罗德里格斯",
+     "nameEn": "Álvaro Rodríguez",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "亚历克斯·斯科特",
+     "nameEn": "Alex Scott",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "亚当·斯密",
+     "nameEn": "Adam Smith",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "丹尼尔·杰比森",
+     "nameEn": "Daniel Jebbison",
+     "jersey": "29",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "水晶宫",
@@ -216,6 +1643,487 @@
    "awayScore": "0"
   }
  ],
- "commentary": [],
- "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "3'",
+   "text": "Attempt saved. Rayan (Bournemouth) left footed shot from the right side of the box is saved in the centre of the goal by Dean Henderson (Crystal Palace). Assisted by Evanilson."
+  },
+  {
+   "clock": "3'",
+   "text": "Corner, Bournemouth. Conceded by Dean Henderson."
+  },
+  {
+   "clock": "3'",
+   "text": "Corner, Bournemouth. Conceded by Yéremy Pino."
+  },
+  {
+   "clock": "5'",
+   "text": "Jørgen Strand Larsen (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "5'",
+   "text": "Foul by James Hill (Bournemouth)."
+  },
+  {
+   "clock": "5'",
+   "text": "James Hill (Bournemouth) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "6'",
+   "text": "Attempt missed. Jørgen Strand Larsen (Crystal Palace) header from the centre of the box misses to the left. Assisted by Yéremy Pino with a cross following a set piece situation."
+  },
+  {
+   "clock": "9'",
+   "text": "Axel Disasi (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "9'",
+   "text": "Foul by Evanilson (Bournemouth)."
+  },
+  {
+   "clock": "11'",
+   "text": "Corner, Bournemouth. Conceded by Jaydee Canvot."
+  },
+  {
+   "clock": "11'",
+   "text": "Attempt blocked. Julio Soler (Bournemouth) left footed shot from outside the box is blocked. Assisted by Lewis Cook."
+  },
+  {
+   "clock": "13'",
+   "text": "Foul by Axel Disasi (Crystal Palace)."
+  },
+  {
+   "clock": "13'",
+   "text": "Evanilson (Bournemouth) wins a free kick on the right wing."
+  },
+  {
+   "clock": "13'",
+   "text": "Axel Disasi (Crystal Palace) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "16'",
+   "text": "Delay in match because of an injury Jørgen Strand Larsen (Crystal Palace)."
+  },
+  {
+   "clock": "18'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "20'",
+   "text": "Handball by Ryan Christie (Bournemouth)."
+  },
+  {
+   "clock": "21'",
+   "text": "Attempt saved. Rayan (Bournemouth) left footed shot from outside the box is saved in the centre of the goal by Dean Henderson (Crystal Palace)."
+  },
+  {
+   "clock": "22'",
+   "text": "Yéremy Pino (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "22'",
+   "text": "Foul by Tyler Adams (Bournemouth)."
+  },
+  {
+   "clock": "24'",
+   "text": "Attempt missed. Evanilson (Bournemouth) header from the centre of the box is too high. Assisted by Rayan with a cross."
+  },
+  {
+   "clock": "25'",
+   "text": "Attempt blocked. Rayan (Bournemouth) left footed shot from outside the box is blocked. Assisted by Evanilson with a headed pass."
+  },
+  {
+   "clock": "26'",
+   "text": "Foul by Daichi Kamada (Crystal Palace)."
+  },
+  {
+   "clock": "26'",
+   "text": "Julio Soler (Bournemouth) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "26'",
+   "text": "Daichi Kamada (Crystal Palace) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "27'",
+   "text": "Attempt saved. Rayan (Bournemouth) header from the centre of the box is saved in the bottom right corner by Dean Henderson (Crystal Palace). Assisted by Ryan Christie with a cross."
+  },
+  {
+   "clock": "30'",
+   "text": "Offside, Crystal Palace. Jørgen Strand Larsen is caught offside."
+  },
+  {
+   "clock": "32'",
+   "text": "Attempt blocked. Adam Wharton (Crystal Palace) left footed shot from outside the box is blocked. Assisted by Daichi Kamada."
+  },
+  {
+   "clock": "32'",
+   "text": "Foul by Adam Wharton (Crystal Palace)."
+  },
+  {
+   "clock": "32'",
+   "text": "Ryan Christie (Bournemouth) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "34'",
+   "text": "Corner, Crystal Palace. Conceded by James Hill."
+  },
+  {
+   "clock": "35'",
+   "text": "Attempt missed. Axel Disasi (Crystal Palace) header from the right side of the six yard box is close, but misses to the right. Assisted by Daichi Kamada with a cross following a corner."
+  },
+  {
+   "clock": "37'",
+   "text": "Attempt blocked. Evanilson (Bournemouth) right footed shot from outside the box is blocked. Assisted by Tyler Adams with a headed pass."
+  },
+  {
+   "clock": "37'",
+   "text": "Yéremy Pino (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "37'",
+   "text": "Foul by Lewis Cook (Bournemouth)."
+  },
+  {
+   "clock": "40'",
+   "text": "Darío Osorio (Crystal Palace) wins a free kick on the right wing."
+  },
+  {
+   "clock": "40'",
+   "text": "Foul by António Silva (Bournemouth)."
+  },
+  {
+   "clock": "41'",
+   "text": "Foul by Axel Disasi (Crystal Palace)."
+  },
+  {
+   "clock": "41'",
+   "text": "James Hill (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "41'",
+   "text": "Delay in match because of an injury Axel Disasi (Crystal Palace)."
+  },
+  {
+   "clock": "41'",
+   "text": "Delay in match because of an injury James Hill (Bournemouth)."
+  },
+  {
+   "clock": "44'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "45'",
+   "text": "Substitution, Bournemouth. Bafodé Diakité replaces James Hill because of an injury."
+  },
+  {
+   "clock": "45'",
+   "text": "Attempt blocked. Junior Kroupi (Bournemouth) right footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 7 minutes of added time."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Attempt blocked. Evanilson (Bournemouth) right footed shot from the centre of the box is blocked. Assisted by Julio Soler."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Attempt blocked. Adam Wharton (Crystal Palace) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "Attempt missed. Evanilson (Bournemouth) left footed shot from the centre of the box misses to the left. Assisted by Junior Kroupi with a through ball."
+  },
+  {
+   "clock": "45'+4'",
+   "text": "Attempt blocked. Julio Soler (Bournemouth) left footed shot from the left side of the box is blocked. Assisted by Evanilson."
+  },
+  {
+   "clock": "45'+4'",
+   "text": "Darío Osorio (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+4'",
+   "text": "Foul by Ryan Christie (Bournemouth)."
+  },
+  {
+   "clock": "45'+4'",
+   "text": "Ryan Christie (Bournemouth) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "45'+6'",
+   "text": "Delay in match (Bournemouth)."
+  },
+  {
+   "clock": "45'+7'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "45'+8'",
+   "text": "First Half ends, Crystal Palace 0, Bournemouth 0."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Crystal Palace 0, Bournemouth 0."
+  },
+  {
+   "clock": "48'",
+   "text": "Corner, Bournemouth. Conceded by Jaydee Canvot."
+  },
+  {
+   "clock": "48'",
+   "text": "Corner, Bournemouth. Conceded by Dwight McNeil."
+  },
+  {
+   "clock": "49'",
+   "text": "Foul by Jørgen Strand Larsen (Crystal Palace)."
+  },
+  {
+   "clock": "49'",
+   "text": "Ryan Christie (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "50'",
+   "text": "Attempt blocked. Lewis Cook (Bournemouth) right footed shot from outside the box is blocked. Assisted by Ryan Christie."
+  },
+  {
+   "clock": "52'",
+   "text": "Attempt blocked. Junior Kroupi (Bournemouth) left footed shot from the centre of the box is blocked. Assisted by Lewis Cook with a cross."
+  },
+  {
+   "clock": "52'",
+   "text": "Attempt blocked. Ryan Christie (Bournemouth) right footed shot from the left side of the box is blocked."
+  },
+  {
+   "clock": "53'",
+   "text": "Foul by Jaydee Canvot (Crystal Palace)."
+  },
+  {
+   "clock": "53'",
+   "text": "Junior Kroupi (Bournemouth) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "54'",
+   "text": "Corner, Bournemouth. Conceded by Yéremy Pino."
+  },
+  {
+   "clock": "55'",
+   "text": "Offside, Bournemouth. Tyler Adams is caught offside."
+  },
+  {
+   "clock": "56'",
+   "text": "Darío Osorio (Crystal Palace) wins a free kick on the right wing."
+  },
+  {
+   "clock": "56'",
+   "text": "Foul by Justin Kluivert (Bournemouth)."
+  },
+  {
+   "clock": "57'",
+   "text": "Attempt missed. Yéremy Pino (Crystal Palace) right footed shot from outside the box is high and wide to the right. Assisted by Dwight McNeil with a headed pass following a set piece situation."
+  },
+  {
+   "clock": "61'",
+   "text": "Jaydee Canvot (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "61'",
+   "text": "Foul by Evanilson (Bournemouth)."
+  },
+  {
+   "clock": "62'",
+   "text": "Substitution, Bournemouth. David Brooks replaces Rayan."
+  },
+  {
+   "clock": "62'",
+   "text": "Substitution, Bournemouth. Alex Scott replaces Ryan Christie."
+  },
+  {
+   "clock": "63'",
+   "text": "Substitution, Bournemouth. Marcus Tavernier replaces Junior Kroupi."
+  },
+  {
+   "clock": "63'",
+   "text": "Substitution, Crystal Palace. Tyrick Mitchell replaces Dwight McNeil."
+  },
+  {
+   "clock": "63'",
+   "text": "Substitution, Crystal Palace. Eddie Nketiah replaces Jørgen Strand Larsen."
+  },
+  {
+   "clock": "63'",
+   "text": "Foul by Darío Osorio (Crystal Palace)."
+  },
+  {
+   "clock": "63'",
+   "text": "Alex Scott (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "65'",
+   "text": "Foul by Eddie Nketiah (Crystal Palace)."
+  },
+  {
+   "clock": "65'",
+   "text": "Evanilson (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "68'",
+   "text": "Darío Osorio (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "68'",
+   "text": "Foul by Justin Kluivert (Bournemouth)."
+  },
+  {
+   "clock": "70'",
+   "text": "Foul by Chris Richards (Crystal Palace)."
+  },
+  {
+   "clock": "70'",
+   "text": "Evanilson (Bournemouth) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "70'",
+   "text": "Substitution, Crystal Palace. Will Hughes replaces Adam Wharton."
+  },
+  {
+   "clock": "71'",
+   "text": "Substitution, Crystal Palace. Evann Guessand replaces Darío Osorio."
+  },
+  {
+   "clock": "72'",
+   "text": "Attempt saved. Justin Kluivert (Bournemouth) left footed shot from outside the box is saved in the centre of the goal by Dean Henderson (Crystal Palace). Assisted by António Silva."
+  },
+  {
+   "clock": "72'",
+   "text": "Goal! Crystal Palace 0, Bournemouth 1. David Brooks (Bournemouth) left footed shot from the right side of the box to the bottom left corner."
+  },
+  {
+   "clock": "75'",
+   "text": "Corner, Crystal Palace. Conceded by Alex Scott."
+  },
+  {
+   "clock": "75'",
+   "text": "Attempt saved. Eddie Nketiah (Crystal Palace) header from the left side of the six yard box is saved in the centre of the goal by Djordje Petrovic (Bournemouth). Assisted by Daichi Kamada with a cross."
+  },
+  {
+   "clock": "77'",
+   "text": "Substitution, Bournemouth. Álvaro Rodríguez replaces Evanilson."
+  },
+  {
+   "clock": "77'",
+   "text": "Attempt missed. Marcus Tavernier (Bournemouth) left footed shot from outside the box is just a bit too high. Assisted by Tyler Adams."
+  },
+  {
+   "clock": "78'",
+   "text": "Offside, Crystal Palace. Eddie Nketiah is caught offside."
+  },
+  {
+   "clock": "79'",
+   "text": "Substitution, Crystal Palace. Zavier Gozo replaces Anan Khalaili."
+  },
+  {
+   "clock": "80'",
+   "text": "Foul by Zavier Gozo (Crystal Palace)."
+  },
+  {
+   "clock": "80'",
+   "text": "Julio Soler (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "81'",
+   "text": "Foul by Evann Guessand (Crystal Palace)."
+  },
+  {
+   "clock": "81'",
+   "text": "Tyler Adams (Bournemouth) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "83'",
+   "text": "Will Hughes (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "83'",
+   "text": "Foul by Justin Kluivert (Bournemouth)."
+  },
+  {
+   "clock": "85'",
+   "text": "Corner, Crystal Palace. Conceded by Álvaro Rodríguez."
+  },
+  {
+   "clock": "86'",
+   "text": "Attempt missed. Zavier Gozo (Crystal Palace) right footed shot from the centre of the box misses to the left. Assisted by Daichi Kamada with a cross following a corner."
+  },
+  {
+   "clock": "86'",
+   "text": "Attempt missed. Evann Guessand (Crystal Palace) right footed shot from the centre of the box is too high. Assisted by Zavier Gozo following a corner."
+  },
+  {
+   "clock": "88'",
+   "text": "Foul by Zavier Gozo (Crystal Palace)."
+  },
+  {
+   "clock": "88'",
+   "text": "Marcus Tavernier (Bournemouth) wins a free kick on the left wing."
+  },
+  {
+   "clock": "89'",
+   "text": "Corner, Bournemouth. Conceded by Zavier Gozo."
+  },
+  {
+   "clock": "90'",
+   "text": "Attempt blocked. Tyler Adams (Bournemouth) right footed shot from outside the box is blocked. Assisted by Marcus Tavernier."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 5 minutes of added time."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Penalty conceded by Chris Richards (Crystal Palace) with a handball in the penalty area."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Goal! Crystal Palace 0, Bournemouth 2. Justin Kluivert (Bournemouth) converts the penalty with a right footed shot to the bottom right corner."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Dean Henderson (Crystal Palace) is shown the yellow card."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Attempt missed. David Brooks (Bournemouth) left footed shot from the centre of the box is close, but misses to the right. Assisted by Marcus Tavernier with a through ball."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Foul by Chris Richards (Crystal Palace)."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Alex Scott (Bournemouth) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Chris Richards (Crystal Palace) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "90'+6'",
+   "text": "Second Half ends, Crystal Palace 0, Bournemouth 2."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Crystal Palace 0, Bournemouth 2."
+  }
+ ],
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00"
 }

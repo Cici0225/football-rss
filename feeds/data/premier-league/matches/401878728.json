@@ -142,13 +142,6 @@
    "teamZh": "曼联",
    "games": [
     {
-     "date": "2026-12-05T16:35Z",
-     "opponentZh": "考文垂",
-     "score": "3-1",
-     "result": "胜",
-     "home": true
-    },
-    {
      "date": "2026-12-08T20:00Z",
      "opponentZh": "莱比锡红牛",
      "score": "1-1",
@@ -172,6 +165,13 @@
     {
      "date": "2026-12-27T16:30Z",
      "opponentZh": "诺丁汉森林",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-30T19:30Z",
+     "opponentZh": "桑德兰",
      "score": "2-0",
      "result": "胜",
      "home": true
@@ -217,5 +217,5 @@
   }
  ],
  "commentary": [],
- "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00"
 }

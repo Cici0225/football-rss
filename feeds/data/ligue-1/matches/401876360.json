@@ -1,0 +1,221 @@
+{
+ "league": "法甲",
+ "leagueSlug": "ligue-1",
+ "eventId": "401876360",
+ "kickoff": "2027-01-02T20:00Z",
+ "state": "pre",
+ "statusText": "1/2 - 3:00 PM EST",
+ "venue": "Stade de l'Aube",
+ "city": "Paris · France",
+ "attendance": null,
+ "home": {
+  "nameZh": "特鲁瓦",
+  "nameEn": "Troyes",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "雷恩",
+  "nameEn": "Rennes",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "特鲁瓦",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "安托万·米尔",
+     "playerEn": "Antoine Mille",
+     "value": "Matches: 14, Goals: 3"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "坎代·迪亚瓦拉",
+     "playerEn": "Kandet Diawara",
+     "value": "Matches: 14, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "雷诺·里帕特",
+     "playerEn": "Renaud Ripart",
+     "value": "23"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "阿德里安·蒙弗雷",
+     "playerEn": "Adrien Monfray",
+     "value": "695"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "希勒尔·科纳特",
+     "playerEn": "Hillel Konaté",
+     "value": "23"
+    }
+   ]
+  },
+  {
+   "teamZh": "雷恩",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "埃斯特万·勒保罗",
+     "playerEn": "Esteban Lepaul",
+     "value": "Matches: 11, Goals: 12"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "穆罕默德·纳吉达",
+     "playerEn": "Mahamadou Nagida",
+     "value": "Matches: 14, Assists: 5"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "埃斯特万·勒保罗",
+     "playerEn": "Esteban Lepaul",
+     "value": "45"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "瓦伦丁·荣吉尔",
+     "playerEn": "Valentin Rongier",
+     "value": "788"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "布莱斯·桑巴",
+     "playerEn": "Brice Samba",
+     "value": "29"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "特鲁瓦",
+   "games": [
+    {
+     "date": "2026-11-20T19:45Z",
+     "opponentZh": "勒阿弗尔",
+     "score": "3-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-11-28T19:45Z",
+     "opponentZh": "尼斯",
+     "score": "4-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-06T14:00Z",
+     "opponentZh": "里昂",
+     "score": "2-1",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T19:45Z",
+     "opponentZh": "布雷斯特",
+     "score": "1-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-19T17:00Z",
+     "opponentZh": "St Paul en Jarez",
+     "score": "7-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "雷恩",
+   "games": [
+    {
+     "date": "2026-11-29T16:15Z",
+     "opponentZh": "图卢兹",
+     "score": "3-2",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-06T16:15Z",
+     "opponentZh": "布雷斯特",
+     "score": "4-3",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-10T17:45Z",
+     "opponentZh": "萨格勒布迪纳摩",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T16:15Z",
+     "opponentZh": "摩纳哥",
+     "score": "4-2",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-20T13:45Z",
+     "opponentZh": "Sablé FC",
+     "score": "6-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2025-01-15T17:30:00Z",
+   "homeZh": "特鲁瓦",
+   "awayZh": "雷恩",
+   "homeScore": "1",
+   "awayScore": "0"
+  },
+  {
+   "date": "2023-05-14T13:00:00Z",
+   "homeZh": "雷恩",
+   "awayZh": "特鲁瓦",
+   "homeScore": "4",
+   "awayScore": "0"
+  },
+  {
+   "date": "2022-09-04T15:05:00Z",
+   "homeZh": "特鲁瓦",
+   "awayZh": "雷恩",
+   "homeScore": "1",
+   "awayScore": "1"
+  },
+  {
+   "date": "2022-02-20T14:00:00Z",
+   "homeZh": "雷恩",
+   "awayZh": "特鲁瓦",
+   "homeScore": "4",
+   "awayScore": "1"
+  },
+  {
+   "date": "2021-10-31T14:00:00Z",
+   "homeZh": "特鲁瓦",
+   "awayZh": "雷恩",
+   "homeScore": "2",
+   "awayScore": "2"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00"
+}

@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-31T02:10:26.789091+08:00",
+  "generated_at": "2026-12-31T08:43:20.778692+08:00",
   "sources": {
     "虎扑足球": 35,
-    "虎扑国际足球": 49,
-    "懂球帝头条": 15,
-    "懂球帝国际": 15,
-    "懂球帝英超": 14,
+    "虎扑国际足球": "失败: HTTP Error 403: Forbidden",
+    "懂球帝头条": 14,
+    "懂球帝国际": 11,
+    "懂球帝英超": 9,
     "懂球帝西甲": 14,
-    "懂球帝意甲": 14,
-    "懂球帝德甲": 10,
-    "BBC Sport": 74,
+    "懂球帝意甲": 11,
+    "懂球帝德甲": 15,
+    "BBC Sport": 69,
     "Sky Sports": 20,
     "Sky Sports 英超": 20,
     "The Guardian": 60,
     "ESPN": "失败: no element found: line 1, column 0"
   },
-  "raw": 340,
-  "blocked_chinese_football": 11,
-  "after_dedup": 290,
+  "raw": 278,
+  "blocked_chinese_football": 0,
+  "after_dedup": 239,
   "bodies": {
-    "full_chinese": 206,
-    "summary_fallback": 36
+    "full_chinese": 196,
+    "summary_fallback": 19
   },
   "feeds": {
     "全部": 200,
     "英超": 100,
-    "西甲": 47,
-    "意甲": 31,
-    "德甲": 21,
-    "法甲": 8,
-    "欧战": 8,
+    "西甲": 28,
+    "意甲": 22,
+    "德甲": 22,
+    "法甲": 3,
+    "欧战": 6,
     "欧洲杯": 0,
-    "世界杯": 20,
-    "转会": 45,
-    "比赛": 56
+    "世界杯": 14,
+    "转会": 36,
+    "比赛": 74
   },
   "data": {
     "英超": {
-      "fixtures": 20,
+      "fixtures": 22,
       "standingsGroups": 1,
       "players": 60,
       "highlightVideos": 5,
-      "roundMatches": 13,
-      "matchDetails": 18
+      "roundMatches": 14,
+      "matchDetails": 15
     },
     "西甲": {
       "fixtures": 10,
@@ -50,15 +50,15 @@
       "players": 60,
       "highlightVideos": 8,
       "roundMatches": 10,
-      "matchDetails": 3
+      "matchDetails": 4
     },
     "意甲": {
-      "fixtures": 10,
+      "fixtures": 13,
       "standingsGroups": 1,
       "players": 60,
       "highlightVideos": 5,
       "roundMatches": 10,
-      "matchDetails": 4
+      "matchDetails": 5
     },
     "德甲": {
       "fixtures": 0,
@@ -74,7 +74,7 @@
       "players": 60,
       "highlightVideos": 1,
       "roundMatches": 9,
-      "matchDetails": 1
+      "matchDetails": 5
     },
     "欧冠": {
       "fixtures": 0,
@@ -89,7 +89,7 @@
       "standingsGroups": 1,
       "players": 60,
       "highlightVideos": 0,
-      "roundMatches": 14,
+      "roundMatches": 0,
       "matchDetails": 0
     },
     "欧洲杯": {
@@ -111,10 +111,10 @@
   },
   "translation": {
     "mode": "Google + MyMemory",
-    "new": 193,
-    "cache_hits": 852,
+    "new": 386,
+    "cache_hits": 809,
     "kept_original": 0,
     "quota_exhausted": false,
-    "calls": 193
+    "calls": 386
   }
 }

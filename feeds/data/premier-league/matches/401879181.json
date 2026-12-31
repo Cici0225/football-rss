@@ -102,13 +102,6 @@
    "teamZh": "利物浦",
    "games": [
     {
-     "date": "2026-12-09T20:00Z",
-     "opponentZh": "波尔图",
-     "score": "2-1",
-     "result": "负",
-     "home": true
-    },
-    {
      "date": "2026-12-12T15:00Z",
      "opponentZh": "利兹联",
      "score": "0-0",
@@ -135,19 +128,19 @@
      "score": "1-1",
      "result": "平",
      "home": false
+    },
+    {
+     "date": "2026-12-30T20:15Z",
+     "opponentZh": "阿斯顿维拉",
+     "score": "5-2",
+     "result": "胜",
+     "home": false
     }
    ]
   },
   {
    "teamZh": "考文垂",
    "games": [
-    {
-     "date": "2026-12-01T20:00Z",
-     "opponentZh": "伊普斯维奇",
-     "score": "2-0",
-     "result": "胜",
-     "home": true
-    },
     {
      "date": "2026-12-05T16:35Z",
      "opponentZh": "曼联",
@@ -175,11 +168,18 @@
      "score": "3-1",
      "result": "负",
      "home": true
+    },
+    {
+     "date": "2026-12-30T19:30Z",
+     "opponentZh": "布伦特福德",
+     "score": "3-1",
+     "result": "负",
+     "home": true
     }
    ]
   }
  ],
  "headToHead": [],
  "commentary": [],
- "generatedAt": "2026-12-31T02:10:26.789091+08:00"
+ "generatedAt": "2026-12-31T08:43:20.778692+08:00"
 }
