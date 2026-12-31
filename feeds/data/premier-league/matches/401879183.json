@@ -1,0 +1,221 @@
+{
+ "league": "英超",
+ "leagueSlug": "premier-league",
+ "eventId": "401879183",
+ "kickoff": "2027-01-03T14:00Z",
+ "state": "pre",
+ "statusText": "1/3 - 9:00 AM EST",
+ "venue": "Stamford Bridge",
+ "city": "London · England",
+ "attendance": null,
+ "home": {
+  "nameZh": "切尔西",
+  "nameEn": "Chelsea",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "纽卡斯尔",
+  "nameEn": "Newcastle",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "切尔西",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "若昂·佩德罗",
+     "playerEn": "João Pedro",
+     "value": "Matches: 9, Goals: 9"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "佩德罗·内托",
+     "playerEn": "Pedro Neto",
+     "value": "Matches: 18, Assists: 5"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "科尔·帕尔默",
+     "playerEn": "Cole Palmer",
+     "value": "50"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "利维·科尔威尔",
+     "playerEn": "Levi Colwill",
+     "value": "889"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "埃米利亚诺·马丁内斯",
+     "playerEn": "Emiliano Martínez",
+     "value": "46"
+    }
+   ]
+  },
+  {
+   "teamZh": "纽卡斯尔",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "哈维·巴恩斯",
+     "playerEn": "Harvey Barnes",
+     "value": "Matches: 18, Goals: 10"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "雅各布·墨菲",
+     "playerEn": "Jacob Murphy",
+     "value": "Matches: 17, Assists: 4"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "哈维·巴恩斯",
+     "playerEn": "Harvey Barnes",
+     "value": "46"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "马利克·蒂奥",
+     "playerEn": "Malick Thiaw",
+     "value": "674"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "卢卡斯·霍尼切克",
+     "playerEn": "Lukás Hornícek",
+     "value": "65"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "切尔西",
+   "games": [
+    {
+     "date": "2026-12-05T12:30Z",
+     "opponentZh": "利物浦",
+     "score": "3-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T17:30Z",
+     "opponentZh": "曼城",
+     "score": "3-3",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-21T20:00Z",
+     "opponentZh": "阿斯顿维拉",
+     "score": "2-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-27T14:00Z",
+     "opponentZh": "考文垂",
+     "score": "3-1",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-30T20:15Z",
+     "opponentZh": "伊普斯维奇",
+     "score": "4-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "纽卡斯尔",
+   "games": [
+    {
+     "date": "2026-12-06T14:00Z",
+     "opponentZh": "桑德兰",
+     "score": "1-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T15:00Z",
+     "opponentZh": "伊普斯维奇",
+     "score": "3-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-19T12:30Z",
+     "opponentZh": "布伦特福德",
+     "score": "4-1",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-26T20:00Z",
+     "opponentZh": "曼城",
+     "score": "2-1",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-30T19:30Z",
+     "opponentZh": "诺丁汉森林",
+     "score": "2-2",
+     "result": "平",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-03-14T17:30:00Z",
+   "homeZh": "切尔西",
+   "awayZh": "纽卡斯尔",
+   "homeScore": "0",
+   "awayScore": "1"
+  },
+  {
+   "date": "2025-12-20T12:30:00Z",
+   "homeZh": "纽卡斯尔",
+   "awayZh": "切尔西",
+   "homeScore": "2",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-05-11T11:00:00Z",
+   "homeZh": "纽卡斯尔",
+   "awayZh": "切尔西",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2024-10-30T19:45:00Z",
+   "homeZh": "纽卡斯尔",
+   "awayZh": "切尔西",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2024-10-27T14:00:00Z",
+   "homeZh": "切尔西",
+   "awayZh": "纽卡斯尔",
+   "homeScore": "2",
+   "awayScore": "1"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2027-01-01T02:18:39.567374+08:00"
+}

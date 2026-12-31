@@ -2,7 +2,7 @@
  "league": "意甲",
  "leagueSlug": "serie-a",
  "leagueCode": "ita.1",
- "generatedAt": "2026-12-31T16:42:43.208280+08:00",
+ "generatedAt": "2027-01-01T02:18:39.567374+08:00",
  "matches": [
   {
    "eventId": "401875057",
@@ -116,7 +116,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/serie-a/matches/401874793.json"
   },
   {
    "eventId": "401874830",
@@ -135,7 +135,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/serie-a/matches/401874830.json"
   },
   {
    "eventId": "401874770",
@@ -154,7 +154,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/serie-a/matches/401874770.json"
   },
   {
    "eventId": "401875020",
@@ -173,7 +173,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/serie-a/matches/401875020.json"
   },
   {
    "eventId": "401875000",

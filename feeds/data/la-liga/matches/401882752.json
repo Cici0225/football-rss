@@ -1,0 +1,221 @@
+{
+ "league": "西甲",
+ "leagueSlug": "la-liga",
+ "eventId": "401882752",
+ "kickoff": "2027-01-03T17:30Z",
+ "state": "pre",
+ "statusText": "1/3 - 12:30 PM EST",
+ "venue": "La Rosaleda",
+ "city": "Malaga · Spain",
+ "attendance": null,
+ "home": {
+  "nameZh": "马拉加",
+  "nameEn": "Málaga",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "埃尔切",
+  "nameEn": "Elche",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "马拉加",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "阿德里安·尼诺",
+     "playerEn": "Adrián Niño",
+     "value": "Matches: 13, Goals: 9"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "巴勃罗·马丁内斯",
+     "playerEn": "Pablo Martínez",
+     "value": "Matches: 13, Assists: 2"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "丘佩特",
+     "playerEn": "Chupete",
+     "value": "35"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "安赫尔·雷西奥",
+     "playerEn": "Ángel Recio",
+     "value": "750"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "阿方索·埃雷罗",
+     "playerEn": "Alfonso Herrero",
+     "value": "64"
+    }
+   ]
+  },
+  {
+   "teamZh": "埃尔切",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "厄尔尼诺现象",
+     "playerEn": "Fer Niño",
+     "value": "Matches: 17, Goals: 6"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "何塞·安东尼奥·莫伦特",
+     "playerEn": "José Antonio Morente",
+     "value": "Matches: 15, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "厄尔尼诺现象",
+     "playerEn": "Fer Niño",
+     "value": "26"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "维克托·查斯特",
+     "playerEn": "Víctor Chust",
+     "value": "1216"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "马蒂亚斯·迪图罗",
+     "playerEn": "Matías Dituro",
+     "value": "49"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "马拉加",
+   "games": [
+    {
+     "date": "2026-12-03T20:00Z",
+     "opponentZh": "Coria",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-07T20:00Z",
+     "opponentZh": "塞维利亚",
+     "score": "6-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-12T17:30Z",
+     "opponentZh": "巴塞罗那",
+     "score": "6-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-15T18:00Z",
+     "opponentZh": "CE Europa",
+     "score": "1-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T13:00Z",
+     "opponentZh": "巴列卡诺",
+     "score": "3-2",
+     "result": "负",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "埃尔切",
+   "games": [
+    {
+     "date": "2026-11-28T17:30Z",
+     "opponentZh": "马德里竞技",
+     "score": "3-2",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-01T20:00Z",
+     "opponentZh": "FC Cartagena",
+     "score": "4-3",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-06T13:00Z",
+     "opponentZh": "奥萨苏纳",
+     "score": "2-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-11T20:00Z",
+     "opponentZh": "塞维利亚",
+     "score": "0-0",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-20T17:30Z",
+     "opponentZh": "阿拉维斯",
+     "score": "2-0",
+     "result": "负",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2025-05-25T16:30:00Z",
+   "homeZh": "埃尔切",
+   "awayZh": "马拉加",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2024-09-28T19:00:00Z",
+   "homeZh": "马拉加",
+   "awayZh": "埃尔切",
+   "homeScore": "0",
+   "awayScore": "3"
+  },
+  {
+   "date": "2020-02-01T20:00:00Z",
+   "homeZh": "埃尔切",
+   "awayZh": "马拉加",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2019-11-24T15:00:00Z",
+   "homeZh": "马拉加",
+   "awayZh": "埃尔切",
+   "homeScore": "3",
+   "awayScore": "3"
+  },
+  {
+   "date": "2019-06-08T18:30:00Z",
+   "homeZh": "马拉加",
+   "awayZh": "埃尔切",
+   "homeScore": "3",
+   "awayScore": "0"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2027-01-01T02:18:39.567374+08:00"
+}

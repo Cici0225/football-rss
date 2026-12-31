@@ -1,0 +1,221 @@
+{
+ "league": "意甲",
+ "leagueSlug": "serie-a",
+ "eventId": "401875020",
+ "kickoff": "2027-01-03T17:00Z",
+ "state": "pre",
+ "statusText": "1/3 - 12:00 PM EST",
+ "venue": "Ennio Tardini",
+ "city": "Parma · Italy",
+ "attendance": null,
+ "home": {
+  "nameZh": "帕尔马",
+  "nameEn": "Parma",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "那不勒斯",
+  "nameEn": "Napoli",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "帕尔马",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "西蒙·隆塔尼",
+     "playerEn": "Simone Lontani",
+     "value": "Matches: 14, Goals: 3"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "乔瓦尼·法比安",
+     "playerEn": "Giovanni Fabbian",
+     "value": "Matches: 12, Assists: 2"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "西蒙·隆塔尼",
+     "playerEn": "Simone Lontani",
+     "value": "19"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "马里亚诺·特洛伊洛",
+     "playerEn": "Mariano Troilo",
+     "value": "679"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "乔瓦尼·达法拉",
+     "playerEn": "Giovanni Daffara",
+     "value": "39"
+    }
+   ]
+  },
+  {
+   "teamZh": "那不勒斯",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "斯科特·麦克托米奈",
+     "playerEn": "Scott McTominay",
+     "value": "Matches: 13, Goals: 5"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "马泰奥·波利塔诺",
+     "playerEn": "Matteo Politano",
+     "value": "Matches: 16, Assists: 4"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "斯科特·麦克托米奈",
+     "playerEn": "Scott McTominay",
+     "value": "47"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "阿米尔·拉赫马尼",
+     "playerEn": "Amir Rrahmani",
+     "value": "861"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "瓦尼娅·米林科维奇-萨维奇",
+     "playerEn": "Vanja Milinkovic-Savic",
+     "value": "27"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "帕尔马",
+   "games": [
+    {
+     "date": "2026-11-21T17:00Z",
+     "opponentZh": "罗马",
+     "score": "5-1",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-11-28T14:00Z",
+     "opponentZh": "弗罗西诺内",
+     "score": "3-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-06T19:45Z",
+     "opponentZh": "AC米兰",
+     "score": "1-0",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-13T17:00Z",
+     "opponentZh": "佛罗伦萨",
+     "score": "1-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T14:00Z",
+     "opponentZh": "萨索洛",
+     "score": "4-1",
+     "result": "负",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "那不勒斯",
+   "games": [
+    {
+     "date": "2026-12-05T19:45Z",
+     "opponentZh": "莱切",
+     "score": "1-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-08T20:00Z",
+     "opponentZh": "布鲁日",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-13T19:45Z",
+     "opponentZh": "AC米兰",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-16T20:00Z",
+     "opponentZh": "佛罗伦萨",
+     "score": "1-1",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-20T19:45Z",
+     "opponentZh": "亚特兰大",
+     "score": "2-2",
+     "result": "平",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-04-12T13:00:00Z",
+   "homeZh": "帕尔马",
+   "awayZh": "那不勒斯",
+   "homeScore": "1",
+   "awayScore": "1"
+  },
+  {
+   "date": "2026-01-14T17:30:00Z",
+   "homeZh": "那不勒斯",
+   "awayZh": "帕尔马",
+   "homeScore": "0",
+   "awayScore": "0"
+  },
+  {
+   "date": "2025-05-18T18:45:00Z",
+   "homeZh": "帕尔马",
+   "awayZh": "那不勒斯",
+   "homeScore": "0",
+   "awayScore": "0"
+  },
+  {
+   "date": "2024-08-31T18:45:00Z",
+   "homeZh": "那不勒斯",
+   "awayZh": "帕尔马",
+   "homeScore": "2",
+   "awayScore": "1"
+  },
+  {
+   "date": "2021-01-31T17:00:00Z",
+   "homeZh": "那不勒斯",
+   "awayZh": "帕尔马",
+   "homeScore": "2",
+   "awayScore": "0"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2027-01-01T02:18:39.567374+08:00"
+}
