@@ -1,0 +1,221 @@
+{
+ "league": "法甲",
+ "leagueSlug": "ligue-1",
+ "eventId": "401876359",
+ "kickoff": "2027-01-03T19:45Z",
+ "state": "pre",
+ "statusText": "1/3 - 2:45 PM EST",
+ "venue": "Stade Bollaert-Delelis",
+ "city": "Lens · France",
+ "attendance": null,
+ "home": {
+  "nameZh": "朗斯",
+  "nameEn": "Lens",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "巴黎圣日耳曼",
+  "nameEn": "PSG",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "朗斯",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "阿卜杜拉·西玛",
+     "playerEn": "Abdallah Sima",
+     "value": "Matches: 9, Goals: 6"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "弗洛里安·索文",
+     "playerEn": "Florian Thauvin",
+     "value": "Matches: 14, Assists: 9"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "弗洛里安·索文",
+     "playerEn": "Florian Thauvin",
+     "value": "36"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "亚辛·蒂特拉维",
+     "playerEn": "Yassine Titraoui",
+     "value": "423"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "罗宾·瑞瑟",
+     "playerEn": "Robin Risser",
+     "value": "43"
+    }
+   ]
+  },
+  {
+   "teamZh": "巴黎圣日耳曼",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "费兰·托雷斯",
+     "playerEn": "Ferran Torres",
+     "value": "Matches: 14, Goals: 6"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "米卡·戈茨",
+     "playerEn": "Mika Godts",
+     "value": "Matches: 13, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "奥斯曼·登贝莱",
+     "playerEn": "Ousmane Dembélé",
+     "value": "35"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "维蒂尼亚",
+     "playerEn": "Vitinha",
+     "value": "1120"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "马特维·萨福诺夫",
+     "playerEn": "Matvei Safonov",
+     "value": "39"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "朗斯",
+   "games": [
+    {
+     "date": "2026-11-28T16:15Z",
+     "opponentZh": "昂热",
+     "score": "5-2",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-05T19:45Z",
+     "opponentZh": "勒阿弗尔",
+     "score": "1-0",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-09T20:00Z",
+     "opponentZh": "博德闪耀",
+     "score": "4-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T19:45Z",
+     "opponentZh": "尼斯",
+     "score": "2-1",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T20:00Z",
+     "opponentZh": "Reipertswiller",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    }
+   ]
+  },
+  {
+   "teamZh": "巴黎圣日耳曼",
+   "games": [
+    {
+     "date": "2026-12-04T19:45Z",
+     "opponentZh": "图卢兹",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-08T20:00Z",
+     "opponentZh": "阿斯顿维拉",
+     "score": "1-1",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-12T16:15Z",
+     "opponentZh": "巴黎FC",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-16T16:00Z",
+     "opponentZh": "Mamelodi Sundowns",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T20:00Z",
+     "opponentZh": "Saint-Pierre Milizac",
+     "score": "6-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-08-16T18:45:00Z",
+   "homeZh": "朗斯",
+   "awayZh": "巴黎圣日耳曼",
+   "homeScore": "1",
+   "awayScore": "0"
+  },
+  {
+   "date": "2026-05-13T19:00:00Z",
+   "homeZh": "朗斯",
+   "awayZh": "巴黎圣日耳曼",
+   "homeScore": "0",
+   "awayScore": "2"
+  },
+  {
+   "date": "2025-09-14T15:15:00Z",
+   "homeZh": "巴黎圣日耳曼",
+   "awayZh": "朗斯",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2025-01-18T16:00:00Z",
+   "homeZh": "朗斯",
+   "awayZh": "巴黎圣日耳曼",
+   "homeScore": "1",
+   "awayScore": "2"
+  },
+  {
+   "date": "2024-12-22T20:00:00Z",
+   "homeZh": "朗斯",
+   "awayZh": "巴黎圣日耳曼",
+   "homeScore": "1",
+   "awayScore": "1"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2027-01-01T08:59:56.845338+08:00"
+}

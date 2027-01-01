@@ -1,0 +1,221 @@
+{
+ "league": "意甲",
+ "leagueSlug": "serie-a",
+ "eventId": "401875000",
+ "kickoff": "2027-01-03T19:45Z",
+ "state": "pre",
+ "statusText": "1/3 - 2:45 PM EST",
+ "venue": "Renato Dall'Ara",
+ "city": "Bologna · Italy",
+ "attendance": null,
+ "home": {
+  "nameZh": "博洛尼亚",
+  "nameEn": "Bologna",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "尤文图斯",
+  "nameEn": "Juventus",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "博洛尼亚",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "费德里科·伯纳德斯基",
+     "playerEn": "Federico Bernardeschi",
+     "value": "Matches: 16, Goals: 3"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "胡安·米兰达",
+     "playerEn": "Juan Miranda",
+     "value": "Matches: 13, Assists: 6"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "费德里科·伯纳德斯基",
+     "playerEn": "Federico Bernardeschi",
+     "value": "36"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "刘易斯·弗格森",
+     "playerEn": "Lewis Ferguson",
+     "value": "924"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "卢卡斯·斯科鲁普斯基",
+     "playerEn": "Lukasz Skorupski",
+     "value": "40"
+    }
+   ]
+  },
+  {
+   "teamZh": "尤文图斯",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "尼克·沃尔特马德",
+     "playerEn": "Nick Woltemade",
+     "value": "Matches: 14, Goals: 5"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "埃登·热格罗娃",
+     "playerEn": "Edon Zhegrova",
+     "value": "Matches: 10, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "克里姆·阿拉贝戈维奇",
+     "playerEn": "Kerim Alajbegovic",
+     "value": "27"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "布雷默",
+     "playerEn": "Bremer",
+     "value": "793"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "古列尔莫·维卡里奥",
+     "playerEn": "Guglielmo Vicario",
+     "value": "32"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "博洛尼亚",
+   "games": [
+    {
+     "date": "2026-11-27T19:45Z",
+     "opponentZh": "威尼斯",
+     "score": "0-0",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-04T19:45Z",
+     "opponentZh": "罗马",
+     "score": "1-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T19:45Z",
+     "opponentZh": "科莫",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    },
+    {
+     "date": "2026-12-15T20:00Z",
+     "opponentZh": "巴勒莫",
+     "score": "1-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-20T11:30Z",
+     "opponentZh": "佛罗伦萨",
+     "score": "3-1",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "尤文图斯",
+   "games": [
+    {
+     "date": "2026-12-03T20:00Z",
+     "opponentZh": "萨索洛",
+     "score": "2-1",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-06T17:00Z",
+     "opponentZh": "乌迪内斯",
+     "score": "4-0",
+     "result": "胜",
+     "home": true
+    },
+    {
+     "date": "2026-12-10T17:45Z",
+     "opponentZh": "贝尔谢巴夏普尔",
+     "score": "5-1",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-14T19:45Z",
+     "opponentZh": "蒙扎",
+     "score": "2-1",
+     "result": "负",
+     "home": true
+    },
+    {
+     "date": "2026-12-19T19:45Z",
+     "opponentZh": "罗马",
+     "score": "3-0",
+     "result": "胜",
+     "home": false
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-04-19T18:45:00Z",
+   "homeZh": "尤文图斯",
+   "awayZh": "博洛尼亚",
+   "homeScore": "2",
+   "awayScore": "0"
+  },
+  {
+   "date": "2025-12-14T19:45:00Z",
+   "homeZh": "博洛尼亚",
+   "awayZh": "尤文图斯",
+   "homeScore": "0",
+   "awayScore": "1"
+  },
+  {
+   "date": "2025-05-04T18:45:00Z",
+   "homeZh": "博洛尼亚",
+   "awayZh": "尤文图斯",
+   "homeScore": "1",
+   "awayScore": "1"
+  },
+  {
+   "date": "2024-12-07T17:00:00Z",
+   "homeZh": "尤文图斯",
+   "awayZh": "博洛尼亚",
+   "homeScore": "2",
+   "awayScore": "2"
+  },
+  {
+   "date": "2024-05-20T18:45:00Z",
+   "homeZh": "博洛尼亚",
+   "awayZh": "尤文图斯",
+   "homeScore": "3",
+   "awayScore": "3"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2027-01-01T08:59:56.845338+08:00"
+}

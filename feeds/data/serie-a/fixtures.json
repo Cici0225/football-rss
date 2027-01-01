@@ -2,7 +2,7 @@
  "league": "意甲",
  "leagueSlug": "serie-a",
  "leagueCode": "ita.1",
- "generatedAt": "2027-01-01T02:18:39.567374+08:00",
+ "generatedAt": "2027-01-01T08:59:56.845338+08:00",
  "matches": [
   {
    "eventId": "401875057",
@@ -192,7 +192,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/serie-a/matches/401875000.json"
   },
   {
    "eventId": "401875126",
@@ -247,6 +247,101 @@
     "nameZh": "佛罗伦萨",
     "nameEn": "Fiorentina",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401875070",
+   "kickoff": "2027-01-06T11:30Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "尤文图斯",
+    "nameEn": "Juventus",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "都灵",
+    "nameEn": "Torino",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401875087",
+   "kickoff": "2027-01-06T14:00Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "弗罗西诺内",
+    "nameEn": "Frosinone",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "博洛尼亚",
+    "nameEn": "Bologna",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/107.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401875033",
+   "kickoff": "2027-01-06T14:00Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "莱切",
+    "nameEn": "Lecce",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/113.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "帕尔马",
+    "nameEn": "Parma",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/115.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401874843",
+   "kickoff": "2027-01-06T17:00Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "亚特兰大",
+    "nameEn": "Atalanta",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "科莫",
+    "nameEn": "Como",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+    "score": null
+   },
+   "detailPath": null
+  },
+  {
+   "eventId": "401874778",
+   "kickoff": "2027-01-06T19:45Z",
+   "state": "pre",
+   "statusText": "未开始",
+   "home": {
+    "nameZh": "拉齐奥",
+    "nameEn": "Lazio",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+    "score": null
+   },
+   "away": {
+    "nameZh": "国际米兰",
+    "nameEn": "Inter Milan",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
     "score": null
    },
    "detailPath": null

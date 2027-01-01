@@ -2,7 +2,7 @@
  "league": "西甲",
  "leagueSlug": "la-liga",
  "leagueCode": "esp.1",
- "generatedAt": "2027-01-01T02:18:39.567374+08:00",
+ "generatedAt": "2027-01-01T08:59:56.845338+08:00",
  "matches": [
   {
    "eventId": "401882750",
@@ -173,7 +173,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
     "score": null
    },
-   "detailPath": null
+   "detailPath": "data/la-liga/matches/401882755.json"
   },
   {
    "eventId": "401882756",
