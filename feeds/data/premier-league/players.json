@@ -3,7 +3,7 @@
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
  "season": "2026-27 英超",
- "generatedAt": "2027-01-02T08:57:41.429809+08:00",
+ "generatedAt": "2027-01-02T16:37:41.178835+08:00",
  "goals": [
   {
    "rank": 1,
@@ -19,6 +19,18 @@
   },
   {
    "rank": 2,
+   "playerZh": "多米尼克·卡尔弗特-勒温",
+   "playerEn": "Dominic Calvert-Lewin",
+   "jersey": "9",
+   "teamZh": "利兹联",
+   "teamEn": "Leeds United",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "played": 19,
+   "goals": 11,
+   "assists": 3
+  },
+  {
+   "rank": 3,
    "playerZh": "哈维·巴恩斯",
    "playerEn": "Harvey Barnes",
    "jersey": "11",
@@ -28,18 +40,6 @@
    "played": 18,
    "goals": 10,
    "assists": 3
-  },
-  {
-   "rank": 3,
-   "playerZh": "多米尼克·卡尔弗特-勒温",
-   "playerEn": "Dominic Calvert-Lewin",
-   "jersey": "9",
-   "teamZh": "利兹联",
-   "teamEn": "Leeds United",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-   "played": 18,
-   "goals": 10,
-   "assists": 2
   },
   {
    "rank": 4,
@@ -91,6 +91,18 @@
   },
   {
    "rank": 8,
+   "playerZh": "蒂埃诺·巴里",
+   "playerEn": "Thierno Barry",
+   "jersey": "11",
+   "teamZh": "埃弗顿",
+   "teamEn": "Everton",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+   "played": 19,
+   "goals": 7,
+   "assists": 2
+  },
+  {
+   "rank": 9,
    "playerZh": "摩根·罗杰斯",
    "playerEn": "Morgan Rogers",
    "jersey": "17",
@@ -100,18 +112,6 @@
    "played": 18,
    "goals": 7,
    "assists": 4
-  },
-  {
-   "rank": 9,
-   "playerZh": "蒂埃诺·巴里",
-   "playerEn": "Thierno Barry",
-   "jersey": "11",
-   "teamZh": "埃弗顿",
-   "teamEn": "Everton",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-   "played": 18,
-   "goals": 7,
-   "assists": 2
   },
   {
    "rank": 10,
@@ -259,6 +259,18 @@
   },
   {
    "rank": 22,
+   "playerZh": "诺亚·奥卡福",
+   "playerEn": "Noah Okafor",
+   "jersey": "19",
+   "teamZh": "利兹联",
+   "teamEn": "Leeds United",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "played": 16,
+   "goals": 5,
+   "assists": 0
+  },
+  {
+   "rank": 23,
    "playerZh": "拉扬·切尔基",
    "playerEn": "Rayan Cherki",
    "jersey": "10",
@@ -270,7 +282,7 @@
    "assists": 2
   },
   {
-   "rank": 23,
+   "rank": 24,
    "playerZh": "詹姆斯·麦迪逊",
    "playerEn": "James Maddison",
    "jersey": "10",
@@ -282,7 +294,7 @@
    "assists": 0
   },
   {
-   "rank": 24,
+   "rank": 25,
    "playerZh": "杰克·欣谢尔伍德",
    "playerEn": "Jack Hinshelwood",
    "jersey": "8",
@@ -294,7 +306,7 @@
    "assists": 0
   },
   {
-   "rank": 25,
+   "rank": 26,
    "playerZh": "让-菲利普·马塔塔",
    "playerEn": "Jean-Philippe Mateta",
    "jersey": "14",
@@ -306,19 +318,19 @@
    "assists": 0
   },
   {
-   "rank": 26,
+   "rank": 27,
    "playerZh": "基尔南·杜斯伯里霍尔",
    "playerEn": "Kiernan Dewsbury-Hall",
    "jersey": "8",
    "teamZh": "埃弗顿",
    "teamEn": "Everton",
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-   "played": 18,
+   "played": 19,
    "goals": 4,
    "assists": 1
   },
   {
-   "rank": 27,
+   "rank": 28,
    "playerZh": "科尔·帕尔默",
    "playerEn": "Cole Palmer",
    "jersey": "10",
@@ -330,7 +342,7 @@
    "assists": 4
   },
   {
-   "rank": 28,
+   "rank": 29,
    "playerZh": "迭戈·戈麦斯",
    "playerEn": "Diego Gómez",
    "jersey": "25",
@@ -342,7 +354,7 @@
    "assists": 4
   },
   {
-   "rank": 29,
+   "rank": 30,
    "playerZh": "弗洛里安·维尔茨",
    "playerEn": "Florian Wirtz",
    "jersey": "7",
@@ -352,18 +364,6 @@
    "played": 18,
    "goals": 4,
    "assists": 8
-  },
-  {
-   "rank": 30,
-   "playerZh": "凯文·谢德",
-   "playerEn": "Kevin Schade",
-   "jersey": "7",
-   "teamZh": "布伦特福德",
-   "teamEn": "Brentford",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-   "played": 18,
-   "goals": 4,
-   "assists": 0
   }
  ],
  "assists": [
@@ -657,6 +657,18 @@
   },
   {
    "rank": 25,
+   "playerZh": "多米尼克·卡尔弗特-勒温",
+   "playerEn": "Dominic Calvert-Lewin",
+   "jersey": "9",
+   "teamZh": "利兹联",
+   "teamEn": "Leeds United",
+   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+   "played": 19,
+   "goals": 11,
+   "assists": 3
+  },
+  {
+   "rank": 26,
    "playerZh": "哈维·巴恩斯",
    "playerEn": "Harvey Barnes",
    "jersey": "11",
@@ -668,7 +680,7 @@
    "assists": 3
   },
   {
-   "rank": 26,
+   "rank": 27,
    "playerZh": "胡里奥·恩西索",
    "playerEn": "Julio Enciso",
    "jersey": "10",
@@ -680,7 +692,7 @@
    "assists": 3
   },
   {
-   "rank": 27,
+   "rank": 28,
    "playerZh": "布兰登·托马斯·阿桑特",
    "playerEn": "Brandon Thomas-Asante",
    "jersey": "23",
@@ -692,7 +704,7 @@
    "assists": 3
   },
   {
-   "rank": 28,
+   "rank": 29,
    "playerZh": "丹戈·瓦塔拉",
    "playerEn": "Dango Ouattara",
    "jersey": "11",
@@ -704,7 +716,7 @@
    "assists": 3
   },
   {
-   "rank": 29,
+   "rank": 30,
    "playerZh": "杰克·鲁多尼",
    "playerEn": "Jack Rudoni",
    "jersey": "5",
@@ -713,18 +725,6 @@
    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
    "played": 17,
    "goals": 5,
-   "assists": 3
-  },
-  {
-   "rank": 30,
-   "playerZh": "耶里米·皮诺",
-   "playerEn": "Yéremy Pino",
-   "jersey": "10",
-   "teamZh": "水晶宫",
-   "teamEn": "Crystal Palace",
-   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-   "played": 17,
-   "goals": 3,
    "assists": 3
   }
  ]
