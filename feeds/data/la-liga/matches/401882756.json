@@ -1,0 +1,221 @@
+{
+ "league": "西甲",
+ "leagueSlug": "la-liga",
+ "eventId": "401882756",
+ "kickoff": "2027-01-04T20:00Z",
+ "state": "pre",
+ "statusText": "1/4 - 3:00 PM EST",
+ "venue": "Estadio La Cartuja",
+ "city": "Sevilla · Spain",
+ "attendance": null,
+ "home": {
+  "nameZh": "皇家贝蒂斯",
+  "nameEn": "Betis",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+  "score": null,
+  "linescores": []
+ },
+ "away": {
+  "nameZh": "阿拉维斯",
+  "nameEn": "Alavés",
+  "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+  "score": null,
+  "linescores": []
+ },
+ "events": [],
+ "teamStats": [],
+ "best": [
+  {
+   "teamZh": "皇家贝蒂斯",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "阿卜杜·埃扎尔佐利",
+     "playerEn": "Abde Ezzalzouli",
+     "value": "Matches: 14, Goals: 5"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "Pablo Fornals",
+     "playerEn": "Pablo Fornals",
+     "value": "Matches: 14, Assists: 3"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "Antony",
+     "playerEn": "Antony",
+     "value": "41"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Marc Roca",
+     "playerEn": "Marc Roca",
+     "value": "783"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Álvaro Valles",
+     "playerEn": "Álvaro Valles",
+     "value": "62"
+    }
+   ]
+  },
+  {
+   "teamZh": "阿拉维斯",
+   "items": [
+    {
+     "label": "Goals",
+     "playerZh": "卢卡斯·博耶",
+     "playerEn": "Lucas Boyé",
+     "value": "Matches: 14, Goals: 8"
+    },
+    {
+     "label": "Assists",
+     "playerZh": "安赫尔·佩雷斯",
+     "playerEn": "Ángel Pérez",
+     "value": "Matches: 16, Assists: 6"
+    },
+    {
+     "label": "射门最多",
+     "playerZh": "托尼·马丁内斯",
+     "playerEn": "Toni Martínez",
+     "value": "38"
+    },
+    {
+     "label": "成功传球最多",
+     "playerZh": "Antonio Blanco",
+     "playerEn": "Antonio Blanco",
+     "value": "558"
+    },
+    {
+     "label": "扑救最多",
+     "playerZh": "Antonio Sivera",
+     "playerEn": "Antonio Sivera",
+     "value": "45"
+    }
+   ]
+  }
+ ],
+ "rosters": [],
+ "form": [
+  {
+   "teamZh": "皇家贝蒂斯",
+   "games": [
+    {
+     "date": "2026-12-06T20:00Z",
+     "opponentZh": "马德里竞技",
+     "score": "6-5",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-09T17:45Z",
+     "opponentZh": "科莫",
+     "score": "0-0",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T20:00Z",
+     "opponentZh": "桑坦德竞技",
+     "score": "1-1",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-15T18:00Z",
+     "opponentZh": "Zamora CF",
+     "score": "3-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-21T20:00Z",
+     "opponentZh": "毕尔巴鄂竞技",
+     "score": "2-1",
+     "result": "负",
+     "home": false
+    }
+   ]
+  },
+  {
+   "teamZh": "阿拉维斯",
+   "games": [
+    {
+     "date": "2026-12-01T20:00Z",
+     "opponentZh": "Gimnástica Torrelavega",
+     "score": "2-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-04T20:00Z",
+     "opponentZh": "西班牙人",
+     "score": "2-2",
+     "result": "平",
+     "home": true
+    },
+    {
+     "date": "2026-12-12T13:00Z",
+     "opponentZh": "莱万特",
+     "score": "3-3",
+     "result": "平",
+     "home": false
+    },
+    {
+     "date": "2026-12-16T18:00Z",
+     "opponentZh": "赫罗纳",
+     "score": "3-0",
+     "result": "胜",
+     "home": false
+    },
+    {
+     "date": "2026-12-20T17:30Z",
+     "opponentZh": "埃尔切",
+     "score": "2-0",
+     "result": "胜",
+     "home": true
+    }
+   ]
+  }
+ ],
+ "headToHead": [
+  {
+   "date": "2026-01-25T20:00:00Z",
+   "homeZh": "阿拉维斯",
+   "awayZh": "皇家贝蒂斯",
+   "homeScore": "2",
+   "awayScore": "1"
+  },
+  {
+   "date": "2025-08-22T19:30:00Z",
+   "homeZh": "皇家贝蒂斯",
+   "awayZh": "阿拉维斯",
+   "homeScore": "1",
+   "awayScore": "0"
+  },
+  {
+   "date": "2025-01-18T17:30:00Z",
+   "homeZh": "皇家贝蒂斯",
+   "awayZh": "阿拉维斯",
+   "homeScore": "1",
+   "awayScore": "3"
+  },
+  {
+   "date": "2024-08-25T17:15:00Z",
+   "homeZh": "阿拉维斯",
+   "awayZh": "皇家贝蒂斯",
+   "homeScore": "0",
+   "awayScore": "0"
+  },
+  {
+   "date": "2024-02-18T20:00:00Z",
+   "homeZh": "皇家贝蒂斯",
+   "awayZh": "阿拉维斯",
+   "homeScore": "0",
+   "awayScore": "0"
+  }
+ ],
+ "commentary": [],
+ "generatedAt": "2027-01-02T08:57:41.429809+08:00"
+}

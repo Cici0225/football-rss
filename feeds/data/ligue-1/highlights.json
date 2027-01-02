@@ -2,7 +2,7 @@
  "league": "法甲",
  "leagueSlug": "ligue-1",
  "leagueCode": "fra.1",
- "generatedAt": "2027-01-02T02:38:04.788192+08:00",
+ "generatedAt": "2027-01-02T08:57:41.429809+08:00",
  "channelName": "法国足球甲级联赛（B站官方）",
  "videos": [
   {
@@ -17,146 +17,8 @@
   }
  ],
  "round": {
-  "totalGoals": 20,
+  "totalGoals": 11,
   "matches": [
-   {
-    "eventId": "401876370",
-    "kickoff": "2026-12-12T16:15Z",
-    "state": "post",
-    "homeZh": "巴黎圣日耳曼",
-    "homeEn": "PSG",
-    "awayZh": "巴黎FC",
-    "awayEn": "Paris FC",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
-    "homeScore": 2,
-    "awayScore": 0,
-    "goals": [
-     {
-      "clock": "10'",
-      "scorerZh": "维蒂尼亚",
-      "scorerEn": "Vitinha",
-      "side": "home",
-      "kind": "点球"
-     },
-     {
-      "clock": "42'",
-      "scorerZh": "昆汀·恩詹图",
-      "scorerEn": "Quentin Ndjantou",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401876376",
-    "kickoff": "2026-12-12T19:45Z",
-    "state": "post",
-    "homeZh": "昂热",
-    "homeEn": "Angers",
-    "awayZh": "斯特拉斯堡",
-    "awayEn": "Strasbourg",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/180.png",
-    "homeScore": 1,
-    "awayScore": 0,
-    "goals": [
-     {
-      "clock": "45'+1'",
-      "scorerZh": "阿明·埃尔·瓦扎尼",
-      "scorerEn": "Amine El Ouazzani",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401876374",
-    "kickoff": "2026-12-12T19:45Z",
-    "state": "post",
-    "homeZh": "布雷斯特",
-    "homeEn": "Brest",
-    "awayZh": "特鲁瓦",
-    "awayEn": "Troyes",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-    "homeScore": 0,
-    "awayScore": 1,
-    "goals": [
-     {
-      "clock": "90'+10'",
-      "scorerZh": "坎代·迪亚瓦拉",
-      "scorerEn": "Kandet Diawara",
-      "side": "away",
-      "kind": "点球"
-     }
-    ]
-   },
-   {
-    "eventId": "401876373",
-    "kickoff": "2026-12-12T19:45Z",
-    "state": "post",
-    "homeZh": "勒阿弗尔",
-    "homeEn": "Le Havre AC",
-    "awayZh": "勒芒",
-    "awayEn": "Le Mans",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3236.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2697.png",
-    "homeScore": 2,
-    "awayScore": 0,
-    "goals": [
-     {
-      "clock": "18'",
-      "scorerZh": "乔什·马贾",
-      "scorerEn": "Josh Maja",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "70'",
-      "scorerZh": "伊斯梅尔·布内卜",
-      "scorerEn": "Ismail Bouneb",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401876371",
-    "kickoff": "2026-12-12T19:45Z",
-    "state": "post",
-    "homeZh": "尼斯",
-    "homeEn": "Nice",
-    "awayZh": "朗斯",
-    "awayEn": "Lens",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png",
-    "homeScore": 1,
-    "awayScore": 2,
-    "goals": [
-     {
-      "clock": "13'",
-      "scorerZh": "弗洛里安·索托卡",
-      "scorerEn": "Florian Sotoca",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "53'",
-      "scorerZh": "萨姆森·拜杜",
-      "scorerEn": "Samson Baidoo",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "64'",
-      "scorerZh": "乔纳森·克劳斯",
-      "scorerEn": "Jonathan Clauss",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
    {
     "eventId": "401876372",
     "kickoff": "2026-12-13T14:00Z",

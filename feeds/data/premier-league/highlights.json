@@ -2,7 +2,7 @@
  "league": "英超",
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
- "generatedAt": "2027-01-02T02:38:04.788192+08:00",
+ "generatedAt": "2027-01-02T08:57:41.429809+08:00",
  "channelName": "英超联赛（B站官方）",
  "videos": [
   {
@@ -67,145 +67,8 @@
   }
  ],
  "round": {
-  "totalGoals": 44,
+  "totalGoals": 37,
   "matches": [
-   {
-    "eventId": "401878732",
-    "kickoff": "2026-12-26T20:00Z",
-    "state": "post",
-    "homeZh": "纽卡斯尔",
-    "homeEn": "Newcastle",
-    "awayZh": "曼城",
-    "awayEn": "Man City",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-    "homeScore": 1,
-    "awayScore": 2,
-    "goals": [
-     {
-      "clock": "17'",
-      "scorerZh": "埃尔林·哈兰德",
-      "scorerEn": "Erling Haaland",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "41'",
-      "scorerZh": "雅各布·墨菲",
-      "scorerEn": "Jacob Murphy",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "44'",
-      "scorerZh": "杰里米·多库",
-      "scorerEn": "Jérémy Doku",
-      "side": "away",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401878736",
-    "kickoff": "2026-12-27T14:00Z",
-    "state": "post",
-    "homeZh": "考文垂",
-    "homeEn": "Coventry",
-    "awayZh": "切尔西",
-    "awayEn": "Chelsea",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
-    "homeScore": 1,
-    "awayScore": 3,
-    "goals": [
-     {
-      "clock": "7'",
-      "scorerZh": "若昂·佩德罗",
-      "scorerEn": "João Pedro",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "56'",
-      "scorerZh": "若昂·佩德罗",
-      "scorerEn": "João Pedro",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "62'",
-      "scorerZh": "若昂·佩德罗",
-      "scorerEn": "João Pedro",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "76'",
-      "scorerZh": "艾弗伦·梅森·克拉克",
-      "scorerEn": "Ephron Mason-Clark",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401879195",
-    "kickoff": "2026-12-27T16:30Z",
-    "state": "post",
-    "homeZh": "曼联",
-    "homeEn": "Man Utd",
-    "awayZh": "诺丁汉森林",
-    "awayEn": "Nottm Forest",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-    "homeScore": 2,
-    "awayScore": 0,
-    "goals": [
-     {
-      "clock": "47'",
-      "scorerZh": "尤里·蒂勒曼斯",
-      "scorerEn": "Youri Tielemans",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "51'",
-      "scorerZh": "马库斯·拉什福德",
-      "scorerEn": "Marcus Rashford",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401878735",
-    "kickoff": "2026-12-27T19:00Z",
-    "state": "post",
-    "homeZh": "水晶宫",
-    "homeEn": "C Palace",
-    "awayZh": "阿森纳",
-    "awayEn": "Arsenal",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "homeScore": 1,
-    "awayScore": 1,
-    "goals": [
-     {
-      "clock": "71'",
-      "scorerZh": "凯·哈弗茨",
-      "scorerEn": "Kai Havertz",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "80'",
-      "scorerZh": "阿克塞尔·迪萨西",
-      "scorerEn": "Axel Disasi",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
    {
     "eventId": "401879190",
     "kickoff": "2026-12-29T19:30Z",
@@ -581,6 +444,49 @@
       "clock": "83'",
       "scorerZh": "若昂·佩德罗",
       "scorerEn": "João Pedro",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879182",
+    "kickoff": "2027-01-01T20:00Z",
+    "state": "post",
+    "homeZh": "利兹联",
+    "homeEn": "Leeds",
+    "awayZh": "埃弗顿",
+    "awayEn": "Everton",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "homeScore": 3,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "9'",
+      "scorerZh": "诺亚·奥卡福",
+      "scorerEn": "Noah Okafor",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "24'",
+      "scorerZh": "肖恩·朗斯塔夫",
+      "scorerEn": "Sean Longstaff",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "45'",
+      "scorerZh": "多米尼克·卡尔弗特-勒温",
+      "scorerEn": "Dominic Calvert-Lewin",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "80'",
+      "scorerZh": "查理·阿尔卡拉斯",
+      "scorerEn": "Charly Alcaraz",
       "side": "away",
       "kind": "进球"
      }
