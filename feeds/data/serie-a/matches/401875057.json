@@ -3,60 +3,544 @@
  "leagueSlug": "serie-a",
  "eventId": "401875057",
  "kickoff": "2027-01-02T11:30Z",
- "state": "pre",
- "statusText": "1/2 - 6:30 AM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Unipol Domus",
  "city": "Cagliari · Italy",
- "attendance": null,
+ "attendance": 0,
  "home": {
   "nameZh": "卡利亚里",
   "nameEn": "Cagliari",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-  "score": null,
-  "linescores": []
+  "score": 2,
+  "linescores": [
+   1,
+   1
+  ]
  },
  "away": {
   "nameZh": "热那亚",
   "nameEn": "Genoa",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-  "score": null,
-  "linescores": []
+  "score": 1,
+  "linescores": [
+   1,
+   0
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "20'",
+   "type": "Start Delay",
+   "teamZh": "卡利亚里",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "20'",
+   "type": "Start Delay",
+   "teamZh": "热那亚",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "20'",
+   "type": "End Delay",
+   "teamZh": "卡利亚里",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "20'",
+   "type": "End Delay",
+   "teamZh": "热那亚",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "24'",
+   "type": "进球",
+   "teamZh": "热那亚",
+   "playersZh": [
+    "Djibril Sow",
+    "哈米德·特拉奥雷"
+   ],
+   "playersEn": [
+    "Djibril Sow",
+    "Hamed Traoré"
+   ]
+  },
+  {
+   "clock": "28'",
+   "type": "进球",
+   "teamZh": "卡利亚里",
+   "playersZh": [
+    "Alessandro Sugamele",
+    "米歇尔·阿多波"
+   ],
+   "playersEn": [
+    "Alessandro Sugamele",
+    "Michel Adopo"
+   ]
+  },
+  {
+   "clock": "32'",
+   "type": "黄牌",
+   "teamZh": "卡利亚里",
+   "playersZh": [
+    "Adam Obert"
+   ],
+   "playersEn": [
+    "Adam Obert"
+   ]
+  },
+  {
+   "clock": "35'",
+   "type": "Start Delay",
+   "teamZh": "卡利亚里",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "35'",
+   "type": "Start Delay",
+   "teamZh": "热那亚",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "37'",
+   "type": "End Delay",
+   "teamZh": "卡利亚里",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "37'",
+   "type": "End Delay",
+   "teamZh": "热那亚",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+3'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "47'",
+   "type": "进球",
+   "teamZh": "卡利亚里",
+   "playersZh": [
+    "Alessandro Sugamele",
+    "Alessandro Romano"
+   ],
+   "playersEn": [
+    "Alessandro Sugamele",
+    "Alessandro Romano"
+   ]
+  },
+  {
+   "clock": "50'",
+   "type": "换人",
+   "teamZh": "热那亚",
+   "playersZh": [
+    "Alexsandro Amorim",
+    "Djibril Sow"
+   ],
+   "playersEn": [
+    "Alexsandro Amorim",
+    "Djibril Sow"
+   ]
+  },
+  {
+   "clock": "62'",
+   "type": "换人",
+   "teamZh": "热那亚",
+   "playersZh": [
+    "Stephan El Shaarawy",
+    "Leo Østigard"
+   ],
+   "playersEn": [
+    "Stephan El Shaarawy",
+    "Leo Østigard"
+   ]
+  },
+  {
+   "clock": "62'",
+   "type": "换人",
+   "teamZh": "热那亚",
+   "playersZh": [
+    "Tommaso Baldanzi",
+    "哈米德·特拉奥雷"
+   ],
+   "playersEn": [
+    "Tommaso Baldanzi",
+    "Hamed Traoré"
+   ]
+  },
+  {
+   "clock": "64'",
+   "type": "换人",
+   "teamZh": "卡利亚里",
+   "playersZh": [
+    "Nicola Grandu",
+    "Alessandro Romano"
+   ],
+   "playersEn": [
+    "Nicola Grandu",
+    "Alessandro Romano"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "换人",
+   "teamZh": "卡利亚里",
+   "playersZh": [
+    "Paul Mendy",
+    "丹尼尔·马尔蒂尼"
+   ],
+   "playersEn": [
+    "Paul Mendy",
+    "Daniel Maldini"
+   ]
+  },
+  {
+   "clock": "80'",
+   "type": "换人",
+   "teamZh": "热那亚",
+   "playersZh": [
+    "Ethan Meichtry",
+    "Mario Mitaj"
+   ],
+   "playersEn": [
+    "Ethan Meichtry",
+    "Mario Mitaj"
+   ]
+  },
+  {
+   "clock": "80'",
+   "type": "换人",
+   "teamZh": "热那亚",
+   "playersZh": [
+    "David Puczka",
+    "Mikael Ellertsson"
+   ],
+   "playersEn": [
+    "David Puczka",
+    "Mikael Ellertsson"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "Start Delay",
+   "teamZh": "热那亚",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "81'",
+   "type": "Start Delay",
+   "teamZh": "卡利亚里",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "81'",
+   "type": "End Delay",
+   "teamZh": "热那亚",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "81'",
+   "type": "End Delay",
+   "teamZh": "卡利亚里",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "85'",
+   "type": "黄牌",
+   "teamZh": "热那亚",
+   "playersZh": [
+    "Samuel Wiafe"
+   ],
+   "playersEn": [
+    "Samuel Wiafe"
+   ]
+  },
+  {
+   "clock": "87'",
+   "type": "换人",
+   "teamZh": "卡利亚里",
+   "playersZh": [
+    "Alieu Fadera",
+    "Jacopo Fazzini"
+   ],
+   "playersEn": [
+    "Alieu Fadera",
+    "Jacopo Fazzini"
+   ]
+  },
+  {
+   "clock": "87'",
+   "type": "换人",
+   "teamZh": "卡利亚里",
+   "playersZh": [
+    "Giuseppe Aurelio",
+    "Adam Obert"
+   ],
+   "playersEn": [
+    "Giuseppe Aurelio",
+    "Adam Obert"
+   ]
+  },
+  {
+   "clock": "87'",
+   "type": "换人",
+   "teamZh": "卡利亚里",
+   "playersZh": [
+    "Roberto Gagliardini",
+    "米歇尔·阿多波"
+   ],
+   "playersEn": [
+    "Roberto Gagliardini",
+    "Michel Adopo"
+   ]
+  },
+  {
+   "clock": "89'",
+   "type": "黄牌",
+   "teamZh": "卡利亚里",
+   "playersZh": [
+    "埃利亚·卡普里尔"
+   ],
+   "playersEn": [
+    "Elia Caprile"
+   ]
+  },
+  {
+   "clock": "90'+5'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "45.9%",
+   "away": "54.1%",
+   "homePct": 46
+  },
+  {
+   "label": "射门",
+   "home": "12",
+   "away": "13",
+   "homePct": 48
+  },
+  {
+   "label": "射正",
+   "home": "4",
+   "away": "4",
+   "homePct": 50
+  },
+  {
+   "label": "射正率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "被封堵射门",
+   "home": "1",
+   "away": "3",
+   "homePct": 25
+  },
+  {
+   "label": "角球",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "越位",
+   "home": "2",
+   "away": "1",
+   "homePct": 67
+  },
+  {
+   "label": "犯规",
+   "home": "13",
+   "away": "14",
+   "homePct": 48
+  },
+  {
+   "label": "黄牌",
+   "home": "2",
+   "away": "1",
+   "homePct": 67
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "3",
+   "away": "2",
+   "homePct": 60
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "321",
+   "away": "384",
+   "homePct": 46
+  },
+  {
+   "label": "传球总数",
+   "home": "406",
+   "away": "472",
+   "homePct": 46
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "80%",
+   "homePct": 50
+  },
+  {
+   "label": "成功传中",
+   "home": "2",
+   "away": "6",
+   "homePct": 25
+  },
+  {
+   "label": "传中总数",
+   "home": "10",
+   "away": "20",
+   "homePct": 33
+  },
+  {
+   "label": "传中成功率",
+   "home": "20%",
+   "away": "30%",
+   "homePct": 40
+  },
+  {
+   "label": "成功长传",
+   "home": "25",
+   "away": "17",
+   "homePct": 60
+  },
+  {
+   "label": "长传总数",
+   "home": "51",
+   "away": "44",
+   "homePct": 54
+  },
+  {
+   "label": "长传成功率",
+   "home": "50%",
+   "away": "40%",
+   "homePct": 56
+  },
+  {
+   "label": "成功抢断",
+   "home": "8",
+   "away": "12",
+   "homePct": 40
+  },
+  {
+   "label": "抢断总数",
+   "home": "10",
+   "away": "21",
+   "homePct": 32
+  },
+  {
+   "label": "抢断成功率",
+   "home": "80%",
+   "away": "60%",
+   "homePct": 57
+  },
+  {
+   "label": "拦截",
+   "home": "11",
+   "away": "17",
+   "homePct": 39
+  },
+  {
+   "label": "成功解围",
+   "home": "40",
+   "away": "15",
+   "homePct": 73
+  },
+  {
+   "label": "解围总数",
+   "home": "40",
+   "away": "15",
+   "homePct": 73
+  }
+ ],
  "best": [
   {
    "teamZh": "卡利亚里",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "丹尼尔·马尔蒂尼",
-     "playerEn": "Daniel Maldini",
-     "value": "Matches: 16, Goals: 5"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "米歇尔·阿多波",
-     "playerEn": "Michel Adopo",
-     "value": "Matches: 16, Assists: 2"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "丹尼尔·马尔蒂尼",
-     "playerEn": "Daniel Maldini",
-     "value": "24"
+     "playerZh": "Alessandro Sugamele",
+     "playerEn": "Alessandro Sugamele",
+     "value": "3"
     },
     {
      "label": "成功传球最多",
+     "playerZh": "Harry Winks",
+     "playerEn": "Harry Winks",
+     "value": "61"
+    },
+    {
+     "label": "防守贡献最多",
      "playerZh": "胡安·罗德里格斯",
      "playerEn": "Juan Rodríguez",
-     "value": "643"
+     "value": "17"
     },
     {
      "label": "扑救最多",
      "playerZh": "埃利亚·卡普里尔",
      "playerEn": "Elia Caprile",
-     "value": "68"
+     "value": "3"
     }
    ]
   },
@@ -64,39 +548,1219 @@
    "teamZh": "热那亚",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "米卢廷·奥斯马伊奇",
-     "playerEn": "Milutin Osmajic",
-     "value": "Matches: 15, Goals: 6"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "哈米德·特拉奥雷",
-     "playerEn": "Hamed Traoré",
-     "value": "Matches: 10, Assists: 2"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "米卢廷·奥斯马伊奇",
-     "playerEn": "Milutin Osmajic",
-     "value": "28"
+     "playerZh": "Samuel Wiafe",
+     "playerEn": "Samuel Wiafe",
+     "value": "3"
     },
     {
      "label": "成功传球最多",
      "playerZh": "约翰·巴斯克斯",
      "playerEn": "Johan Vásquez",
-     "value": "690"
+     "value": "68"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Alessandro Marcandalli",
+     "playerEn": "Alessandro Marcandalli",
+     "value": "12"
     },
     {
      "label": "扑救最多",
      "playerZh": "贾斯汀·比洛",
      "playerEn": "Justin Bijlow",
-     "value": "53"
+     "value": "2"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "卡利亚里",
+   "formation": "4-3-2-1",
+   "players": [
+    {
+     "nameZh": "埃利亚·卡普里尔",
+     "nameEn": "Elia Caprile",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "胡安·罗德里格斯",
+     "nameEn": "Juan Rodríguez",
+     "jersey": "15",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alessandro Deiola",
+     "nameEn": "Alessandro Deiola",
+     "jersey": "14",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Adam Obert",
+     "nameEn": "Adam Obert",
+     "jersey": "33",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Giuseppe Aurelio",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Zé Pedro",
+     "nameEn": "Zé Pedro",
+     "jersey": "2",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Harry Winks",
+     "nameEn": "Harry Winks",
+     "jersey": "6",
+     "position": "中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 4,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jacopo Fazzini",
+     "nameEn": "Jacopo Fazzini",
+     "jersey": "10",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Alieu Fadera",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alessandro Romano",
+     "nameEn": "Alessandro Romano",
+     "jersey": "4",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Nicola Grandu",
+     "goals": 0,
+     "assists": 1,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alessandro Sugamele",
+     "nameEn": "Alessandro Sugamele",
+     "jersey": "35",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 2,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "fouls": 3,
+     "foulsSuffered": 3,
+     "offsides": 2,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "丹尼尔·马尔蒂尼",
+     "nameEn": "Daniel Maldini",
+     "jersey": "70",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Paul Mendy",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "米歇尔·阿多波",
+     "nameEn": "Michel Adopo",
+     "jersey": "8",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Roberto Gagliardini",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Yael Trepy",
+     "nameEn": "Yael Trepy",
+     "jersey": "19",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Riyad Idrissi",
+     "nameEn": "Riyad Idrissi",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Riccardo Ciervo",
+     "nameEn": "Riccardo Ciervo",
+     "jersey": "20",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Giuseppe Aurelio",
+     "nameEn": "Giuseppe Aurelio",
+     "jersey": "24",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Nicola Grandu",
+     "nameEn": "Nicola Grandu",
+     "jersey": "36",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Yukinari Sugawara",
+     "nameEn": "Yukinari Sugawara",
+     "jersey": "28",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Paul Mendy",
+     "nameEn": "Paul Mendy",
+     "jersey": "31",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Demi Akarakiri",
+     "nameEn": "Demi Akarakiri",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Enoch Mawassa Nkazi",
+     "nameEn": "Enoch Mawassa Nkazi",
+     "jersey": "38",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Alen Sherri",
+     "nameEn": "Alen Sherri",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Boris Radunovic",
+     "nameEn": "Boris Radunovic",
+     "jersey": "23",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Alieu Fadera",
+     "nameEn": "Alieu Fadera",
+     "jersey": "39",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Roberto Gagliardini",
+     "nameEn": "Roberto Gagliardini",
+     "jersey": "21",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Yanis Massolin",
+     "nameEn": "Yanis Massolin",
+     "jersey": "79",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Ivan Sulev",
+     "nameEn": "Ivan Sulev",
+     "jersey": "32",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  },
+  {
+   "teamZh": "热那亚",
+   "formation": "3-5-2",
+   "players": [
+    {
+     "nameZh": "贾斯汀·比洛",
+     "nameEn": "Justin Bijlow",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 2,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Leo Østigard",
+     "nameEn": "Leo Østigard",
+     "jersey": "5",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Stephan El Shaarawy",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "约翰·巴斯克斯",
+     "nameEn": "Johan Vásquez",
+     "jersey": "22",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alessandro Marcandalli",
+     "nameEn": "Alessandro Marcandalli",
+     "jersey": "27",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "哈米德·特拉奥雷",
+     "nameEn": "Hamed Traoré",
+     "jersey": "25",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Tommaso Baldanzi",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Samuel Wiafe",
+     "nameEn": "Samuel Wiafe",
+     "jersey": "71",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Djibril Sow",
+     "nameEn": "Djibril Sow",
+     "jersey": "97",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Alexsandro Amorim",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 2,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Mario Mitaj",
+     "nameEn": "Mario Mitaj",
+     "jersey": "2",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Ethan Meichtry",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Mikael Ellertsson",
+     "nameEn": "Mikael Ellertsson",
+     "jersey": "77",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "David Puczka",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lorenzo Lucca",
+     "nameEn": "Lorenzo Lucca",
+     "jersey": "23",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "米卢廷·奥斯马伊奇",
+     "nameEn": "Milutin Osmajic",
+     "jersey": "18",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Tommaso Baldanzi",
+     "nameEn": "Tommaso Baldanzi",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Morten Frendrup",
+     "nameEn": "Morten Frendrup",
+     "jersey": "32",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Cody Drameh",
+     "nameEn": "Cody Drameh",
+     "jersey": "16",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Stefano Sabelli",
+     "nameEn": "Stefano Sabelli",
+     "jersey": "20",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Sebastian Otoa",
+     "nameEn": "Sebastian Otoa",
+     "jersey": "34",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Franz Stolz",
+     "nameEn": "Franz Stolz",
+     "jersey": "99",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Ethan Meichtry",
+     "nameEn": "Ethan Meichtry",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Daniele Sommariva",
+     "nameEn": "Daniele Sommariva",
+     "jersey": "39",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Lorenzo Venturino",
+     "nameEn": "Lorenzo Venturino",
+     "jersey": "76",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "David Puczka",
+     "nameEn": "David Puczka",
+     "jersey": "31",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alexsandro Amorim",
+     "nameEn": "Alexsandro Amorim",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Elias Havel",
+     "nameEn": "Elias Havel",
+     "jersey": "17",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Kingsley Ehizibue",
+     "nameEn": "Kingsley Ehizibue",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Stephan El Shaarawy",
+     "nameEn": "Stephan El Shaarawy",
+     "jersey": "92",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "卡利亚里",
@@ -216,6 +1880,451 @@
    "awayScore": "0"
   }
  ],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "1'",
+   "text": "Foul by Alessandro Marcandalli (Genoa)."
+  },
+  {
+   "clock": "1'",
+   "text": "Jacopo Fazzini (Cagliari) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "3'",
+   "text": "Offside, Cagliari. Alessandro Sugamele is caught offside."
+  },
+  {
+   "clock": "5'",
+   "text": "Handball by Harry Winks (Cagliari)."
+  },
+  {
+   "clock": "6'",
+   "text": "Mario Mitaj (Genoa) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "6'",
+   "text": "Foul by Alessandro Romano (Cagliari)."
+  },
+  {
+   "clock": "6'",
+   "text": "Offside, Cagliari. Alessandro Sugamele is caught offside."
+  },
+  {
+   "clock": "7'",
+   "text": "Handball by Alessandro Sugamele (Cagliari)."
+  },
+  {
+   "clock": "10'",
+   "text": "Handball by Hamed Traoré (Genoa)."
+  },
+  {
+   "clock": "13'",
+   "text": "Attempt blocked. Daniel Maldini (Cagliari) right footed shot from the left side of the box is blocked. Assisted by Adam Obert."
+  },
+  {
+   "clock": "13'",
+   "text": "Corner, Cagliari. Conceded by Alessandro Marcandalli."
+  },
+  {
+   "clock": "13'",
+   "text": "Attempt missed. Alessandro Deiola (Cagliari) right footed shot from the centre of the box misses to the right following a corner."
+  },
+  {
+   "clock": "15'",
+   "text": "Foul by Djibril Sow (Genoa)."
+  },
+  {
+   "clock": "15'",
+   "text": "Harry Winks (Cagliari) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "18'",
+   "text": "Foul by Samuel Wiafe (Genoa)."
+  },
+  {
+   "clock": "18'",
+   "text": "Jacopo Fazzini (Cagliari) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "19'",
+   "text": "Johan Vásquez (Genoa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "19'",
+   "text": "Foul by Alessandro Romano (Cagliari)."
+  },
+  {
+   "clock": "20'",
+   "text": "Delay in match (Cagliari)."
+  },
+  {
+   "clock": "20'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "22'",
+   "text": "Attempt missed. Alessandro Romano (Cagliari) left footed shot from outside the box misses to the right."
+  },
+  {
+   "clock": "24'",
+   "text": "Goal! Cagliari 0, Genoa 1. Djibril Sow (Genoa) right footed shot from outside the box to the bottom right corner. Assisted by Hamed Traoré."
+  },
+  {
+   "clock": "26'",
+   "text": "Foul by Lorenzo Lucca (Genoa)."
+  },
+  {
+   "clock": "26'",
+   "text": "Harry Winks (Cagliari) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "27'",
+   "text": "Handball by Hamed Traoré (Genoa)."
+  },
+  {
+   "clock": "28'",
+   "text": "Goal! Cagliari 1, Genoa 1. Alessandro Sugamele (Cagliari) right footed shot from the centre of the box to the bottom right corner. Assisted by Michel Adopo."
+  },
+  {
+   "clock": "30'",
+   "text": "Corner, Genoa. Conceded by Zé Pedro."
+  },
+  {
+   "clock": "31'",
+   "text": "Attempt blocked. Leo Østigård (Genoa) header from the centre of the box is blocked. Assisted by Mario Mitaj with a cross."
+  },
+  {
+   "clock": "32'",
+   "text": "Attempt missed. Adam Obert (Cagliari) left footed shot from the centre of the box is high and wide to the left. Assisted by Michel Adopo with a through ball."
+  },
+  {
+   "clock": "32'",
+   "text": "Mikael Ellertsson (Genoa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "32'",
+   "text": "Foul by Adam Obert (Cagliari)."
+  },
+  {
+   "clock": "32'",
+   "text": "Adam Obert (Cagliari) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "33'",
+   "text": "Attempt saved. Jacopo Fazzini (Cagliari) right footed shot from the left side of the box is saved in the bottom left corner by Justin Bijlow (Genoa). Assisted by Daniel Maldini."
+  },
+  {
+   "clock": "34'",
+   "text": "Milutin Osmajic (Genoa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "34'",
+   "text": "Foul by Harry Winks (Cagliari)."
+  },
+  {
+   "clock": "35'",
+   "text": "Corner, Genoa. Conceded by Zé Pedro."
+  },
+  {
+   "clock": "35'",
+   "text": "Foul by Alessandro Marcandalli (Genoa)."
+  },
+  {
+   "clock": "35'",
+   "text": "Juan Rodríguez (Cagliari) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "35'",
+   "text": "Delay in match because of an injury Juan Rodríguez (Cagliari)."
+  },
+  {
+   "clock": "37'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "38'",
+   "text": "Djibril Sow (Genoa) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "38'",
+   "text": "Foul by Harry Winks (Cagliari)."
+  },
+  {
+   "clock": "41'",
+   "text": "Attempt saved. Djibril Sow (Genoa) right footed shot from more than 35 yards is saved in the bottom left corner by Elia Caprile (Cagliari)."
+  },
+  {
+   "clock": "41'",
+   "text": "Attempt saved. Samuel Wiafe (Genoa) right footed shot from the right side of the box is saved in the bottom left corner by Elia Caprile (Cagliari). Assisted by Hamed Traoré."
+  },
+  {
+   "clock": "42'",
+   "text": "Attempt missed. Milutin Osmajic (Genoa) left footed shot from the centre of the box is too high."
+  },
+  {
+   "clock": "43'",
+   "text": "Leo Østigård (Genoa) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "43'",
+   "text": "Foul by Alessandro Sugamele (Cagliari)."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Fourth official has announced 2 minutes of added time."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Lorenzo Lucca (Genoa) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Foul by Jacopo Fazzini (Cagliari)."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Offside, Genoa. Milutin Osmajic is caught offside."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "First Half ends, Cagliari 1, Genoa 1."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Cagliari 1, Genoa 1."
+  },
+  {
+   "clock": "46'",
+   "text": "Foul by Hamed Traoré (Genoa)."
+  },
+  {
+   "clock": "46'",
+   "text": "Harry Winks (Cagliari) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "47'",
+   "text": "Goal! Cagliari 2, Genoa 1. Alessandro Sugamele (Cagliari) left footed shot from outside the box to the bottom right corner. Assisted by Alessandro Romano following a fast break."
+  },
+  {
+   "clock": "50'",
+   "text": "Substitution, Genoa. Alex Amorim replaces Djibril Sow."
+  },
+  {
+   "clock": "50'",
+   "text": "Attempt missed. Alessandro Sugamele (Cagliari) left footed shot from outside the box is close, but misses to the left."
+  },
+  {
+   "clock": "51'",
+   "text": "Foul by Leo Østigård (Genoa)."
+  },
+  {
+   "clock": "51'",
+   "text": "Alessandro Sugamele (Cagliari) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "54'",
+   "text": "Attempt missed. Daniel Maldini (Cagliari) right footed shot from the centre of the box misses to the right. Assisted by Alessandro Romano following a fast break."
+  },
+  {
+   "clock": "58'",
+   "text": "Alessandro Sugamele (Cagliari) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "58'",
+   "text": "Foul by Mikael Ellertsson (Genoa)."
+  },
+  {
+   "clock": "60'",
+   "text": "Attempt missed. Daniel Maldini (Cagliari) right footed shot from the centre of the box misses to the right. Assisted by Michel Adopo."
+  },
+  {
+   "clock": "61'",
+   "text": "Corner, Cagliari. Conceded by Samuel Wiafe."
+  },
+  {
+   "clock": "61'",
+   "text": "Attempt missed. Juan Rodríguez (Cagliari) header from the right side of the six yard box is too high. Assisted by Jacopo Fazzini with a cross following a corner."
+  },
+  {
+   "clock": "62'",
+   "text": "Substitution, Genoa. Stephan El Shaarawy replaces Leo Østigård."
+  },
+  {
+   "clock": "62'",
+   "text": "Substitution, Genoa. Tommaso Baldanzi replaces Hamed Traoré."
+  },
+  {
+   "clock": "64'",
+   "text": "Substitution, Cagliari. Nicola Grandu replaces Alessandro Romano."
+  },
+  {
+   "clock": "68'",
+   "text": "Attempt blocked. Samuel Wiafe (Genoa) right footed shot from the centre of the box is blocked. Assisted by Mikael Ellertsson."
+  },
+  {
+   "clock": "68'",
+   "text": "Alessandro Sugamele (Cagliari) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "68'",
+   "text": "Foul by Alex Amorim (Genoa)."
+  },
+  {
+   "clock": "73'",
+   "text": "Foul by Alessandro Sugamele (Cagliari)."
+  },
+  {
+   "clock": "73'",
+   "text": "Mario Mitaj (Genoa) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "73'",
+   "text": "Attempt missed. Samuel Wiafe (Genoa) right footed shot from outside the box misses to the left from a direct free kick."
+  },
+  {
+   "clock": "75'",
+   "text": "Alessandro Deiola (Cagliari) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "75'",
+   "text": "Foul by Lorenzo Lucca (Genoa)."
+  },
+  {
+   "clock": "76'",
+   "text": "Substitution, Cagliari. Paul Mendy replaces Daniel Maldini."
+  },
+  {
+   "clock": "79'",
+   "text": "Attempt saved. Stephan El Shaarawy (Genoa) right footed shot from the left side of the box is saved in the bottom left corner by Elia Caprile (Cagliari)."
+  },
+  {
+   "clock": "79'",
+   "text": "Corner, Genoa. Conceded by Elia Caprile."
+  },
+  {
+   "clock": "80'",
+   "text": "Attempt missed. Johan Vásquez (Genoa) header from the centre of the box misses to the left. Assisted by Alex Amorim with a cross."
+  },
+  {
+   "clock": "80'",
+   "text": "Substitution, Genoa. Ethan Meichtry replaces Mario Mitaj."
+  },
+  {
+   "clock": "80'",
+   "text": "Substitution, Genoa. David Puczka replaces Mikael Ellertsson."
+  },
+  {
+   "clock": "81'",
+   "text": "Delay in match (Genoa)."
+  },
+  {
+   "clock": "81'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "82'",
+   "text": "Foul by Nicola Grandu (Cagliari)."
+  },
+  {
+   "clock": "82'",
+   "text": "Stephan El Shaarawy (Genoa) wins a free kick on the left wing."
+  },
+  {
+   "clock": "83'",
+   "text": "Attempt missed. Johan Vásquez (Genoa) header from the right side of the six yard box is too high following a set piece situation."
+  },
+  {
+   "clock": "84'",
+   "text": "Attempt blocked. Stephan El Shaarawy (Genoa) right footed shot from the centre of the box is blocked. Assisted by Lorenzo Lucca with a cross."
+  },
+  {
+   "clock": "85'",
+   "text": "Michel Adopo (Cagliari) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "85'",
+   "text": "Foul by Samuel Wiafe (Genoa)."
+  },
+  {
+   "clock": "85'",
+   "text": "Samuel Wiafe (Genoa) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "87'",
+   "text": "Substitution, Cagliari. Alieu Fadera replaces Jacopo Fazzini because of an injury."
+  },
+  {
+   "clock": "87'",
+   "text": "Substitution, Cagliari. Giuseppe Aurelio replaces Adam Obert."
+  },
+  {
+   "clock": "87'",
+   "text": "Substitution, Cagliari. Roberto Gagliardini replaces Michel Adopo."
+  },
+  {
+   "clock": "88'",
+   "text": "Foul by Harry Winks (Cagliari)."
+  },
+  {
+   "clock": "88'",
+   "text": "Lorenzo Lucca (Genoa) wins a free kick on the right wing."
+  },
+  {
+   "clock": "89'",
+   "text": "Milutin Osmajic (Genoa) hits the left post with a right footed shot from the centre of the box. Assisted by Samuel Wiafe with a headed pass following a set piece situation."
+  },
+  {
+   "clock": "89'",
+   "text": "Elia Caprile (Cagliari) is shown the yellow card."
+  },
+  {
+   "clock": "90'",
+   "text": "Attempt saved. Alieu Fadera (Cagliari) right footed shot from outside the box is saved in the bottom right corner by Justin Bijlow (Genoa). Assisted by Paul Mendy."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Fourth official has announced 4 minutes of added time."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Attempt missed. Milutin Osmajic (Genoa) header from the centre of the box misses to the right. Assisted by David Puczka with a cross."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Corner, Cagliari. Conceded by Ethan Meichtry."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Roberto Gagliardini (Cagliari) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Foul by Lorenzo Lucca (Genoa)."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Foul by Paul Mendy (Cagliari)."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Alessandro Marcandalli (Genoa) wins a free kick on the right wing."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Second Half ends, Cagliari 2, Genoa 1."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Cagliari 2, Genoa 1."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }

@@ -3,60 +3,443 @@
  "leagueSlug": "premier-league",
  "eventId": "401879179",
  "kickoff": "2027-01-02T15:00Z",
- "state": "pre",
- "statusText": "1/2 - 10:00 AM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "The City Ground",
  "city": "Nottingham · England",
- "attendance": null,
+ "attendance": 30239,
  "home": {
   "nameZh": "诺丁汉森林",
   "nameEn": "Nottm Forest",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-  "score": null,
-  "linescores": []
+  "score": 1,
+  "linescores": [
+   0,
+   1
+  ]
  },
  "away": {
   "nameZh": "富勒姆",
   "nameEn": "Fulham",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-  "score": null,
-  "linescores": []
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "37'",
+   "type": "黄牌",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "利亚姆·德拉普"
+   ],
+   "playersEn": [
+    "Liam Delap"
+   ]
+  },
+  {
+   "clock": "45'+2'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "47'",
+   "type": "黄牌",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "约阿希姆·安德森"
+   ],
+   "playersEn": [
+    "Joachim Andersen"
+   ]
+  },
+  {
+   "clock": "59'",
+   "type": "换人",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "肯尼·泰特",
+    "约阿希姆·安德森"
+   ],
+   "playersEn": [
+    "Kenny Tete",
+    "Joachim Andersen"
+   ]
+  },
+  {
+   "clock": "59'",
+   "type": "换人",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "詹姆斯·麦卡蒂",
+    "克萨维尔·施拉格"
+   ],
+   "playersEn": [
+    "James McAtee",
+    "Xaver Schlager"
+   ]
+  },
+  {
+   "clock": "59'",
+   "type": "黄牌",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "卡尔文·贝西"
+   ],
+   "playersEn": [
+    "Calvin Bassey"
+   ]
+  },
+  {
+   "clock": "64'",
+   "type": "黄牌",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "摩根·吉布斯·怀特"
+   ],
+   "playersEn": [
+    "Morgan Gibbs-White"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "换人",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "卡勒姆·哈德森-奥多伊",
+    "伊戈尔·热苏斯"
+   ],
+   "playersEn": [
+    "Callum Hudson-Odoi",
+    "Igor Jesus"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "换人",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "瑞安·耶茨",
+    "易卜拉欣·桑加雷"
+   ],
+   "playersEn": [
+    "Ryan Yates",
+    "Ibrahim Sangaré"
+   ]
+  },
+  {
+   "clock": "73'",
+   "type": "进球",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "内科·威廉姆斯",
+    "詹姆斯·麦卡蒂"
+   ],
+   "playersEn": [
+    "Neco Williams",
+    "James McAtee"
+   ]
+  },
+  {
+   "clock": "74'",
+   "type": "红牌",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "利亚姆·德拉普"
+   ],
+   "playersEn": [
+    "Liam Delap"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "换人",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "埃米尔·史密斯·罗",
+    "亚历克斯·伊沃比"
+   ],
+   "playersEn": [
+    "Emile Smith Rowe",
+    "Alex Iwobi"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "换人",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "贡萨洛·加西亚",
+    "汤姆·凯尼"
+   ],
+   "playersEn": [
+    "Gonzalo García",
+    "Tom Cairney"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "换人",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "凯文",
+    "安东尼·罗宾逊"
+   ],
+   "playersEn": [
+    "Kevin",
+    "Antonee Robinson"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "换人",
+   "teamZh": "富勒姆",
+   "playersZh": [
+    "麦考利·泽帕",
+    "蒂莫西·卡斯塔尼"
+   ],
+   "playersEn": [
+    "Macauley Zepa",
+    "Timothy Castagne"
+   ]
+  },
+  {
+   "clock": "88'",
+   "type": "换人",
+   "teamZh": "诺丁汉森林",
+   "playersZh": [
+    "尼古拉斯·多明格斯",
+    "摩根·吉布斯·怀特"
+   ],
+   "playersEn": [
+    "Nicolás Domínguez",
+    "Morgan Gibbs-White"
+   ]
+  },
+  {
+   "clock": "90'+7'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "36.2%",
+   "away": "63.8%",
+   "homePct": 36
+  },
+  {
+   "label": "射门",
+   "home": "15",
+   "away": "6",
+   "homePct": 71
+  },
+  {
+   "label": "射正",
+   "home": "4",
+   "away": "2",
+   "homePct": 67
+  },
+  {
+   "label": "射正率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "被封堵射门",
+   "home": "4",
+   "away": "2",
+   "homePct": 67
+  },
+  {
+   "label": "角球",
+   "home": "3",
+   "away": "5",
+   "homePct": 38
+  },
+  {
+   "label": "越位",
+   "home": "3",
+   "away": "1",
+   "homePct": 75
+  },
+  {
+   "label": "犯规",
+   "home": "11",
+   "away": "11",
+   "homePct": 50
+  },
+  {
+   "label": "黄牌",
+   "home": "1",
+   "away": "2",
+   "homePct": 33
+  },
+  {
+   "label": "红牌",
+   "home": "1",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "扑救",
+   "home": "2",
+   "away": "2",
+   "homePct": 50
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "281",
+   "away": "549",
+   "homePct": 34
+  },
+  {
+   "label": "传球总数",
+   "home": "367",
+   "away": "648",
+   "homePct": 36
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "80%",
+   "homePct": 50
+  },
+  {
+   "label": "成功传中",
+   "home": "2",
+   "away": "6",
+   "homePct": 25
+  },
+  {
+   "label": "传中总数",
+   "home": "15",
+   "away": "29",
+   "homePct": 34
+  },
+  {
+   "label": "传中成功率",
+   "home": "10%",
+   "away": "20%",
+   "homePct": 33
+  },
+  {
+   "label": "成功长传",
+   "home": "21",
+   "away": "20",
+   "homePct": 51
+  },
+  {
+   "label": "长传总数",
+   "home": "63",
+   "away": "60",
+   "homePct": 51
+  },
+  {
+   "label": "长传成功率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "成功抢断",
+   "home": "11",
+   "away": "16",
+   "homePct": 41
+  },
+  {
+   "label": "抢断总数",
+   "home": "12",
+   "away": "19",
+   "homePct": 39
+  },
+  {
+   "label": "抢断成功率",
+   "home": "90%",
+   "away": "80%",
+   "homePct": 53
+  },
+  {
+   "label": "拦截",
+   "home": "6",
+   "away": "7",
+   "homePct": 46
+  },
+  {
+   "label": "成功解围",
+   "home": "49",
+   "away": "21",
+   "homePct": 70
+  },
+  {
+   "label": "解围总数",
+   "home": "49",
+   "away": "21",
+   "homePct": 70
+  }
+ ],
  "best": [
   {
    "teamZh": "诺丁汉森林",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "利亚姆·德拉普",
-     "playerEn": "Liam Delap",
-     "value": "Matches: 16, Goals: 6"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "摩根·吉布斯·怀特",
-     "playerEn": "Morgan Gibbs-White",
-     "value": "Matches: 17, Assists: 4"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "摩根·吉布斯·怀特",
-     "playerEn": "Morgan Gibbs-White",
-     "value": "44"
+     "playerZh": "内科·威廉姆斯",
+     "playerEn": "Neco Williams",
+     "value": "4"
     },
     {
      "label": "成功传球最多",
      "playerZh": "穆里略",
      "playerEn": "Murillo",
-     "value": "724"
+     "value": "38"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "奥斯曼·迪奥曼德",
+     "playerEn": "Ousmane Diomande",
+     "value": "19"
     },
     {
      "label": "扑救最多",
      "playerZh": "马茨·塞尔斯",
      "playerEn": "Matz Sels",
-     "value": "41"
+     "value": "2"
     }
    ]
   },
@@ -64,39 +447,966 @@
    "teamZh": "富勒姆",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "罗德里戈·穆尼兹",
-     "playerEn": "Rodrigo Muniz",
-     "value": "Matches: 16, Goals: 4"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "桑德伯格",
-     "playerEn": "Sander Berge",
-     "value": "Matches: 18, Assists: 1"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "贡萨洛·加西亚",
-     "playerEn": "Gonzalo García",
-     "value": "27"
+     "playerZh": "谢伊·查尔斯",
+     "playerEn": "Shea Charles",
+     "value": "1"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "卡尔文·贝西",
-     "playerEn": "Calvin Bassey",
-     "value": "956"
+     "playerZh": "桑德伯格",
+     "playerEn": "Sander Berge",
+     "value": "78"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "大卫·阿芬鲁伯",
+     "playerEn": "David Affengruber",
+     "value": "14"
     },
     {
      "label": "扑救最多",
      "playerZh": "贝恩德·莱诺",
      "playerEn": "Bernd Leno",
-     "value": "52"
+     "value": "2"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "诺丁汉森林",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "nameZh": "马茨·塞尔斯",
+     "nameEn": "Matz Sels",
+     "jersey": "26",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 2,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "奥斯曼·迪奥曼德",
+     "nameEn": "Ousmane Diomande",
+     "jersey": "2",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "穆里略",
+     "nameEn": "Murillo",
+     "jersey": "5",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "贾尔库尼亚",
+     "nameEn": "Jair Cunha",
+     "jersey": "23",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "易卜拉欣·桑加雷",
+     "nameEn": "Ibrahim Sangaré",
+     "jersey": "6",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "瑞安·耶茨",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "克萨维尔·施拉格",
+     "nameEn": "Xaver Schlager",
+     "jersey": "21",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "詹姆斯·麦卡蒂",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "卢卡·内茨",
+     "nameEn": "Luca Netz",
+     "jersey": "25",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "内科·威廉姆斯",
+     "nameEn": "Neco Williams",
+     "jersey": "3",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "利亚姆·德拉普",
+     "nameEn": "Liam Delap",
+     "jersey": "19",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 4,
+     "foulsSuffered": 5,
+     "offsides": 3,
+     "yellow": 0,
+     "red": 1,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "摩根·吉布斯·怀特",
+     "nameEn": "Morgan Gibbs-White",
+     "jersey": "10",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "尼古拉斯·多明格斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "伊戈尔·热苏斯",
+     "nameEn": "Igor Jesus",
+     "jersey": "11",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "卡勒姆·哈德森-奥多伊",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "尼古拉斯·多明格斯",
+     "nameEn": "Nicolás Domínguez",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "瑞安·耶茨",
+     "nameEn": "Ryan Yates",
+     "jersey": "22",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "约翰·维克多",
+     "nameEn": "John Victor",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "阿诺·卡里穆恩多",
+     "nameEn": "Arnaud Kalimuendo",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "丹尼尔·穆尼奥斯",
+     "nameEn": "Daniel Muñoz",
+     "jersey": "27",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "詹姆斯·麦卡蒂",
+     "nameEn": "James McAtee",
+     "jersey": "24",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "卡勒姆·哈德森-奥多伊",
+     "nameEn": "Callum Hudson-Odoi",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "奥拉·艾纳",
+     "nameEn": "Ola Aina",
+     "jersey": "34",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "克里斯·伍德",
+     "nameEn": "Chris Wood",
+     "jersey": "9",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  },
+  {
+   "teamZh": "富勒姆",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "nameZh": "贝恩德·莱诺",
+     "nameEn": "Bernd Leno",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 2,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "约阿希姆·安德森",
+     "nameEn": "Joachim Andersen",
+     "jersey": "5",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "肯尼·泰特",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "卡尔文·贝西",
+     "nameEn": "Calvin Bassey",
+     "jersey": "3",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "大卫·阿芬鲁伯",
+     "nameEn": "David Affengruber",
+     "jersey": "22",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "谢伊·查尔斯",
+     "nameEn": "Shea Charles",
+     "jersey": "19",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "桑德伯格",
+     "nameEn": "Sander Berge",
+     "jersey": "16",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "安东尼·罗宾逊",
+     "nameEn": "Antonee Robinson",
+     "jersey": "33",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "凯文",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "蒂莫西·卡斯塔尼",
+     "nameEn": "Timothy Castagne",
+     "jersey": "21",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "麦考利·泽帕",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "罗德里戈·穆尼兹",
+     "nameEn": "Rodrigo Muniz",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "亚历克斯·伊沃比",
+     "nameEn": "Alex Iwobi",
+     "jersey": "17",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "埃米尔·史密斯·罗",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "汤姆·凯尼",
+     "nameEn": "Tom Cairney",
+     "jersey": "10",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "贡萨洛·加西亚",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alfie Mcnally",
+     "nameEn": "Alfie Mcnally",
+     "jersey": "31",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "肯尼·泰特",
+     "nameEn": "Kenny Tete",
+     "jersey": "2",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "麦考利·泽帕",
+     "nameEn": "Macauley Zepa",
+     "jersey": "35",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "贡萨洛·加西亚",
+     "nameEn": "Gonzalo García",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "哈里森·里德",
+     "nameEn": "Harrison Reed",
+     "jersey": "6",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "凯文",
+     "nameEn": "Kevin",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "埃米尔·史密斯·罗",
+     "nameEn": "Emile Smith Rowe",
+     "jersey": "32",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "塞萨尔·帕拉西奥斯",
+     "nameEn": "César Palacios",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "雨果·拉尔森",
+     "nameEn": "Hugo Larsson",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "诺丁汉森林",
@@ -216,6 +1526,399 @@
    "awayScore": "1"
   }
  ],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "1'",
+   "text": "Foul by Calvin Bassey (Fulham)."
+  },
+  {
+   "clock": "1'",
+   "text": "Liam Delap (Nottingham Forest) wins a free kick on the right wing."
+  },
+  {
+   "clock": "3'",
+   "text": "Attempt saved. Morgan Gibbs-White (Nottingham Forest) left footed shot from the left side of the box is saved in the centre of the goal by Bernd Leno (Fulham). Assisted by Liam Delap."
+  },
+  {
+   "clock": "3'",
+   "text": "Attempt blocked. Neco Williams (Nottingham Forest) right footed shot from the right side of the box is blocked."
+  },
+  {
+   "clock": "3'",
+   "text": "Corner, Nottingham Forest. Conceded by Antonee Robinson."
+  },
+  {
+   "clock": "4'",
+   "text": "Attempt missed. Luca Netz (Nottingham Forest) header from the centre of the box is close, but misses to the right following a corner."
+  },
+  {
+   "clock": "5'",
+   "text": "Offside, Nottingham Forest. Liam Delap is caught offside."
+  },
+  {
+   "clock": "11'",
+   "text": "Attempt blocked. Morgan Gibbs-White (Nottingham Forest) right footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "11'",
+   "text": "Attempt blocked. Igor Jesus (Nottingham Forest) right footed shot from the centre of the box is blocked. Assisted by Liam Delap."
+  },
+  {
+   "clock": "11'",
+   "text": "Attempt blocked. Xaver Schlager (Nottingham Forest) right footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "11'",
+   "text": "Foul by Morgan Gibbs-White (Nottingham Forest)."
+  },
+  {
+   "clock": "11'",
+   "text": "Tom Cairney (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "14'",
+   "text": "Attempt blocked. Sander Berge (Fulham) right footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "14'",
+   "text": "Corner, Fulham. Conceded by Ibrahim Sangaré."
+  },
+  {
+   "clock": "15'",
+   "text": "Attempt missed. Calvin Bassey (Fulham) header from very close range is just a bit too high. Assisted by Tom Cairney with a cross following a corner."
+  },
+  {
+   "clock": "18'",
+   "text": "Foul by Ibrahim Sangaré (Nottingham Forest)."
+  },
+  {
+   "clock": "18'",
+   "text": "Tom Cairney (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "20'",
+   "text": "Igor Jesus (Nottingham Forest) hits the bar with a header from the right side of the six yard box. Assisted by Luca Netz with a cross."
+  },
+  {
+   "clock": "22'",
+   "text": "Foul by Liam Delap (Nottingham Forest)."
+  },
+  {
+   "clock": "22'",
+   "text": "Sander Berge (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "22'",
+   "text": "Offside, Nottingham Forest. Liam Delap is caught offside."
+  },
+  {
+   "clock": "24'",
+   "text": "Corner, Nottingham Forest. Conceded by Joachim Andersen."
+  },
+  {
+   "clock": "25'",
+   "text": "Foul by Liam Delap (Nottingham Forest)."
+  },
+  {
+   "clock": "25'",
+   "text": "Joachim Andersen (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "26'",
+   "text": "Attempt saved. Igor Jesus (Nottingham Forest) header from the centre of the box is saved in the centre of the goal by Bernd Leno (Fulham). Assisted by Jair Cunha with a cross."
+  },
+  {
+   "clock": "28'",
+   "text": "Neco Williams (Nottingham Forest) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "28'",
+   "text": "Foul by Antonee Robinson (Fulham)."
+  },
+  {
+   "clock": "29'",
+   "text": "Attempt missed. Neco Williams (Nottingham Forest) right footed shot from the right side of the box misses to the left. Assisted by Luca Netz."
+  },
+  {
+   "clock": "30'",
+   "text": "Corner, Nottingham Forest. Conceded by David Affengruber."
+  },
+  {
+   "clock": "32'",
+   "text": "Offside, Nottingham Forest. Liam Delap is caught offside."
+  },
+  {
+   "clock": "33'",
+   "text": "Handball by Sander Berge (Fulham)."
+  },
+  {
+   "clock": "33'",
+   "text": "Neco Williams (Nottingham Forest) wins a free kick on the right wing."
+  },
+  {
+   "clock": "33'",
+   "text": "Foul by Alex Iwobi (Fulham)."
+  },
+  {
+   "clock": "36'",
+   "text": "Igor Jesus (Nottingham Forest) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "36'",
+   "text": "Foul by Antonee Robinson (Fulham)."
+  },
+  {
+   "clock": "37'",
+   "text": "Foul by Liam Delap (Nottingham Forest)."
+  },
+  {
+   "clock": "37'",
+   "text": "David Affengruber (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "37'",
+   "text": "Liam Delap (Nottingham Forest) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "39'",
+   "text": "Attempt missed. Morgan Gibbs-White (Nottingham Forest) right footed shot from outside the box is high and wide to the right. Assisted by Ibrahim Sangaré."
+  },
+  {
+   "clock": "43'",
+   "text": "Attempt missed. Liam Delap (Nottingham Forest) left footed shot from outside the box is high and wide to the left. Assisted by Neco Williams."
+  },
+  {
+   "clock": "44'",
+   "text": "Liam Delap (Nottingham Forest) wins a free kick on the right wing."
+  },
+  {
+   "clock": "44'",
+   "text": "Foul by Joachim Andersen (Fulham)."
+  },
+  {
+   "clock": "45'",
+   "text": "Foul by Igor Jesus (Nottingham Forest)."
+  },
+  {
+   "clock": "45'",
+   "text": "Shea Charles (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Attempt blocked. Alex Iwobi (Fulham) right footed shot from the centre of the box is blocked. Assisted by Shea Charles with a headed pass."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Corner, Fulham. Conceded by Jair Cunha."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "First Half ends, Nottingham Forest 0, Fulham 0."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Nottingham Forest 0, Fulham 0."
+  },
+  {
+   "clock": "47'",
+   "text": "Liam Delap (Nottingham Forest) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "47'",
+   "text": "Foul by Joachim Andersen (Fulham)."
+  },
+  {
+   "clock": "47'",
+   "text": "Joachim Andersen (Fulham) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "49'",
+   "text": "Attempt saved. Shea Charles (Fulham) left footed shot from the centre of the box is saved in the centre of the goal by Matz Sels (Nottingham Forest)."
+  },
+  {
+   "clock": "51'",
+   "text": "Liam Delap (Nottingham Forest) wins a free kick on the left wing."
+  },
+  {
+   "clock": "51'",
+   "text": "Foul by David Affengruber (Fulham)."
+  },
+  {
+   "clock": "57'",
+   "text": "Foul by Igor Jesus (Nottingham Forest)."
+  },
+  {
+   "clock": "57'",
+   "text": "Calvin Bassey (Fulham) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "57'",
+   "text": "Morgan Gibbs-White (Nottingham Forest) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "57'",
+   "text": "Foul by Shea Charles (Fulham)."
+  },
+  {
+   "clock": "59'",
+   "text": "Substitution, Fulham. Kenny Tete replaces Joachim Andersen."
+  },
+  {
+   "clock": "59'",
+   "text": "Substitution, Nottingham Forest. James McAtee replaces Xaver Schlager."
+  },
+  {
+   "clock": "59'",
+   "text": "Liam Delap (Nottingham Forest) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "59'",
+   "text": "Foul by Calvin Bassey (Fulham)."
+  },
+  {
+   "clock": "59'",
+   "text": "Calvin Bassey (Fulham) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "60'",
+   "text": "Foul by Jair Cunha (Nottingham Forest)."
+  },
+  {
+   "clock": "60'",
+   "text": "Rodrigo Muniz (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "62'",
+   "text": "Foul by Ibrahim Sangaré (Nottingham Forest)."
+  },
+  {
+   "clock": "62'",
+   "text": "Sander Berge (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "64'",
+   "text": "Foul by Morgan Gibbs-White (Nottingham Forest)."
+  },
+  {
+   "clock": "64'",
+   "text": "Kenny Tete (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "64'",
+   "text": "Morgan Gibbs-White (Nottingham Forest) is shown the yellow card."
+  },
+  {
+   "clock": "70'",
+   "text": "Attempt blocked. Neco Williams (Nottingham Forest) right footed shot from outside the box is blocked. Assisted by Morgan Gibbs-White."
+  },
+  {
+   "clock": "70'",
+   "text": "Attempt missed. Ibrahim Sangaré (Nottingham Forest) right footed shot from outside the box misses to the right."
+  },
+  {
+   "clock": "71'",
+   "text": "Substitution, Nottingham Forest. Callum Hudson-Odoi replaces Igor Jesus."
+  },
+  {
+   "clock": "71'",
+   "text": "Substitution, Nottingham Forest. Ryan Yates replaces Ibrahim Sangaré."
+  },
+  {
+   "clock": "71'",
+   "text": "Offside, Fulham. Alex Iwobi is caught offside."
+  },
+  {
+   "clock": "73'",
+   "text": "Goal! Nottingham Forest 1, Fulham 0. Neco Williams (Nottingham Forest) right footed shot from the centre of the box to the high centre of the goal. Assisted by James McAtee."
+  },
+  {
+   "clock": "74'",
+   "text": "Foul by Liam Delap (Nottingham Forest)."
+  },
+  {
+   "clock": "74'",
+   "text": "Calvin Bassey (Fulham) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "74'",
+   "text": "Second yellow card to Liam Delap (Nottingham Forest) for a bad foul."
+  },
+  {
+   "clock": "76'",
+   "text": "Substitution, Fulham. Emile Smith Rowe replaces Alex Iwobi."
+  },
+  {
+   "clock": "76'",
+   "text": "Substitution, Fulham. Gonzalo García replaces Tom Cairney."
+  },
+  {
+   "clock": "80'",
+   "text": "Corner, Fulham. Conceded by Luca Netz."
+  },
+  {
+   "clock": "81'",
+   "text": "Substitution, Fulham. Kevin replaces Antonee Robinson."
+  },
+  {
+   "clock": "81'",
+   "text": "Substitution, Fulham. Macaulay Zepa replaces Timothy Castagne."
+  },
+  {
+   "clock": "84'",
+   "text": "Corner, Fulham. Conceded by Jair Cunha."
+  },
+  {
+   "clock": "85'",
+   "text": "Attempt missed. Emile Smith Rowe (Fulham) right footed shot from outside the box is high and wide to the left following a corner."
+  },
+  {
+   "clock": "86'",
+   "text": "Neco Williams (Nottingham Forest) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "86'",
+   "text": "Foul by Kevin (Fulham)."
+  },
+  {
+   "clock": "88'",
+   "text": "Attempt missed. Luca Netz (Nottingham Forest) left footed shot from outside the box misses to the left. Assisted by Neco Williams following a set piece situation."
+  },
+  {
+   "clock": "88'",
+   "text": "Substitution, Nottingham Forest. Nicolás Domínguez replaces Morgan Gibbs-White."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Fourth official has announced 6 minutes of added time."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Corner, Fulham. Conceded by Ryan Yates."
+  },
+  {
+   "clock": "90'+7'",
+   "text": "Attempt saved. Rodrigo Muniz (Fulham) header from the centre of the box is saved in the top left corner by Matz Sels (Nottingham Forest). Assisted by Macaulay Zepa with a cross."
+  },
+  {
+   "clock": "90'+7'",
+   "text": "Second Half ends, Nottingham Forest 1, Fulham 0."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Nottingham Forest 1, Fulham 0."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }

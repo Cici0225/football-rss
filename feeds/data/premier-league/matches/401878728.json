@@ -3,60 +3,501 @@
  "leagueSlug": "premier-league",
  "eventId": "401878728",
  "kickoff": "2027-01-02T12:30Z",
- "state": "pre",
- "statusText": "1/2 - 7:30 AM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "American Express Stadium",
  "city": "Falmer · England",
- "attendance": null,
+ "attendance": 32019,
  "home": {
   "nameZh": "布莱顿",
   "nameEn": "Brighton",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-  "score": null,
-  "linescores": []
+  "score": 4,
+  "linescores": [
+   1,
+   3
+  ]
  },
  "away": {
   "nameZh": "曼联",
   "nameEn": "Man Utd",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-  "score": null,
-  "linescores": []
+  "score": 2,
+  "linescores": [
+   0,
+   2
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "9'",
+   "type": "进球",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "马克西姆·德库珀",
+    "切马·安德烈斯"
+   ],
+   "playersEn": [
+    "Maxim De Cuyper",
+    "Chema Andrés"
+   ]
+  },
+  {
+   "clock": "22'",
+   "type": "黄牌",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "费尔迪·卡迪奥格鲁"
+   ],
+   "playersEn": [
+    "Ferdi Kadioglu"
+   ]
+  },
+  {
+   "clock": "45'+1'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "47'",
+   "type": "乌龙球",
+   "teamZh": "曼联",
+   "playersZh": [
+    "帕斯卡·斯特莱克"
+   ],
+   "playersEn": [
+    "Pascal Struijk"
+   ]
+  },
+  {
+   "clock": "49'",
+   "type": "进球",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "杰克·欣谢尔伍德",
+    "费尔迪·卡迪奥格鲁"
+   ],
+   "playersEn": [
+    "Jack Hinshelwood",
+    "Ferdi Kadioglu"
+   ]
+  },
+  {
+   "clock": "51'",
+   "type": "Goal - Header",
+   "teamZh": "曼联",
+   "playersZh": [
+    "布莱恩·姆博莫",
+    "帕特里克·多古"
+   ],
+   "playersEn": [
+    "Bryan Mbeumo",
+    "Patrick Dorgu"
+   ]
+  },
+  {
+   "clock": "66'",
+   "type": "换人",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "马茨·维弗",
+    "切马·安德烈斯"
+   ],
+   "playersEn": [
+    "Mats Wieffer",
+    "Chema Andrés"
+   ]
+  },
+  {
+   "clock": "66'",
+   "type": "换人",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "乔治尼奥·鲁特",
+    "查拉兰博斯·科斯托拉斯"
+   ],
+   "playersEn": [
+    "Georginio Rutter",
+    "Charalambos Kostoulas"
+   ]
+  },
+  {
+   "clock": "69'",
+   "type": "进球",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "迭戈·戈麦斯",
+    "乔治尼奥·鲁特"
+   ],
+   "playersEn": [
+    "Diego Gómez",
+    "Georginio Rutter"
+   ]
+  },
+  {
+   "clock": "78'",
+   "type": "换人",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "哈万·哈贾姆",
+    "Olivier Boscagli"
+   ],
+   "playersEn": [
+    "Jaouen Hadjam",
+    "Olivier Boscagli"
+   ]
+  },
+  {
+   "clock": "78'",
+   "type": "换人",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "亚辛·阿亚里",
+    "杰克·欣谢尔伍德"
+   ],
+   "playersEn": [
+    "Yasin Ayari",
+    "Jack Hinshelwood"
+   ]
+  },
+  {
+   "clock": "78'",
+   "type": "换人",
+   "teamZh": "曼联",
+   "playersZh": [
+    "阿马德·迪亚洛",
+    "努赛尔·马兹拉维"
+   ],
+   "playersEn": [
+    "Amad Diallo",
+    "Noussair Mazraoui"
+   ]
+  },
+  {
+   "clock": "80'",
+   "type": "Start Delay",
+   "teamZh": "曼联",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "80'",
+   "type": "Start Delay",
+   "teamZh": "布莱顿",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "81'",
+   "type": "换人",
+   "teamZh": "曼联",
+   "playersZh": [
+    "约书亚·齐克泽",
+    "尤里·蒂勒曼斯"
+   ],
+   "playersEn": [
+    "Joshua Zirkzee",
+    "Youri Tielemans"
+   ]
+  },
+  {
+   "clock": "82'",
+   "type": "End Delay",
+   "teamZh": "曼联",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "82'",
+   "type": "End Delay",
+   "teamZh": "布莱顿",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "82'",
+   "type": "进球",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "帕斯卡·格罗斯",
+    "马克西姆·德库珀"
+   ],
+   "playersEn": [
+    "Pascal Gross",
+    "Maxim De Cuyper"
+   ]
+  },
+  {
+   "clock": "88'",
+   "type": "黄牌",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "迭戈·戈麦斯"
+   ],
+   "playersEn": [
+    "Diego Gómez"
+   ]
+  },
+  {
+   "clock": "89'",
+   "type": "换人",
+   "teamZh": "布莱顿",
+   "playersZh": [
+    "科斯蒂尼亚",
+    "迭戈·戈麦斯"
+   ],
+   "playersEn": [
+    "Costinha",
+    "Diego Gómez"
+   ]
+  },
+  {
+   "clock": "90'+3'",
+   "type": "换人",
+   "teamZh": "曼联",
+   "playersZh": [
+    "丹尼尔·阿默",
+    "Lisandro Martínez"
+   ],
+   "playersEn": [
+    "Daniel Armer",
+    "Lisandro Martínez"
+   ]
+  },
+  {
+   "clock": "90'+3'",
+   "type": "换人",
+   "teamZh": "曼联",
+   "playersZh": [
+    "谢伊·莱西",
+    "布莱恩·姆博莫"
+   ],
+   "playersEn": [
+    "Shea Lacey",
+    "Bryan Mbeumo"
+   ]
+  },
+  {
+   "clock": "90'+7'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "52.3%",
+   "away": "47.7%",
+   "homePct": 52
+  },
+  {
+   "label": "射门",
+   "home": "20",
+   "away": "10",
+   "homePct": 67
+  },
+  {
+   "label": "射正",
+   "home": "7",
+   "away": "4",
+   "homePct": 64
+  },
+  {
+   "label": "射正率",
+   "home": "40%",
+   "away": "40%",
+   "homePct": 50
+  },
+  {
+   "label": "被封堵射门",
+   "home": "5",
+   "away": "2",
+   "homePct": 71
+  },
+  {
+   "label": "角球",
+   "home": "7",
+   "away": "3",
+   "homePct": 70
+  },
+  {
+   "label": "越位",
+   "home": "0",
+   "away": "2",
+   "homePct": 0
+  },
+  {
+   "label": "犯规",
+   "home": "17",
+   "away": "7",
+   "homePct": 71
+  },
+  {
+   "label": "黄牌",
+   "home": "2",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "401",
+   "away": "358",
+   "homePct": 53
+  },
+  {
+   "label": "传球总数",
+   "home": "496",
+   "away": "466",
+   "homePct": 52
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "80%",
+   "homePct": 50
+  },
+  {
+   "label": "成功传中",
+   "home": "3",
+   "away": "1",
+   "homePct": 75
+  },
+  {
+   "label": "传中总数",
+   "home": "23",
+   "away": "8",
+   "homePct": 74
+  },
+  {
+   "label": "传中成功率",
+   "home": "10%",
+   "away": "10%",
+   "homePct": 50
+  },
+  {
+   "label": "成功长传",
+   "home": "28",
+   "away": "15",
+   "homePct": 65
+  },
+  {
+   "label": "长传总数",
+   "home": "69",
+   "away": "57",
+   "homePct": 55
+  },
+  {
+   "label": "长传成功率",
+   "home": "40%",
+   "away": "30%",
+   "homePct": 57
+  },
+  {
+   "label": "成功抢断",
+   "home": "9",
+   "away": "6",
+   "homePct": 60
+  },
+  {
+   "label": "抢断总数",
+   "home": "15",
+   "away": "14",
+   "homePct": 52
+  },
+  {
+   "label": "抢断成功率",
+   "home": "60%",
+   "away": "40%",
+   "homePct": 60
+  },
+  {
+   "label": "拦截",
+   "home": "12",
+   "away": "15",
+   "homePct": 44
+  },
+  {
+   "label": "成功解围",
+   "home": "21",
+   "away": "26",
+   "homePct": 45
+  },
+  {
+   "label": "解围总数",
+   "home": "21",
+   "away": "26",
+   "homePct": 45
+  }
+ ],
  "best": [
   {
    "teamZh": "布莱顿",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "帕斯卡·格罗斯",
-     "playerEn": "Pascal Gross",
-     "value": "Matches: 18, Goals: 6"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "马克西姆·德库珀",
-     "playerEn": "Maxim De Cuyper",
-     "value": "Matches: 18, Assists: 6"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "迭戈·戈麦斯",
-     "playerEn": "Diego Gómez",
-     "value": "52"
+     "playerZh": "杰克·欣谢尔伍德",
+     "playerEn": "Jack Hinshelwood",
+     "value": "5"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "卢卡·武斯科维奇",
-     "playerEn": "Luka Vuskovic",
-     "value": "1011"
+     "playerZh": "帕斯卡·格罗斯",
+     "playerEn": "Pascal Gross",
+     "value": "55"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "帕斯卡·斯特莱克",
+     "playerEn": "Pascal Struijk",
+     "value": "11"
     },
     {
      "label": "扑救最多",
      "playerZh": "巴特·维尔布鲁根",
      "playerEn": "Bart Verbruggen",
-     "value": "47"
+     "value": "3"
     }
    ]
   },
@@ -64,39 +505,966 @@
    "teamZh": "曼联",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "布鲁诺·费尔南德斯",
-     "playerEn": "Bruno Fernandes",
-     "value": "Matches: 17, Goals: 8"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "布鲁诺·费尔南德斯",
-     "playerEn": "Bruno Fernandes",
-     "value": "Matches: 17, Assists: 5"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "布鲁诺·费尔南德斯",
-     "playerEn": "Bruno Fernandes",
-     "value": "62"
+     "playerZh": "布莱恩·姆博莫",
+     "playerEn": "Bryan Mbeumo",
+     "value": "4"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "布鲁诺·费尔南德斯",
-     "playerEn": "Bruno Fernandes",
-     "value": "787"
+     "playerZh": "Lisandro Martínez",
+     "playerEn": "Lisandro Martínez",
+     "value": "50"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "科比·麦努",
+     "playerEn": "Kobbie Mainoo",
+     "value": "12"
     },
     {
      "label": "扑救最多",
      "playerZh": "塞内·拉门斯",
      "playerEn": "Senne Lammens",
-     "value": "55"
+     "value": "3"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "布莱顿",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "巴特·维尔布鲁根",
+     "nameEn": "Bart Verbruggen",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "帕斯卡·斯特莱克",
+     "nameEn": "Pascal Struijk",
+     "jersey": "4",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 1,
+     "appearances": 1
+    },
+    {
+     "nameZh": "卢卡·武斯科维奇",
+     "nameEn": "Luka Vuskovic",
+     "jersey": "44",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Olivier Boscagli",
+     "nameEn": "Olivier Boscagli",
+     "jersey": "21",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "哈万·哈贾姆",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "费尔迪·卡迪奥格鲁",
+     "nameEn": "Ferdi Kadioglu",
+     "jersey": "24",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰克·欣谢尔伍德",
+     "nameEn": "Jack Hinshelwood",
+     "jersey": "8",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "亚辛·阿亚里",
+     "goals": 1,
+     "assists": 0,
+     "shots": 5,
+     "shotsOnTarget": 4,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "切马·安德烈斯",
+     "nameEn": "Chema Andrés",
+     "jersey": "14",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "马茨·维弗",
+     "goals": 0,
+     "assists": 1,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "帕斯卡·格罗斯",
+     "nameEn": "Pascal Gross",
+     "jersey": "13",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "查拉兰博斯·科斯托拉斯",
+     "nameEn": "Charalambos Kostoulas",
+     "jersey": "19",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "乔治尼奥·鲁特",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马克西姆·德库珀",
+     "nameEn": "Maxim De Cuyper",
+     "jersey": "29",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 1,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "迭戈·戈麦斯",
+     "nameEn": "Diego Gómez",
+     "jersey": "25",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "科斯蒂尼亚",
+     "goals": 1,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 7,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "易卜拉欣·奥斯曼",
+     "nameEn": "Ibrahim Osman",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "亚辛·阿亚里",
+     "nameEn": "Yasin Ayari",
+     "jersey": "26",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "贾森·斯蒂尔",
+     "nameEn": "Jason Steele",
+     "jersey": "23",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "马茨·维弗",
+     "nameEn": "Mats Wieffer",
+     "jersey": "27",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "迈克尔·斯沃博达",
+     "nameEn": "Michael Svoboda",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "乔治尼奥·鲁特",
+     "nameEn": "Georginio Rutter",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "扬库巴明泰",
+     "nameEn": "Yankuba Minteh",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "哈万·哈贾姆",
+     "nameEn": "Jaouen Hadjam",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "科斯蒂尼亚",
+     "nameEn": "Costinha",
+     "jersey": "20",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "曼联",
+   "formation": "4-4-2",
+   "players": [
+    {
+     "nameZh": "塞内·拉门斯",
+     "nameEn": "Senne Lammens",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lisandro Martínez",
+     "nameEn": "Lisandro Martínez",
+     "jersey": "6",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "丹尼尔·阿默",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "哈里·马奎尔",
+     "nameEn": "Harry Maguire",
+     "jersey": "5",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "帕特里克·多古",
+     "nameEn": "Patrick Dorgu",
+     "jersey": "13",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 8,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "努赛尔·马兹拉维",
+     "nameEn": "Noussair Mazraoui",
+     "jersey": "3",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "阿马德·迪亚洛",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "科比·麦努",
+     "nameEn": "Kobbie Mainoo",
+     "jersey": "37",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "尤里·蒂勒曼斯",
+     "nameEn": "Youri Tielemans",
+     "jersey": "18",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "约书亚·齐克泽",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "布鲁诺·费尔南德斯",
+     "nameEn": "Bruno Fernandes",
+     "jersey": "8",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "迪奥戈·达洛特",
+     "nameEn": "Diogo Dalot",
+     "jersey": "2",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马库斯·拉什福德",
+     "nameEn": "Marcus Rashford",
+     "jersey": "9",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 2,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "布莱恩·姆博莫",
+     "nameEn": "Bryan Mbeumo",
+     "jersey": "19",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "谢伊·莱西",
+     "goals": 1,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "谢伊·莱西",
+     "nameEn": "Shea Lacey",
+     "jersey": "31",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Victor Osezele Musa Aigbomian",
+     "nameEn": "Victor Osezele Musa Aigbomian",
+     "jersey": "53",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "丹尼尔·阿默",
+     "nameEn": "Daniel Armer",
+     "jersey": "57",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Tom Heaton",
+     "nameEn": "Tom Heaton",
+     "jersey": "22",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "卡尔·达洛",
+     "nameEn": "Karl Darlow",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "阿马德·迪亚洛",
+     "nameEn": "Amad Diallo",
+     "jersey": "16",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "约书亚·齐克泽",
+     "nameEn": "Joshua Zirkzee",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "泰勒·弗莱彻",
+     "nameEn": "Tyler Fletcher",
+     "jersey": "39",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "哈里·阿马斯",
+     "nameEn": "Harry Amass",
+     "jersey": "41",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "布莱顿",
@@ -216,6 +1584,451 @@
    "awayScore": "3"
   }
  ],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "1'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Lisandro Martínez."
+  },
+  {
+   "clock": "2'",
+   "text": "Attempt missed. Maxim De Cuyper (Brighton and Hove Albion) left footed shot from outside the box is too high following a corner."
+  },
+  {
+   "clock": "3'",
+   "text": "Attempt blocked. Marcus Rashford (Manchester United) left footed shot from the centre of the box is blocked. Assisted by Bryan Mbeumo."
+  },
+  {
+   "clock": "6'",
+   "text": "Attempt missed. Diego Gómez (Brighton and Hove Albion) right footed shot from the right side of the box is close, but misses to the right. Assisted by Olivier Boscagli."
+  },
+  {
+   "clock": "7'",
+   "text": "Offside, Manchester United. Marcus Rashford is caught offside."
+  },
+  {
+   "clock": "9'",
+   "text": "Goal! Brighton and Hove Albion 1, Manchester United 0. Maxim De Cuyper (Brighton and Hove Albion) left footed shot from the centre of the box to the high centre of the goal. Assisted by Chema Andrés."
+  },
+  {
+   "clock": "11'",
+   "text": "Attempt saved. Marcus Rashford (Manchester United) right footed shot from outside the box is saved in the top right corner by Bart Verbruggen (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "11'",
+   "text": "Corner, Manchester United. Conceded by Bart Verbruggen."
+  },
+  {
+   "clock": "13'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Patrick Dorgu."
+  },
+  {
+   "clock": "14'",
+   "text": "Attempt blocked. Maxim De Cuyper (Brighton and Hove Albion) left footed shot from the left side of the box is blocked."
+  },
+  {
+   "clock": "16'",
+   "text": "Youri Tielemans (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "16'",
+   "text": "Foul by Jack Hinshelwood (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "17'",
+   "text": "Patrick Dorgu (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "17'",
+   "text": "Foul by Diego Gómez (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "18'",
+   "text": "Foul by Kobbie Mainoo (Manchester United)."
+  },
+  {
+   "clock": "18'",
+   "text": "Jack Hinshelwood (Brighton and Hove Albion) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "20'",
+   "text": "Kobbie Mainoo (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "20'",
+   "text": "Foul by Diego Gómez (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "21'",
+   "text": "Patrick Dorgu (Manchester United) wins a free kick on the left wing."
+  },
+  {
+   "clock": "21'",
+   "text": "Foul by Charalampos Kostoulas (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "22'",
+   "text": "Patrick Dorgu (Manchester United) wins a free kick on the left wing."
+  },
+  {
+   "clock": "22'",
+   "text": "Foul by Ferdi Kadıoğlu (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "22'",
+   "text": "Ferdi Kadıoğlu (Brighton and Hove Albion) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "27'",
+   "text": "Attempt missed. Jack Hinshelwood (Brighton and Hove Albion) header from outside the box misses to the left. Assisted by Ferdi Kadıoğlu with a cross."
+  },
+  {
+   "clock": "27'",
+   "text": "Attempt missed. Diogo Dalot (Manchester United) left footed shot from the left side of the box misses to the right. Assisted by Youri Tielemans."
+  },
+  {
+   "clock": "28'",
+   "text": "Patrick Dorgu (Manchester United) wins a free kick on the left wing."
+  },
+  {
+   "clock": "28'",
+   "text": "Foul by Diego Gómez (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "31'",
+   "text": "Attempt missed. Olivier Boscagli (Brighton and Hove Albion) right footed shot from the left side of the box misses to the right. Assisted by Maxim De Cuyper."
+  },
+  {
+   "clock": "33'",
+   "text": "Bryan Mbeumo (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "33'",
+   "text": "Foul by Ferdi Kadıoğlu (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "35'",
+   "text": "Attempt blocked. Charalampos Kostoulas (Brighton and Hove Albion) right footed shot from the right side of the box is blocked. Assisted by Pascal Groß."
+  },
+  {
+   "clock": "35'",
+   "text": "Attempt saved. Marcus Rashford (Manchester United) left footed shot from the left side of the box is saved in the bottom right corner by Bart Verbruggen (Brighton and Hove Albion). Assisted by Bryan Mbeumo with a headed pass."
+  },
+  {
+   "clock": "36'",
+   "text": "Foul by Lisandro Martínez (Manchester United)."
+  },
+  {
+   "clock": "36'",
+   "text": "Charalampos Kostoulas (Brighton and Hove Albion) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "37'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Noussair Mazraoui."
+  },
+  {
+   "clock": "38'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Diogo Dalot."
+  },
+  {
+   "clock": "39'",
+   "text": "Attempt missed. Charalampos Kostoulas (Brighton and Hove Albion) header from the centre of the box misses to the right. Assisted by Pascal Groß."
+  },
+  {
+   "clock": "40'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Noussair Mazraoui."
+  },
+  {
+   "clock": "41'",
+   "text": "Attempt blocked. Olivier Boscagli (Brighton and Hove Albion) right footed shot from the right side of the box is blocked."
+  },
+  {
+   "clock": "41'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Diogo Dalot."
+  },
+  {
+   "clock": "41'",
+   "text": "Attempt saved. Jack Hinshelwood (Brighton and Hove Albion) header from the left side of the six yard box is saved in the centre of the goal by Senne Lammens (Manchester United). Assisted by Maxim De Cuyper with a cross."
+  },
+  {
+   "clock": "43'",
+   "text": "Attempt saved. Bryan Mbeumo (Manchester United) left footed shot from the centre of the box is saved in the centre of the goal by Bart Verbruggen (Brighton and Hove Albion). Assisted by Youri Tielemans."
+  },
+  {
+   "clock": "45'",
+   "text": "Foul by Youri Tielemans (Manchester United)."
+  },
+  {
+   "clock": "45'",
+   "text": "Diego Gómez (Brighton and Hove Albion) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt blocked. Chema Andrés (Brighton and Hove Albion) left footed shot from the left side of the box is blocked."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt missed. Luka Vuskovic (Brighton and Hove Albion) left footed shot from outside the box misses to the right. Assisted by Maxim De Cuyper following a set piece situation."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt saved. Jack Hinshelwood (Brighton and Hove Albion) right footed shot from the centre of the box is saved in the centre of the goal by Senne Lammens (Manchester United). Assisted by Luka Vuskovic."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "First Half ends, Brighton and Hove Albion 1, Manchester United 0."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Brighton and Hove Albion 1, Manchester United 0."
+  },
+  {
+   "clock": "47'",
+   "text": "Own Goal by Pascal Struijk, Brighton and Hove Albion. Brighton and Hove Albion 1, Manchester United 1."
+  },
+  {
+   "clock": "49'",
+   "text": "Attempt missed. Bryan Mbeumo (Manchester United) right footed shot from the centre of the box misses to the left. Assisted by Diogo Dalot."
+  },
+  {
+   "clock": "49'",
+   "text": "Attempt missed. Ferdi Kadıoğlu (Brighton and Hove Albion) right footed shot from the right side of the box misses to the left. Assisted by Diego Gómez."
+  },
+  {
+   "clock": "49'",
+   "text": "Goal! Brighton and Hove Albion 2, Manchester United 1. Jack Hinshelwood (Brighton and Hove Albion) right footed shot from the centre of the box to the centre of the goal. Assisted by Ferdi Kadıoğlu."
+  },
+  {
+   "clock": "51'",
+   "text": "Patrick Dorgu (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "51'",
+   "text": "Foul by Diego Gómez (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "51'",
+   "text": "Goal! Brighton and Hove Albion 2, Manchester United 2. Bryan Mbeumo (Manchester United) header from very close range to the bottom left corner. Assisted by Patrick Dorgu."
+  },
+  {
+   "clock": "53'",
+   "text": "Offside, Manchester United. Marcus Rashford is caught offside."
+  },
+  {
+   "clock": "55'",
+   "text": "Foul by Kobbie Mainoo (Manchester United)."
+  },
+  {
+   "clock": "55'",
+   "text": "Pascal Groß (Brighton and Hove Albion) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "60'",
+   "text": "Noussair Mazraoui (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "60'",
+   "text": "Foul by Jack Hinshelwood (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "61'",
+   "text": "Patrick Dorgu (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "61'",
+   "text": "Foul by Diego Gómez (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "62'",
+   "text": "Harry Maguire (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "62'",
+   "text": "Foul by Charalampos Kostoulas (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "64'",
+   "text": "Attempt missed. Ferdi Kadıoğlu (Brighton and Hove Albion) right footed shot from the centre of the box is too high."
+  },
+  {
+   "clock": "65'",
+   "text": "Handball by Diogo Dalot (Manchester United)."
+  },
+  {
+   "clock": "66'",
+   "text": "Substitution, Brighton and Hove Albion. Mats Wieffer replaces Chema Andrés."
+  },
+  {
+   "clock": "66'",
+   "text": "Substitution, Brighton and Hove Albion. Georginio Rutter replaces Charalampos Kostoulas."
+  },
+  {
+   "clock": "67'",
+   "text": "Foul by Patrick Dorgu (Manchester United)."
+  },
+  {
+   "clock": "67'",
+   "text": "Ferdi Kadıoğlu (Brighton and Hove Albion) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "69'",
+   "text": "Goal! Brighton and Hove Albion 3, Manchester United 2. Diego Gómez (Brighton and Hove Albion) right footed shot from the right side of the box to the bottom left corner. Assisted by Georginio Rutter."
+  },
+  {
+   "clock": "72'",
+   "text": "Diogo Dalot (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "72'",
+   "text": "Foul by Mats Wieffer (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "73'",
+   "text": "Attempt saved. Jack Hinshelwood (Brighton and Hove Albion) header from the centre of the box is saved in the centre of the goal by Senne Lammens (Manchester United). Assisted by Olivier Boscagli with a through ball."
+  },
+  {
+   "clock": "78'",
+   "text": "Substitution, Brighton and Hove Albion. Jaouen Hadjam replaces Olivier Boscagli."
+  },
+  {
+   "clock": "78'",
+   "text": "Substitution, Brighton and Hove Albion. Yasin Ayari replaces Jack Hinshelwood."
+  },
+  {
+   "clock": "78'",
+   "text": "Substitution, Manchester United. Amad Diallo replaces Noussair Mazraoui."
+  },
+  {
+   "clock": "78'",
+   "text": "Lisandro Martínez (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "78'",
+   "text": "Foul by Yasin Ayari (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "80'",
+   "text": "Foul by Youri Tielemans (Manchester United)."
+  },
+  {
+   "clock": "80'",
+   "text": "Mats Wieffer (Brighton and Hove Albion) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "80'",
+   "text": "Delay in match because of an injury Youri Tielemans (Manchester United)."
+  },
+  {
+   "clock": "81'",
+   "text": "Substitution, Manchester United. Joshua Zirkzee replaces Youri Tielemans because of an injury."
+  },
+  {
+   "clock": "82'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "82'",
+   "text": "Goal! Brighton and Hove Albion 4, Manchester United 2. Pascal Groß (Brighton and Hove Albion) right footed shot from the centre of the box to the bottom left corner. Assisted by Maxim De Cuyper following a set piece situation."
+  },
+  {
+   "clock": "86'",
+   "text": "Amad Diallo (Manchester United) wins a free kick on the right wing."
+  },
+  {
+   "clock": "86'",
+   "text": "Foul by Luka Vuskovic (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "86'",
+   "text": "Attempt blocked. Diego Gómez (Brighton and Hove Albion) right footed shot from the right side of the box is blocked. Assisted by Maxim De Cuyper."
+  },
+  {
+   "clock": "87'",
+   "text": "Marcus Rashford (Manchester United) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "87'",
+   "text": "Foul by Pascal Struijk (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "87'",
+   "text": "Patrick Dorgu (Manchester United) wins a free kick on the left wing."
+  },
+  {
+   "clock": "87'",
+   "text": "Foul by Diego Gómez (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "88'",
+   "text": "Attempt blocked. Bryan Mbeumo (Manchester United) left footed shot from the left side of the box is blocked. Assisted by Patrick Dorgu."
+  },
+  {
+   "clock": "88'",
+   "text": "Patrick Dorgu (Manchester United) wins a free kick on the left wing."
+  },
+  {
+   "clock": "88'",
+   "text": "Foul by Diego Gómez (Brighton and Hove Albion)."
+  },
+  {
+   "clock": "88'",
+   "text": "Diego Gómez (Brighton and Hove Albion) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "89'",
+   "text": "Attempt missed. Amad Diallo (Manchester United) left footed shot from the centre of the box misses to the left. Assisted by Bruno Fernandes following a set piece situation."
+  },
+  {
+   "clock": "89'",
+   "text": "Attempt missed. Joshua Zirkzee (Manchester United) right footed shot from the centre of the box misses to the right. Assisted by Amad Diallo following a set piece situation."
+  },
+  {
+   "clock": "89'",
+   "text": "Substitution, Brighton and Hove Albion. Costinha replaces Diego Gómez."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 6 minutes of added time."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Corner, Manchester United. Conceded by Ferdi Kadıoğlu."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Corner, Manchester United. Conceded by Bart Verbruggen."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Substitution, Manchester United. Daniel Armer replaces Lisandro Martínez."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Substitution, Manchester United. Shea Lacey replaces Bryan Mbeumo."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Corner, Brighton and Hove Albion. Conceded by Patrick Dorgu."
+  },
+  {
+   "clock": "90'+7'",
+   "text": "Second Half ends, Brighton and Hove Albion 4, Manchester United 2."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Brighton and Hove Albion 4, Manchester United 2."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }

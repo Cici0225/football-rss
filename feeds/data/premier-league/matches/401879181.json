@@ -3,60 +3,421 @@
  "leagueSlug": "premier-league",
  "eventId": "401879181",
  "kickoff": "2027-01-02T15:00Z",
- "state": "pre",
- "statusText": "1/2 - 10:00 AM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Anfield",
  "city": "Liverpool · England",
- "attendance": null,
+ "attendance": 0,
  "home": {
   "nameZh": "利物浦",
   "nameEn": "Liverpool",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-  "score": null,
-  "linescores": []
+  "score": 2,
+  "linescores": [
+   0,
+   2
+  ]
  },
  "away": {
   "nameZh": "考文垂",
   "nameEn": "Coventry",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-  "score": null,
-  "linescores": []
+  "score": 1,
+  "linescores": [
+   1,
+   0
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "42'",
+   "type": "进球",
+   "teamZh": "考文垂",
+   "playersZh": [
+    "维克托·托普",
+    "杰·达席尔瓦"
+   ],
+   "playersEn": [
+    "Victor Torp",
+    "Jay Da Silva"
+   ]
+  },
+  {
+   "clock": "45'+2'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "换人",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "特雷·尼奥尼",
+    "杰里米·弗林蓬"
+   ],
+   "playersEn": [
+    "Trey Nyoni",
+    "Jeremie Frimpong"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "66'",
+   "type": "黄牌",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "亚历克西斯·麦克·阿利斯特"
+   ],
+   "playersEn": [
+    "Alexis Mac Allister"
+   ]
+  },
+  {
+   "clock": "67'",
+   "type": "换人",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "Víctor Muñoz",
+    "亚历山大·伊萨克"
+   ],
+   "playersEn": [
+    "Víctor Muñoz",
+    "Alexander Isak"
+   ]
+  },
+  {
+   "clock": "67'",
+   "type": "换人",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "费德里科·基耶萨",
+    "Milos Kerkez"
+   ],
+   "playersEn": [
+    "Federico Chiesa",
+    "Milos Kerkez"
+   ]
+  },
+  {
+   "clock": "68'",
+   "type": "换人",
+   "teamZh": "考文垂",
+   "playersZh": [
+    "坂本龙宏",
+    "古斯塔沃·哈默"
+   ],
+   "playersEn": [
+    "Tatsuhiro Sakamoto",
+    "Gustavo Hamer"
+   ]
+  },
+  {
+   "clock": "69'",
+   "type": "进球",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "特雷·尼奥尼",
+    "弗洛里安·维尔茨"
+   ],
+   "playersEn": [
+    "Trey Nyoni",
+    "Florian Wirtz"
+   ]
+  },
+  {
+   "clock": "73'",
+   "type": "黄牌",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "罗纳德·阿劳若"
+   ],
+   "playersEn": [
+    "Ronald Araujo"
+   ]
+  },
+  {
+   "clock": "80'",
+   "type": "换人",
+   "teamZh": "考文垂",
+   "playersZh": [
+    "埃利斯·西姆斯",
+    "杰克·鲁多尼"
+   ],
+   "playersEn": [
+    "Ellis Simms",
+    "Jack Rudoni"
+   ]
+  },
+  {
+   "clock": "84'",
+   "type": "换人",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "乔·戈麦斯",
+    "杰里米·雅凯"
+   ],
+   "playersEn": [
+    "Joe Gomez",
+    "Jérémy Jacquet"
+   ]
+  },
+  {
+   "clock": "87'",
+   "type": "黄牌",
+   "teamZh": "考文垂",
+   "playersZh": [
+    "坂本龙宏"
+   ],
+   "playersEn": [
+    "Tatsuhiro Sakamoto"
+   ]
+  },
+  {
+   "clock": "90'",
+   "type": "换人",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "刘易斯·库马斯",
+    "布拉德利·巴克拉"
+   ],
+   "playersEn": [
+    "Lewis Koumas",
+    "Bradley Barcola"
+   ]
+  },
+  {
+   "clock": "90'+1'",
+   "type": "Goal - Header",
+   "teamZh": "利物浦",
+   "playersZh": [
+    "亚历克西斯·麦克·阿利斯特",
+    "多米尼克·索博斯莱"
+   ],
+   "playersEn": [
+    "Alexis Mac Allister",
+    "Dominik Szoboszlai"
+   ]
+  },
+  {
+   "clock": "90'+5'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "77%",
+   "away": "23%",
+   "homePct": 77
+  },
+  {
+   "label": "射门",
+   "home": "30",
+   "away": "14",
+   "homePct": 68
+  },
+  {
+   "label": "射正",
+   "home": "10",
+   "away": "4",
+   "homePct": 71
+  },
+  {
+   "label": "射正率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "被封堵射门",
+   "home": "11",
+   "away": "6",
+   "homePct": 65
+  },
+  {
+   "label": "角球",
+   "home": "16",
+   "away": "5",
+   "homePct": 76
+  },
+  {
+   "label": "越位",
+   "home": "0",
+   "away": "3",
+   "homePct": 0
+  },
+  {
+   "label": "犯规",
+   "home": "11",
+   "away": "3",
+   "homePct": 79
+  },
+  {
+   "label": "黄牌",
+   "home": "2",
+   "away": "1",
+   "homePct": 67
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "3",
+   "away": "8",
+   "homePct": 27
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "598",
+   "away": "137",
+   "homePct": 81
+  },
+  {
+   "label": "传球总数",
+   "home": "673",
+   "away": "200",
+   "homePct": 77
+  },
+  {
+   "label": "传球成功率",
+   "home": "90%",
+   "away": "70%",
+   "homePct": 56
+  },
+  {
+   "label": "成功传中",
+   "home": "11",
+   "away": "4",
+   "homePct": 73
+  },
+  {
+   "label": "传中总数",
+   "home": "45",
+   "away": "12",
+   "homePct": 79
+  },
+  {
+   "label": "传中成功率",
+   "home": "20%",
+   "away": "30%",
+   "homePct": 40
+  },
+  {
+   "label": "成功长传",
+   "home": "13",
+   "away": "18",
+   "homePct": 42
+  },
+  {
+   "label": "长传总数",
+   "home": "25",
+   "away": "53",
+   "homePct": 32
+  },
+  {
+   "label": "长传成功率",
+   "home": "50%",
+   "away": "30%",
+   "homePct": 62
+  },
+  {
+   "label": "成功抢断",
+   "home": "11",
+   "away": "9",
+   "homePct": 55
+  },
+  {
+   "label": "抢断总数",
+   "home": "17",
+   "away": "15",
+   "homePct": 53
+  },
+  {
+   "label": "抢断成功率",
+   "home": "60%",
+   "away": "60%",
+   "homePct": 50
+  },
+  {
+   "label": "拦截",
+   "home": "6",
+   "away": "17",
+   "homePct": 26
+  },
+  {
+   "label": "成功解围",
+   "home": "24",
+   "away": "61",
+   "homePct": 28
+  },
+  {
+   "label": "解围总数",
+   "home": "24",
+   "away": "61",
+   "homePct": 28
+  }
+ ],
  "best": [
   {
    "teamZh": "利物浦",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "亚历山大·伊萨克",
-     "playerEn": "Alexander Isak",
-     "value": "Matches: 17, Goals: 7"
-    },
-    {
-     "label": "Assists",
+     "label": "射门最多",
      "playerZh": "弗洛里安·维尔茨",
      "playerEn": "Florian Wirtz",
-     "value": "Matches: 18, Assists: 8"
-    },
-    {
-     "label": "射门最多",
-     "playerZh": "亚历山大·伊萨克",
-     "playerEn": "Alexander Isak",
-     "value": "53"
+     "value": "6"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "杰里米·雅凯",
-     "playerEn": "Jérémy Jacquet",
-     "value": "910"
+     "playerZh": "多米尼克·索博斯莱",
+     "playerEn": "Dominik Szoboszlai",
+     "value": "99"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "罗纳德·阿劳若",
+     "playerEn": "Ronald Araujo",
+     "value": "19"
     },
     {
      "label": "扑救最多",
      "playerZh": "艾莉森·贝克尔",
      "playerEn": "Alisson Becker",
-     "value": "55"
+     "value": "3"
     }
    ]
   },
@@ -64,39 +425,966 @@
    "teamZh": "考文垂",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "杰克·鲁多尼",
-     "playerEn": "Jack Rudoni",
-     "value": "Matches: 17, Goals: 5"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "布兰登·托马斯·阿桑特",
-     "playerEn": "Brandon Thomas-Asante",
-     "value": "Matches: 18, Assists: 3"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "布兰登·托马斯·阿桑特",
-     "playerEn": "Brandon Thomas-Asante",
-     "value": "31"
+     "playerZh": "维克托·托普",
+     "playerEn": "Victor Torp",
+     "value": "4"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "马特·格莱姆斯",
-     "playerEn": "Matt Grimes",
-     "value": "509"
+     "playerZh": "维克托·托普",
+     "playerEn": "Victor Torp",
+     "value": "20"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "鲍比·托马斯",
+     "playerEn": "Bobby Thomas",
+     "value": "22"
     },
     {
      "label": "扑救最多",
      "playerZh": "卡尔·拉什沃斯",
      "playerEn": "Carl Rushworth",
-     "value": "52"
+     "value": "8"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "利物浦",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "艾莉森·贝克尔",
+     "nameEn": "Alisson Becker",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰里米·雅凯",
+     "nameEn": "Jérémy Jacquet",
+     "jersey": "5",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "乔·戈麦斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "罗纳德·阿劳若",
+     "nameEn": "Ronald Araujo",
+     "jersey": "33",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Milos Kerkez",
+     "nameEn": "Milos Kerkez",
+     "jersey": "6",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "费德里科·基耶萨",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰里米·弗林蓬",
+     "nameEn": "Jeremie Frimpong",
+     "jersey": "30",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "特雷·尼奥尼",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "弗洛里安·维尔茨",
+     "nameEn": "Florian Wirtz",
+     "jersey": "7",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 6,
+     "shotsOnTarget": 4,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "亚历克西斯·麦克·阿利斯特",
+     "nameEn": "Alexis Mac Allister",
+     "jersey": "10",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "多米尼克·索博斯莱",
+     "nameEn": "Dominik Szoboszlai",
+     "jersey": "8",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 4,
+     "shotsOnTarget": 2,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "亚历山大·伊萨克",
+     "nameEn": "Alexander Isak",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Víctor Muñoz",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "布拉德利·巴克拉",
+     "nameEn": "Bradley Barcola",
+     "jersey": "29",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "刘易斯·库马斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "里奥·恩古莫哈",
+     "nameEn": "Rio Ngumoha",
+     "jersey": "73",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "乔·戈麦斯",
+     "nameEn": "Joe Gomez",
+     "jersey": "2",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Víctor Muñoz",
+     "nameEn": "Víctor Muñoz",
+     "jersey": "23",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "特雷·尼奥尼",
+     "nameEn": "Trey Nyoni",
+     "jersey": "42",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "詹姆斯·麦康奈尔",
+     "nameEn": "James McConnell",
+     "jersey": "53",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "乔治·马马尔达什维利",
+     "nameEn": "Giorgi Mamardashvili",
+     "jersey": "25",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "科斯塔斯·齐米卡斯",
+     "nameEn": "Kostas Tsimikas",
+     "jersey": "21",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "费德里科·基耶萨",
+     "nameEn": "Federico Chiesa",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "乔瓦尼·莱奥尼",
+     "nameEn": "Giovanni Leoni",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "刘易斯·库马斯",
+     "nameEn": "Lewis Koumas",
+     "jersey": "67",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "考文垂",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "nameZh": "卡尔·拉什沃斯",
+     "nameEn": "Carl Rushworth",
+     "jersey": "19",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 8,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "鲍比·托马斯",
+     "nameEn": "Bobby Thomas",
+     "jersey": "4",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "史蒂芬·姆富尼",
+     "nameEn": "Stephen Mfuni",
+     "jersey": "12",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "奥雷勒·阿门达",
+     "nameEn": "Aurèle Amenda",
+     "jersey": "24",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "维克托·托普",
+     "nameEn": "Victor Torp",
+     "jersey": "29",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "卡莱布·伊伦基",
+     "nameEn": "Caleb Yirenkyi",
+     "jersey": "8",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰·达席尔瓦",
+     "nameEn": "Jay Da Silva",
+     "jersey": "3",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "米兰·范·埃韦克",
+     "nameEn": "Milan van Ewijk",
+     "jersey": "27",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "布兰登·托马斯·阿桑特",
+     "nameEn": "Brandon Thomas-Asante",
+     "jersey": "23",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 3,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "古斯塔沃·哈默",
+     "nameEn": "Gustavo Hamer",
+     "jersey": "38",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "坂本龙宏",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰克·鲁多尼",
+     "nameEn": "Jack Rudoni",
+     "jersey": "5",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "埃利斯·西姆斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Haji Wright",
+     "nameEn": "Haji Wright",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "西迪基·谢里夫",
+     "nameEn": "Sidiki Cherif",
+     "jersey": "49",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "乔尔·拉蒂博迪埃",
+     "nameEn": "Joel Latibeaudiere",
+     "jersey": "22",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "马特·格莱姆斯",
+     "nameEn": "Matt Grimes",
+     "jersey": "6",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "伊森·平诺克",
+     "nameEn": "Ethan Pinnock",
+     "jersey": "2",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "扬·格博霍",
+     "nameEn": "Yann Gboho",
+     "jersey": "34",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "丹尼尔·本特利",
+     "nameEn": "Daniel Bentley",
+     "jersey": "25",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "坂本龙宏",
+     "nameEn": "Tatsuhiro Sakamoto",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "埃利斯·西姆斯",
+     "nameEn": "Ellis Simms",
+     "jersey": "9",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "利物浦",
@@ -180,6 +1468,459 @@
   }
  ],
  "headToHead": [],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "2'",
+   "text": "Attempt saved. Dominik Szoboszlai (Liverpool) right footed shot from outside the box is saved in the top left corner by Carl Rushworth (Coventry City). Assisted by Jeremie Frimpong."
+  },
+  {
+   "clock": "4'",
+   "text": "Jack Rudoni (Coventry City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "4'",
+   "text": "Foul by Milos Kerkez (Liverpool)."
+  },
+  {
+   "clock": "7'",
+   "text": "Attempt blocked. Florian Wirtz (Liverpool) right footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "10'",
+   "text": "Offside, Coventry City. Brandon Thomas-Asante is caught offside."
+  },
+  {
+   "clock": "12'",
+   "text": "Caleb Yirenkyi (Coventry City) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "12'",
+   "text": "Foul by Ronald Araujo (Liverpool)."
+  },
+  {
+   "clock": "13'",
+   "text": "Attempt saved. Stephen Mfuni (Coventry City) header from the centre of the box is saved in the top centre of the goal by Alisson Becker (Liverpool). Assisted by Gustavo Hamer."
+  },
+  {
+   "clock": "15'",
+   "text": "Attempt saved. Alexander Isak (Liverpool) header from the centre of the box is saved in the bottom left corner by Carl Rushworth (Coventry City). Assisted by Milos Kerkez with a cross."
+  },
+  {
+   "clock": "15'",
+   "text": "Corner, Liverpool. Conceded by Carl Rushworth."
+  },
+  {
+   "clock": "19'",
+   "text": "Attempt missed. Dominik Szoboszlai (Liverpool) right footed shot from outside the box is high and wide to the right. Assisted by Florian Wirtz."
+  },
+  {
+   "clock": "22'",
+   "text": "Attempt missed. Jack Rudoni (Coventry City) right footed shot from the right side of the box is close, but misses to the right. Assisted by Victor Torp."
+  },
+  {
+   "clock": "22'",
+   "text": "Corner, Coventry City. Conceded by Alisson Becker."
+  },
+  {
+   "clock": "23'",
+   "text": "Attempt blocked. Bobby Thomas (Coventry City) header from the centre of the box is blocked. Assisted by Gustavo Hamer with a cross."
+  },
+  {
+   "clock": "23'",
+   "text": "Corner, Coventry City. Conceded by Dominik Szoboszlai."
+  },
+  {
+   "clock": "25'",
+   "text": "Corner, Liverpool. Conceded by Victor Torp."
+  },
+  {
+   "clock": "26'",
+   "text": "Attempt blocked. Bradley Barcola (Liverpool) left footed shot from outside the box is blocked. Assisted by Dominik Szoboszlai."
+  },
+  {
+   "clock": "26'",
+   "text": "Corner, Liverpool. Conceded by Milan van Ewijk."
+  },
+  {
+   "clock": "27'",
+   "text": "Corner, Liverpool. Conceded by Bobby Thomas."
+  },
+  {
+   "clock": "28'",
+   "text": "Attempt saved. Florian Wirtz (Liverpool) right footed shot from the centre of the box is saved in the bottom right corner by Carl Rushworth (Coventry City). Assisted by Dominik Szoboszlai."
+  },
+  {
+   "clock": "28'",
+   "text": "Handball by Caleb Yirenkyi (Coventry City)."
+  },
+  {
+   "clock": "30'",
+   "text": "Attempt saved. Florian Wirtz (Liverpool) right footed shot from outside the box is saved in the centre of the goal by Carl Rushworth (Coventry City)."
+  },
+  {
+   "clock": "30'",
+   "text": "Jack Rudoni (Coventry City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "30'",
+   "text": "Foul by Milos Kerkez (Liverpool)."
+  },
+  {
+   "clock": "31'",
+   "text": "Attempt saved. Victor Torp (Coventry City) right footed shot from the left side of the box is saved in the bottom right corner by Alisson Becker (Liverpool)."
+  },
+  {
+   "clock": "32'",
+   "text": "Caleb Yirenkyi (Coventry City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "32'",
+   "text": "Foul by Dominik Szoboszlai (Liverpool)."
+  },
+  {
+   "clock": "32'",
+   "text": "Offside, Coventry City. Brandon Thomas-Asante is caught offside."
+  },
+  {
+   "clock": "36'",
+   "text": "Attempt missed. Alexis Mac Allister (Liverpool) right footed shot from outside the box is too high. Assisted by Bradley Barcola."
+  },
+  {
+   "clock": "39'",
+   "text": "Offside, Coventry City. Brandon Thomas-Asante is caught offside."
+  },
+  {
+   "clock": "40'",
+   "text": "Foul by Brandon Thomas-Asante (Coventry City)."
+  },
+  {
+   "clock": "40'",
+   "text": "Jérémy Jacquet (Liverpool) wins a free kick on the left wing."
+  },
+  {
+   "clock": "40'",
+   "text": "Attempt blocked. Alexander Isak (Liverpool) left footed shot from the centre of the box is blocked. Assisted by Rio Ngumoha."
+  },
+  {
+   "clock": "42'",
+   "text": "Goal! Liverpool 0, Coventry City 1. Victor Torp (Coventry City) right footed shot from a difficult angle on the left to the bottom left corner. Assisted by Jay Dasilva."
+  },
+  {
+   "clock": "45'",
+   "text": "Jack Rudoni (Coventry City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'",
+   "text": "Foul by Dominik Szoboszlai (Liverpool)."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt saved. Florian Wirtz (Liverpool) right footed shot from the centre of the box is saved in the bottom right corner by Carl Rushworth (Coventry City). Assisted by Bradley Barcola."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "First Half ends, Liverpool 0, Coventry City 1."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Liverpool 0, Coventry City 1."
+  },
+  {
+   "clock": "45'",
+   "text": "Substitution, Liverpool. Trey Nyoni replaces Jeremie Frimpong."
+  },
+  {
+   "clock": "48'",
+   "text": "Attempt blocked. Alexis Mac Allister (Liverpool) right footed shot from outside the box is blocked. Assisted by Alexander Isak."
+  },
+  {
+   "clock": "48'",
+   "text": "Corner, Liverpool. Conceded by Stephen Mfuni."
+  },
+  {
+   "clock": "49'",
+   "text": "Attempt missed. Ronald Araujo (Liverpool) header from the centre of the box misses to the left. Assisted by Dominik Szoboszlai with a cross following a corner."
+  },
+  {
+   "clock": "50'",
+   "text": "Corner, Liverpool. Conceded by Jay Dasilva."
+  },
+  {
+   "clock": "51'",
+   "text": "Foul by Stephen Mfuni (Coventry City)."
+  },
+  {
+   "clock": "51'",
+   "text": "Jérémy Jacquet (Liverpool) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "51'",
+   "text": "Brandon Thomas-Asante (Coventry City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "51'",
+   "text": "Foul by Jérémy Jacquet (Liverpool)."
+  },
+  {
+   "clock": "52'",
+   "text": "Bobby Thomas (Coventry City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "52'",
+   "text": "Foul by Rio Ngumoha (Liverpool)."
+  },
+  {
+   "clock": "53'",
+   "text": "Corner, Liverpool. Conceded by Bobby Thomas."
+  },
+  {
+   "clock": "53'",
+   "text": "Attempt blocked. Bradley Barcola (Liverpool) left footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "54'",
+   "text": "Corner, Coventry City. Conceded by Trey Nyoni."
+  },
+  {
+   "clock": "54'",
+   "text": "Attempt missed. Bobby Thomas (Coventry City) header from the centre of the box is close, but misses to the right. Assisted by Gustavo Hamer with a cross following a corner."
+  },
+  {
+   "clock": "55'",
+   "text": "Attempt blocked. Brandon Thomas-Asante (Coventry City) header from the right side of the six yard box is blocked. Assisted by Gustavo Hamer with a cross."
+  },
+  {
+   "clock": "55'",
+   "text": "Corner, Coventry City. Conceded by Jérémy Jacquet."
+  },
+  {
+   "clock": "55'",
+   "text": "Attempt blocked. Aurèle Amenda (Coventry City) header from the centre of the box is blocked. Assisted by Gustavo Hamer with a cross."
+  },
+  {
+   "clock": "55'",
+   "text": "Attempt blocked. Victor Torp (Coventry City) left footed shot from the left side of the box is blocked."
+  },
+  {
+   "clock": "55'",
+   "text": "Corner, Coventry City. Conceded by Trey Nyoni."
+  },
+  {
+   "clock": "56'",
+   "text": "Attempt missed. Jack Rudoni (Coventry City) left footed shot from outside the box misses to the left following a corner."
+  },
+  {
+   "clock": "59'",
+   "text": "Attempt blocked. Rio Ngumoha (Liverpool) left footed shot from the left side of the box is blocked. Assisted by Trey Nyoni."
+  },
+  {
+   "clock": "59'",
+   "text": "Corner, Liverpool. Conceded by Milan van Ewijk."
+  },
+  {
+   "clock": "59'",
+   "text": "Attempt missed. Bradley Barcola (Liverpool) right footed shot from outside the box is close, but misses to the left following a corner."
+  },
+  {
+   "clock": "60'",
+   "text": "Corner, Liverpool. Conceded by Milan van Ewijk."
+  },
+  {
+   "clock": "62'",
+   "text": "Attempt blocked. Rio Ngumoha (Liverpool) right footed shot from the left side of the box is blocked. Assisted by Florian Wirtz."
+  },
+  {
+   "clock": "64'",
+   "text": "Brandon Thomas-Asante (Coventry City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "64'",
+   "text": "Foul by Jérémy Jacquet (Liverpool)."
+  },
+  {
+   "clock": "66'",
+   "text": "Victor Torp (Coventry City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "66'",
+   "text": "Foul by Alexis Mac Allister (Liverpool)."
+  },
+  {
+   "clock": "66'",
+   "text": "Alexis Mac Allister (Liverpool) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "67'",
+   "text": "Substitution, Liverpool. Víctor Muñoz replaces Alexander Isak."
+  },
+  {
+   "clock": "67'",
+   "text": "Substitution, Liverpool. Federico Chiesa replaces Milos Kerkez."
+  },
+  {
+   "clock": "68'",
+   "text": "Substitution, Coventry City. Tatsuhiro Sakamoto replaces Gustavo Hamer."
+  },
+  {
+   "clock": "68'",
+   "text": "Attempt missed. Tatsuhiro Sakamoto (Coventry City) left footed shot from outside the box is too high."
+  },
+  {
+   "clock": "69'",
+   "text": "Goal! Liverpool 1, Coventry City 1. Trey Nyoni (Liverpool) right footed shot from the centre of the box to the bottom left corner. Assisted by Florian Wirtz."
+  },
+  {
+   "clock": "70'",
+   "text": "Tatsuhiro Sakamoto (Coventry City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "70'",
+   "text": "Foul by Ronald Araujo (Liverpool)."
+  },
+  {
+   "clock": "73'",
+   "text": "Attempt blocked. Florian Wirtz (Liverpool) right footed shot from outside the box is blocked. Assisted by Federico Chiesa."
+  },
+  {
+   "clock": "73'",
+   "text": "Ronald Araujo (Liverpool) is shown the yellow card."
+  },
+  {
+   "clock": "74'",
+   "text": "Attempt blocked. Dominik Szoboszlai (Liverpool) right footed shot from outside the box is blocked. Assisted by Florian Wirtz."
+  },
+  {
+   "clock": "76'",
+   "text": "Attempt saved. Rio Ngumoha (Liverpool) left footed shot from a difficult angle on the left is saved in the bottom left corner by Carl Rushworth (Coventry City). Assisted by Federico Chiesa."
+  },
+  {
+   "clock": "77'",
+   "text": "Attempt missed. Rio Ngumoha (Liverpool) right footed shot from outside the box is just a bit too high. Assisted by Trey Nyoni."
+  },
+  {
+   "clock": "78'",
+   "text": "Attempt blocked. Federico Chiesa (Liverpool) right footed shot from the centre of the box is blocked. Assisted by Florian Wirtz."
+  },
+  {
+   "clock": "78'",
+   "text": "Corner, Liverpool. Conceded by Bobby Thomas."
+  },
+  {
+   "clock": "79'",
+   "text": "Attempt missed. Alexis Mac Allister (Liverpool) header from the centre of the box misses to the left. Assisted by Dominik Szoboszlai with a cross following a corner."
+  },
+  {
+   "clock": "79'",
+   "text": "Attempt saved. Dominik Szoboszlai (Liverpool) left footed shot from the right side of the box is saved in the bottom right corner by Carl Rushworth (Coventry City). Assisted by Trey Nyoni."
+  },
+  {
+   "clock": "80'",
+   "text": "Substitution, Coventry City. Ellis Simms replaces Jack Rudoni."
+  },
+  {
+   "clock": "82'",
+   "text": "Attempt saved. Ellis Simms (Coventry City) left footed shot from the left side of the box is saved in the centre of the goal by Alisson Becker (Liverpool). Assisted by Victor Torp."
+  },
+  {
+   "clock": "84'",
+   "text": "Corner, Liverpool. Conceded by Aurèle Amenda."
+  },
+  {
+   "clock": "84'",
+   "text": "Substitution, Liverpool. Joe Gomez replaces Jérémy Jacquet because of an injury."
+  },
+  {
+   "clock": "84'",
+   "text": "Corner, Liverpool. Conceded by Victor Torp."
+  },
+  {
+   "clock": "85'",
+   "text": "Joe Gomez (Liverpool) hits the bar with a header from the centre of the box. Assisted by Dominik Szoboszlai with a cross following a corner."
+  },
+  {
+   "clock": "85'",
+   "text": "Attempt missed. Bradley Barcola (Liverpool) header from very close range is just a bit too high following a corner."
+  },
+  {
+   "clock": "86'",
+   "text": "Attempt missed. Federico Chiesa (Liverpool) right footed shot from the left side of the six yard box misses to the right. Assisted by Bradley Barcola."
+  },
+  {
+   "clock": "87'",
+   "text": "Tatsuhiro Sakamoto (Coventry City) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "89'",
+   "text": "Corner, Liverpool. Conceded by Stephen Mfuni."
+  },
+  {
+   "clock": "89'",
+   "text": "Attempt saved. Florian Wirtz (Liverpool) left footed shot from outside the box is saved in the centre of the goal by Carl Rushworth (Coventry City). Assisted by Rio Ngumoha."
+  },
+  {
+   "clock": "89'",
+   "text": "Corner, Liverpool. Conceded by Tatsuhiro Sakamoto."
+  },
+  {
+   "clock": "90'",
+   "text": "Corner, Liverpool. Conceded by Bobby Thomas."
+  },
+  {
+   "clock": "90'",
+   "text": "Attempt blocked. Ronald Araujo (Liverpool) header from the centre of the box is blocked. Assisted by Dominik Szoboszlai with a cross."
+  },
+  {
+   "clock": "90'",
+   "text": "Corner, Liverpool. Conceded by Bobby Thomas."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 4 minutes of added time."
+  },
+  {
+   "clock": "90'",
+   "text": "Substitution, Liverpool. Lewis Koumas replaces Bradley Barcola."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Goal! Liverpool 2, Coventry City 1. Alexis Mac Allister (Liverpool) header from the centre of the box to the bottom left corner. Assisted by Dominik Szoboszlai with a cross following a corner."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Bobby Thomas (Coventry City) wins a free kick on the left wing."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Foul by Ronald Araujo (Liverpool)."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Attempt blocked. Victor Torp (Coventry City) right footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Attempt blocked. Milan van Ewijk (Coventry City) right footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Second Half ends, Liverpool 2, Coventry City 1."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Liverpool 2, Coventry City 1."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }

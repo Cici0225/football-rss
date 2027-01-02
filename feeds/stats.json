@@ -1,39 +1,39 @@
 {
-  "generated_at": "2027-01-02T16:37:41.178835+08:00",
+  "generated_at": "2027-01-03T01:12:22.211880+08:00",
   "sources": {
-    "虎扑足球": "失败: HTTP Error 403: Forbidden",
-    "虎扑国际足球": "失败: HTTP Error 403: Forbidden",
+    "虎扑足球": 33,
+    "虎扑国际足球": 49,
     "懂球帝头条": 13,
-    "懂球帝国际": 12,
-    "懂球帝英超": 11,
+    "懂球帝国际": 13,
+    "懂球帝英超": 13,
     "懂球帝西甲": 13,
-    "懂球帝意甲": 14,
-    "懂球帝德甲": 9,
-    "BBC Sport": 66,
+    "懂球帝意甲": 13,
+    "懂球帝德甲": 15,
+    "BBC Sport": 64,
     "Sky Sports": 20,
     "Sky Sports 英超": 20,
     "The Guardian": 59,
     "ESPN": "失败: no element found: line 1, column 0"
   },
-  "raw": 237,
-  "blocked_chinese_football": 2,
-  "after_dedup": 202,
+  "raw": 325,
+  "blocked_chinese_football": 9,
+  "after_dedup": 269,
   "bodies": {
     "full_chinese": 159,
-    "summary_fallback": 42
+    "summary_fallback": 68
   },
   "feeds": {
     "全部": 200,
     "英超": 100,
-    "西甲": 24,
-    "意甲": 21,
-    "德甲": 14,
-    "法甲": 5,
-    "欧战": 5,
+    "西甲": 33,
+    "意甲": 22,
+    "德甲": 21,
+    "法甲": 4,
+    "欧战": 8,
     "欧洲杯": 0,
-    "世界杯": 17,
-    "转会": 30,
-    "比赛": 27
+    "世界杯": 15,
+    "转会": 29,
+    "比赛": 85
   },
   "data": {
     "英超": {
@@ -41,7 +41,7 @@
       "standingsGroups": 1,
       "players": 60,
       "highlightVideos": 6,
-      "roundMatches": 11,
+      "roundMatches": 14,
       "matchDetails": 10
     },
     "西甲": {
@@ -49,7 +49,7 @@
       "standingsGroups": 1,
       "players": 60,
       "highlightVideos": 8,
-      "roundMatches": 10,
+      "roundMatches": 2,
       "matchDetails": 10
     },
     "意甲": {
@@ -57,7 +57,7 @@
       "standingsGroups": 1,
       "players": 60,
       "highlightVideos": 5,
-      "roundMatches": 10,
+      "roundMatches": 4,
       "matchDetails": 10
     },
     "德甲": {
@@ -73,7 +73,7 @@
       "standingsGroups": 1,
       "players": 60,
       "highlightVideos": 1,
-      "roundMatches": 3,
+      "roundMatches": 1,
       "matchDetails": 9
     },
     "欧冠": {
@@ -111,10 +111,10 @@
   },
   "translation": {
     "mode": "Google + MyMemory",
-    "new": 36,
-    "cache_hits": 926,
+    "new": 77,
+    "cache_hits": 1022,
     "kept_original": 1,
     "quota_exhausted": true,
-    "calls": 38
+    "calls": 79
   }
 }

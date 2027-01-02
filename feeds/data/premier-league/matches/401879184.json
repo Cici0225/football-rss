@@ -3,60 +3,622 @@
  "leagueSlug": "premier-league",
  "eventId": "401879184",
  "kickoff": "2027-01-02T15:00Z",
- "state": "pre",
- "statusText": "1/2 - 10:00 AM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Gtech Community Stadium",
  "city": "Brentford · England",
- "attendance": null,
+ "attendance": 17209,
  "home": {
   "nameZh": "布伦特福德",
   "nameEn": "Brentford",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-  "score": null,
-  "linescores": []
+  "score": 4,
+  "linescores": [
+   1,
+   3
+  ]
  },
  "away": {
   "nameZh": "水晶宫",
   "nameEn": "C Palace",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-  "score": null,
-  "linescores": []
+  "score": 4,
+  "linescores": [
+   2,
+   2
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "7'",
+   "type": "进球",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "达里奥·奥索里奥",
+    "亚当·沃顿"
+   ],
+   "playersEn": [
+    "Darío Osorio",
+    "Adam Wharton"
+   ]
+  },
+  {
+   "clock": "14'",
+   "type": "Start Delay",
+   "teamZh": "布伦特福德",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "14'",
+   "type": "Start Delay",
+   "teamZh": "水晶宫",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "15'",
+   "type": "End Delay",
+   "teamZh": "布伦特福德",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "15'",
+   "type": "End Delay",
+   "teamZh": "水晶宫",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "31'",
+   "type": "进球",
+   "teamZh": "布伦特福德",
+   "playersZh": [
+    "伊戈尔·蒂亚戈",
+    "丹戈·瓦塔拉"
+   ],
+   "playersEn": [
+    "Igor Thiago",
+    "Dango Ouattara"
+   ]
+  },
+  {
+   "clock": "33'",
+   "type": "黄牌",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "阿克塞尔·迪萨西"
+   ],
+   "playersEn": [
+    "Axel Disasi"
+   ]
+  },
+  {
+   "clock": "35'",
+   "type": "黄牌",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "奥斯卡·明格萨"
+   ],
+   "playersEn": [
+    "Óscar Mingueza"
+   ]
+  },
+  {
+   "clock": "38'",
+   "type": "进球",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "耶里米·皮诺",
+    "达里奥·奥索里奥"
+   ],
+   "playersEn": [
+    "Yéremy Pino",
+    "Darío Osorio"
+   ]
+  },
+  {
+   "clock": "41'",
+   "type": "黄牌",
+   "teamZh": "布伦特福德",
+   "playersZh": [
+    "叶霍尔·亚莫留克"
+   ],
+   "playersEn": [
+    "Yehor Yarmoliuk"
+   ]
+  },
+  {
+   "clock": "45'+3'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "阿南·卡莱利",
+    "奥斯卡·明格萨"
+   ],
+   "playersEn": [
+    "Anan Khalaili",
+    "Óscar Mingueza"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "56'",
+   "type": "换人",
+   "teamZh": "布伦特福德",
+   "playersZh": [
+    "马马杜·桑加雷",
+    "迈克尔·卡约德"
+   ],
+   "playersEn": [
+    "Mamadou Sangare",
+    "Michael Kayode"
+   ]
+  },
+  {
+   "clock": "56'",
+   "type": "换人",
+   "teamZh": "布伦特福德",
+   "playersZh": [
+    "凯文·谢德",
+    "丹戈·瓦塔拉"
+   ],
+   "playersEn": [
+    "Kevin Schade",
+    "Dango Ouattara"
+   ]
+  },
+  {
+   "clock": "58'",
+   "type": "进球",
+   "teamZh": "布伦特福德",
+   "playersZh": [
+    "维塔利·贾内特",
+    "伊戈尔·蒂亚戈"
+   ],
+   "playersEn": [
+    "Vitaly Janelt",
+    "Igor Thiago"
+   ]
+  },
+  {
+   "clock": "60'",
+   "type": "Start Delay",
+   "teamZh": "布伦特福德",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "60'",
+   "type": "End Delay",
+   "teamZh": "布伦特福德",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "62'",
+   "type": "黄牌",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "达里奥·奥索里奥"
+   ],
+   "playersEn": [
+    "Darío Osorio"
+   ]
+  },
+  {
+   "clock": "67'",
+   "type": "进球",
+   "teamZh": "布伦特福德",
+   "playersZh": [
+    "杰登·安东尼"
+   ],
+   "playersEn": [
+    "Jaidon Anthony"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "杰迪·坎沃特",
+    "杰斐逊·勒玛"
+   ],
+   "playersEn": [
+    "Jaydee Canvot",
+    "Jefferson Lerma"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "德怀特·麦克尼尔",
+    "泰里克·米切尔"
+   ],
+   "playersEn": [
+    "Dwight McNeil",
+    "Tyrick Mitchell"
+   ]
+  },
+  {
+   "clock": "78'",
+   "type": "进球",
+   "teamZh": "布伦特福德",
+   "playersZh": [
+    "伊戈尔·蒂亚戈",
+    "杰登·安东尼"
+   ],
+   "playersEn": [
+    "Igor Thiago",
+    "Jaidon Anthony"
+   ]
+  },
+  {
+   "clock": "79'",
+   "type": "换人",
+   "teamZh": "布伦特福德",
+   "playersZh": [
+    "法比奥·卡瓦略",
+    "米克尔·达姆斯加德"
+   ],
+   "playersEn": [
+    "Fábio Carvalho",
+    "Mikkel Damsgaard"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "埃文·盖桑",
+    "达里奥·奥索里奥"
+   ],
+   "playersEn": [
+    "Evann Guessand",
+    "Darío Osorio"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "换人",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "埃迪·恩凯蒂亚",
+    "约尔根·斯特兰德·拉森"
+   ],
+   "playersEn": [
+    "Eddie Nketiah",
+    "Jørgen Strand Larsen"
+   ]
+  },
+  {
+   "clock": "83'",
+   "type": "黄牌",
+   "teamZh": "布伦特福德",
+   "playersZh": [
+    "马马杜·桑加雷"
+   ],
+   "playersEn": [
+    "Mamadou Sangare"
+   ]
+  },
+  {
+   "clock": "84'",
+   "type": "换人",
+   "teamZh": "布伦特福德",
+   "playersZh": [
+    "哈吉·马利克·迪乌夫",
+    "杰登·安东尼"
+   ],
+   "playersEn": [
+    "El Hadji Malick Diouf",
+    "Jaidon Anthony"
+   ]
+  },
+  {
+   "clock": "87'",
+   "type": "进球",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "德怀特·麦克尼尔"
+   ],
+   "playersEn": [
+    "Dwight McNeil"
+   ]
+  },
+  {
+   "clock": "90'",
+   "type": "Start Delay",
+   "teamZh": "布伦特福德",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "90'",
+   "type": "Start Delay",
+   "teamZh": "水晶宫",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "90'+2'",
+   "type": "End Delay",
+   "teamZh": "布伦特福德",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "90'+2'",
+   "type": "End Delay",
+   "teamZh": "水晶宫",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "90'+9'",
+   "type": "进球",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "阿克塞尔·迪萨西",
+    "埃文·盖桑"
+   ],
+   "playersEn": [
+    "Axel Disasi",
+    "Evann Guessand"
+   ]
+  },
+  {
+   "clock": "90'+9'",
+   "type": "黄牌",
+   "teamZh": "布伦特福德",
+   "playersZh": [
+    "维塔利·贾内特"
+   ],
+   "playersEn": [
+    "Vitaly Janelt"
+   ]
+  },
+  {
+   "clock": "90'+9'",
+   "type": "黄牌",
+   "teamZh": "水晶宫",
+   "playersZh": [
+    "迪恩·亨德森"
+   ],
+   "playersEn": [
+    "Dean Henderson"
+   ]
+  },
+  {
+   "clock": "90'+10'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "58.8%",
+   "away": "41.2%",
+   "homePct": 59
+  },
+  {
+   "label": "射门",
+   "home": "15",
+   "away": "15",
+   "homePct": 50
+  },
+  {
+   "label": "射正",
+   "home": "8",
+   "away": "7",
+   "homePct": 53
+  },
+  {
+   "label": "射正率",
+   "home": "50%",
+   "away": "50%",
+   "homePct": 50
+  },
+  {
+   "label": "被封堵射门",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "角球",
+   "home": "8",
+   "away": "8",
+   "homePct": 50
+  },
+  {
+   "label": "越位",
+   "home": "1",
+   "away": "1",
+   "homePct": 50
+  },
+  {
+   "label": "犯规",
+   "home": "7",
+   "away": "14",
+   "homePct": 33
+  },
+  {
+   "label": "黄牌",
+   "home": "3",
+   "away": "4",
+   "homePct": 43
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "430",
+   "away": "268",
+   "homePct": 62
+  },
+  {
+   "label": "传球总数",
+   "home": "534",
+   "away": "371",
+   "homePct": 59
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "70%",
+   "homePct": 53
+  },
+  {
+   "label": "成功传中",
+   "home": "7",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "传中总数",
+   "home": "20",
+   "away": "14",
+   "homePct": 59
+  },
+  {
+   "label": "传中成功率",
+   "home": "40%",
+   "away": "0%",
+   "homePct": 100
+  },
+  {
+   "label": "成功长传",
+   "home": "19",
+   "away": "24",
+   "homePct": 44
+  },
+  {
+   "label": "长传总数",
+   "home": "55",
+   "away": "69",
+   "homePct": 44
+  },
+  {
+   "label": "长传成功率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "成功抢断",
+   "home": "6",
+   "away": "7",
+   "homePct": 46
+  },
+  {
+   "label": "抢断总数",
+   "home": "10",
+   "away": "16",
+   "homePct": 38
+  },
+  {
+   "label": "抢断成功率",
+   "home": "60%",
+   "away": "40%",
+   "homePct": 60
+  },
+  {
+   "label": "拦截",
+   "home": "8",
+   "away": "12",
+   "homePct": 40
+  },
+  {
+   "label": "成功解围",
+   "home": "20",
+   "away": "35",
+   "homePct": 36
+  },
+  {
+   "label": "解围总数",
+   "home": "20",
+   "away": "35",
+   "homePct": 36
+  }
+ ],
  "best": [
   {
    "teamZh": "布伦特福德",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "基恩·刘易斯·波特",
-     "playerEn": "Keane Lewis-Potter",
-     "value": "Matches: 18, Goals: 5"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "杰登·安东尼",
-     "playerEn": "Jaidon Anthony",
-     "value": "Matches: 17, Assists: 4"
-    },
-    {
      "label": "射门最多",
      "playerZh": "伊戈尔·蒂亚戈",
      "playerEn": "Igor Thiago",
-     "value": "35"
+     "value": "5"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "维塔利·贾内特",
-     "playerEn": "Vitaly Janelt",
-     "value": "643"
+     "playerZh": "塞普·范登伯格",
+     "playerEn": "Sepp van den Berg",
+     "value": "74"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "克里斯托弗·阿耶尔",
+     "playerEn": "Kristoffer Ajer",
+     "value": "13"
     },
     {
      "label": "扑救最多",
      "playerZh": "考伊欣·凯莱赫",
      "playerEn": "Caoimhín Kelleher",
-     "value": "60"
+     "value": "3"
     }
    ]
   },
@@ -64,39 +626,966 @@
    "teamZh": "水晶宫",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "让-菲利普·马塔塔",
-     "playerEn": "Jean-Philippe Mateta",
-     "value": "Matches: 8, Goals: 5"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "镰田大地",
-     "playerEn": "Daichi Kamada",
-     "value": "Matches: 18, Assists: 4"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "耶里米·皮诺",
-     "playerEn": "Yéremy Pino",
-     "value": "24"
+     "playerZh": "约尔根·斯特兰德·拉森",
+     "playerEn": "Jørgen Strand Larsen",
+     "value": "4"
     },
     {
      "label": "成功传球最多",
+     "playerZh": "亚当·沃顿",
+     "playerEn": "Adam Wharton",
+     "value": "34"
+    },
+    {
+     "label": "防守贡献最多",
      "playerZh": "克里斯·理查兹",
      "playerEn": "Chris Richards",
-     "value": "668"
+     "value": "14"
     },
     {
      "label": "扑救最多",
      "playerZh": "迪恩·亨德森",
      "playerEn": "Dean Henderson",
-     "value": "62"
+     "value": "3"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "布伦特福德",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "考伊欣·凯莱赫",
+     "nameEn": "Caoimhín Kelleher",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "塞普·范登伯格",
+     "nameEn": "Sepp van den Berg",
+     "jersey": "4",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "克里斯托弗·阿耶尔",
+     "nameEn": "Kristoffer Ajer",
+     "jersey": "20",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "基恩·刘易斯·波特",
+     "nameEn": "Keane Lewis-Potter",
+     "jersey": "23",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "迈克尔·卡约德",
+     "nameEn": "Michael Kayode",
+     "jersey": "33",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "马马杜·桑加雷",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "米克尔·达姆斯加德",
+     "nameEn": "Mikkel Damsgaard",
+     "jersey": "24",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "法比奥·卡瓦略",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "维塔利·贾内特",
+     "nameEn": "Vitaly Janelt",
+     "jersey": "27",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "叶霍尔·亚莫留克",
+     "nameEn": "Yehor Yarmoliuk",
+     "jersey": "6",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "伊戈尔·蒂亚戈",
+     "nameEn": "Igor Thiago",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 2,
+     "assists": 1,
+     "shots": 5,
+     "shotsOnTarget": 3,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰登·安东尼",
+     "nameEn": "Jaidon Anthony",
+     "jersey": "19",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "哈吉·马利克·迪乌夫",
+     "goals": 1,
+     "assists": 1,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "丹戈·瓦塔拉",
+     "nameEn": "Dango Ouattara",
+     "jersey": "11",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "凯文·谢德",
+     "goals": 0,
+     "assists": 1,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "哈吉·马利克·迪乌夫",
+     "nameEn": "El Hadji Malick Diouf",
+     "jersey": "25",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "埃勒里·巴尔科姆",
+     "nameEn": "Ellery Balcombe",
+     "jersey": "31",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "凯文·谢德",
+     "nameEn": "Kevin Schade",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "法比奥·卡瓦略",
+     "nameEn": "Fábio Carvalho",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "风吕凯耶",
+     "nameEn": "Kaye Furo",
+     "jersey": "47",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "金智洙",
+     "nameEn": "Kim Ji-Soo",
+     "jersey": "36",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "马马杜·桑加雷",
+     "nameEn": "Mamadou Sangare",
+     "jersey": "18",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "古斯塔沃·努内斯",
+     "nameEn": "Gustavo Nunes",
+     "jersey": "39",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "乔什·达席尔瓦",
+     "nameEn": "Josh Dasilva",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  },
+  {
+   "teamZh": "水晶宫",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "nameZh": "迪恩·亨德森",
+     "nameEn": "Dean Henderson",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "阿克塞尔·迪萨西",
+     "nameEn": "Axel Disasi",
+     "jersey": "5",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰斐逊·勒玛",
+     "nameEn": "Jefferson Lerma",
+     "jersey": "8",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "杰迪·坎沃特",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "克里斯·理查兹",
+     "nameEn": "Chris Richards",
+     "jersey": "26",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "威尔·休斯",
+     "nameEn": "Will Hughes",
+     "jersey": "19",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "亚当·沃顿",
+     "nameEn": "Adam Wharton",
+     "jersey": "20",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "泰里克·米切尔",
+     "nameEn": "Tyrick Mitchell",
+     "jersey": "3",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "德怀特·麦克尼尔",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "奥斯卡·明格萨",
+     "nameEn": "Óscar Mingueza",
+     "jersey": "30",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "阿南·卡莱利",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "约尔根·斯特兰德·拉森",
+     "nameEn": "Jørgen Strand Larsen",
+     "jersey": "22",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "埃迪·恩凯蒂亚",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "耶里米·皮诺",
+     "nameEn": "Yéremy Pino",
+     "jersey": "10",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "达里奥·奥索里奥",
+     "nameEn": "Darío Osorio",
+     "jersey": "24",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "埃文·盖桑",
+     "goals": 1,
+     "assists": 1,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "沃尔特·贝尼特斯",
+     "nameEn": "Walter Benítez",
+     "jersey": "44",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "德怀特·麦克尼尔",
+     "nameEn": "Dwight McNeil",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰迪·坎沃特",
+     "nameEn": "Jaydee Canvot",
+     "jersey": "6",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "迪安·贝纳马尔",
+     "nameEn": "Dean Benamar",
+     "jersey": "54",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "George King",
+     "nameEn": "George King",
+     "jersey": "37",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "阿南·卡莱利",
+     "nameEn": "Anan Khalaili",
+     "jersey": "25",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "埃迪·恩凯蒂亚",
+     "nameEn": "Eddie Nketiah",
+     "jersey": "9",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "扎维尔·戈佐",
+     "nameEn": "Zavier Gozo",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "埃文·盖桑",
+     "nameEn": "Evann Guessand",
+     "jersey": "29",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "布伦特福德",
@@ -216,6 +1705,483 @@
    "awayScore": "1"
   }
  ],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "1'",
+   "text": "Offside, Brentford. Igor Thiago is caught offside."
+  },
+  {
+   "clock": "5'",
+   "text": "Attempt blocked. Will Hughes (Crystal Palace) left footed shot from outside the box is blocked. Assisted by Axel Disasi."
+  },
+  {
+   "clock": "5'",
+   "text": "Attempt missed. Darío Osorio (Crystal Palace) left footed shot from the right side of the box is close, but misses the top left corner."
+  },
+  {
+   "clock": "6'",
+   "text": "Corner, Brentford. Conceded by Chris Richards."
+  },
+  {
+   "clock": "7'",
+   "text": "Goal! Brentford 0, Crystal Palace 1. Darío Osorio (Crystal Palace) right footed shot from the centre of the box to the centre of the goal. Assisted by Adam Wharton with a through ball following a fast break."
+  },
+  {
+   "clock": "9'",
+   "text": "Dango Ouattara (Brentford) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "9'",
+   "text": "Foul by Jefferson Lerma (Crystal Palace)."
+  },
+  {
+   "clock": "11'",
+   "text": "Foul by Igor Thiago (Brentford)."
+  },
+  {
+   "clock": "11'",
+   "text": "Axel Disasi (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "12'",
+   "text": "Attempt missed. Sepp van den Berg (Brentford) header from the centre of the box misses to the right. Assisted by Michael Kayode."
+  },
+  {
+   "clock": "13'",
+   "text": "Attempt saved. Darío Osorio (Crystal Palace) left footed shot from outside the box is saved in the bottom left corner by Caoimhín Kelleher (Brentford). Assisted by Adam Wharton."
+  },
+  {
+   "clock": "13'",
+   "text": "Foul by Axel Disasi (Crystal Palace)."
+  },
+  {
+   "clock": "13'",
+   "text": "Igor Thiago (Brentford) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "14'",
+   "text": "Delay in match (Brentford)."
+  },
+  {
+   "clock": "15'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "15'",
+   "text": "Yéremy Pino (Crystal Palace) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "15'",
+   "text": "Foul by Vitaly Janelt (Brentford)."
+  },
+  {
+   "clock": "16'",
+   "text": "Attempt blocked. Yéremy Pino (Crystal Palace) right footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "17'",
+   "text": "Attempt blocked. Jørgen Strand Larsen (Crystal Palace) left footed shot from the left side of the box is blocked. Assisted by Adam Wharton."
+  },
+  {
+   "clock": "17'",
+   "text": "Corner, Crystal Palace. Conceded by Jaidon Anthony."
+  },
+  {
+   "clock": "18'",
+   "text": "Offside, Crystal Palace. Jefferson Lerma is caught offside."
+  },
+  {
+   "clock": "21'",
+   "text": "Attempt saved. Jørgen Strand Larsen (Crystal Palace) right footed shot from the right side of the box is saved in the bottom right corner by Caoimhín Kelleher (Brentford)."
+  },
+  {
+   "clock": "21'",
+   "text": "Corner, Crystal Palace. Conceded by Caoimhín Kelleher."
+  },
+  {
+   "clock": "22'",
+   "text": "Attempt saved. Tyrick Mitchell (Crystal Palace) left footed shot from outside the box is saved in the bottom right corner by Caoimhín Kelleher (Brentford)."
+  },
+  {
+   "clock": "24'",
+   "text": "Corner, Brentford. Conceded by Óscar Mingueza."
+  },
+  {
+   "clock": "24'",
+   "text": "Attempt missed. Dango Ouattara (Brentford) header from the right side of the six yard box misses to the right. Assisted by Mikkel Damsgaard with a cross following a corner."
+  },
+  {
+   "clock": "26'",
+   "text": "Corner, Crystal Palace. Conceded by Yehor Yarmoliuk."
+  },
+  {
+   "clock": "26'",
+   "text": "Corner, Crystal Palace. Conceded by Caoimhín Kelleher."
+  },
+  {
+   "clock": "27'",
+   "text": "Foul by Jørgen Strand Larsen (Crystal Palace)."
+  },
+  {
+   "clock": "27'",
+   "text": "Caoimhín Kelleher (Brentford) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "30'",
+   "text": "Tyrick Mitchell (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "30'",
+   "text": "Foul by Michael Kayode (Brentford)."
+  },
+  {
+   "clock": "31'",
+   "text": "Goal! Brentford 1, Crystal Palace 1. Igor Thiago (Brentford) left footed shot from the centre of the box to the top left corner. Assisted by Dango Ouattara."
+  },
+  {
+   "clock": "33'",
+   "text": "Foul by Axel Disasi (Crystal Palace)."
+  },
+  {
+   "clock": "33'",
+   "text": "Igor Thiago (Brentford) wins a free kick on the left wing."
+  },
+  {
+   "clock": "33'",
+   "text": "Axel Disasi (Crystal Palace) is shown the yellow card."
+  },
+  {
+   "clock": "35'",
+   "text": "Foul by Óscar Mingueza (Crystal Palace)."
+  },
+  {
+   "clock": "35'",
+   "text": "Jaidon Anthony (Brentford) wins a free kick on the left wing."
+  },
+  {
+   "clock": "35'",
+   "text": "Óscar Mingueza (Crystal Palace) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "37'",
+   "text": "Foul by Darío Osorio (Crystal Palace)."
+  },
+  {
+   "clock": "37'",
+   "text": "Keane Lewis-Potter (Brentford) wins a free kick on the left wing."
+  },
+  {
+   "clock": "38'",
+   "text": "Goal! Brentford 1, Crystal Palace 2. Yéremy Pino (Crystal Palace) right footed shot from the centre of the box to the centre of the goal. Assisted by Darío Osorio with a through ball following a fast break."
+  },
+  {
+   "clock": "41'",
+   "text": "Yéremy Pino (Crystal Palace) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "41'",
+   "text": "Foul by Yehor Yarmoliuk (Brentford)."
+  },
+  {
+   "clock": "41'",
+   "text": "Yehor Yarmoliuk (Brentford) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 2 minutes of added time."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Corner, Brentford. Conceded by Chris Richards."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "First Half ends, Brentford 1, Crystal Palace 2."
+  },
+  {
+   "clock": "45'",
+   "text": "Substitution, Crystal Palace. Anan Khalaili replaces Óscar Mingueza."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Brentford 1, Crystal Palace 2."
+  },
+  {
+   "clock": "46'",
+   "text": "Foul by Anan Khalaili (Crystal Palace)."
+  },
+  {
+   "clock": "46'",
+   "text": "Sepp van den Berg (Brentford) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "46'",
+   "text": "Foul by Darío Osorio (Crystal Palace)."
+  },
+  {
+   "clock": "46'",
+   "text": "Mikkel Damsgaard (Brentford) wins a free kick on the left wing."
+  },
+  {
+   "clock": "47'",
+   "text": "Corner, Brentford. Conceded by Jefferson Lerma."
+  },
+  {
+   "clock": "48'",
+   "text": "Attempt blocked. Igor Thiago (Brentford) header from very close range is blocked. Assisted by Mikkel Damsgaard with a cross."
+  },
+  {
+   "clock": "48'",
+   "text": "Corner, Brentford. Conceded by Jefferson Lerma."
+  },
+  {
+   "clock": "49'",
+   "text": "Attempt missed. Dango Ouattara (Brentford) header from the right side of the six yard box is close, but misses to the right. Assisted by Mikkel Damsgaard with a cross following a corner."
+  },
+  {
+   "clock": "51'",
+   "text": "Attempt missed. Adam Wharton (Crystal Palace) left footed shot from outside the box is high and wide to the left."
+  },
+  {
+   "clock": "53'",
+   "text": "Attempt blocked. Igor Thiago (Brentford) right footed shot from the centre of the box is blocked. Assisted by Yehor Yarmoliuk with a cross."
+  },
+  {
+   "clock": "54'",
+   "text": "Attempt blocked. Igor Thiago (Brentford) header from the centre of the box is blocked."
+  },
+  {
+   "clock": "56'",
+   "text": "Corner, Brentford. Conceded by Anan Khalaili."
+  },
+  {
+   "clock": "56'",
+   "text": "Substitution, Brentford. Mamadou Sangaré replaces Michael Kayode."
+  },
+  {
+   "clock": "56'",
+   "text": "Substitution, Brentford. Kevin Schade replaces Dango Ouattara."
+  },
+  {
+   "clock": "57'",
+   "text": "Corner, Brentford. Conceded by Jefferson Lerma."
+  },
+  {
+   "clock": "57'",
+   "text": "Attempt saved. Kevin Schade (Brentford) header from the centre of the box is saved in the bottom right corner by Dean Henderson (Crystal Palace). Assisted by Mikkel Damsgaard with a cross."
+  },
+  {
+   "clock": "58'",
+   "text": "Goal! Brentford 2, Crystal Palace 2. Vitaly Janelt (Brentford) left footed shot from the centre of the box to the high centre of the goal. Assisted by Igor Thiago.Goal confirmed following VAR Review."
+  },
+  {
+   "clock": "60'",
+   "text": "VAR Decision: Goal Brentford - Brentford 2-2 Crystal Palace (Vitaly Janelt)."
+  },
+  {
+   "clock": "61'",
+   "text": "Attempt blocked. Jaidon Anthony (Brentford) right footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "61'",
+   "text": "Corner, Brentford. Conceded by Will Hughes."
+  },
+  {
+   "clock": "61'",
+   "text": "Attempt saved. Kevin Schade (Brentford) header from the centre of the box is saved in the top centre of the goal by Dean Henderson (Crystal Palace). Assisted by Mikkel Damsgaard with a cross."
+  },
+  {
+   "clock": "61'",
+   "text": "Foul by Darío Osorio (Crystal Palace)."
+  },
+  {
+   "clock": "61'",
+   "text": "Mamadou Sangaré (Brentford) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "62'",
+   "text": "Darío Osorio (Crystal Palace) is shown the yellow card."
+  },
+  {
+   "clock": "64'",
+   "text": "Foul by Tyrick Mitchell (Crystal Palace)."
+  },
+  {
+   "clock": "64'",
+   "text": "Kevin Schade (Brentford) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "65'",
+   "text": "Attempt missed. Jørgen Strand Larsen (Crystal Palace) right footed shot from outside the box is too high. Assisted by Darío Osorio following a fast break."
+  },
+  {
+   "clock": "66'",
+   "text": "Foul by Yéremy Pino (Crystal Palace)."
+  },
+  {
+   "clock": "66'",
+   "text": "Kevin Schade (Brentford) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "67'",
+   "text": "Attempt saved. Keane Lewis-Potter (Brentford) right footed shot from the centre of the box is saved in the bottom left corner by Dean Henderson (Crystal Palace). Assisted by Kevin Schade with a headed pass."
+  },
+  {
+   "clock": "67'",
+   "text": "Goal! Brentford 3, Crystal Palace 2. Jaidon Anthony (Brentford) left footed shot from very close range to the bottom left corner."
+  },
+  {
+   "clock": "70'",
+   "text": "Foul by Adam Wharton (Crystal Palace)."
+  },
+  {
+   "clock": "70'",
+   "text": "Vitaly Janelt (Brentford) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "70'",
+   "text": "Corner, Crystal Palace. Conceded by Kevin Schade."
+  },
+  {
+   "clock": "72'",
+   "text": "Jørgen Strand Larsen (Crystal Palace) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "72'",
+   "text": "Foul by Sepp van den Berg (Brentford)."
+  },
+  {
+   "clock": "73'",
+   "text": "Attempt missed. Jørgen Strand Larsen (Crystal Palace) right footed shot from the centre of the box misses to the left. Assisted by Anan Khalaili."
+  },
+  {
+   "clock": "74'",
+   "text": "Will Hughes (Crystal Palace) wins a free kick on the left wing."
+  },
+  {
+   "clock": "74'",
+   "text": "Foul by Mamadou Sangaré (Brentford)."
+  },
+  {
+   "clock": "75'",
+   "text": "Foul by Anan Khalaili (Crystal Palace)."
+  },
+  {
+   "clock": "75'",
+   "text": "Keane Lewis-Potter (Brentford) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "76'",
+   "text": "Substitution, Crystal Palace. Jaydee Canvot replaces Jefferson Lerma."
+  },
+  {
+   "clock": "76'",
+   "text": "Substitution, Crystal Palace. Dwight McNeil replaces Tyrick Mitchell."
+  },
+  {
+   "clock": "78'",
+   "text": "Goal! Brentford 4, Crystal Palace 2. Igor Thiago (Brentford) right footed shot from the left side of the box to the top left corner. Assisted by Jaidon Anthony."
+  },
+  {
+   "clock": "79'",
+   "text": "Substitution, Brentford. Fábio Carvalho replaces Mikkel Damsgaard."
+  },
+  {
+   "clock": "80'",
+   "text": "Corner, Crystal Palace. Conceded by Caoimhín Kelleher."
+  },
+  {
+   "clock": "81'",
+   "text": "Substitution, Crystal Palace. Evann Guessand replaces Darío Osorio."
+  },
+  {
+   "clock": "81'",
+   "text": "Substitution, Crystal Palace. Eddie Nketiah replaces Jørgen Strand Larsen."
+  },
+  {
+   "clock": "82'",
+   "text": "Corner, Crystal Palace. Conceded by Kristoffer Ajer."
+  },
+  {
+   "clock": "83'",
+   "text": "Yéremy Pino (Crystal Palace) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "83'",
+   "text": "Foul by Mamadou Sangaré (Brentford)."
+  },
+  {
+   "clock": "83'",
+   "text": "Mamadou Sangaré (Brentford) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "84'",
+   "text": "Substitution, Brentford. El Hadji Malick Diouf replaces Jaidon Anthony."
+  },
+  {
+   "clock": "87'",
+   "text": "Goal! Brentford 4, Crystal Palace 3. Dwight McNeil (Crystal Palace) left footed shot from the centre of the box to the bottom right corner."
+  },
+  {
+   "clock": "90'",
+   "text": "Delay in match because of an injury El Hadji Malick Diouf (Brentford)."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 7 minutes of added time."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Yéremy Pino (Crystal Palace) hits the right post with a right footed shot from outside the box. Assisted by Evann Guessand following a fast break."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Foul by Adam Wharton (Crystal Palace)."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Mamadou Sangaré (Brentford) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+6'",
+   "text": "Attempt missed. Kevin Schade (Brentford) right footed shot from the centre of the box is close, but misses to the left. Assisted by Mamadou Sangaré."
+  },
+  {
+   "clock": "90'+7'",
+   "text": "Corner, Crystal Palace. Conceded by Sepp van den Berg."
+  },
+  {
+   "clock": "90'+9'",
+   "text": "Goal! Brentford 4, Crystal Palace 4. Axel Disasi (Crystal Palace) right footed shot from the right side of the box to the bottom left corner. Assisted by Evann Guessand with a headed pass."
+  },
+  {
+   "clock": "90'+9'",
+   "text": "Vitaly Janelt (Brentford) is shown the yellow card."
+  },
+  {
+   "clock": "90'+9'",
+   "text": "Dean Henderson (Crystal Palace) is shown the yellow card for excessive celebration."
+  },
+  {
+   "clock": "90'+10'",
+   "text": "Second Half ends, Brentford 4, Crystal Palace 4."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Brentford 4, Crystal Palace 4."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }

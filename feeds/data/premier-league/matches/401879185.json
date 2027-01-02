@@ -3,60 +3,440 @@
  "leagueSlug": "premier-league",
  "eventId": "401879185",
  "kickoff": "2027-01-02T15:00Z",
- "state": "pre",
- "statusText": "1/2 - 10:00 AM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Emirates Stadium",
  "city": "London · England",
- "attendance": null,
+ "attendance": 60165,
  "home": {
   "nameZh": "阿森纳",
   "nameEn": "Arsenal",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-  "score": null,
-  "linescores": []
+  "score": 2,
+  "linescores": [
+   0,
+   2
+  ]
  },
  "away": {
   "nameZh": "伊普斯维奇",
   "nameEn": "Ipswich",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-  "score": null,
-  "linescores": []
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+2'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "54'",
+   "type": "进球",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "马丁·厄德高",
+    "马克斯·道曼"
+   ],
+   "playersEn": [
+    "Martin Ødegaard",
+    "Max Dowman"
+   ]
+  },
+  {
+   "clock": "64'",
+   "type": "换人",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "布卡约·萨卡",
+    "马克斯·道曼"
+   ],
+   "playersEn": [
+    "Bukayo Saka",
+    "Max Dowman"
+   ]
+  },
+  {
+   "clock": "64'",
+   "type": "换人",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "德克兰·赖斯",
+    "马丁·祖比门迪"
+   ],
+   "playersEn": [
+    "Declan Rice",
+    "Martín Zubimendi"
+   ]
+  },
+  {
+   "clock": "73'",
+   "type": "换人",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "艾默生",
+    "齐安·弗莱明"
+   ],
+   "playersEn": [
+    "Emersonn",
+    "Zian Flemming"
+   ]
+  },
+  {
+   "clock": "74'",
+   "type": "换人",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "前田大善",
+    "法塔乌·伊萨哈库"
+   ],
+   "playersEn": [
+    "Daizen Maeda",
+    "Fatawu Issahaku"
+   ]
+  },
+  {
+   "clock": "74'",
+   "type": "换人",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "杰克·克拉克",
+    "贾登·菲洛金"
+   ],
+   "playersEn": [
+    "Jack Clarke",
+    "Jaden Philogene"
+   ]
+  },
+  {
+   "clock": "75'",
+   "type": "Start Delay",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "75'",
+   "type": "Start Delay",
+   "teamZh": "阿森纳",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "76'",
+   "type": "换人",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "克里斯托·佐利斯",
+    "埃贝雷奇·埃兹"
+   ],
+   "playersEn": [
+    "Christos Tzolis",
+    "Eberechi Eze"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "换人",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "凯·哈弗茨",
+    "维克托·吉克雷斯"
+   ],
+   "playersEn": [
+    "Kai Havertz",
+    "Viktor Gyökeres"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "End Delay",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "76'",
+   "type": "End Delay",
+   "teamZh": "阿森纳",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "83'",
+   "type": "进球",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "马丁·厄德高"
+   ],
+   "playersEn": [
+    "Martin Ødegaard"
+   ]
+  },
+  {
+   "clock": "88'",
+   "type": "换人",
+   "teamZh": "阿森纳",
+   "playersZh": [
+    "布鲁诺·吉马良斯",
+    "马丁·厄德高"
+   ],
+   "playersEn": [
+    "Bruno Guimarães",
+    "Martin Ødegaard"
+   ]
+  },
+  {
+   "clock": "88'",
+   "type": "换人",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "Jack Taylor",
+    "弗洛伦蒂诺"
+   ],
+   "playersEn": [
+    "Jack Taylor",
+    "Florentino"
+   ]
+  },
+  {
+   "clock": "88'",
+   "type": "换人",
+   "teamZh": "伊普斯维奇",
+   "playersZh": [
+    "Anis Mehmeti",
+    "胡里奥·恩西索"
+   ],
+   "playersEn": [
+    "Anis Mehmeti",
+    "Julio Enciso"
+   ]
+  },
+  {
+   "clock": "90'+6'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "69.9%",
+   "away": "30.1%",
+   "homePct": 70
+  },
+  {
+   "label": "射门",
+   "home": "24",
+   "away": "8",
+   "homePct": 75
+  },
+  {
+   "label": "射正",
+   "home": "11",
+   "away": "5",
+   "homePct": 69
+  },
+  {
+   "label": "射正率",
+   "home": "50%",
+   "away": "60%",
+   "homePct": 45
+  },
+  {
+   "label": "被封堵射门",
+   "home": "6",
+   "away": "2",
+   "homePct": 75
+  },
+  {
+   "label": "角球",
+   "home": "11",
+   "away": "7",
+   "homePct": 61
+  },
+  {
+   "label": "越位",
+   "home": "3",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "犯规",
+   "home": "6",
+   "away": "12",
+   "homePct": 33
+  },
+  {
+   "label": "黄牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "5",
+   "away": "9",
+   "homePct": 36
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "530",
+   "away": "176",
+   "homePct": 75
+  },
+  {
+   "label": "传球总数",
+   "home": "583",
+   "away": "243",
+   "homePct": 71
+  },
+  {
+   "label": "传球成功率",
+   "home": "90%",
+   "away": "70%",
+   "homePct": 56
+  },
+  {
+   "label": "成功传中",
+   "home": "7",
+   "away": "6",
+   "homePct": 54
+  },
+  {
+   "label": "传中总数",
+   "home": "32",
+   "away": "18",
+   "homePct": 64
+  },
+  {
+   "label": "传中成功率",
+   "home": "20%",
+   "away": "30%",
+   "homePct": 40
+  },
+  {
+   "label": "成功长传",
+   "home": "13",
+   "away": "12",
+   "homePct": 52
+  },
+  {
+   "label": "长传总数",
+   "home": "23",
+   "away": "47",
+   "homePct": 33
+  },
+  {
+   "label": "长传成功率",
+   "home": "60%",
+   "away": "30%",
+   "homePct": 67
+  },
+  {
+   "label": "成功抢断",
+   "home": "8",
+   "away": "10",
+   "homePct": 44
+  },
+  {
+   "label": "抢断总数",
+   "home": "16",
+   "away": "16",
+   "homePct": 50
+  },
+  {
+   "label": "抢断成功率",
+   "home": "50%",
+   "away": "60%",
+   "homePct": 45
+  },
+  {
+   "label": "拦截",
+   "home": "9",
+   "away": "5",
+   "homePct": 64
+  },
+  {
+   "label": "成功解围",
+   "home": "18",
+   "away": "37",
+   "homePct": 33
+  },
+  {
+   "label": "解围总数",
+   "home": "18",
+   "away": "37",
+   "homePct": 33
+  }
+ ],
  "best": [
   {
    "teamZh": "阿森纳",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "凯·哈弗茨",
-     "playerEn": "Kai Havertz",
-     "value": "Matches: 18, Goals: 7"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "德克兰·赖斯",
-     "playerEn": "Declan Rice",
-     "value": "Matches: 17, Assists: 6"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "诺丽玛杜克",
-     "playerEn": "Noni Madueke",
-     "value": "31"
+     "playerZh": "马丁·厄德高",
+     "playerEn": "Martin Ødegaard",
+     "value": "5"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "德克兰·赖斯",
-     "playerEn": "Declan Rice",
-     "value": "1005"
+     "playerZh": "马丁·厄德高",
+     "playerEn": "Martin Ødegaard",
+     "value": "87"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "埃兹里·孔萨",
+     "playerEn": "Ezri Konsa",
+     "value": "9"
     },
     {
      "label": "扑救最多",
      "playerZh": "大卫·拉亚",
      "playerEn": "David Raya",
-     "value": "36"
+     "value": "5"
     }
    ]
   },
@@ -64,39 +444,966 @@
    "teamZh": "伊普斯维奇",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "莱夫·戴维斯",
-     "playerEn": "Leif Davis",
-     "value": "Matches: 18, Goals: 3"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "胡里奥·恩西索",
-     "playerEn": "Julio Enciso",
-     "value": "Matches: 18, Assists: 3"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "胡里奥·恩西索",
-     "playerEn": "Julio Enciso",
-     "value": "51"
+     "playerZh": "齐安·弗莱明",
+     "playerEn": "Zian Flemming",
+     "value": "3"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "伊萨·迪奥普",
-     "playerEn": "Issa Diop",
-     "value": "744"
+     "playerZh": "雅各布·格里夫斯",
+     "playerEn": "Jacob Greaves",
+     "value": "27"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "莱夫·戴维斯",
+     "playerEn": "Leif Davis",
+     "value": "13"
     },
     {
      "label": "扑救最多",
      "playerZh": "克里斯蒂安·沃尔顿",
      "playerEn": "Christian Walton",
-     "value": "53"
+     "value": "9"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "阿森纳",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "大卫·拉亚",
+     "nameEn": "David Raya",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 5,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "加布里埃尔·马加良斯",
+     "nameEn": "Gabriel Magalhães",
+     "jersey": "6",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "埃兹里·孔萨",
+     "nameEn": "Ezri Konsa",
+     "jersey": "15",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "里卡多·卡拉菲奥里",
+     "nameEn": "Riccardo Calafiori",
+     "jersey": "33",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "本·怀特",
+     "nameEn": "Ben White",
+     "jersey": "4",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马丁·厄德高",
+     "nameEn": "Martin Ødegaard",
+     "jersey": "8",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "布鲁诺·吉马良斯",
+     "goals": 2,
+     "assists": 0,
+     "shots": 5,
+     "shotsOnTarget": 3,
+     "fouls": 0,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "米克尔·梅里诺",
+     "nameEn": "Mikel Merino",
+     "jersey": "23",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 4,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马丁·祖比门迪",
+     "nameEn": "Martín Zubimendi",
+     "jersey": "36",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "德克兰·赖斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "维克托·吉克雷斯",
+     "nameEn": "Viktor Gyökeres",
+     "jersey": "14",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "凯·哈弗茨",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "埃贝雷奇·埃兹",
+     "nameEn": "Eberechi Eze",
+     "jersey": "10",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "克里斯托·佐利斯",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马克斯·道曼",
+     "nameEn": "Max Dowman",
+     "jersey": "56",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "布卡约·萨卡",
+     "goals": 0,
+     "assists": 1,
+     "shots": 2,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "诺丽玛杜克",
+     "nameEn": "Noni Madueke",
+     "jersey": "20",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "布鲁诺·吉马良斯",
+     "nameEn": "Bruno Guimarães",
+     "jersey": "39",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "凯·哈弗茨",
+     "nameEn": "Kai Havertz",
+     "jersey": "29",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "朱里恩木材公司",
+     "nameEn": "Jurriën Timber",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Kepa Arrizabalaga",
+     "nameEn": "Kepa Arrizabalaga",
+     "jersey": "13",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "威廉·萨利巴",
+     "nameEn": "William Saliba",
+     "jersey": "2",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "德克兰·赖斯",
+     "nameEn": "Declan Rice",
+     "jersey": "41",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "克里斯托·佐利斯",
+     "nameEn": "Christos Tzolis",
+     "jersey": "17",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "布卡约·萨卡",
+     "nameEn": "Bukayo Saka",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "伊普斯维奇",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "克里斯蒂安·沃尔顿",
+     "nameEn": "Christian Walton",
+     "jersey": "28",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 9,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "雅各布·格里夫斯",
+     "nameEn": "Jacob Greaves",
+     "jersey": "24",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "伊萨·迪奥普",
+     "nameEn": "Issa Diop",
+     "jersey": "6",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "莱夫·戴维斯",
+     "nameEn": "Leif Davis",
+     "jersey": "3",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "达拉·奥谢",
+     "nameEn": "Dara O'Shea",
+     "jersey": "26",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "胡里奥·恩西索",
+     "nameEn": "Julio Enciso",
+     "jersey": "10",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Anis Mehmeti",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "弗洛伦蒂诺",
+     "nameEn": "Florentino",
+     "jersey": "12",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Jack Taylor",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "亚佐尔·马图西瓦",
+     "nameEn": "Azor Matusiwa",
+     "jersey": "5",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "齐安·弗莱明",
+     "nameEn": "Zian Flemming",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "艾默生",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 3,
+     "fouls": 4,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "贾登·菲洛金",
+     "nameEn": "Jaden Philogene",
+     "jersey": "11",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "杰克·克拉克",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "法塔乌·伊萨哈库",
+     "nameEn": "Fatawu Issahaku",
+     "jersey": "7",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "前田大善",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jack Taylor",
+     "nameEn": "Jack Taylor",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "前田大善",
+     "nameEn": "Daizen Maeda",
+     "jersey": "38",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "杰克·克拉克",
+     "nameEn": "Jack Clarke",
+     "jersey": "47",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "塞德里克·基普雷",
+     "nameEn": "Cedric Kipre",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Sindre Walle Egeli",
+     "nameEn": "Sindre Walle Egeli",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "丘巴·阿克波姆",
+     "nameEn": "Chuba Akpom",
+     "jersey": "29",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "艾默生",
+     "nameEn": "Emersonn",
+     "jersey": "19",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Anis Mehmeti",
+     "nameEn": "Anis Mehmeti",
+     "jersey": "33",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "谢尔彭",
+     "nameEn": "Kjell Scherpen",
+     "jersey": "37",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "阿森纳",
@@ -216,6 +1523,443 @@
    "awayScore": "0"
   }
  ],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "2'",
+   "text": "Julio Enciso (Ipswich Town) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "2'",
+   "text": "Foul by Gabriel Magalhães (Arsenal)."
+  },
+  {
+   "clock": "3'",
+   "text": "Attempt saved. Zian Flemming (Ipswich Town) right footed shot from the right side of the box is saved in the top right corner by David Raya (Arsenal)."
+  },
+  {
+   "clock": "7'",
+   "text": "Attempt missed. Riccardo Calafiori (Arsenal) left footed shot from outside the box is too high. Assisted by Martin Ødegaard."
+  },
+  {
+   "clock": "8'",
+   "text": "Foul by Zian Flemming (Ipswich Town)."
+  },
+  {
+   "clock": "8'",
+   "text": "Gabriel Magalhães (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "8'",
+   "text": "Foul by Jaden Philogene (Ipswich Town)."
+  },
+  {
+   "clock": "8'",
+   "text": "Ezri Konsa (Arsenal) wins a free kick on the right wing."
+  },
+  {
+   "clock": "10'",
+   "text": "Corner, Arsenal. Conceded by Florentino."
+  },
+  {
+   "clock": "11'",
+   "text": "Attempt blocked. Martin Ødegaard (Arsenal) right footed shot from outside the box is blocked. Assisted by Riccardo Calafiori."
+  },
+  {
+   "clock": "12'",
+   "text": "Attempt saved. Max Dowman (Arsenal) left footed shot from outside the box is saved in the bottom left corner by Christian Walton (Ipswich Town). Assisted by Ben White."
+  },
+  {
+   "clock": "12'",
+   "text": "Attempt blocked. Abdul Fatawu Issahaku (Ipswich Town) left footed shot from outside the box is blocked. Assisted by Julio Enciso."
+  },
+  {
+   "clock": "16'",
+   "text": "Abdul Fatawu Issahaku (Ipswich Town) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "16'",
+   "text": "Foul by Mikel Merino (Arsenal)."
+  },
+  {
+   "clock": "17'",
+   "text": "Offside, Arsenal. Eberechi Eze is caught offside."
+  },
+  {
+   "clock": "19'",
+   "text": "Foul by Florentino (Ipswich Town)."
+  },
+  {
+   "clock": "19'",
+   "text": "Max Dowman (Arsenal) wins a free kick on the right wing."
+  },
+  {
+   "clock": "21'",
+   "text": "Corner, Ipswich Town. Conceded by Ezri Konsa."
+  },
+  {
+   "clock": "25'",
+   "text": "Attempt saved. Zian Flemming (Ipswich Town) right footed shot from outside the box is saved in the bottom right corner by David Raya (Arsenal). Assisted by Abdul Fatawu Issahaku."
+  },
+  {
+   "clock": "25'",
+   "text": "Corner, Ipswich Town. Conceded by David Raya."
+  },
+  {
+   "clock": "26'",
+   "text": "Corner, Arsenal. Conceded by Dara O'Shea."
+  },
+  {
+   "clock": "27'",
+   "text": "Corner, Arsenal. Conceded by Azor Matusiwa."
+  },
+  {
+   "clock": "29'",
+   "text": "Corner, Arsenal. Conceded by Abdul Fatawu Issahaku."
+  },
+  {
+   "clock": "30'",
+   "text": "Attempt missed. Viktor Gyökeres (Arsenal) header from very close range is too high. Assisted by Eberechi Eze with a cross following a corner."
+  },
+  {
+   "clock": "31'",
+   "text": "Foul by Abdul Fatawu Issahaku (Ipswich Town)."
+  },
+  {
+   "clock": "31'",
+   "text": "Eberechi Eze (Arsenal) wins a free kick on the left wing."
+  },
+  {
+   "clock": "32'",
+   "text": "Attempt saved. Mikel Merino (Arsenal) header from the centre of the box is saved in the top centre of the goal by Christian Walton (Ipswich Town). Assisted by Martin Ødegaard with a cross."
+  },
+  {
+   "clock": "32'",
+   "text": "Attempt saved. Eberechi Eze (Arsenal) right footed shot from outside the box is saved in the centre of the goal by Christian Walton (Ipswich Town). Assisted by Ben White."
+  },
+  {
+   "clock": "33'",
+   "text": "Corner, Ipswich Town. Conceded by Gabriel Magalhães."
+  },
+  {
+   "clock": "34'",
+   "text": "Attempt blocked. Abdul Fatawu Issahaku (Ipswich Town) left footed shot from the centre of the box is blocked. Assisted by Dara O'Shea with a headed pass."
+  },
+  {
+   "clock": "34'",
+   "text": "Corner, Ipswich Town. Conceded by Ben White."
+  },
+  {
+   "clock": "40'",
+   "text": "Foul by Azor Matusiwa (Ipswich Town)."
+  },
+  {
+   "clock": "40'",
+   "text": "Martin Ødegaard (Arsenal) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "41'",
+   "text": "Offside, Arsenal. Ezri Konsa is caught offside."
+  },
+  {
+   "clock": "42'",
+   "text": "Attempt saved. Julio Enciso (Ipswich Town) header from the centre of the box is saved in the centre of the goal by David Raya (Arsenal). Assisted by Dara O'Shea with a cross."
+  },
+  {
+   "clock": "44'",
+   "text": "Florentino (Ipswich Town) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "44'",
+   "text": "Foul by Martín Zubimendi (Arsenal)."
+  },
+  {
+   "clock": "44'",
+   "text": "Foul by Dara O'Shea (Ipswich Town)."
+  },
+  {
+   "clock": "44'",
+   "text": "Mikel Merino (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt missed. Martín Zubimendi (Arsenal) right footed shot from outside the box is just a bit too high."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Julio Enciso (Ipswich Town) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Foul by Mikel Merino (Arsenal)."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Attempt saved. Julio Enciso (Ipswich Town) right footed shot from outside the box is saved in the top left corner by David Raya (Arsenal)."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "First Half ends, Arsenal 0, Ipswich Town 0."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Arsenal 0, Ipswich Town 0."
+  },
+  {
+   "clock": "46'",
+   "text": "Foul by Zian Flemming (Ipswich Town)."
+  },
+  {
+   "clock": "46'",
+   "text": "Martin Ødegaard (Arsenal) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "48'",
+   "text": "Attempt blocked. Martin Ødegaard (Arsenal) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "48'",
+   "text": "Abdul Fatawu Issahaku (Ipswich Town) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "48'",
+   "text": "Foul by Gabriel Magalhães (Arsenal)."
+  },
+  {
+   "clock": "51'",
+   "text": "Attempt missed. Eberechi Eze (Arsenal) right footed shot from the left side of the six yard box is high and wide to the right. Assisted by Mikel Merino."
+  },
+  {
+   "clock": "52'",
+   "text": "Attempt blocked. Riccardo Calafiori (Arsenal) left footed shot from the centre of the box is blocked. Assisted by Martín Zubimendi."
+  },
+  {
+   "clock": "52'",
+   "text": "Corner, Arsenal. Conceded by Dara O'Shea."
+  },
+  {
+   "clock": "53'",
+   "text": "Attempt missed. Ezri Konsa (Arsenal) header from the centre of the box misses to the right. Assisted by Martin Ødegaard with a cross."
+  },
+  {
+   "clock": "53'",
+   "text": "Corner, Arsenal. Conceded by Leif Davis."
+  },
+  {
+   "clock": "54'",
+   "text": "Goal! Arsenal 1, Ipswich Town 0. Martin Ødegaard (Arsenal) left footed shot from outside the box to the bottom left corner. Assisted by Max Dowman following a corner."
+  },
+  {
+   "clock": "58'",
+   "text": "Foul by Jaden Philogene (Ipswich Town)."
+  },
+  {
+   "clock": "58'",
+   "text": "Ben White (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "59'",
+   "text": "Attempt saved. Max Dowman (Arsenal) left footed shot from outside the box is saved in the centre of the goal by Christian Walton (Ipswich Town)."
+  },
+  {
+   "clock": "59'",
+   "text": "Foul by Zian Flemming (Ipswich Town)."
+  },
+  {
+   "clock": "59'",
+   "text": "Gabriel Magalhães (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "60'",
+   "text": "Attempt blocked. Eberechi Eze (Arsenal) right footed shot from the left side of the box is blocked."
+  },
+  {
+   "clock": "60'",
+   "text": "Attempt saved. Zian Flemming (Ipswich Town) right footed shot from the centre of the box is saved in the centre of the goal by David Raya (Arsenal). Assisted by Julio Enciso."
+  },
+  {
+   "clock": "63'",
+   "text": "Foul by Zian Flemming (Ipswich Town)."
+  },
+  {
+   "clock": "63'",
+   "text": "Ezri Konsa (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "64'",
+   "text": "Substitution, Arsenal. Bukayo Saka replaces Max Dowman."
+  },
+  {
+   "clock": "64'",
+   "text": "Substitution, Arsenal. Declan Rice replaces Martín Zubimendi."
+  },
+  {
+   "clock": "65'",
+   "text": "Corner, Arsenal. Conceded by Dara O'Shea."
+  },
+  {
+   "clock": "65'",
+   "text": "Attempt blocked. Eberechi Eze (Arsenal) right footed shot from the left side of the box is blocked. Assisted by Declan Rice."
+  },
+  {
+   "clock": "67'",
+   "text": "Attempt saved. Mikel Merino (Arsenal) header from the centre of the box is saved in the top right corner by Christian Walton (Ipswich Town). Assisted by Martin Ødegaard with a cross."
+  },
+  {
+   "clock": "68'",
+   "text": "Attempt saved. Mikel Merino (Arsenal) with an attempt from the centre of the box is saved in the bottom right corner by Christian Walton (Ipswich Town). Assisted by Bukayo Saka with a cross."
+  },
+  {
+   "clock": "68'",
+   "text": "Attempt blocked. Riccardo Calafiori (Arsenal) left footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "69'",
+   "text": "Jaden Philogene (Ipswich Town) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "69'",
+   "text": "Foul by Ben White (Arsenal)."
+  },
+  {
+   "clock": "70'",
+   "text": "Corner, Ipswich Town. Conceded by Gabriel Magalhães."
+  },
+  {
+   "clock": "71'",
+   "text": "Foul by Jacob Greaves (Ipswich Town)."
+  },
+  {
+   "clock": "71'",
+   "text": "Martin Ødegaard (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "73'",
+   "text": "Attempt missed. Riccardo Calafiori (Arsenal) header from the centre of the box misses to the right. Assisted by Ben White with a cross."
+  },
+  {
+   "clock": "73'",
+   "text": "Substitution, Ipswich Town. Emersonn replaces Zian Flemming."
+  },
+  {
+   "clock": "74'",
+   "text": "Substitution, Ipswich Town. Daizen Maeda replaces Abdul Fatawu Issahaku."
+  },
+  {
+   "clock": "74'",
+   "text": "Substitution, Ipswich Town. Jack Clarke replaces Jaden Philogene."
+  },
+  {
+   "clock": "74'",
+   "text": "Attempt missed. Florentino (Ipswich Town) left footed shot from very close range misses to the left. Assisted by Jack Clarke with a headed pass."
+  },
+  {
+   "clock": "75'",
+   "text": "Delay in match because of an injury Julio Enciso (Ipswich Town)."
+  },
+  {
+   "clock": "76'",
+   "text": "Substitution, Arsenal. Christos Tzolis replaces Eberechi Eze."
+  },
+  {
+   "clock": "76'",
+   "text": "Substitution, Arsenal. Kai Havertz replaces Viktor Gyökeres."
+  },
+  {
+   "clock": "76'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "77'",
+   "text": "Attempt saved. Martin Ødegaard (Arsenal) left footed shot from outside the box is saved in the top centre of the goal by Christian Walton (Ipswich Town). Assisted by Kai Havertz."
+  },
+  {
+   "clock": "77'",
+   "text": "Corner, Arsenal. Conceded by Christian Walton."
+  },
+  {
+   "clock": "78'",
+   "text": "Corner, Arsenal. Conceded by Issa Diop."
+  },
+  {
+   "clock": "79'",
+   "text": "Attempt saved. Kai Havertz (Arsenal) header from very close range is saved in the top left corner by Christian Walton (Ipswich Town). Assisted by Martin Ødegaard with a cross."
+  },
+  {
+   "clock": "80'",
+   "text": "Corner, Ipswich Town. Conceded by Declan Rice."
+  },
+  {
+   "clock": "81'",
+   "text": "Attempt missed. Kai Havertz (Arsenal) left footed shot from outside the box is high and wide to the left. Assisted by Bukayo Saka following a fast break."
+  },
+  {
+   "clock": "82'",
+   "text": "Corner, Arsenal. Conceded by Dara O'Shea."
+  },
+  {
+   "clock": "82'",
+   "text": "Corner, Arsenal. Conceded by Jacob Greaves."
+  },
+  {
+   "clock": "83'",
+   "text": "Goal! Arsenal 2, Ipswich Town 0. Martin Ødegaard (Arsenal) left footed shot from a difficult angle and long range on the right to the centre of the goal following a corner."
+  },
+  {
+   "clock": "88'",
+   "text": "Substitution, Arsenal. Bruno Guimarães replaces Martin Ødegaard."
+  },
+  {
+   "clock": "88'",
+   "text": "Substitution, Ipswich Town. Jack Taylor replaces Florentino."
+  },
+  {
+   "clock": "88'",
+   "text": "Substitution, Ipswich Town. Anis Mehmeti replaces Julio Enciso."
+  },
+  {
+   "clock": "88'",
+   "text": "Corner, Ipswich Town. Conceded by David Raya."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Fourth official has announced 5 minutes of added time."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Foul by Anis Mehmeti (Ipswich Town)."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Mikel Merino (Arsenal) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Attempt saved. Mikel Merino (Arsenal) left footed shot from the centre of the box is saved in the top centre of the goal by Christian Walton (Ipswich Town). Assisted by Bruno Guimarães."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Offside, Arsenal. Kai Havertz is caught offside."
+  },
+  {
+   "clock": "90'+6'",
+   "text": "Second Half ends, Arsenal 2, Ipswich Town 0."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Arsenal 2, Ipswich Town 0."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }

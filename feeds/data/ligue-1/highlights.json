@@ -2,7 +2,7 @@
  "league": "法甲",
  "leagueSlug": "ligue-1",
  "leagueCode": "fra.1",
- "generatedAt": "2027-01-02T16:37:41.178835+08:00",
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00",
  "channelName": "法国足球甲级联赛（B站官方）",
  "videos": [
   {
@@ -17,129 +17,21 @@
   }
  ],
  "round": {
-  "totalGoals": 11,
+  "totalGoals": 0,
   "matches": [
    {
-    "eventId": "401876372",
-    "kickoff": "2026-12-13T14:00Z",
-    "state": "post",
-    "homeZh": "洛里昂",
-    "homeEn": "Lorient",
-    "awayZh": "里尔",
-    "awayEn": "Lille",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-    "homeScore": 2,
-    "awayScore": 0,
-    "goals": [
-     {
-      "clock": "84'",
-      "scorerZh": "诺亚·姆班巴",
-      "scorerEn": "Noah Mbamba",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "90'",
-      "scorerZh": "加宾·贝尔纳多",
-      "scorerEn": "Gabin Bernardeau",
-      "side": "home",
-      "kind": "点球"
-     }
-    ]
-   },
-   {
-    "eventId": "401876369",
-    "kickoff": "2026-12-13T16:15Z",
-    "state": "post",
-    "homeZh": "雷恩",
-    "homeEn": "Rennes",
-    "awayZh": "摩纳哥",
-    "awayEn": "Monaco",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
-    "homeScore": 4,
-    "awayScore": 2,
-    "goals": [
-     {
-      "clock": "25'",
-      "scorerZh": "埃利泽·马延达",
-      "scorerEn": "Eliezer Mayenda",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "29'",
-      "scorerZh": "福拉林·巴洛贡",
-      "scorerEn": "Folarin Balogun",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "45'+3'",
-      "scorerZh": "埃斯特万·勒保罗",
-      "scorerEn": "Esteban Lepaul",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "67'",
-      "scorerZh": "福拉林·巴洛贡",
-      "scorerEn": "Folarin Balogun",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "73'",
-      "scorerZh": "阿诺·诺丁",
-      "scorerEn": "Arnaud Nordin",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "78'",
-      "scorerZh": "布拉耶迪亚",
-      "scorerEn": "Boulaye Dia",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401876368",
-    "kickoff": "2026-12-13T19:45Z",
-    "state": "post",
-    "homeZh": "里昂",
-    "homeEn": "Lyon",
+    "eventId": "401876367",
+    "kickoff": "2027-01-02T16:00Z",
+    "state": "in",
+    "homeZh": "布雷斯特",
+    "homeEn": "Brest",
     "awayZh": "马赛",
     "awayEn": "Marseille",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-    "homeScore": 1,
-    "awayScore": 2,
-    "goals": [
-     {
-      "clock": "18'",
-      "scorerZh": "阿明·古伊里",
-      "scorerEn": "Amine Gouiri",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "27'",
-      "scorerZh": "扎卡里·阿泰卡梅",
-      "scorerEn": "Zachary Athekame",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "35'",
-      "scorerZh": "阿明·古伊里",
-      "scorerEn": "Amine Gouiri",
-      "side": "away",
-      "kind": "点球"
-     }
-    ]
+    "homeScore": 0,
+    "awayScore": 0,
+    "goals": []
    }
   ]
  }

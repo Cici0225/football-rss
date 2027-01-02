@@ -3,60 +3,428 @@
  "leagueSlug": "premier-league",
  "eventId": "401879178",
  "kickoff": "2027-01-02T15:00Z",
- "state": "pre",
- "statusText": "1/2 - 10:00 AM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Stadium of Light",
  "city": "Sunderland · England",
- "attendance": null,
+ "attendance": 0,
  "home": {
   "nameZh": "桑德兰",
   "nameEn": "Sunderland",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-  "score": null,
-  "linescores": []
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
  },
  "away": {
   "nameZh": "赫尔城",
   "nameEn": "Hull",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-  "score": null,
-  "linescores": []
+  "score": 1,
+  "linescores": [
+   0,
+   1
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "10'",
+   "type": "黄牌",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "Lucas Gourna-Douath"
+   ],
+   "playersEn": [
+    "Lucas Gourna-Douath"
+   ]
+  },
+  {
+   "clock": "34'",
+   "type": "黄牌",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "雷根·斯莱特"
+   ],
+   "playersEn": [
+    "Regan Slater"
+   ]
+  },
+  {
+   "clock": "45'+2'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "50'",
+   "type": "Goal - Header",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "塞米阿贾伊",
+    "索巴·托马斯"
+   ],
+   "playersEn": [
+    "Semi Ajayi",
+    "Sorba Thomas"
+   ]
+  },
+  {
+   "clock": "61'",
+   "type": "换人",
+   "teamZh": "桑德兰",
+   "playersZh": [
+    "Thomas Meunier",
+    "朱尔斯·阿霍卡"
+   ],
+   "playersEn": [
+    "Thomas Meunier",
+    "Jules Ahoka"
+   ]
+  },
+  {
+   "clock": "68'",
+   "type": "黄牌",
+   "teamZh": "桑德兰",
+   "playersZh": [
+    "凯文·丹索"
+   ],
+   "playersEn": [
+    "Kevin Danso"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "穆罕默德·贝鲁米",
+    "穆罕默德·阿里·乔"
+   ],
+   "playersEn": [
+    "Mohamed Belloumi",
+    "Mohamed-Ali Cho"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "换人",
+   "teamZh": "桑德兰",
+   "playersZh": [
+    "丹尼·巴拉德",
+    "凯文·丹索"
+   ],
+   "playersEn": [
+    "Danny Ballard",
+    "Kevin Danso"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "换人",
+   "teamZh": "桑德兰",
+   "playersZh": [
+    "Romaine Mundle",
+    "尼尔森·安古洛"
+   ],
+   "playersEn": [
+    "Romaine Mundle",
+    "Nilson Angulo"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "换人",
+   "teamZh": "桑德兰",
+   "playersZh": [
+    "Chris Rigg",
+    "诺迪·穆凯勒"
+   ],
+   "playersEn": [
+    "Chris Rigg",
+    "Nordi Mukiele"
+   ]
+  },
+  {
+   "clock": "76'",
+   "type": "黄牌",
+   "teamZh": "桑德兰",
+   "playersZh": [
+    "卢克·奥尼恩"
+   ],
+   "playersEn": [
+    "Luke O'Nien"
+   ]
+  },
+  {
+   "clock": "81'",
+   "type": "黄牌",
+   "teamZh": "桑德兰",
+   "playersZh": [
+    "丹尼·巴拉德"
+   ],
+   "playersEn": [
+    "Danny Ballard"
+   ]
+  },
+  {
+   "clock": "82'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "Darko Gyabi",
+    "Lucas Gourna-Douath"
+   ],
+   "playersEn": [
+    "Darko Gyabi",
+    "Lucas Gourna-Douath"
+   ]
+  },
+  {
+   "clock": "88'",
+   "type": "换人",
+   "teamZh": "赫尔城",
+   "playersZh": [
+    "伊利亚斯·安萨",
+    "索巴·托马斯"
+   ],
+   "playersEn": [
+    "Ilyas Ansah",
+    "Sorba Thomas"
+   ]
+  },
+  {
+   "clock": "90'",
+   "type": "黄牌",
+   "teamZh": "桑德兰",
+   "playersZh": [
+    "Chris Rigg"
+   ],
+   "playersEn": [
+    "Chris Rigg"
+   ]
+  },
+  {
+   "clock": "90'+5'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "65.2%",
+   "away": "34.8%",
+   "homePct": 65
+  },
+  {
+   "label": "射门",
+   "home": "17",
+   "away": "6",
+   "homePct": 74
+  },
+  {
+   "label": "射正",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "射正率",
+   "home": "20%",
+   "away": "50%",
+   "homePct": 29
+  },
+  {
+   "label": "被封堵射门",
+   "home": "4",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "角球",
+   "home": "5",
+   "away": "1",
+   "homePct": 83
+  },
+  {
+   "label": "越位",
+   "home": "3",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "犯规",
+   "home": "18",
+   "away": "9",
+   "homePct": 67
+  },
+  {
+   "label": "黄牌",
+   "home": "4",
+   "away": "2",
+   "homePct": 67
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "2",
+   "away": "3",
+   "homePct": 40
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "449",
+   "away": "207",
+   "homePct": 68
+  },
+  {
+   "label": "传球总数",
+   "home": "535",
+   "away": "291",
+   "homePct": 65
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "70%",
+   "homePct": 53
+  },
+  {
+   "label": "成功传中",
+   "home": "8",
+   "away": "3",
+   "homePct": 73
+  },
+  {
+   "label": "传中总数",
+   "home": "36",
+   "away": "14",
+   "homePct": 72
+  },
+  {
+   "label": "传中成功率",
+   "home": "20%",
+   "away": "20%",
+   "homePct": 50
+  },
+  {
+   "label": "成功长传",
+   "home": "27",
+   "away": "28",
+   "homePct": 49
+  },
+  {
+   "label": "长传总数",
+   "home": "56",
+   "away": "70",
+   "homePct": 44
+  },
+  {
+   "label": "长传成功率",
+   "home": "50%",
+   "away": "40%",
+   "homePct": 56
+  },
+  {
+   "label": "成功抢断",
+   "home": "6",
+   "away": "6",
+   "homePct": 50
+  },
+  {
+   "label": "抢断总数",
+   "home": "17",
+   "away": "15",
+   "homePct": 53
+  },
+  {
+   "label": "抢断成功率",
+   "home": "40%",
+   "away": "40%",
+   "homePct": 50
+  },
+  {
+   "label": "拦截",
+   "home": "11",
+   "away": "14",
+   "homePct": 44
+  },
+  {
+   "label": "成功解围",
+   "home": "15",
+   "away": "39",
+   "homePct": 28
+  },
+  {
+   "label": "解围总数",
+   "home": "15",
+   "away": "39",
+   "homePct": 28
+  }
+ ],
  "best": [
   {
    "teamZh": "桑德兰",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "威尔逊·伊西多尔",
-     "playerEn": "Wilson Isidor",
-     "value": "Matches: 15, Goals: 3"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "特莱·休姆",
-     "playerEn": "Trai Hume",
-     "value": "Matches: 17, Assists: 4"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "威尔逊·伊西多尔",
-     "playerEn": "Wilson Isidor",
-     "value": "20"
+     "playerZh": "雷尼尔多·曼达瓦",
+     "playerEn": "Reinildo Mandava",
+     "value": "3"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "诺亚·萨迪基",
-     "playerEn": "Noah Sadiki",
-     "value": "478"
+     "playerZh": "恩佐·勒费",
+     "playerEn": "Enzo Le Fée",
+     "value": "61"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "卢克·奥尼恩",
+     "playerEn": "Luke O'Nien",
+     "value": "11"
     },
     {
      "label": "扑救最多",
      "playerZh": "罗宾·罗夫斯",
      "playerEn": "Robin Roefs",
-     "value": "45"
+     "value": "2"
     }
    ]
   },
@@ -64,39 +432,966 @@
    "teamZh": "赫尔城",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "奥利弗·麦克伯尼",
-     "playerEn": "Oliver McBurnie",
-     "value": "Matches: 14, Goals: 7"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "穆罕默德·贝鲁米",
-     "playerEn": "Mohamed Belloumi",
-     "value": "Matches: 17, Assists: 3"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "穆罕默德·贝鲁米",
-     "playerEn": "Mohamed Belloumi",
-     "value": "41"
+     "playerZh": "穆罕默德·阿里·乔",
+     "playerEn": "Mohamed-Ali Cho",
+     "value": "2"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "塞米阿贾伊",
-     "playerEn": "Semi Ajayi",
-     "value": "341"
+     "playerZh": "卢卡斯·赫林顿",
+     "playerEn": "Lucas Herrington",
+     "value": "38"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "卢卡斯·赫林顿",
+     "playerEn": "Lucas Herrington",
+     "value": "18"
     },
     {
      "label": "扑救最多",
      "playerZh": "康斯坦丁诺斯·佐拉基斯",
      "playerEn": "Konstantinos Tzolakis",
-     "value": "75"
+     "value": "3"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "桑德兰",
+   "formation": "3-4-2-1",
+   "players": [
+    {
+     "nameZh": "罗宾·罗夫斯",
+     "nameEn": "Robin Roefs",
+     "jersey": "22",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 2,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "凯文·丹索",
+     "nameEn": "Kevin Danso",
+     "jersey": "4",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "丹尼·巴拉德",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "卢克·奥尼恩",
+     "nameEn": "Luke O'Nien",
+     "jersey": "13",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "诺迪·穆凯勒",
+     "nameEn": "Nordi Mukiele",
+     "jersey": "20",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Chris Rigg",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "诺亚·萨迪基",
+     "nameEn": "Noah Sadiki",
+     "jersey": "27",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "朱尔斯·阿霍卡",
+     "nameEn": "Jules Ahoka",
+     "jersey": "29",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Thomas Meunier",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "雷尼尔多·曼达瓦",
+     "nameEn": "Reinildo Mandava",
+     "jersey": "17",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "特莱·休姆",
+     "nameEn": "Trai Hume",
+     "jersey": "32",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "威尔逊·伊西多尔",
+     "nameEn": "Wilson Isidor",
+     "jersey": "18",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "尼尔森·安古洛",
+     "nameEn": "Nilson Angulo",
+     "jersey": "10",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Romaine Mundle",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 3,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "恩佐·勒费",
+     "nameEn": "Enzo Le Fée",
+     "jersey": "28",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "乔赛琳·塔比",
+     "nameEn": "Jocelin Ta Bi",
+     "jersey": "37",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "梅尔克·艾尔博格",
+     "nameEn": "Melker Ellborg",
+     "jersey": "31",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "丹尼·巴拉德",
+     "nameEn": "Danny Ballard",
+     "jersey": "5",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马利克·福法纳",
+     "nameEn": "Malick Fofana",
+     "jersey": "39",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "汤姆·普罗克特",
+     "nameEn": "Tom Proctor",
+     "jersey": "77",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "泰穆尔·图捷罗夫",
+     "nameEn": "Tymur Tutierov",
+     "jersey": "57",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Thomas Meunier",
+     "nameEn": "Thomas Meunier",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Chris Rigg",
+     "nameEn": "Chris Rigg",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Romaine Mundle",
+     "nameEn": "Romaine Mundle",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "赫尔城",
+   "formation": "5-3-2",
+   "players": [
+    {
+     "nameZh": "康斯坦丁诺斯·佐拉基斯",
+     "nameEn": "Konstantinos Tzolakis",
+     "jersey": "19",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "约翰·伊根",
+     "nameEn": "John Egan",
+     "jersey": "15",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "卢卡斯·赫林顿",
+     "nameEn": "Lucas Herrington",
+     "jersey": "22",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "塞米阿贾伊",
+     "nameEn": "Semi Ajayi",
+     "jersey": "6",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lewie Coyle",
+     "nameEn": "Lewie Coyle",
+     "jersey": "2",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Brooke Norton-Cuffy",
+     "nameEn": "Brooke Norton-Cuffy",
+     "jersey": "18",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lucas Gourna-Douath",
+     "nameEn": "Lucas Gourna-Douath",
+     "jersey": "29",
+     "position": "中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Darko Gyabi",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马特·克鲁克斯",
+     "nameEn": "Matt Crooks",
+     "jersey": "25",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "雷根·斯莱特",
+     "nameEn": "Regan Slater",
+     "jersey": "27",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "索巴·托马斯",
+     "nameEn": "Sorba Thomas",
+     "jersey": "7",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "伊利亚斯·安萨",
+     "goals": 0,
+     "assists": 1,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 7,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "穆罕默德·阿里·乔",
+     "nameEn": "Mohamed-Ali Cho",
+     "jersey": "50",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "穆罕默德·贝鲁米",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "帕迪·麦克奈尔",
+     "nameEn": "Paddy McNair",
+     "jersey": "17",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "詹斯·赫赫托·达尔",
+     "nameEn": "Jens Hjerto Dahl",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "穆罕默德·贝鲁米",
+     "nameEn": "Mohamed Belloumi",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "瑞恩·吉尔斯",
+     "nameEn": "Ryan Giles",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "伊利亚斯·安萨",
+     "nameEn": "Ilyas Ansah",
+     "jersey": "28",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "查理·休斯",
+     "nameEn": "Charlie Hughes",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "杰克·巴特兰",
+     "nameEn": "Jack Butland",
+     "jersey": "1",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Darko Gyabi",
+     "nameEn": "Darko Gyabi",
+     "jersey": "24",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "乔·格尔哈特",
+     "nameEn": "Joe Gelhardt",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "桑德兰",
@@ -216,6 +1511,435 @@
    "awayScore": "1"
   }
  ],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "4'",
+   "text": "Jules Ahoka (Sunderland) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "4'",
+   "text": "Foul by Regan Slater (Hull City)."
+  },
+  {
+   "clock": "5'",
+   "text": "Attempt saved. Nilson Angulo (Sunderland) header from the centre of the box is saved in the top centre of the goal by Konstantinos Tzolakis (Hull City). Assisted by Reinildo Mandava with a cross."
+  },
+  {
+   "clock": "5'",
+   "text": "Corner, Sunderland. Conceded by Konstantinos Tzolakis."
+  },
+  {
+   "clock": "7'",
+   "text": "Attempt blocked. Wilson Isidor (Sunderland) right footed shot from outside the box is blocked. Assisted by Reinildo Mandava."
+  },
+  {
+   "clock": "7'",
+   "text": "Attempt saved. Mohamed-Ali Cho (Hull City) left footed shot from the right side of the box is saved in the centre of the goal by Robin Roefs (Sunderland). Assisted by Lucas Gourna-Douath."
+  },
+  {
+   "clock": "10'",
+   "text": "Foul by Lucas Gourna-Douath (Hull City)."
+  },
+  {
+   "clock": "10'",
+   "text": "Enzo Le Fée (Sunderland) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "10'",
+   "text": "Lucas Gourna-Douath (Hull City) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "12'",
+   "text": "Attempt missed. Reinildo Mandava (Sunderland) left footed shot from outside the box is too high. Assisted by Enzo Le Fée from a direct free kick."
+  },
+  {
+   "clock": "14'",
+   "text": "Regan Slater (Hull City) wins a free kick on the left wing."
+  },
+  {
+   "clock": "14'",
+   "text": "Foul by Trai Hume (Sunderland)."
+  },
+  {
+   "clock": "16'",
+   "text": "Sorba Thomas (Hull City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "16'",
+   "text": "Foul by Kevin Danso (Sunderland)."
+  },
+  {
+   "clock": "19'",
+   "text": "Lucas Gourna-Douath (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "19'",
+   "text": "Foul by Wilson Isidor (Sunderland)."
+  },
+  {
+   "clock": "23'",
+   "text": "Attempt missed. Nordi Mukiele (Sunderland) header from the left side of the six yard box is high and wide to the left."
+  },
+  {
+   "clock": "24'",
+   "text": "Foul by Lucas Herrington (Hull City)."
+  },
+  {
+   "clock": "24'",
+   "text": "Wilson Isidor (Sunderland) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "26'",
+   "text": "Attempt missed. Wilson Isidor (Sunderland) right footed shot from outside the box misses to the right."
+  },
+  {
+   "clock": "26'",
+   "text": "Attempt missed. Nordi Mukiele (Sunderland) right footed shot from outside the box is high and wide to the right. Assisted by Jules Ahoka."
+  },
+  {
+   "clock": "26'",
+   "text": "Attempt saved. Sorba Thomas (Hull City) right footed shot from the right side of the box is saved in the bottom left corner by Robin Roefs (Sunderland). Assisted by Mohamed-Ali Cho with a headed pass."
+  },
+  {
+   "clock": "28'",
+   "text": "Sorba Thomas (Hull City) wins a free kick on the left wing."
+  },
+  {
+   "clock": "28'",
+   "text": "Foul by Nordi Mukiele (Sunderland)."
+  },
+  {
+   "clock": "30'",
+   "text": "Offside, Sunderland. Nilson Angulo is caught offside."
+  },
+  {
+   "clock": "34'",
+   "text": "Foul by Regan Slater (Hull City)."
+  },
+  {
+   "clock": "34'",
+   "text": "Nordi Mukiele (Sunderland) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "34'",
+   "text": "Regan Slater (Hull City) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "35'",
+   "text": "Sorba Thomas (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "35'",
+   "text": "Foul by Kevin Danso (Sunderland)."
+  },
+  {
+   "clock": "36'",
+   "text": "Mohamed-Ali Cho (Hull City) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "36'",
+   "text": "Foul by Jules Ahoka (Sunderland)."
+  },
+  {
+   "clock": "37'",
+   "text": "Foul by Lucas Herrington (Hull City)."
+  },
+  {
+   "clock": "37'",
+   "text": "Robin Roefs (Sunderland) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "38'",
+   "text": "Offside, Sunderland. Nilson Angulo is caught offside."
+  },
+  {
+   "clock": "39'",
+   "text": "Semi Ajayi (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "39'",
+   "text": "Foul by Wilson Isidor (Sunderland)."
+  },
+  {
+   "clock": "41'",
+   "text": "Attempt saved. Nordi Mukiele (Sunderland) right footed shot from the centre of the box is saved in the centre of the goal by Konstantinos Tzolakis (Hull City). Assisted by Trai Hume."
+  },
+  {
+   "clock": "43'",
+   "text": "Attempt saved. Nilson Angulo (Sunderland) left footed shot from the left side of the box is saved in the top left corner by Konstantinos Tzolakis (Hull City). Assisted by Enzo Le Fée."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt missed. Noah Sadiki (Sunderland) left footed shot from outside the box is close, but misses to the left. Assisted by Enzo Le Fée."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "First Half ends, Sunderland 0, Hull City 0."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Sunderland 0, Hull City 0."
+  },
+  {
+   "clock": "47'",
+   "text": "Lucas Gourna-Douath (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "47'",
+   "text": "Foul by Noah Sadiki (Sunderland)."
+  },
+  {
+   "clock": "49'",
+   "text": "John Egan (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "49'",
+   "text": "Foul by Wilson Isidor (Sunderland)."
+  },
+  {
+   "clock": "50'",
+   "text": "Corner, Hull City. Conceded by Reinildo Mandava."
+  },
+  {
+   "clock": "50'",
+   "text": "Goal! Sunderland 0, Hull City 1. Semi Ajayi (Hull City) header from the centre of the box to the high centre of the goal. Assisted by Sorba Thomas with a cross following a corner."
+  },
+  {
+   "clock": "52'",
+   "text": "Sorba Thomas (Hull City) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "52'",
+   "text": "Foul by Jules Ahoka (Sunderland)."
+  },
+  {
+   "clock": "53'",
+   "text": "Attempt missed. Mohamed-Ali Cho (Hull City) right footed shot from the left side of the box is high and wide to the left following a set piece situation."
+  },
+  {
+   "clock": "58'",
+   "text": "Attempt missed. Enzo Le Fée (Sunderland) right footed shot from outside the box misses to the left following a fast break."
+  },
+  {
+   "clock": "58'",
+   "text": "Foul by Lucas Herrington (Hull City)."
+  },
+  {
+   "clock": "58'",
+   "text": "Enzo Le Fée (Sunderland) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "58'",
+   "text": "Offside, Sunderland. Nilson Angulo is caught offside."
+  },
+  {
+   "clock": "61'",
+   "text": "Foul by Matt Crooks (Hull City)."
+  },
+  {
+   "clock": "61'",
+   "text": "Nordi Mukiele (Sunderland) wins a free kick on the right wing."
+  },
+  {
+   "clock": "61'",
+   "text": "Substitution, Sunderland. Thomas Meunier replaces Jules Ahoka."
+  },
+  {
+   "clock": "62'",
+   "text": "Mohamed-Ali Cho (Hull City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "62'",
+   "text": "Foul by Enzo Le Fée (Sunderland)."
+  },
+  {
+   "clock": "65'",
+   "text": "Sorba Thomas (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "65'",
+   "text": "Foul by Thomas Meunier (Sunderland)."
+  },
+  {
+   "clock": "67'",
+   "text": "Sorba Thomas (Hull City) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "67'",
+   "text": "Foul by Kevin Danso (Sunderland)."
+  },
+  {
+   "clock": "68'",
+   "text": "Kevin Danso (Sunderland) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "71'",
+   "text": "Substitution, Hull City. Mohamed Belloumi replaces Mohamed-Ali Cho."
+  },
+  {
+   "clock": "71'",
+   "text": "Foul by Mohamed Belloumi (Hull City)."
+  },
+  {
+   "clock": "71'",
+   "text": "Thomas Meunier (Sunderland) wins a free kick on the right wing."
+  },
+  {
+   "clock": "72'",
+   "text": "Attempt missed. Kevin Danso (Sunderland) header from the centre of the box misses to the right. Assisted by Trai Hume with a cross following a set piece situation."
+  },
+  {
+   "clock": "72'",
+   "text": "Attempt blocked. Luke O'Nien (Sunderland) right footed shot from the centre of the box is blocked. Assisted by Wilson Isidor."
+  },
+  {
+   "clock": "76'",
+   "text": "Substitution, Sunderland. Dan Ballard replaces Kevin Danso."
+  },
+  {
+   "clock": "76'",
+   "text": "Substitution, Sunderland. Romaine Mundle replaces Nilson Angulo."
+  },
+  {
+   "clock": "76'",
+   "text": "Substitution, Sunderland. Chris Rigg replaces Nordi Mukiele."
+  },
+  {
+   "clock": "76'",
+   "text": "Mohamed Belloumi (Hull City) wins a free kick on the left wing."
+  },
+  {
+   "clock": "76'",
+   "text": "Foul by Luke O'Nien (Sunderland)."
+  },
+  {
+   "clock": "76'",
+   "text": "Luke O'Nien (Sunderland) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "77'",
+   "text": "Attempt missed. John Egan (Hull City) header from the centre of the box is high and wide to the left. Assisted by Mohamed Belloumi with a cross following a set piece situation."
+  },
+  {
+   "clock": "79'",
+   "text": "Lucas Gourna-Douath (Hull City) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "79'",
+   "text": "Foul by Enzo Le Fée (Sunderland)."
+  },
+  {
+   "clock": "80'",
+   "text": "Attempt missed. Reinildo Mandava (Sunderland) left footed shot from the left side of the box is close, but misses to the right. Assisted by Trai Hume."
+  },
+  {
+   "clock": "81'",
+   "text": "Attempt blocked. Romaine Mundle (Sunderland) header from the left side of the six yard box is blocked. Assisted by Chris Rigg with a cross."
+  },
+  {
+   "clock": "81'",
+   "text": "Attempt blocked. Reinildo Mandava (Sunderland) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "81'",
+   "text": "Sorba Thomas (Hull City) wins a free kick on the right wing."
+  },
+  {
+   "clock": "81'",
+   "text": "Foul by Dan Ballard (Sunderland)."
+  },
+  {
+   "clock": "81'",
+   "text": "Dan Ballard (Sunderland) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "82'",
+   "text": "Substitution, Hull City. Darko Gyabi replaces Lucas Gourna-Douath."
+  },
+  {
+   "clock": "83'",
+   "text": "Enzo Le Fée (Sunderland) hits the left post with a right footed shot from the right side of the box. Assisted by Thomas Meunier."
+  },
+  {
+   "clock": "86'",
+   "text": "Attempt missed. Mohamed Belloumi (Hull City) left footed shot from outside the box misses to the left."
+  },
+  {
+   "clock": "86'",
+   "text": "Corner, Sunderland. Conceded by Brooke Norton-Cuffy."
+  },
+  {
+   "clock": "87'",
+   "text": "Corner, Sunderland. Conceded by Lewie Coyle."
+  },
+  {
+   "clock": "88'",
+   "text": "Substitution, Hull City. Ilyas Ansah replaces Sorba Thomas."
+  },
+  {
+   "clock": "88'",
+   "text": "Corner, Sunderland. Conceded by Darko Gyabi."
+  },
+  {
+   "clock": "89'",
+   "text": "Foul by Ilyas Ansah (Hull City)."
+  },
+  {
+   "clock": "89'",
+   "text": "Enzo Le Fée (Sunderland) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'",
+   "text": "Ilyas Ansah (Hull City) wins a free kick on the left wing."
+  },
+  {
+   "clock": "90'",
+   "text": "Foul by Chris Rigg (Sunderland)."
+  },
+  {
+   "clock": "90'",
+   "text": "Chris Rigg (Sunderland) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Fourth official has announced 4 minutes of added time."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Corner, Sunderland. Conceded by Regan Slater."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Attempt missed. Dan Ballard (Sunderland) header from the centre of the box is just a bit too high. Assisted by Chris Rigg with a cross."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Mohamed Belloumi (Hull City) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Foul by Reinildo Mandava (Sunderland)."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Second Half ends, Sunderland 0, Hull City 1."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Sunderland 0, Hull City 1."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }

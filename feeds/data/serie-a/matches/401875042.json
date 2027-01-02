@@ -3,60 +3,485 @@
  "leagueSlug": "serie-a",
  "eventId": "401875042",
  "kickoff": "2027-01-02T14:00Z",
- "state": "pre",
- "statusText": "1/2 - 9:00 AM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Stadio Olimpico Grande Torino",
  "city": "Torino · Italy",
- "attendance": null,
+ "attendance": 0,
  "home": {
   "nameZh": "都灵",
   "nameEn": "Torino",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
-  "score": null,
-  "linescores": []
+  "score": 2,
+  "linescores": [
+   1,
+   1
+  ]
  },
  "away": {
   "nameZh": "威尼斯",
   "nameEn": "Venezia",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
-  "score": null,
-  "linescores": []
+  "score": 1,
+  "linescores": [
+   1,
+   0
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "7'",
+   "type": "Goal - Header",
+   "teamZh": "都灵",
+   "playersZh": [
+    "Cesare Casadei",
+    "格维达斯·吉内蒂斯"
+   ],
+   "playersEn": [
+    "Cesare Casadei",
+    "Gvidas Gineitis"
+   ]
+  },
+  {
+   "clock": "17'",
+   "type": "Start Delay",
+   "teamZh": "都灵",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "17'",
+   "type": "End Delay",
+   "teamZh": "都灵",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "29'",
+   "type": "进球",
+   "teamZh": "威尼斯",
+   "playersZh": [
+    "Enrique Perez",
+    "John Yeboah"
+   ],
+   "playersEn": [
+    "Enrique Perez",
+    "John Yeboah"
+   ]
+  },
+  {
+   "clock": "36'",
+   "type": "黄牌",
+   "teamZh": "都灵",
+   "playersZh": [
+    "Nathan Patterson"
+   ],
+   "playersEn": [
+    "Nathan Patterson"
+   ]
+  },
+  {
+   "clock": "43'",
+   "type": "黄牌",
+   "teamZh": "都灵",
+   "playersZh": [
+    "Pietro Pellegri"
+   ],
+   "playersEn": [
+    "Pietro Pellegri"
+   ]
+  },
+  {
+   "clock": "43'",
+   "type": "黄牌",
+   "teamZh": "威尼斯",
+   "playersZh": [
+    "Redouane Halhal"
+   ],
+   "playersEn": [
+    "Redouane Halhal"
+   ]
+  },
+  {
+   "clock": "45'+2'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "换人",
+   "teamZh": "都灵",
+   "playersZh": [
+    "Kian Fitz-Jim",
+    "Emirhan Ilkhan"
+   ],
+   "playersEn": [
+    "Kian Fitz-Jim",
+    "Emirhan Ilkhan"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "换人",
+   "teamZh": "威尼斯",
+   "playersZh": [
+    "Joel Schingtienne",
+    "Redouane Halhal"
+   ],
+   "playersEn": [
+    "Joel Schingtienne",
+    "Redouane Halhal"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "57'",
+   "type": "黄牌",
+   "teamZh": "威尼斯",
+   "playersZh": [
+    "Matteo Dagasso"
+   ],
+   "playersEn": [
+    "Matteo Dagasso"
+   ]
+  },
+  {
+   "clock": "61'",
+   "type": "换人",
+   "teamZh": "都灵",
+   "playersZh": [
+    "乔瓦尼·西蒙尼",
+    "Pietro Pellegri"
+   ],
+   "playersEn": [
+    "Giovanni Simeone",
+    "Pietro Pellegri"
+   ]
+  },
+  {
+   "clock": "61'",
+   "type": "换人",
+   "teamZh": "威尼斯",
+   "playersZh": [
+    "Gianluca Busio",
+    "Matteo Dagasso"
+   ],
+   "playersEn": [
+    "Gianluca Busio",
+    "Matteo Dagasso"
+   ]
+  },
+  {
+   "clock": "61'",
+   "type": "换人",
+   "teamZh": "威尼斯",
+   "playersZh": [
+    "Albion Rrahmani",
+    "John Yeboah"
+   ],
+   "playersEn": [
+    "Albion Rrahmani",
+    "John Yeboah"
+   ]
+  },
+  {
+   "clock": "68'",
+   "type": "换人",
+   "teamZh": "都灵",
+   "playersZh": [
+    "Nikola Vlasic",
+    "Daniel Bragança"
+   ],
+   "playersEn": [
+    "Nikola Vlasic",
+    "Daniel Bragança"
+   ]
+  },
+  {
+   "clock": "68'",
+   "type": "换人",
+   "teamZh": "都灵",
+   "playersZh": [
+    "Niccolò Fortini",
+    "Alessio Cacciamani"
+   ],
+   "playersEn": [
+    "Niccolò Fortini",
+    "Alessio Cacciamani"
+   ]
+  },
+  {
+   "clock": "73'",
+   "type": "换人",
+   "teamZh": "都灵",
+   "playersZh": [
+    "Gaetano Oristanio",
+    "Nathan Patterson"
+   ],
+   "playersEn": [
+    "Gaetano Oristanio",
+    "Nathan Patterson"
+   ]
+  },
+  {
+   "clock": "82'",
+   "type": "换人",
+   "teamZh": "威尼斯",
+   "playersZh": [
+    "Andrea Adorante",
+    "阿科尔·亚当斯"
+   ],
+   "playersEn": [
+    "Andrea Adorante",
+    "Akor Adams"
+   ]
+  },
+  {
+   "clock": "83'",
+   "type": "换人",
+   "teamZh": "威尼斯",
+   "playersZh": [
+    "Thorir Johann Helgason",
+    "Enrique Perez"
+   ],
+   "playersEn": [
+    "Thorir Johann Helgason",
+    "Enrique Perez"
+   ]
+  },
+  {
+   "clock": "86'",
+   "type": "Goal - Header",
+   "teamZh": "都灵",
+   "playersZh": [
+    "切·亚当斯",
+    "Niccolò Fortini"
+   ],
+   "playersEn": [
+    "Ché Adams",
+    "Niccolò Fortini"
+   ]
+  },
+  {
+   "clock": "90'+4'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "60.7%",
+   "away": "39.3%",
+   "homePct": 61
+  },
+  {
+   "label": "射门",
+   "home": "16",
+   "away": "13",
+   "homePct": 55
+  },
+  {
+   "label": "射正",
+   "home": "4",
+   "away": "7",
+   "homePct": 36
+  },
+  {
+   "label": "射正率",
+   "home": "30%",
+   "away": "50%",
+   "homePct": 37
+  },
+  {
+   "label": "被封堵射门",
+   "home": "8",
+   "away": "3",
+   "homePct": 73
+  },
+  {
+   "label": "角球",
+   "home": "4",
+   "away": "3",
+   "homePct": 57
+  },
+  {
+   "label": "越位",
+   "home": "1",
+   "away": "5",
+   "homePct": 17
+  },
+  {
+   "label": "犯规",
+   "home": "7",
+   "away": "6",
+   "homePct": 54
+  },
+  {
+   "label": "黄牌",
+   "home": "2",
+   "away": "2",
+   "homePct": 50
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "5",
+   "away": "2",
+   "homePct": 71
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "467",
+   "away": "269",
+   "homePct": 63
+  },
+  {
+   "label": "传球总数",
+   "home": "539",
+   "away": "351",
+   "homePct": 61
+  },
+  {
+   "label": "传球成功率",
+   "home": "90%",
+   "away": "80%",
+   "homePct": 53
+  },
+  {
+   "label": "成功传中",
+   "home": "9",
+   "away": "5",
+   "homePct": 64
+  },
+  {
+   "label": "传中总数",
+   "home": "30",
+   "away": "19",
+   "homePct": 61
+  },
+  {
+   "label": "传中成功率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "成功长传",
+   "home": "17",
+   "away": "32",
+   "homePct": 35
+  },
+  {
+   "label": "长传总数",
+   "home": "32",
+   "away": "70",
+   "homePct": 31
+  },
+  {
+   "label": "长传成功率",
+   "home": "50%",
+   "away": "50%",
+   "homePct": 50
+  },
+  {
+   "label": "成功抢断",
+   "home": "6",
+   "away": "11",
+   "homePct": 35
+  },
+  {
+   "label": "抢断总数",
+   "home": "14",
+   "away": "13",
+   "homePct": 52
+  },
+  {
+   "label": "抢断成功率",
+   "home": "40%",
+   "away": "80%",
+   "homePct": 33
+  },
+  {
+   "label": "拦截",
+   "home": "2",
+   "away": "5",
+   "homePct": 29
+  },
+  {
+   "label": "成功解围",
+   "home": "28",
+   "away": "28",
+   "homePct": 50
+  },
+  {
+   "label": "解围总数",
+   "home": "28",
+   "away": "28",
+   "homePct": 50
+  }
+ ],
  "best": [
   {
    "teamZh": "都灵",
    "items": [
     {
-     "label": "Goals",
+     "label": "射门最多",
      "playerZh": "切·亚当斯",
      "playerEn": "Ché Adams",
-     "value": "Matches: 14, Goals: 6"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "格维达斯·吉内蒂斯",
-     "playerEn": "Gvidas Gineitis",
-     "value": "Matches: 15, Assists: 5"
-    },
-    {
-     "label": "射门最多",
-     "playerZh": "乔瓦尼·西蒙尼",
-     "playerEn": "Giovanni Simeone",
-     "value": "31"
+     "value": "6"
     },
     {
      "label": "成功传球最多",
      "playerZh": "萨乌尔·可可",
      "playerEn": "Saúl Coco",
-     "value": "780"
+     "value": "73"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Pietro Comuzzo",
+     "playerEn": "Pietro Comuzzo",
+     "value": "13"
     },
     {
      "label": "扑救最多",
      "playerZh": "卢卡斯·佩里",
      "playerEn": "Lucas Perri",
-     "value": "46"
+     "value": "5"
     }
    ]
   },
@@ -64,39 +489,1127 @@
    "teamZh": "威尼斯",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "阿科尔·亚当斯",
-     "playerEn": "Akor Adams",
-     "value": "Matches: 16, Goals: 3"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "安托万·埃诺",
-     "playerEn": "Antoine Hainaut",
-     "value": "Matches: 16, Assists: 3"
-    },
-    {
      "label": "射门最多",
      "playerZh": "阿科尔·亚当斯",
      "playerEn": "Akor Adams",
-     "value": "43"
+     "value": "4"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "胡安·赫苏斯",
-     "playerEn": "Juan Jesus",
-     "value": "643"
+     "playerZh": "Toma Basic",
+     "playerEn": "Toma Basic",
+     "value": "39"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Matías Moreno",
+     "playerEn": "Matías Moreno",
+     "value": "19"
     },
     {
      "label": "扑救最多",
      "playerZh": "菲利普·斯坦科维奇",
      "playerEn": "Filip Stankovic",
-     "value": "60"
+     "value": "2"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "都灵",
+   "formation": "3-5-2",
+   "players": [
+    {
+     "nameZh": "卢卡斯·佩里",
+     "nameEn": "Lucas Perri",
+     "jersey": "20",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 5,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "萨乌尔·可可",
+     "nameEn": "Saúl Coco",
+     "jersey": "23",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "格维达斯·吉内蒂斯",
+     "nameEn": "Gvidas Gineitis",
+     "jersey": "66",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pietro Comuzzo",
+     "nameEn": "Pietro Comuzzo",
+     "jersey": "15",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Daniel Bragança",
+     "nameEn": "Daniel Bragança",
+     "jersey": "21",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Nikola Vlasic",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Cesare Casadei",
+     "nameEn": "Cesare Casadei",
+     "jersey": "22",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Emirhan Ilkhan",
+     "nameEn": "Emirhan Ilkhan",
+     "jersey": "6",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Kian Fitz-Jim",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alessio Cacciamani",
+     "nameEn": "Alessio Cacciamani",
+     "jersey": "77",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Niccolò Fortini",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Nathan Patterson",
+     "nameEn": "Nathan Patterson",
+     "jersey": "2",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Gaetano Oristanio",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pietro Pellegri",
+     "nameEn": "Pietro Pellegri",
+     "jersey": "9",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "乔瓦尼·西蒙尼",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "切·亚当斯",
+     "nameEn": "Ché Adams",
+     "jersey": "19",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 6,
+     "shotsOnTarget": 2,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Kian Fitz-Jim",
+     "nameEn": "Kian Fitz-Jim",
+     "jersey": "28",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Niccolò Fortini",
+     "nameEn": "Niccolò Fortini",
+     "jersey": "29",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Zakaria Aboukhlal",
+     "nameEn": "Zakaria Aboukhlal",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Diego Mascardi",
+     "nameEn": "Diego Mascardi",
+     "jersey": "26",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Gaetano Oristanio",
+     "nameEn": "Gaetano Oristanio",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lapo Siviero",
+     "nameEn": "Lapo Siviero",
+     "jersey": "76",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Sandro Kulenovic",
+     "nameEn": "Sandro Kulenovic",
+     "jersey": "17",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Nikola Vlasic",
+     "nameEn": "Nikola Vlasic",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Manuel Carrascosa Moreno",
+     "nameEn": "Manuel Carrascosa Moreno",
+     "jersey": "63",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "乔瓦尼·西蒙尼",
+     "nameEn": "Giovanni Simeone",
+     "jersey": "18",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Cristiano Biraghi",
+     "nameEn": "Cristiano Biraghi",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  },
+  {
+   "teamZh": "威尼斯",
+   "formation": "3-5-2",
+   "players": [
+    {
+     "nameZh": "菲利普·斯坦科维奇",
+     "nameEn": "Filip Stankovic",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 2,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Matías Moreno",
+     "nameEn": "Matías Moreno",
+     "jersey": "2",
+     "position": "中后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Armel Bella-Kotchap",
+     "nameEn": "Armel Bella-Kotchap",
+     "jersey": "17",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Redouane Halhal",
+     "nameEn": "Redouane Halhal",
+     "jersey": "25",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Joel Schingtienne",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Toma Basic",
+     "nameEn": "Toma Basic",
+     "jersey": "26",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Enrique Perez",
+     "nameEn": "Enrique Perez",
+     "jersey": "71",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Thorir Johann Helgason",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 2,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Matteo Dagasso",
+     "nameEn": "Matteo Dagasso",
+     "jersey": "30",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Gianluca Busio",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "安托万·埃诺",
+     "nameEn": "Antoine Hainaut",
+     "jersey": "18",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pasquale Mazzocchi",
+     "nameEn": "Pasquale Mazzocchi",
+     "jersey": "70",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "John Yeboah",
+     "nameEn": "John Yeboah",
+     "jersey": "10",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Albion Rrahmani",
+     "goals": 0,
+     "assists": 1,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "阿科尔·亚当斯",
+     "nameEn": "Akor Adams",
+     "jersey": "45",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Andrea Adorante",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 2,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 4,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Bartol Franjic",
+     "nameEn": "Bartol Franjic",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Thierry Correia",
+     "nameEn": "Thierry Correia",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Ale Gomes",
+     "nameEn": "Ale Gomes",
+     "jersey": "95",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Rufai Mohammed",
+     "nameEn": "Rufai Mohammed",
+     "jersey": "16",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Lamine Dabo",
+     "nameEn": "Lamine Dabo",
+     "jersey": "8",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Joel Schingtienne",
+     "nameEn": "Joel Schingtienne",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Toni Fernández",
+     "nameEn": "Toni Fernández",
+     "jersey": "77",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Gianluca Busio",
+     "nameEn": "Gianluca Busio",
+     "jersey": "6",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ridgeciano Haps",
+     "nameEn": "Ridgeciano Haps",
+     "jersey": "5",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Albion Rrahmani",
+     "nameEn": "Albion Rrahmani",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Andrea Adorante",
+     "nameEn": "Andrea Adorante",
+     "jersey": "9",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Thorir Johann Helgason",
+     "nameEn": "Thorir Johann Helgason",
+     "jersey": "21",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lion Lauberbach",
+     "nameEn": "Lion Lauberbach",
+     "jersey": "29",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Lorenzo Montipò",
+     "nameEn": "Lorenzo Montipò",
+     "jersey": "96",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "都灵",
@@ -209,6 +1722,363 @@
    "awayScore": "1"
   }
  ],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "5'",
+   "text": "Toma Basic (Venezia) wins a free kick on the left wing."
+  },
+  {
+   "clock": "5'",
+   "text": "Foul by Cesare Casadei (Torino)."
+  },
+  {
+   "clock": "7'",
+   "text": "Goal! Torino 1, Venezia 0. Cesare Casadei (Torino) header from very close range to the bottom right corner. Assisted by Gvidas Gineitis with a cross."
+  },
+  {
+   "clock": "9'",
+   "text": "Attempt missed. Redouane Halhal (Venezia) left footed shot from the right side of the box misses to the left. Assisted by Kike Pérez."
+  },
+  {
+   "clock": "10'",
+   "text": "Attempt saved. Kike Pérez (Venezia) left footed shot from outside the box is saved in the top centre of the goal by Lucas Perri (Torino). Assisted by John Yeboah."
+  },
+  {
+   "clock": "10'",
+   "text": "Attempt blocked. Akor Adams (Venezia) right footed shot from outside the box is blocked. Assisted by Kike Pérez."
+  },
+  {
+   "clock": "10'",
+   "text": "Corner, Venezia. Conceded by Daniel Bragança."
+  },
+  {
+   "clock": "12'",
+   "text": "Foul by Matías Moreno (Venezia)."
+  },
+  {
+   "clock": "12'",
+   "text": "Pietro Pellegri (Torino) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "12'",
+   "text": "Attempt missed. Pietro Pellegri (Torino) header from the left side of the six yard box is just a bit too high. Assisted by Cesare Casadei with a cross."
+  },
+  {
+   "clock": "16'",
+   "text": "Offside, Venezia. Akor Adams is caught offside."
+  },
+  {
+   "clock": "17'",
+   "text": "Attempt blocked. Pietro Pellegri (Torino) right footed shot from the centre of the box is blocked. Assisted by Alessio Cacciamani with a cross."
+  },
+  {
+   "clock": "22'",
+   "text": "Offside, Venezia. Akor Adams is caught offside."
+  },
+  {
+   "clock": "24'",
+   "text": "Corner, Torino. Conceded by Matías Moreno."
+  },
+  {
+   "clock": "25'",
+   "text": "Offside, Torino. Emirhan Ilkhan is caught offside."
+  },
+  {
+   "clock": "28'",
+   "text": "Offside, Venezia. John Yeboah is caught offside."
+  },
+  {
+   "clock": "29'",
+   "text": "Goal! Torino 1, Venezia 1. Kike Pérez (Venezia) left footed shot from outside the box to the bottom left corner. Assisted by John Yeboah following a fast break."
+  },
+  {
+   "clock": "32'",
+   "text": "Corner, Torino. Conceded by Pasquale Mazzocchi."
+  },
+  {
+   "clock": "33'",
+   "text": "Attempt blocked. Ché Adams (Torino) right footed shot from a difficult angle on the left is blocked."
+  },
+  {
+   "clock": "33'",
+   "text": "Attempt saved. Ché Adams (Torino) right footed shot from the centre of the box is saved in the centre of the goal by Filip Stankovic (Venezia). Assisted by Cesare Casadei with a headed pass."
+  },
+  {
+   "clock": "33'",
+   "text": "Attempt missed. Nathan Patterson (Torino) left footed shot from outside the box is high and wide to the left. Assisted by Daniel Bragança."
+  },
+  {
+   "clock": "34'",
+   "text": "Attempt blocked. John Yeboah (Venezia) left footed shot from the left side of the box is blocked. Assisted by Matteo Dagasso."
+  },
+  {
+   "clock": "34'",
+   "text": "Corner, Venezia. Conceded by Pietro Comuzzo."
+  },
+  {
+   "clock": "35'",
+   "text": "Attempt missed. Akor Adams (Venezia) header from the centre of the box misses to the right. Assisted by Kike Pérez with a cross following a corner."
+  },
+  {
+   "clock": "36'",
+   "text": "Toma Basic (Venezia) wins a free kick on the left wing."
+  },
+  {
+   "clock": "36'",
+   "text": "Foul by Nathan Patterson (Torino)."
+  },
+  {
+   "clock": "36'",
+   "text": "Nathan Patterson (Torino) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "41'",
+   "text": "Attempt blocked. John Yeboah (Venezia) left footed shot from the left side of the box is blocked. Assisted by Akor Adams."
+  },
+  {
+   "clock": "42'",
+   "text": "Attempt saved. Matteo Dagasso (Venezia) left footed shot from the centre of the box is saved in the bottom right corner by Lucas Perri (Torino). Assisted by Pasquale Mazzocchi with a cross."
+  },
+  {
+   "clock": "43'",
+   "text": "Pietro Pellegri (Torino) is shown the yellow card."
+  },
+  {
+   "clock": "43'",
+   "text": "Redouane Halhal (Venezia) is shown the yellow card."
+  },
+  {
+   "clock": "45'",
+   "text": "Foul by Redouane Halhal (Venezia)."
+  },
+  {
+   "clock": "45'",
+   "text": "Pietro Pellegri (Torino) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "First Half ends, Torino 1, Venezia 1."
+  },
+  {
+   "clock": "45'",
+   "text": "Substitution, Venezia. Joël Schingtienne replaces Redouane Halhal."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Torino 1, Venezia 1."
+  },
+  {
+   "clock": "45'",
+   "text": "Substitution, Torino. Kian Fitz-Jim replaces Emirhan Ilkhan."
+  },
+  {
+   "clock": "46'",
+   "text": "Offside, Venezia. Akor Adams is caught offside."
+  },
+  {
+   "clock": "47'",
+   "text": "Handball by Ché Adams (Torino)."
+  },
+  {
+   "clock": "47'",
+   "text": "Offside, Venezia. Akor Adams is caught offside."
+  },
+  {
+   "clock": "48'",
+   "text": "Corner, Torino. Conceded by Armel Bella-Kotchap."
+  },
+  {
+   "clock": "49'",
+   "text": "Attempt missed. Cesare Casadei (Torino) header from the centre of the box misses to the right. Assisted by Ché Adams with a cross."
+  },
+  {
+   "clock": "50'",
+   "text": "Attempt blocked. Pietro Comuzzo (Torino) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "52'",
+   "text": "Toma Basic (Venezia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "52'",
+   "text": "Foul by Daniel Bragança (Torino)."
+  },
+  {
+   "clock": "53'",
+   "text": "Attempt blocked. Ché Adams (Torino) right footed shot from outside the box is blocked. Assisted by Kian Fitz-Jim."
+  },
+  {
+   "clock": "56'",
+   "text": "Attempt saved. Alessio Cacciamani (Torino) right footed shot from the left side of the box is saved in the bottom left corner by Filip Stankovic (Venezia). Assisted by Daniel Bragança."
+  },
+  {
+   "clock": "57'",
+   "text": "Foul by Matteo Dagasso (Venezia)."
+  },
+  {
+   "clock": "57'",
+   "text": "Kian Fitz-Jim (Torino) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "57'",
+   "text": "Matteo Dagasso (Venezia) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "61'",
+   "text": "Substitution, Torino. Giovanni Simeone replaces Pietro Pellegri."
+  },
+  {
+   "clock": "61'",
+   "text": "Substitution, Venezia. Gianluca Busio replaces Matteo Dagasso."
+  },
+  {
+   "clock": "61'",
+   "text": "Substitution, Venezia. Albion Rrahmani replaces John Yeboah."
+  },
+  {
+   "clock": "62'",
+   "text": "Attempt saved. Akor Adams (Venezia) left footed shot from the centre of the box is saved in the centre of the goal by Lucas Perri (Torino). Assisted by Antoine Hainaut."
+  },
+  {
+   "clock": "64'",
+   "text": "Matías Moreno (Venezia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "64'",
+   "text": "Foul by Giovanni Simeone (Torino)."
+  },
+  {
+   "clock": "65'",
+   "text": "Attempt missed. Akor Adams (Venezia) header from the centre of the box is too high. Assisted by Pasquale Mazzocchi with a cross."
+  },
+  {
+   "clock": "68'",
+   "text": "Substitution, Torino. Nikola Vlasic replaces Daniel Bragança."
+  },
+  {
+   "clock": "68'",
+   "text": "Substitution, Torino. Niccolò Fortini replaces Alessio Cacciamani."
+  },
+  {
+   "clock": "71'",
+   "text": "Foul by Akor Adams (Venezia)."
+  },
+  {
+   "clock": "71'",
+   "text": "Nikola Vlasic (Torino) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "73'",
+   "text": "Substitution, Torino. Gaetano Oristanio replaces Nathan Patterson because of an injury."
+  },
+  {
+   "clock": "74'",
+   "text": "Foul by Kike Pérez (Venezia)."
+  },
+  {
+   "clock": "74'",
+   "text": "Ché Adams (Torino) wins a free kick on the left wing."
+  },
+  {
+   "clock": "75'",
+   "text": "Attempt missed. Kian Fitz-Jim (Torino) left footed shot from outside the box is high and wide to the left. Assisted by Gaetano Oristanio."
+  },
+  {
+   "clock": "76'",
+   "text": "Attempt blocked. Giovanni Simeone (Torino) right footed shot from the right side of the box is blocked. Assisted by Gaetano Oristanio."
+  },
+  {
+   "clock": "76'",
+   "text": "Corner, Torino. Conceded by Armel Bella-Kotchap."
+  },
+  {
+   "clock": "77'",
+   "text": "Attempt blocked. Ché Adams (Torino) right footed shot from outside the box is blocked. Assisted by Niccolò Fortini."
+  },
+  {
+   "clock": "79'",
+   "text": "Attempt blocked. Gianluca Busio (Venezia) right footed shot from the right side of the box is blocked. Assisted by Albion Rrahmani."
+  },
+  {
+   "clock": "80'",
+   "text": "Foul by Akor Adams (Venezia)."
+  },
+  {
+   "clock": "80'",
+   "text": "Gaetano Oristanio (Torino) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "81'",
+   "text": "Attempt saved. Gianluca Busio (Venezia) right footed shot from the centre of the box is saved in the bottom left corner by Lucas Perri (Torino). Assisted by Pasquale Mazzocchi with a cross."
+  },
+  {
+   "clock": "82'",
+   "text": "Attempt blocked. Ché Adams (Torino) header from the centre of the box is blocked. Assisted by Gaetano Oristanio with a cross."
+  },
+  {
+   "clock": "82'",
+   "text": "Substitution, Venezia. Andrea Adorante replaces Akor Adams."
+  },
+  {
+   "clock": "83'",
+   "text": "Substitution, Venezia. Thórir Helgason replaces Kike Pérez."
+  },
+  {
+   "clock": "83'",
+   "text": "Armel Bella-Kotchap (Venezia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "83'",
+   "text": "Foul by Giovanni Simeone (Torino)."
+  },
+  {
+   "clock": "85'",
+   "text": "Attempt blocked. Gaetano Oristanio (Torino) left footed shot from the right side of the box is blocked. Assisted by Ché Adams."
+  },
+  {
+   "clock": "86'",
+   "text": "Goal! Torino 2, Venezia 1. Ché Adams (Torino) header from the centre of the box to the bottom right corner. Assisted by Niccolò Fortini with a cross."
+  },
+  {
+   "clock": "89'",
+   "text": "Attempt saved. Albion Rrahmani (Venezia) right footed shot from outside the box is saved in the bottom left corner by Lucas Perri (Torino). Assisted by Armel Bella-Kotchap."
+  },
+  {
+   "clock": "90'",
+   "text": "Matías Moreno (Venezia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "90'",
+   "text": "Foul by Ché Adams (Torino)."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Corner, Venezia. Conceded by Gaetano Oristanio."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Fourth official has announced 3 minutes of added time."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Second Half ends, Torino 2, Venezia 1."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Torino 2, Venezia 1."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }

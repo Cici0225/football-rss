@@ -3,60 +3,495 @@
  "leagueSlug": "la-liga",
  "eventId": "401882750",
  "kickoff": "2027-01-02T13:00Z",
- "state": "pre",
- "statusText": "1/2 - 8:00 AM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Estadio de Vallecas",
  "city": "Madrid · Spain",
- "attendance": null,
+ "attendance": 13416,
  "home": {
   "nameZh": "巴列卡诺",
   "nameEn": "Rayo",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-  "score": null,
-  "linescores": []
+  "score": 1,
+  "linescores": [
+   1,
+   0
+  ]
  },
  "away": {
   "nameZh": "马德里竞技",
   "nameEn": "Atlético",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-  "score": null,
-  "linescores": []
+  "score": 2,
+  "linescores": [
+   1,
+   1
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "7'",
+   "type": "Start Delay",
+   "teamZh": "马德里竞技",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "7'",
+   "type": "Start Delay",
+   "teamZh": "巴列卡诺",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "8'",
+   "type": "End Delay",
+   "teamZh": "马德里竞技",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "8'",
+   "type": "End Delay",
+   "teamZh": "巴列卡诺",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "15'",
+   "type": "黄牌",
+   "teamZh": "巴列卡诺",
+   "playersZh": [
+    "阿德里亚·佩德罗萨"
+   ],
+   "playersEn": [
+    "Adrià Pedrosa"
+   ]
+  },
+  {
+   "clock": "21'",
+   "type": "进球",
+   "teamZh": "马德里竞技",
+   "playersZh": [
+    "朱利安·阿尔瓦雷斯"
+   ],
+   "playersEn": [
+    "Julián Álvarez"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "进球",
+   "teamZh": "巴列卡诺",
+   "playersZh": [
+    "Álvaro García",
+    "阿德里亚·佩德罗萨"
+   ],
+   "playersEn": [
+    "Álvaro García",
+    "Adrià Pedrosa"
+   ]
+  },
+  {
+   "clock": "45'+2'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "60'",
+   "type": "换人",
+   "teamZh": "马德里竞技",
+   "playersZh": [
+    "李康仁",
+    "Johnny Cardoso"
+   ],
+   "playersEn": [
+    "Lee Kang-In",
+    "Johnny Cardoso"
+   ]
+  },
+  {
+   "clock": "60'",
+   "type": "换人",
+   "teamZh": "马德里竞技",
+   "playersZh": [
+    "Arnau Ortiz",
+    "乔纳森·大卫"
+   ],
+   "playersEn": [
+    "Arnau Ortiz",
+    "Jonathan David"
+   ]
+  },
+  {
+   "clock": "68'",
+   "type": "Goal - Volley",
+   "teamZh": "马德里竞技",
+   "playersZh": [
+    "朱利亚诺·西蒙尼"
+   ],
+   "playersEn": [
+    "Giuliano Simeone"
+   ]
+  },
+  {
+   "clock": "69'",
+   "type": "换人",
+   "teamZh": "巴列卡诺",
+   "playersZh": [
+    "Giorgi Tsitaishvili",
+    "塞尔吉奥·卡梅洛"
+   ],
+   "playersEn": [
+    "Giorgi Tsitaishvili",
+    "Sergio Camello"
+   ]
+  },
+  {
+   "clock": "69'",
+   "type": "换人",
+   "teamZh": "巴列卡诺",
+   "playersZh": [
+    "Gnangoro Bouare Samake",
+    "Óscar Valentín"
+   ],
+   "playersEn": [
+    "Gnangoro Bouare Samake",
+    "Óscar Valentín"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "换人",
+   "teamZh": "马德里竞技",
+   "playersZh": [
+    "大卫·汉科",
+    "朱利安·阿尔瓦雷斯"
+   ],
+   "playersEn": [
+    "Dávid Hancko",
+    "Julián Álvarez"
+   ]
+  },
+  {
+   "clock": "72'",
+   "type": "黄牌",
+   "teamZh": "巴列卡诺",
+   "playersZh": [
+    "Pathé Ciss"
+   ],
+   "playersEn": [
+    "Pathé Ciss"
+   ]
+  },
+  {
+   "clock": "73'",
+   "type": "黄牌",
+   "teamZh": "马德里竞技",
+   "playersZh": [
+    "朱利亚诺·西蒙尼"
+   ],
+   "playersEn": [
+    "Giuliano Simeone"
+   ]
+  },
+  {
+   "clock": "75'",
+   "type": "黄牌",
+   "teamZh": "马德里竞技",
+   "playersZh": [
+    "Pablo Barrios"
+   ],
+   "playersEn": [
+    "Pablo Barrios"
+   ]
+  },
+  {
+   "clock": "77'",
+   "type": "换人",
+   "teamZh": "巴列卡诺",
+   "playersZh": [
+    "Alexandre Alemão",
+    "Álvaro García"
+   ],
+   "playersEn": [
+    "Alexandre Alemão",
+    "Álvaro García"
+   ]
+  },
+  {
+   "clock": "77'",
+   "type": "换人",
+   "teamZh": "巴列卡诺",
+   "playersZh": [
+    "Florian Lejeune",
+    "Pathé Ciss"
+   ],
+   "playersEn": [
+    "Florian Lejeune",
+    "Pathé Ciss"
+   ]
+  },
+  {
+   "clock": "84'",
+   "type": "换人",
+   "teamZh": "巴列卡诺",
+   "playersZh": [
+    "Pedro Díaz",
+    "乌奈·洛佩斯"
+   ],
+   "playersEn": [
+    "Pedro Díaz",
+    "Unai López"
+   ]
+  },
+  {
+   "clock": "88'",
+   "type": "换人",
+   "teamZh": "马德里竞技",
+   "playersZh": [
+    "Robin Le Normand",
+    "亚历杭德罗·格里马尔多"
+   ],
+   "playersEn": [
+    "Robin Le Normand",
+    "Alejandro Grimaldo"
+   ]
+  },
+  {
+   "clock": "88'",
+   "type": "换人",
+   "teamZh": "马德里竞技",
+   "playersZh": [
+    "Rodrigo Mendoza",
+    "朱利亚诺·西蒙尼"
+   ],
+   "playersEn": [
+    "Rodrigo Mendoza",
+    "Giuliano Simeone"
+   ]
+  },
+  {
+   "clock": "90'+5'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "41.9%",
+   "away": "58.1%",
+   "homePct": 42
+  },
+  {
+   "label": "射门",
+   "home": "15",
+   "away": "15",
+   "homePct": 50
+  },
+  {
+   "label": "射正",
+   "home": "4",
+   "away": "4",
+   "homePct": 50
+  },
+  {
+   "label": "射正率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "被封堵射门",
+   "home": "5",
+   "away": "6",
+   "homePct": 45
+  },
+  {
+   "label": "角球",
+   "home": "7",
+   "away": "4",
+   "homePct": 64
+  },
+  {
+   "label": "越位",
+   "home": "1",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "犯规",
+   "home": "11",
+   "away": "10",
+   "homePct": 52
+  },
+  {
+   "label": "黄牌",
+   "home": "2",
+   "away": "2",
+   "homePct": 50
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "2",
+   "away": "3",
+   "homePct": 40
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "305",
+   "away": "438",
+   "homePct": 41
+  },
+  {
+   "label": "传球总数",
+   "home": "373",
+   "away": "532",
+   "homePct": 41
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "80%",
+   "homePct": 50
+  },
+  {
+   "label": "成功传中",
+   "home": "5",
+   "away": "3",
+   "homePct": 62
+  },
+  {
+   "label": "传中总数",
+   "home": "19",
+   "away": "10",
+   "homePct": 66
+  },
+  {
+   "label": "传中成功率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "成功长传",
+   "home": "21",
+   "away": "28",
+   "homePct": 43
+  },
+  {
+   "label": "长传总数",
+   "home": "53",
+   "away": "62",
+   "homePct": 46
+  },
+  {
+   "label": "长传成功率",
+   "home": "40%",
+   "away": "50%",
+   "homePct": 44
+  },
+  {
+   "label": "成功抢断",
+   "home": "11",
+   "away": "8",
+   "homePct": 58
+  },
+  {
+   "label": "抢断总数",
+   "home": "16",
+   "away": "15",
+   "homePct": 52
+  },
+  {
+   "label": "抢断成功率",
+   "home": "70%",
+   "away": "50%",
+   "homePct": 58
+  },
+  {
+   "label": "拦截",
+   "home": "6",
+   "away": "8",
+   "homePct": 43
+  },
+  {
+   "label": "成功解围",
+   "home": "26",
+   "away": "21",
+   "homePct": 55
+  },
+  {
+   "label": "解围总数",
+   "home": "26",
+   "away": "21",
+   "homePct": 55
+  }
+ ],
  "best": [
   {
    "teamZh": "巴列卡诺",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "塞尔吉奥·卡梅洛",
-     "playerEn": "Sergio Camello",
-     "value": "Matches: 16, Goals: 7"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "乌奈·洛佩斯",
-     "playerEn": "Unai López",
-     "value": "Matches: 16, Assists: 3"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "塞尔吉奥·卡梅洛",
-     "playerEn": "Sergio Camello",
-     "value": "37"
+     "playerZh": "Isi Palazón",
+     "playerEn": "Isi Palazón",
+     "value": "4"
     },
     {
      "label": "成功传球最多",
      "playerZh": "乌奈·洛佩斯",
      "playerEn": "Unai López",
-     "value": "829"
+     "value": "57"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Pathé Ciss",
+     "playerEn": "Pathé Ciss",
+     "value": "14"
     },
     {
      "label": "扑救最多",
      "playerZh": "埃米尔·奥德罗",
      "playerEn": "Emil Audero",
-     "value": "39"
+     "value": "2"
     }
    ]
   },
@@ -64,39 +499,1081 @@
    "teamZh": "马德里竞技",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "亚历杭德罗·格里马尔多",
-     "playerEn": "Alejandro Grimaldo",
-     "value": "Matches: 17, Goals: 8"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "朱利安·阿尔瓦雷斯",
-     "playerEn": "Julián Álvarez",
-     "value": "Matches: 12, Assists: 6"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "李康仁",
-     "playerEn": "Lee Kang-In",
-     "value": "37"
+     "playerZh": "朱利亚诺·西蒙尼",
+     "playerEn": "Giuliano Simeone",
+     "value": "4"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "大卫·汉科",
-     "playerEn": "Dávid Hancko",
-     "value": "1079"
+     "playerZh": "Marc Pubill",
+     "playerEn": "Marc Pubill",
+     "value": "68"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Cristian Romero",
+     "playerEn": "Cristian Romero",
+     "value": "13"
     },
     {
      "label": "扑救最多",
      "playerZh": "简·奥布拉克",
      "playerEn": "Jan Oblak",
-     "value": "47"
+     "value": "3"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "巴列卡诺",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "nameZh": "埃米尔·奥德罗",
+     "nameEn": "Emil Audero",
+     "jersey": "25",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 2,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pathé Ciss",
+     "nameEn": "Pathé Ciss",
+     "jersey": "6",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Florian Lejeune",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Marash Kumbulla",
+     "nameEn": "Marash Kumbulla",
+     "jersey": "3",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "阿德里亚·佩德罗萨",
+     "nameEn": "Adrià Pedrosa",
+     "jersey": "17",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 3,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Andrei Ratiu",
+     "nameEn": "Andrei Ratiu",
+     "jersey": "2",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Óscar Valentín",
+     "nameEn": "Óscar Valentín",
+     "jersey": "23",
+     "position": "中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Gnangoro Bouare Samake",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "乌奈·洛佩斯",
+     "nameEn": "Unai López",
+     "jersey": "8",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Pedro Díaz",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Isi Palazón",
+     "nameEn": "Isi Palazón",
+     "jersey": "7",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "塞尔吉奥·卡梅洛",
+     "nameEn": "Sergio Camello",
+     "jersey": "10",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Giorgi Tsitaishvili",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Álvaro García",
+     "nameEn": "Álvaro García",
+     "jersey": "18",
+     "position": "左前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Alexandre Alemão",
+     "goals": 1,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "豪尔赫·德·弗鲁托斯",
+     "nameEn": "Jorge de Frutos",
+     "jersey": "19",
+     "position": "右前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Giorgi Tsitaishvili",
+     "nameEn": "Giorgi Tsitaishvili",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Mujaid Sadick",
+     "nameEn": "Mujaid Sadick",
+     "jersey": "15",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Florian Lejeune",
+     "nameEn": "Florian Lejeune",
+     "jersey": "24",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jozhua Vertrouwd",
+     "nameEn": "Jozhua Vertrouwd",
+     "jersey": "33",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Iván Balliu",
+     "nameEn": "Iván Balliu",
+     "jersey": "20",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Daniel Cárdenas",
+     "nameEn": "Daniel Cárdenas",
+     "jersey": "1",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Pedro Díaz",
+     "nameEn": "Pedro Díaz",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Randy Nteka",
+     "nameEn": "Randy Nteka",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Gnangoro Bouare Samake",
+     "nameEn": "Gnangoro Bouare Samake",
+     "jersey": "36",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Rayane Belaid",
+     "nameEn": "Rayane Belaid",
+     "jersey": "37",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Pelayo Fernández",
+     "nameEn": "Pelayo Fernández",
+     "jersey": "22",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Alexandre Alemão",
+     "nameEn": "Alexandre Alemão",
+     "jersey": "9",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "马德里竞技",
+   "formation": "4-4-2",
+   "players": [
+    {
+     "nameZh": "简·奥布拉克",
+     "nameEn": "Jan Oblak",
+     "jersey": "13",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Marc Pubill",
+     "nameEn": "Marc Pubill",
+     "jersey": "18",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Cristian Romero",
+     "nameEn": "Cristian Romero",
+     "jersey": "21",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "亚历杭德罗·格里马尔多",
+     "nameEn": "Alejandro Grimaldo",
+     "jersey": "22",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Robin Le Normand",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马科斯·略伦特",
+     "nameEn": "Marcos Llorente",
+     "jersey": "14",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Koke",
+     "nameEn": "Koke",
+     "jersey": "6",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pablo Barrios",
+     "nameEn": "Pablo Barrios",
+     "jersey": "8",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Johnny Cardoso",
+     "nameEn": "Johnny Cardoso",
+     "jersey": "5",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "李康仁",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "朱利亚诺·西蒙尼",
+     "nameEn": "Giuliano Simeone",
+     "jersey": "20",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Rodrigo Mendoza",
+     "goals": 1,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 2,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "乔纳森·大卫",
+     "nameEn": "Jonathan David",
+     "jersey": "15",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Arnau Ortiz",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "朱利安·阿尔瓦雷斯",
+     "nameEn": "Julián Álvarez",
+     "jersey": "19",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "大卫·汉科",
+     "goals": 1,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Rodrigo Mendoza",
+     "nameEn": "Rodrigo Mendoza",
+     "jersey": "4",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jorge Domínguez",
+     "nameEn": "Jorge Domínguez",
+     "jersey": "27",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Obed Vargas",
+     "nameEn": "Obed Vargas",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Robin Le Normand",
+     "nameEn": "Robin Le Normand",
+     "jersey": "24",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Arnau Ortiz",
+     "nameEn": "Arnau Ortiz",
+     "jersey": "16",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Salvi Esquivel",
+     "nameEn": "Salvi Esquivel",
+     "jersey": "25",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Daniel Martinez",
+     "nameEn": "Daniel Martinez",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "李康仁",
+     "nameEn": "Lee Kang-In",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "大卫·汉科",
+     "nameEn": "Dávid Hancko",
+     "jersey": "17",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jorge Castillo",
+     "nameEn": "Jorge Castillo",
+     "jersey": "46",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Juan Musso",
+     "nameEn": "Juan Musso",
+     "jersey": "1",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "巴列卡诺",
@@ -216,6 +1693,439 @@
    "awayScore": "1"
   }
  ],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "4'",
+   "text": "Johnny Cardoso (Atletico Madrid) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "4'",
+   "text": "Foul by Marash Kumbulla (Rayo Vallecano)."
+  },
+  {
+   "clock": "6'",
+   "text": "Foul by Óscar Valentín (Rayo Vallecano)."
+  },
+  {
+   "clock": "6'",
+   "text": "Johnny Cardoso (Atletico Madrid) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "6'",
+   "text": "Attempt missed. Jonathan David (Atletico Madrid) header from very close range misses to the left. Assisted by Alejandro Grimaldo with a cross."
+  },
+  {
+   "clock": "6'",
+   "text": "Sergio Camello (Rayo Vallecano) wins a free kick on the right wing."
+  },
+  {
+   "clock": "6'",
+   "text": "Foul by Marc Pubill (Atletico Madrid)."
+  },
+  {
+   "clock": "7'",
+   "text": "Delay in match (Atletico Madrid)."
+  },
+  {
+   "clock": "8'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "9'",
+   "text": "Attempt blocked. Julián Alvarez (Atletico Madrid) right footed shot from outside the box is blocked. Assisted by Jonathan David."
+  },
+  {
+   "clock": "9'",
+   "text": "Foul by Unai López (Rayo Vallecano)."
+  },
+  {
+   "clock": "9'",
+   "text": "Jonathan David (Atletico Madrid) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "15'",
+   "text": "Foul by Adrià Pedrosa (Rayo Vallecano)."
+  },
+  {
+   "clock": "15'",
+   "text": "Giuliano Simeone (Atletico Madrid) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "15'",
+   "text": "Adrià Pedrosa (Rayo Vallecano) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "16'",
+   "text": "Attempt blocked. Alejandro Grimaldo (Atletico Madrid) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "16'",
+   "text": "Attempt missed. Pablo Barrios (Atletico Madrid) right footed shot from outside the box is high and wide to the right following a set piece situation."
+  },
+  {
+   "clock": "19'",
+   "text": "Attempt saved. Johnny Cardoso (Atletico Madrid) left footed shot from the centre of the box is saved in the centre of the goal by Emil Audero (Rayo Vallecano)."
+  },
+  {
+   "clock": "19'",
+   "text": "Corner, Atletico Madrid. Conceded by Pathé Ciss."
+  },
+  {
+   "clock": "21'",
+   "text": "Goal! Rayo Vallecano 0, Atletico Madrid 1. Julián Alvarez (Atletico Madrid) left footed shot from the centre of the box to the bottom left corner."
+  },
+  {
+   "clock": "23'",
+   "text": "Jorge de Frutos (Rayo Vallecano) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "23'",
+   "text": "Foul by Marc Pubill (Atletico Madrid)."
+  },
+  {
+   "clock": "24'",
+   "text": "Attempt saved. Isi Palazón (Rayo Vallecano) left footed shot from outside the box is saved in the bottom right corner by Jan Oblak (Atletico Madrid)."
+  },
+  {
+   "clock": "27'",
+   "text": "Attempt blocked. Adrià Pedrosa (Rayo Vallecano) left footed shot from outside the box is blocked. Assisted by Unai López."
+  },
+  {
+   "clock": "27'",
+   "text": "Corner, Rayo Vallecano. Conceded by Cristian Romero."
+  },
+  {
+   "clock": "29'",
+   "text": "Foul by Óscar Valentín (Rayo Vallecano)."
+  },
+  {
+   "clock": "29'",
+   "text": "Julián Alvarez (Atletico Madrid) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "31'",
+   "text": "Pablo Barrios (Atletico Madrid) hits the left post with a right footed shot from a difficult angle on the right. Assisted by Giuliano Simeone following a fast break."
+  },
+  {
+   "clock": "39'",
+   "text": "Attempt saved. Giuliano Simeone (Atletico Madrid) right footed shot from the right side of the six yard box is saved in the bottom right corner by Emil Audero (Rayo Vallecano)."
+  },
+  {
+   "clock": "39'",
+   "text": "Corner, Atletico Madrid. Conceded by Emil Audero."
+  },
+  {
+   "clock": "40'",
+   "text": "Attempt missed. Marc Pubill (Atletico Madrid) header from the centre of the box is high and wide to the left. Assisted by Koke with a cross following a corner."
+  },
+  {
+   "clock": "41'",
+   "text": "Attempt blocked. Jorge de Frutos (Rayo Vallecano) left footed shot from the left side of the box is blocked. Assisted by Álvaro García."
+  },
+  {
+   "clock": "41'",
+   "text": "Corner, Rayo Vallecano. Conceded by Marcos Llorente."
+  },
+  {
+   "clock": "41'",
+   "text": "Attempt missed. Adrià Pedrosa (Rayo Vallecano) left footed shot from outside the box is high and wide to the left. Assisted by Unai López following a corner."
+  },
+  {
+   "clock": "42'",
+   "text": "Attempt blocked. Giuliano Simeone (Atletico Madrid) left footed shot from the right side of the box is blocked. Assisted by Johnny Cardoso."
+  },
+  {
+   "clock": "45'",
+   "text": "Attempt missed. Adrià Pedrosa (Rayo Vallecano) left footed shot from the left side of the box misses to the right. Assisted by Andrei Ratiu with a cross."
+  },
+  {
+   "clock": "45'",
+   "text": "Goal! Rayo Vallecano 1, Atletico Madrid 1. Álvaro García (Rayo Vallecano) right footed shot from very close range to the top left corner. Assisted by Adrià Pedrosa."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 2 minutes of added time."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Foul by Óscar Valentín (Rayo Vallecano)."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Koke (Atletico Madrid) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "First Half ends, Rayo Vallecano 1, Atletico Madrid 1."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Rayo Vallecano 1, Atletico Madrid 1."
+  },
+  {
+   "clock": "46'",
+   "text": "Foul by Isi Palazón (Rayo Vallecano)."
+  },
+  {
+   "clock": "46'",
+   "text": "Marc Pubill (Atletico Madrid) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "47'",
+   "text": "Attempt missed. Sergio Camello (Rayo Vallecano) right footed shot from the left side of the box is close, but misses to the right. Assisted by Álvaro García."
+  },
+  {
+   "clock": "48'",
+   "text": "Foul by Andrei Ratiu (Rayo Vallecano)."
+  },
+  {
+   "clock": "48'",
+   "text": "Johnny Cardoso (Atletico Madrid) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "50'",
+   "text": "Adrià Pedrosa (Rayo Vallecano) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "50'",
+   "text": "Foul by Pablo Barrios (Atletico Madrid)."
+  },
+  {
+   "clock": "54'",
+   "text": "Attempt blocked. Julián Alvarez (Atletico Madrid) right footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "54'",
+   "text": "Attempt missed. Giuliano Simeone (Atletico Madrid) right footed shot from the centre of the box is too high."
+  },
+  {
+   "clock": "55'",
+   "text": "Foul by Álvaro García (Rayo Vallecano)."
+  },
+  {
+   "clock": "55'",
+   "text": "Cristian Romero (Atletico Madrid) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "56'",
+   "text": "Attempt saved. Sergio Camello (Rayo Vallecano) left footed shot from outside the box is saved in the centre of the goal by Jan Oblak (Atletico Madrid)."
+  },
+  {
+   "clock": "60'",
+   "text": "Substitution, Atletico Madrid. Lee Kang-In replaces Johnny Cardoso."
+  },
+  {
+   "clock": "60'",
+   "text": "Substitution, Atletico Madrid. Arnau Ortiz replaces Jonathan David."
+  },
+  {
+   "clock": "62'",
+   "text": "Isi Palazón (Rayo Vallecano) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "62'",
+   "text": "Foul by Lee Kang-In (Atletico Madrid)."
+  },
+  {
+   "clock": "63'",
+   "text": "Corner, Rayo Vallecano. Conceded by Marc Pubill."
+  },
+  {
+   "clock": "64'",
+   "text": "Attempt blocked. Isi Palazón (Rayo Vallecano) left footed shot from the right side of the box is blocked."
+  },
+  {
+   "clock": "67'",
+   "text": "Attempt blocked. Alejandro Grimaldo (Atletico Madrid) left footed shot from outside the box is blocked. Assisted by Julián Alvarez."
+  },
+  {
+   "clock": "67'",
+   "text": "Attempt blocked. Lee Kang-In (Atletico Madrid) left footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "67'",
+   "text": "Corner, Atletico Madrid. Conceded by Pathé Ciss."
+  },
+  {
+   "clock": "68'",
+   "text": "Goal! Rayo Vallecano 1, Atletico Madrid 2. Giuliano Simeone (Atletico Madrid) right footed shot from the centre of the box to the bottom left corner following a corner."
+  },
+  {
+   "clock": "69'",
+   "text": "Substitution, Rayo Vallecano. Giorgi Tsitaishvili replaces Sergio Camello."
+  },
+  {
+   "clock": "69'",
+   "text": "Substitution, Rayo Vallecano. Gnangoro replaces Óscar Valentín."
+  },
+  {
+   "clock": "70'",
+   "text": "Isi Palazón (Rayo Vallecano) wins a free kick on the right wing."
+  },
+  {
+   "clock": "70'",
+   "text": "Foul by Alejandro Grimaldo (Atletico Madrid)."
+  },
+  {
+   "clock": "70'",
+   "text": "Offside, Rayo Vallecano. Gnangoro is caught offside."
+  },
+  {
+   "clock": "71'",
+   "text": "Substitution, Atletico Madrid. Dávid Hancko replaces Julián Alvarez."
+  },
+  {
+   "clock": "71'",
+   "text": "Pathé Ciss (Rayo Vallecano) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "71'",
+   "text": "Foul by Lee Kang-In (Atletico Madrid)."
+  },
+  {
+   "clock": "72'",
+   "text": "Pathé Ciss (Rayo Vallecano) is shown the yellow card."
+  },
+  {
+   "clock": "73'",
+   "text": "Giuliano Simeone (Atletico Madrid) is shown the yellow card."
+  },
+  {
+   "clock": "75'",
+   "text": "Gnangoro (Rayo Vallecano) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "75'",
+   "text": "Foul by Pablo Barrios (Atletico Madrid)."
+  },
+  {
+   "clock": "75'",
+   "text": "Pablo Barrios (Atletico Madrid) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "76'",
+   "text": "Attempt saved. Gnangoro (Rayo Vallecano) left footed shot from outside the box is saved in the bottom left corner by Jan Oblak (Atletico Madrid). Assisted by Unai López."
+  },
+  {
+   "clock": "77'",
+   "text": "Isi Palazón (Rayo Vallecano) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "77'",
+   "text": "Foul by Koke (Atletico Madrid)."
+  },
+  {
+   "clock": "77'",
+   "text": "Substitution, Rayo Vallecano. Alemão replaces Álvaro García."
+  },
+  {
+   "clock": "77'",
+   "text": "Substitution, Rayo Vallecano. Florian Lejeune replaces Pathé Ciss."
+  },
+  {
+   "clock": "79'",
+   "text": "Foul by Gnangoro (Rayo Vallecano)."
+  },
+  {
+   "clock": "79'",
+   "text": "Lee Kang-In (Atletico Madrid) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "80'",
+   "text": "Alemão (Rayo Vallecano) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "80'",
+   "text": "Foul by Cristian Romero (Atletico Madrid)."
+  },
+  {
+   "clock": "80'",
+   "text": "Attempt blocked. Isi Palazón (Rayo Vallecano) left footed shot from the right side of the box is blocked. Assisted by Alemão."
+  },
+  {
+   "clock": "80'",
+   "text": "Corner, Rayo Vallecano. Conceded by Pablo Barrios."
+  },
+  {
+   "clock": "81'",
+   "text": "Attempt missed. Andrei Ratiu (Rayo Vallecano) header from the centre of the box is high and wide to the right. Assisted by Isi Palazón with a cross following a corner."
+  },
+  {
+   "clock": "82'",
+   "text": "Gnangoro (Rayo Vallecano) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "82'",
+   "text": "Foul by Cristian Romero (Atletico Madrid)."
+  },
+  {
+   "clock": "82'",
+   "text": "Corner, Rayo Vallecano. Conceded by Dávid Hancko."
+  },
+  {
+   "clock": "83'",
+   "text": "Attempt missed. Giorgi Tsitaishvili (Rayo Vallecano) left footed shot from the left side of the box is close, but misses to the left. Assisted by Isi Palazón with a cross following a corner."
+  },
+  {
+   "clock": "84'",
+   "text": "Substitution, Rayo Vallecano. Pedro Díaz replaces Unai López."
+  },
+  {
+   "clock": "86'",
+   "text": "Corner, Rayo Vallecano. Conceded by Dávid Hancko."
+  },
+  {
+   "clock": "87'",
+   "text": "Attempt missed. Isi Palazón (Rayo Vallecano) header from the centre of the box is too high. Assisted by Giorgi Tsitaishvili with a cross."
+  },
+  {
+   "clock": "88'",
+   "text": "Substitution, Atletico Madrid. Robin Le Normand replaces Alejandro Grimaldo."
+  },
+  {
+   "clock": "88'",
+   "text": "Substitution, Atletico Madrid. Rodrigo Mendoza replaces Giuliano Simeone."
+  },
+  {
+   "clock": "89'",
+   "text": "Attempt blocked. Jorge de Frutos (Rayo Vallecano) right footed shot from the right side of the box is blocked. Assisted by Marash Kumbulla."
+  },
+  {
+   "clock": "89'",
+   "text": "Corner, Rayo Vallecano. Conceded by Robin Le Normand."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 4 minutes of added time."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Corner, Atletico Madrid. Conceded by Andrei Ratiu."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Foul by Alemão (Rayo Vallecano)."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Marc Pubill (Atletico Madrid) wins a free kick on the right wing."
+  },
+  {
+   "clock": "90'+5'",
+   "text": "Second Half ends, Rayo Vallecano 1, Atletico Madrid 2."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Rayo Vallecano 1, Atletico Madrid 2."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }

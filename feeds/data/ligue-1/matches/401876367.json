@@ -3,8 +3,8 @@
  "leagueSlug": "ligue-1",
  "eventId": "401876367",
  "kickoff": "2027-01-02T16:00Z",
- "state": "pre",
- "statusText": "1/2 - 11:00 AM EST",
+ "state": "in",
+ "statusText": "57'",
  "venue": "Stade Francis-Le Blé",
  "city": "Brest · France",
  "attendance": null,
@@ -12,51 +12,242 @@
   "nameZh": "布雷斯特",
   "nameEn": "Brest",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
-  "score": null,
-  "linescores": []
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
  },
  "away": {
   "nameZh": "马赛",
   "nameEn": "Marseille",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-  "score": null,
-  "linescores": []
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+2'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "40.7%",
+   "away": "59.3%",
+   "homePct": 41
+  },
+  {
+   "label": "射门",
+   "home": "6",
+   "away": "6",
+   "homePct": 50
+  },
+  {
+   "label": "射正",
+   "home": "1",
+   "away": "1",
+   "homePct": 50
+  },
+  {
+   "label": "射正率",
+   "home": "20%",
+   "away": "20%",
+   "homePct": 50
+  },
+  {
+   "label": "被封堵射门",
+   "home": "1",
+   "away": "1",
+   "homePct": 50
+  },
+  {
+   "label": "角球",
+   "home": "3",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "越位",
+   "home": "2",
+   "away": "1",
+   "homePct": 67
+  },
+  {
+   "label": "犯规",
+   "home": "9",
+   "away": "6",
+   "homePct": 60
+  },
+  {
+   "label": "黄牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "1",
+   "away": "2",
+   "homePct": 33
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "210",
+   "away": "349",
+   "homePct": 38
+  },
+  {
+   "label": "传球总数",
+   "home": "263",
+   "away": "393",
+   "homePct": 40
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "90%",
+   "homePct": 47
+  },
+  {
+   "label": "成功传中",
+   "home": "2",
+   "away": "1",
+   "homePct": 67
+  },
+  {
+   "label": "传中总数",
+   "home": "13",
+   "away": "8",
+   "homePct": 62
+  },
+  {
+   "label": "传中成功率",
+   "home": "20%",
+   "away": "10%",
+   "homePct": 67
+  },
+  {
+   "label": "成功长传",
+   "home": "10",
+   "away": "9",
+   "homePct": 53
+  },
+  {
+   "label": "长传总数",
+   "home": "30",
+   "away": "28",
+   "homePct": 52
+  },
+  {
+   "label": "长传成功率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "成功抢断",
+   "home": "5",
+   "away": "3",
+   "homePct": 62
+  },
+  {
+   "label": "抢断总数",
+   "home": "10",
+   "away": "7",
+   "homePct": 59
+  },
+  {
+   "label": "抢断成功率",
+   "home": "50%",
+   "away": "40%",
+   "homePct": 56
+  },
+  {
+   "label": "拦截",
+   "home": "4",
+   "away": "6",
+   "homePct": 40
+  },
+  {
+   "label": "成功解围",
+   "home": "13",
+   "away": "17",
+   "homePct": 43
+  },
+  {
+   "label": "解围总数",
+   "home": "13",
+   "away": "17",
+   "homePct": 43
+  }
+ ],
  "best": [
   {
    "teamZh": "布雷斯特",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "卢多维奇·阿约克",
-     "playerEn": "Ludovic Ajorque",
-     "value": "Matches: 14, Goals: 6"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "卡莫里·敦比亚",
-     "playerEn": "Kamory Doumbia",
-     "value": "Matches: 13, Assists: 3"
-    },
-    {
      "label": "射门最多",
      "playerZh": "卢多维奇·阿约克",
      "playerEn": "Ludovic Ajorque",
-     "value": "42"
+     "value": "2"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "乔里斯·乔塔尔",
-     "playerEn": "Joris Chotard",
-     "value": "518"
+     "playerZh": "Hugo Magnetti",
+     "playerEn": "Hugo Magnetti",
+     "value": "28"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Kenny Lala",
+     "playerEn": "Kenny Lala",
+     "value": "9"
     },
     {
      "label": "扑救最多",
      "playerZh": "埃吉尔·塞尔维克",
      "playerEn": "Egil Selvik",
-     "value": "41"
+     "value": "1"
     }
    ]
   },
@@ -64,39 +255,966 @@
    "teamZh": "马赛",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "阿明·古伊里",
-     "playerEn": "Amine Gouiri",
-     "value": "Matches: 14, Goals: 11"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "阿明·古伊里",
-     "playerEn": "Amine Gouiri",
-     "value": "Matches: 14, Assists: 4"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "阿明·古伊里",
-     "playerEn": "Amine Gouiri",
-     "value": "36"
+     "playerZh": "Himad Abdelli",
+     "playerEn": "Himad Abdelli",
+     "value": "2"
     },
     {
      "label": "成功传球最多",
      "playerZh": "CJ伊根莱利",
      "playerEn": "CJ Egan-Riley",
-     "value": "901"
+     "value": "62"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "艾默生",
+     "playerEn": "Emerson",
+     "value": "8"
     },
     {
      "label": "扑救最多",
      "playerZh": "杰弗里·德·朗格",
      "playerEn": "Jeffrey de Lange",
-     "value": "61"
+     "value": "2"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "布雷斯特",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "埃吉尔·塞尔维克",
+     "nameEn": "Egil Selvik",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 1,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Gautier Lloris",
+     "nameEn": "Gautier Lloris",
+     "jersey": "4",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Lucas Tousart",
+     "nameEn": "Lucas Tousart",
+     "jersey": "29",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Bradley Locko",
+     "nameEn": "Bradley Locko",
+     "jersey": "2",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Kenny Lala",
+     "nameEn": "Kenny Lala",
+     "jersey": "70",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "卡莫里·敦比亚",
+     "nameEn": "Kamory Doumbia",
+     "jersey": "23",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Hugo Magnetti",
+     "nameEn": "Hugo Magnetti",
+     "jersey": "8",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "乔里斯·乔塔尔",
+     "nameEn": "Joris Chotard",
+     "jersey": "13",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "卢多维奇·阿约克",
+     "nameEn": "Ludovic Ajorque",
+     "jersey": "19",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Mama Baldé",
+     "nameEn": "Mama Baldé",
+     "jersey": "17",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Giovani Versini",
+     "nameEn": "Giovani Versini",
+     "jersey": "10",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ibrahim Kanté",
+     "nameEn": "Ibrahim Kanté",
+     "jersey": "21",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Noah Edjouma",
+     "nameEn": "Noah Edjouma",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Brendan Chardonnet",
+     "nameEn": "Brendan Chardonnet",
+     "jersey": "5",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Luc Zogbe",
+     "nameEn": "Luc Zogbe",
+     "jersey": "20",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Raphaël Le Guen",
+     "nameEn": "Raphaël Le Guen",
+     "jersey": "71",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Justin Bourgault",
+     "nameEn": "Justin Bourgault",
+     "jersey": "18",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Samba Hane Diop",
+     "nameEn": "Samba Hane Diop",
+     "jersey": "24",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Mathieu Patouillet",
+     "nameEn": "Mathieu Patouillet",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Joseph Nonge",
+     "nameEn": "Joseph Nonge",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  },
+  {
+   "teamZh": "马赛",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "杰弗里·德·朗格",
+     "nameEn": "Jeffrey de Lange",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 2,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Nayef Aguerd",
+     "nameEn": "Nayef Aguerd",
+     "jersey": "21",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "CJ伊根莱利",
+     "nameEn": "CJ Egan-Riley",
+     "jersey": "4",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "艾默生",
+     "nameEn": "Emerson",
+     "jersey": "33",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Timothy Weah",
+     "nameEn": "Timothy Weah",
+     "jersey": "22",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Himad Abdelli",
+     "nameEn": "Himad Abdelli",
+     "jersey": "8",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pierre-Emile Højbjerg",
+     "nameEn": "Pierre-Emile Højbjerg",
+     "jersey": "23",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Tochukwu Nnadi",
+     "nameEn": "Tochukwu Nnadi",
+     "jersey": "6",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "阿明·古伊里",
+     "nameEn": "Amine Gouiri",
+     "jersey": "9",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "伊戈尔·派绍",
+     "nameEn": "Igor Paixão",
+     "jersey": "14",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "阿明·哈里特",
+     "nameEn": "Amine Harit",
+     "jersey": "77",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 4,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Angel Gomes",
+     "nameEn": "Angel Gomes",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Bamo Meïté",
+     "nameEn": "Bamo Meïté",
+     "jersey": "18",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Neal Maupay",
+     "nameEn": "Neal Maupay",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Kelyann Bezahaf",
+     "nameEn": "Kelyann Bezahaf",
+     "jersey": "74",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Ugo El Kadmiri",
+     "nameEn": "Ugo El Kadmiri",
+     "jersey": "84",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Keyliane Abdallah",
+     "nameEn": "Keyliane Abdallah",
+     "jersey": "48",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Geoffrey Kondogbia",
+     "nameEn": "Geoffrey Kondogbia",
+     "jersey": "19",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Alexi Koum",
+     "nameEn": "Alexi Koum",
+     "jersey": "46",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Théo Vermot",
+     "nameEn": "Théo Vermot",
+     "jersey": "92",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "布雷斯特",
@@ -216,6 +1334,219 @@
    "awayScore": "0"
   }
  ],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "1'",
+   "text": "Attempt saved. Giovani Versini (Brest) left footed shot from outside the box is saved in the top centre of the goal by Jeffrey de Lange (Marseille)."
+  },
+  {
+   "clock": "2'",
+   "text": "Corner, Brest. Conceded by CJ Egan-Riley."
+  },
+  {
+   "clock": "8'",
+   "text": "Attempt missed. Igor Paixão (Marseille) left footed shot from the left side of the box misses to the right. Assisted by Nayef Aguerd."
+  },
+  {
+   "clock": "9'",
+   "text": "Bradley Locko (Brest) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "9'",
+   "text": "Foul by Amine Harit (Marseille)."
+  },
+  {
+   "clock": "12'",
+   "text": "Kamory Doumbia (Brest) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "12'",
+   "text": "Foul by Pierre-Emile Højbjerg (Marseille)."
+  },
+  {
+   "clock": "13'",
+   "text": "Handball by Pierre-Emile Højbjerg (Marseille)."
+  },
+  {
+   "clock": "14'",
+   "text": "Offside, Brest. Ludovic Ajorque is caught offside."
+  },
+  {
+   "clock": "16'",
+   "text": "Foul by Bradley Locko (Brest)."
+  },
+  {
+   "clock": "16'",
+   "text": "Tochukwu Nnadi (Marseille) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "16'",
+   "text": "Foul by Ludovic Ajorque (Brest)."
+  },
+  {
+   "clock": "16'",
+   "text": "Timothy Weah (Marseille) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "17'",
+   "text": "Ludovic Ajorque (Brest) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "17'",
+   "text": "Foul by Nayef Aguerd (Marseille)."
+  },
+  {
+   "clock": "20'",
+   "text": "Foul by Bradley Locko (Brest)."
+  },
+  {
+   "clock": "20'",
+   "text": "Amine Harit (Marseille) wins a free kick on the right wing."
+  },
+  {
+   "clock": "21'",
+   "text": "Offside, Marseille. Tochukwu Nnadi is caught offside."
+  },
+  {
+   "clock": "24'",
+   "text": "Attempt missed. Hugo Magnetti (Brest) right footed shot from outside the box is close, but misses to the right. Assisted by Kamory Doumbia."
+  },
+  {
+   "clock": "28'",
+   "text": "Ludovic Ajorque (Brest) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "28'",
+   "text": "Foul by Igor Paixão (Marseille)."
+  },
+  {
+   "clock": "29'",
+   "text": "Offside, Brest. Mama Baldé is caught offside."
+  },
+  {
+   "clock": "30'",
+   "text": "Hugo Magnetti (Brest) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "30'",
+   "text": "Foul by Amine Harit (Marseille)."
+  },
+  {
+   "clock": "30'",
+   "text": "Corner, Brest. Conceded by CJ Egan-Riley."
+  },
+  {
+   "clock": "31'",
+   "text": "Attempt missed. Himad Abdelli (Marseille) right footed shot from outside the box misses to the left. Assisted by Igor Paixão with a headed pass."
+  },
+  {
+   "clock": "34'",
+   "text": "Attempt missed. Ludovic Ajorque (Brest) header from the centre of the box is close, but misses the top right corner. Assisted by Giovani Versini with a cross."
+  },
+  {
+   "clock": "35'",
+   "text": "Foul by Lucas Tousart (Brest)."
+  },
+  {
+   "clock": "35'",
+   "text": "Igor Paixão (Marseille) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "39'",
+   "text": "Attempt missed. Emerson (Marseille) right footed shot from the left side of the box is high and wide to the right."
+  },
+  {
+   "clock": "39'",
+   "text": "Foul by Kamory Doumbia (Brest)."
+  },
+  {
+   "clock": "39'",
+   "text": "CJ Egan-Riley (Marseille) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "40'",
+   "text": "Attempt saved. Himad Abdelli (Marseille) right footed shot from the centre of the box is saved in the centre of the goal by Egil Selvik (Brest). Assisted by Amine Harit with a through ball."
+  },
+  {
+   "clock": "42'",
+   "text": "Foul by Joris Chotard (Brest)."
+  },
+  {
+   "clock": "42'",
+   "text": "Amine Harit (Marseille) wins a free kick on the right wing."
+  },
+  {
+   "clock": "43'",
+   "text": "Attempt missed. Pierre-Emile Højbjerg (Marseille) header from the centre of the box misses to the left. Assisted by Emerson with a cross."
+  },
+  {
+   "clock": "45'",
+   "text": "Foul by Gautier Lloris (Brest)."
+  },
+  {
+   "clock": "45'",
+   "text": "Amine Harit (Marseille) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt blocked. Pierre-Emile Højbjerg (Marseille) right footed shot from outside the box is blocked. Assisted by Amine Harit."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Fourth official has announced 1 minutes of added time."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "First Half ends, Brest 0, Marseille 0."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Brest 0, Marseille 0."
+  },
+  {
+   "clock": "47'",
+   "text": "Foul by Kamory Doumbia (Brest)."
+  },
+  {
+   "clock": "47'",
+   "text": "Amine Harit (Marseille) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "48'",
+   "text": "Foul by Hugo Magnetti (Brest)."
+  },
+  {
+   "clock": "48'",
+   "text": "Pierre-Emile Højbjerg (Marseille) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "49'",
+   "text": "Attempt missed. Mama Baldé (Brest) left footed shot from the left side of the box is too high. Assisted by Giovani Versini."
+  },
+  {
+   "clock": "53'",
+   "text": "Corner, Brest. Conceded by Pierre-Emile Højbjerg."
+  },
+  {
+   "clock": "55'",
+   "text": "Attempt blocked. Lucas Tousart (Brest) right footed shot from the centre of the box is blocked."
+  },
+  {
+   "clock": "55'",
+   "text": "Attempt missed. Ludovic Ajorque (Brest) header from the centre of the box misses to the right. Assisted by Bradley Locko with a cross."
+  },
+  {
+   "clock": "56'",
+   "text": "Tochukwu Nnadi (Marseille) wins a free kick in the attacking half."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }

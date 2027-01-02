@@ -2,7 +2,7 @@
  "league": "英超",
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
- "generatedAt": "2027-01-02T16:37:41.178835+08:00",
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00",
  "channelName": "英超联赛（B站官方）",
  "videos": [
   {
@@ -67,101 +67,8 @@
   }
  ],
  "round": {
-  "totalGoals": 37,
+  "totalGoals": 51,
   "matches": [
-   {
-    "eventId": "401879190",
-    "kickoff": "2026-12-29T19:30Z",
-    "state": "post",
-    "homeZh": "赫尔城",
-    "homeEn": "Hull",
-    "awayZh": "利兹联",
-    "awayEn": "Leeds",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
-    "homeScore": 0,
-    "awayScore": 5,
-    "goals": [
-     {
-      "clock": "5'",
-      "scorerZh": "多米尼克·卡尔弗特-勒温",
-      "scorerEn": "Dominic Calvert-Lewin",
-      "side": "away",
-      "kind": "点球"
-     },
-     {
-      "clock": "37'",
-      "scorerZh": "詹姆斯·贾斯汀",
-      "scorerEn": "James Justin",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "40'",
-      "scorerZh": "尼科·埃尔维迪",
-      "scorerEn": "Nico Elvedi",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "80'",
-      "scorerZh": "安东·斯塔克",
-      "scorerEn": "Anton Stach",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "87'",
-      "scorerZh": "安东·斯塔克",
-      "scorerEn": "Anton Stach",
-      "side": "away",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401879186",
-    "kickoff": "2026-12-29T19:30Z",
-    "state": "post",
-    "homeZh": "热刺",
-    "homeEn": "Spurs",
-    "awayZh": "布莱顿",
-    "awayEn": "Brighton",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-    "homeScore": 1,
-    "awayScore": 1,
-    "goals": [
-     {
-      "clock": "4'",
-      "scorerZh": "奥马尔·马穆什",
-      "scorerEn": "Omar Marmoush",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "33'",
-      "scorerZh": "查拉兰博斯·科斯托拉斯",
-      "scorerEn": "Charalambos Kostoulas",
-      "side": "away",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401879192",
-    "kickoff": "2026-12-29T20:15Z",
-    "state": "post",
-    "homeZh": "埃弗顿",
-    "homeEn": "Everton",
-    "awayZh": "曼城",
-    "awayEn": "Man City",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-    "homeScore": 0,
-    "awayScore": 0,
-    "goals": []
-   },
    {
     "eventId": "401878730",
     "kickoff": "2026-12-30T19:30Z",
@@ -487,6 +394,243 @@
       "clock": "80'",
       "scorerZh": "查理·阿尔卡拉斯",
       "scorerEn": "Charly Alcaraz",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401878728",
+    "kickoff": "2027-01-02T12:30Z",
+    "state": "post",
+    "homeZh": "布莱顿",
+    "homeEn": "Brighton",
+    "awayZh": "曼联",
+    "awayEn": "Man Utd",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+    "homeScore": 4,
+    "awayScore": 2,
+    "goals": [
+     {
+      "clock": "9'",
+      "scorerZh": "马克西姆·德库珀",
+      "scorerEn": "Maxim De Cuyper",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "47'",
+      "scorerZh": "帕斯卡·斯特莱克",
+      "scorerEn": "Pascal Struijk",
+      "side": "away",
+      "kind": "乌龙球"
+     },
+     {
+      "clock": "49'",
+      "scorerZh": "杰克·欣谢尔伍德",
+      "scorerEn": "Jack Hinshelwood",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "51'",
+      "scorerZh": "布莱恩·姆博莫",
+      "scorerEn": "Bryan Mbeumo",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "69'",
+      "scorerZh": "迭戈·戈麦斯",
+      "scorerEn": "Diego Gómez",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "82'",
+      "scorerZh": "帕斯卡·格罗斯",
+      "scorerEn": "Pascal Gross",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879185",
+    "kickoff": "2027-01-02T15:00Z",
+    "state": "post",
+    "homeZh": "阿森纳",
+    "homeEn": "Arsenal",
+    "awayZh": "伊普斯维奇",
+    "awayEn": "Ipswich",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "homeScore": 2,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "54'",
+      "scorerZh": "马丁·厄德高",
+      "scorerEn": "Martin Ødegaard",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "83'",
+      "scorerZh": "马丁·厄德高",
+      "scorerEn": "Martin Ødegaard",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879184",
+    "kickoff": "2027-01-02T15:00Z",
+    "state": "post",
+    "homeZh": "布伦特福德",
+    "homeEn": "Brentford",
+    "awayZh": "水晶宫",
+    "awayEn": "C Palace",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+    "homeScore": 4,
+    "awayScore": 4,
+    "goals": [
+     {
+      "clock": "7'",
+      "scorerZh": "达里奥·奥索里奥",
+      "scorerEn": "Darío Osorio",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "31'",
+      "scorerZh": "伊戈尔·蒂亚戈",
+      "scorerEn": "Igor Thiago",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "38'",
+      "scorerZh": "耶里米·皮诺",
+      "scorerEn": "Yéremy Pino",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "58'",
+      "scorerZh": "维塔利·贾内特",
+      "scorerEn": "Vitaly Janelt",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "67'",
+      "scorerZh": "杰登·安东尼",
+      "scorerEn": "Jaidon Anthony",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "78'",
+      "scorerZh": "伊戈尔·蒂亚戈",
+      "scorerEn": "Igor Thiago",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "87'",
+      "scorerZh": "德怀特·麦克尼尔",
+      "scorerEn": "Dwight McNeil",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'+9'",
+      "scorerZh": "阿克塞尔·迪萨西",
+      "scorerEn": "Axel Disasi",
+      "side": "away",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879181",
+    "kickoff": "2027-01-02T15:00Z",
+    "state": "post",
+    "homeZh": "利物浦",
+    "homeEn": "Liverpool",
+    "awayZh": "考文垂",
+    "awayEn": "Coventry",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "homeScore": 2,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "42'",
+      "scorerZh": "维克托·托普",
+      "scorerEn": "Victor Torp",
+      "side": "away",
+      "kind": "进球"
+     },
+     {
+      "clock": "69'",
+      "scorerZh": "特雷·尼奥尼",
+      "scorerEn": "Trey Nyoni",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "90'+1'",
+      "scorerZh": "亚历克西斯·麦克·阿利斯特",
+      "scorerEn": "Alexis Mac Allister",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879179",
+    "kickoff": "2027-01-02T15:00Z",
+    "state": "post",
+    "homeZh": "诺丁汉森林",
+    "homeEn": "Nottm Forest",
+    "awayZh": "富勒姆",
+    "awayEn": "Fulham",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "homeScore": 1,
+    "awayScore": 0,
+    "goals": [
+     {
+      "clock": "73'",
+      "scorerZh": "内科·威廉姆斯",
+      "scorerEn": "Neco Williams",
+      "side": "home",
+      "kind": "进球"
+     }
+    ]
+   },
+   {
+    "eventId": "401879178",
+    "kickoff": "2027-01-02T15:00Z",
+    "state": "post",
+    "homeZh": "桑德兰",
+    "homeEn": "Sunderland",
+    "awayZh": "赫尔城",
+    "awayEn": "Hull",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "homeScore": 0,
+    "awayScore": 1,
+    "goals": [
+     {
+      "clock": "50'",
+      "scorerZh": "塞米阿贾伊",
+      "scorerEn": "Semi Ajayi",
       "side": "away",
       "kind": "进球"
      }

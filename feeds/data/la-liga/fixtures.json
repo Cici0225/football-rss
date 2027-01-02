@@ -2,43 +2,43 @@
  "league": "西甲",
  "leagueSlug": "la-liga",
  "leagueCode": "esp.1",
- "generatedAt": "2027-01-02T16:37:41.178835+08:00",
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00",
  "matches": [
   {
    "eventId": "401882750",
    "kickoff": "2027-01-02T13:00Z",
-   "state": "pre",
-   "statusText": "未开始",
+   "state": "post",
+   "statusText": "已结束",
    "home": {
     "nameZh": "巴列卡诺",
     "nameEn": "Rayo",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-    "score": null
+    "score": 1
    },
    "away": {
     "nameZh": "马德里竞技",
     "nameEn": "Atlético",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-    "score": null
+    "score": 2
    },
    "detailPath": "data/la-liga/matches/401882750.json"
   },
   {
    "eventId": "401882753",
    "kickoff": "2027-01-02T15:15Z",
-   "state": "pre",
-   "statusText": "未开始",
+   "state": "post",
+   "statusText": "已结束",
    "home": {
     "nameZh": "莱万特",
     "nameEn": "Levante",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-    "score": null
+    "score": 0
    },
    "away": {
     "nameZh": "瓦伦西亚",
     "nameEn": "Valencia",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-    "score": null
+    "score": 0
    },
    "detailPath": "data/la-liga/matches/401882753.json"
   },

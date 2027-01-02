@@ -2,9 +2,19 @@
  "league": "西甲",
  "leagueSlug": "la-liga",
  "leagueCode": "esp.1",
- "generatedAt": "2027-01-02T16:37:41.178835+08:00",
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00",
  "channelName": "LALIGA西甲联赛（B站官方）",
  "videos": [
+  {
+   "bvid": "BV1EEmGzvENE",
+   "title": "全场集锦 | 巴列卡诺1-2马竞",
+   "cover": "https://i1.hdslb.com/bfs/archive/4a9a561baba86f3464d142dfec2d6fce292a70a4.jpg",
+   "author": "LALIGA西甲联赛",
+   "duration": "2:5",
+   "publishedAt": "2027-01-02T16:31:09+00:00",
+   "url": "https://www.bilibili.com/video/BV1EEmGzvENE",
+   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1EEmGzvENE&page=1&autoplay=0&danmaku=0&high_quality=1"
+  },
   {
    "bvid": "BV1w6UdzPEaj",
    "title": "全场集锦 | 拉科0-3皇马",
@@ -74,373 +84,60 @@
    "publishedAt": "2026-12-07T02:00:00+00:00",
    "url": "https://www.bilibili.com/video/BV1xMkSzuEer",
    "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1xMkSzuEer&page=1&autoplay=0&danmaku=0&high_quality=1"
-  },
-  {
-   "bvid": "BV1beCKzxE5k",
-   "title": "全场集锦 | 拉菲尼亚双响加维戈登破门，巴萨4比1大胜塞尔塔",
-   "cover": "https://i2.hdslb.com/bfs/archive/2c724ad8798ef2401eb9f1eacffbe0ba5722873f.jpg",
-   "author": "LALIGA西甲联赛",
-   "duration": "3:13",
-   "publishedAt": "2026-12-05T22:24:45+00:00",
-   "url": "https://www.bilibili.com/video/BV1beCKzxE5k",
-   "embedUrl": "https://player.bilibili.com/player.html?bvid=BV1beCKzxE5k&page=1&autoplay=0&danmaku=0&high_quality=1"
   }
  ],
  "round": {
-  "totalGoals": 29,
+  "totalGoals": 3,
   "matches": [
    {
-    "eventId": "401882758",
-    "kickoff": "2026-12-19T13:00Z",
-    "state": "post",
-    "homeZh": "塞维利亚",
-    "homeEn": "Sevilla",
-    "awayZh": "桑坦德竞技",
-    "awayEn": "Racing",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-    "homeScore": 4,
-    "awayScore": 0,
-    "goals": [
-     {
-      "clock": "14'",
-      "scorerZh": "罗比·尤尔",
-      "scorerEn": "Robbie Ure",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "34'",
-      "scorerZh": "鲁本·巴尔加斯",
-      "scorerEn": "Rubén Vargas",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "83'",
-      "scorerZh": "乔治·科乔拉什维利",
-      "scorerEn": "Giorgi Kochorashvili",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "90'",
-      "scorerZh": "马克·斯库里",
-      "scorerEn": "Marc Scuri",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401882757",
-    "kickoff": "2026-12-19T15:15Z",
-    "state": "post",
-    "homeZh": "瓦伦西亚",
-    "homeEn": "Valencia",
-    "awayZh": "西班牙人",
-    "awayEn": "Espanyol",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-    "homeScore": 0,
-    "awayScore": 2,
-    "goals": [
-     {
-      "clock": "9'",
-      "scorerZh": "罗伯托·费尔南德斯",
-      "scorerEn": "Roberto Fernández",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "45'+1'",
-      "scorerZh": "科佩特",
-      "scorerEn": "Copete",
-      "side": "away",
-      "kind": "乌龙球"
-     }
-    ]
-   },
-   {
-    "eventId": "401882760",
-    "kickoff": "2026-12-19T17:30Z",
-    "state": "post",
-    "homeZh": "奥萨苏纳",
-    "homeEn": "Osasuna",
-    "awayZh": "比利亚雷亚尔",
-    "awayEn": "Villarreal",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-    "homeScore": 1,
-    "awayScore": 3,
-    "goals": [
-     {
-      "clock": "5'",
-      "scorerZh": "艾马尔·奥罗兹",
-      "scorerEn": "Aimar Oroz",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "8'",
-      "scorerZh": "卡洛斯·罗梅罗",
-      "scorerEn": "Carlos Romero",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "31'",
-      "scorerZh": "乔治斯·米卡乌塔泽",
-      "scorerEn": "Georges Mikautadze",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "35'",
-      "scorerZh": "乔治斯·米卡乌塔泽",
-      "scorerEn": "Georges Mikautadze",
-      "side": "away",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401882762",
-    "kickoff": "2026-12-19T20:00Z",
-    "state": "post",
-    "homeZh": "巴塞罗那",
-    "homeEn": "Barcelona",
-    "awayZh": "皇家社会",
-    "awayEn": "Real Sociedad",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-    "homeScore": 3,
-    "awayScore": 0,
-    "goals": [
-     {
-      "clock": "1'",
-      "scorerZh": "拉菲尼亚",
-      "scorerEn": "Raphinha",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "5'",
-      "scorerZh": "拉菲尼亚",
-      "scorerEn": "Raphinha",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "51'",
-      "scorerZh": "若奥·坎塞洛",
-      "scorerEn": "João Cancelo",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401882759",
-    "kickoff": "2026-12-20T13:00Z",
+    "eventId": "401882750",
+    "kickoff": "2027-01-02T13:00Z",
     "state": "post",
     "homeZh": "巴列卡诺",
     "homeEn": "Rayo",
-    "awayZh": "马拉加",
-    "awayEn": "Málaga",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-    "homeScore": 3,
-    "awayScore": 2,
-    "goals": [
-     {
-      "clock": "3'",
-      "scorerZh": "阿德里安·尼诺",
-      "scorerEn": "Adrián Niño",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "23'",
-      "scorerZh": "阿方索·埃雷罗",
-      "scorerEn": "Alfonso Herrero",
-      "side": "home",
-      "kind": "乌龙球"
-     },
-     {
-      "clock": "50'",
-      "scorerZh": "阿德里亚·佩德罗萨",
-      "scorerEn": "Adrià Pedrosa",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "52'",
-      "scorerZh": "豪尔赫·德·弗鲁托斯",
-      "scorerEn": "Jorge de Frutos",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "82'",
-      "scorerZh": "阿德里安·尼诺",
-      "scorerEn": "Adrián Niño",
-      "side": "away",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401882764",
-    "kickoff": "2026-12-20T15:15Z",
-    "state": "post",
-    "homeZh": "塞尔塔",
-    "homeEn": "Celta Vigo",
     "awayZh": "马德里竞技",
     "awayEn": "Atlético",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
     "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-    "homeScore": 0,
+    "homeScore": 1,
     "awayScore": 2,
     "goals": [
      {
-      "clock": "45'+2'",
-      "scorerZh": "马科斯·略伦特",
-      "scorerEn": "Marcos Llorente",
+      "clock": "21'",
+      "scorerZh": "朱利安·阿尔瓦雷斯",
+      "scorerEn": "Julián Álvarez",
       "side": "away",
       "kind": "进球"
      },
      {
-      "clock": "84'",
-      "scorerZh": "大卫·汉科",
-      "scorerEn": "Dávid Hancko",
+      "clock": "45'",
+      "scorerZh": "Álvaro García",
+      "scorerEn": "Álvaro García",
+      "side": "home",
+      "kind": "进球"
+     },
+     {
+      "clock": "68'",
+      "scorerZh": "朱利亚诺·西蒙尼",
+      "scorerEn": "Giuliano Simeone",
       "side": "away",
       "kind": "进球"
      }
     ]
    },
    {
-    "eventId": "401882766",
-    "kickoff": "2026-12-20T17:30Z",
+    "eventId": "401882753",
+    "kickoff": "2027-01-02T15:15Z",
     "state": "post",
-    "homeZh": "阿拉维斯",
-    "homeEn": "Alavés",
-    "awayZh": "埃尔切",
-    "awayEn": "Elche",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-    "homeScore": 2,
-    "awayScore": 0,
-    "goals": [
-     {
-      "clock": "59'",
-      "scorerZh": "托尼·马丁内斯",
-      "scorerEn": "Toni Martínez",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "71'",
-      "scorerZh": "卢卡斯·博耶",
-      "scorerEn": "Lucas Boyé",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401882761",
-    "kickoff": "2026-12-20T17:30Z",
-    "state": "post",
-    "homeZh": "赫塔费",
-    "homeEn": "Getafe",
-    "awayZh": "莱万特",
-    "awayEn": "Levante",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-    "homeScore": 1,
-    "awayScore": 0,
-    "goals": [
-     {
-      "clock": "90'+1'",
-      "scorerZh": "埃内斯·乌纳尔",
-      "scorerEn": "Enes Ünal",
-      "side": "home",
-      "kind": "点球"
-     }
-    ]
-   },
-   {
-    "eventId": "401882763",
-    "kickoff": "2026-12-20T20:00Z",
-    "state": "post",
-    "homeZh": "拉科鲁尼亚",
-    "homeEn": "Deportivo",
-    "awayZh": "皇家马德里",
-    "awayEn": "Real Madrid",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "homeZh": "莱万特",
+    "homeEn": "Levante",
+    "awayZh": "瓦伦西亚",
+    "awayEn": "Valencia",
+    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
     "homeScore": 0,
-    "awayScore": 3,
-    "goals": [
-     {
-      "clock": "20'",
-      "scorerZh": "基利安·姆巴佩",
-      "scorerEn": "Kylian Mbappé",
-      "side": "away",
-      "kind": "点球"
-     },
-     {
-      "clock": "65'",
-      "scorerZh": "基利安·姆巴佩",
-      "scorerEn": "Kylian Mbappé",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "78'",
-      "scorerZh": "裘德·贝林厄姆",
-      "scorerEn": "Jude Bellingham",
-      "side": "away",
-      "kind": "进球"
-     }
-    ]
-   },
-   {
-    "eventId": "401882765",
-    "kickoff": "2026-12-21T20:00Z",
-    "state": "post",
-    "homeZh": "毕尔巴鄂竞技",
-    "homeEn": "Athletic",
-    "awayZh": "皇家贝蒂斯",
-    "awayEn": "Betis",
-    "homeLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-    "awayLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-    "homeScore": 2,
-    "awayScore": 1,
-    "goals": [
-     {
-      "clock": "10'",
-      "scorerZh": "纳尔逊·德奥萨",
-      "scorerEn": "Nelson Deossa",
-      "side": "away",
-      "kind": "进球"
-     },
-     {
-      "clock": "49'",
-      "scorerZh": "罗伯特·纳瓦罗",
-      "scorerEn": "Robert Navarro",
-      "side": "home",
-      "kind": "进球"
-     },
-     {
-      "clock": "66'",
-      "scorerZh": "尼科·威廉姆斯",
-      "scorerEn": "Nico Williams",
-      "side": "home",
-      "kind": "进球"
-     }
-    ]
+    "awayScore": 0,
+    "goals": []
    }
   ]
  }

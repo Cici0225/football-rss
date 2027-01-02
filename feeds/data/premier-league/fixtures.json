@@ -2,7 +2,7 @@
  "league": "英超",
  "leagueSlug": "premier-league",
  "leagueCode": "eng.1",
- "generatedAt": "2027-01-02T16:37:41.178835+08:00",
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00",
  "matches": [
   {
    "eventId": "401879182",
@@ -26,114 +26,114 @@
   {
    "eventId": "401878728",
    "kickoff": "2027-01-02T12:30Z",
-   "state": "pre",
-   "statusText": "未开始",
+   "state": "post",
+   "statusText": "已结束",
    "home": {
     "nameZh": "布莱顿",
     "nameEn": "Brighton",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-    "score": null
+    "score": 4
    },
    "away": {
     "nameZh": "曼联",
     "nameEn": "Man Utd",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-    "score": null
+    "score": 2
    },
    "detailPath": "data/premier-league/matches/401878728.json"
   },
   {
    "eventId": "401879185",
    "kickoff": "2027-01-02T15:00Z",
-   "state": "pre",
-   "statusText": "未开始",
+   "state": "post",
+   "statusText": "已结束",
    "home": {
     "nameZh": "阿森纳",
     "nameEn": "Arsenal",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "score": null
+    "score": 2
    },
    "away": {
     "nameZh": "伊普斯维奇",
     "nameEn": "Ipswich",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
-    "score": null
+    "score": 0
    },
    "detailPath": "data/premier-league/matches/401879185.json"
   },
   {
    "eventId": "401879184",
    "kickoff": "2027-01-02T15:00Z",
-   "state": "pre",
-   "statusText": "未开始",
+   "state": "post",
+   "statusText": "已结束",
    "home": {
     "nameZh": "布伦特福德",
     "nameEn": "Brentford",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-    "score": null
+    "score": 4
    },
    "away": {
     "nameZh": "水晶宫",
     "nameEn": "C Palace",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-    "score": null
+    "score": 4
    },
    "detailPath": "data/premier-league/matches/401879184.json"
   },
   {
    "eventId": "401879181",
    "kickoff": "2027-01-02T15:00Z",
-   "state": "pre",
-   "statusText": "未开始",
+   "state": "post",
+   "statusText": "已结束",
    "home": {
     "nameZh": "利物浦",
     "nameEn": "Liverpool",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-    "score": null
+    "score": 2
    },
    "away": {
     "nameZh": "考文垂",
     "nameEn": "Coventry",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-    "score": null
+    "score": 1
    },
    "detailPath": "data/premier-league/matches/401879181.json"
   },
   {
    "eventId": "401879179",
    "kickoff": "2027-01-02T15:00Z",
-   "state": "pre",
-   "statusText": "未开始",
+   "state": "post",
+   "statusText": "已结束",
    "home": {
     "nameZh": "诺丁汉森林",
     "nameEn": "Nottm Forest",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
-    "score": null
+    "score": 1
    },
    "away": {
     "nameZh": "富勒姆",
     "nameEn": "Fulham",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-    "score": null
+    "score": 0
    },
    "detailPath": "data/premier-league/matches/401879179.json"
   },
   {
    "eventId": "401879178",
    "kickoff": "2027-01-02T15:00Z",
-   "state": "pre",
-   "statusText": "未开始",
+   "state": "post",
+   "statusText": "已结束",
    "home": {
     "nameZh": "桑德兰",
     "nameEn": "Sunderland",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-    "score": null
+    "score": 0
    },
    "away": {
     "nameZh": "赫尔城",
     "nameEn": "Hull",
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-    "score": null
+    "score": 1
    },
    "detailPath": "data/premier-league/matches/401879178.json"
   },

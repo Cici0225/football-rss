@@ -3,60 +3,609 @@
  "leagueSlug": "serie-a",
  "eventId": "401875014",
  "kickoff": "2027-01-02T14:00Z",
- "state": "pre",
- "statusText": "1/2 - 9:00 AM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Stadio Artemio Franchi",
  "city": "Firenze · Italy",
- "attendance": null,
+ "attendance": 0,
  "home": {
   "nameZh": "佛罗伦萨",
   "nameEn": "Fiorentina",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-  "score": null,
-  "linescores": []
+  "score": 5,
+  "linescores": [
+   2,
+   3
+  ]
  },
  "away": {
   "nameZh": "拉齐奥",
   "nameEn": "Lazio",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-  "score": null,
-  "linescores": []
+  "score": 2,
+  "linescores": [
+   1,
+   1
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "5'",
+   "type": "Goal - Header",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "马特奥·佩莱格里诺",
+    "Alieu Njie"
+   ],
+   "playersEn": [
+    "Mateo Pellegrino",
+    "Alieu Njie"
+   ]
+  },
+  {
+   "clock": "12'",
+   "type": "进球",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "Wilfried Gnonto"
+   ],
+   "playersEn": [
+    "Wilfried Gnonto"
+   ]
+  },
+  {
+   "clock": "20'",
+   "type": "黄牌",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "Nicolò Fagioli"
+   ],
+   "playersEn": [
+    "Nicolò Fagioli"
+   ]
+  },
+  {
+   "clock": "24'",
+   "type": "进球",
+   "teamZh": "拉齐奥",
+   "playersZh": [
+    "达维德·弗拉特西",
+    "努诺·塔瓦雷斯"
+   ],
+   "playersEn": [
+    "Davide Frattesi",
+    "Nuno Tavares"
+   ]
+  },
+  {
+   "clock": "36'",
+   "type": "黄牌",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "Dodô"
+   ],
+   "playersEn": [
+    "Dodô"
+   ]
+  },
+  {
+   "clock": "37'",
+   "type": "Start Delay",
+   "teamZh": "拉齐奥",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "37'",
+   "type": "Start Delay",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "38'",
+   "type": "End Delay",
+   "teamZh": "拉齐奥",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "38'",
+   "type": "End Delay",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "40'",
+   "type": "Start Delay",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "40'",
+   "type": "Start Delay",
+   "teamZh": "拉齐奥",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "41'",
+   "type": "End Delay",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "41'",
+   "type": "End Delay",
+   "teamZh": "拉齐奥",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "41'",
+   "type": "换人",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "Cher Ndour",
+    "Marco Brescianini"
+   ],
+   "playersEn": [
+    "Cher Ndour",
+    "Marco Brescianini"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "Start Delay",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "End Delay",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'+3'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "49'",
+   "type": "进球",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "马特奥·佩莱格里诺"
+   ],
+   "playersEn": [
+    "Mateo Pellegrino"
+   ]
+  },
+  {
+   "clock": "51'",
+   "type": "黄牌",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "Wilfried Gnonto"
+   ],
+   "playersEn": [
+    "Wilfried Gnonto"
+   ]
+  },
+  {
+   "clock": "51'",
+   "type": "换人",
+   "teamZh": "拉齐奥",
+   "playersZh": [
+    "Andrea Pinamonti",
+    "马蒂亚扎卡尼"
+   ],
+   "playersEn": [
+    "Andrea Pinamonti",
+    "Mattia Zaccagni"
+   ]
+  },
+  {
+   "clock": "53'",
+   "type": "进球",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "马特奥·佩莱格里诺",
+    "Wilfried Gnonto"
+   ],
+   "playersEn": [
+    "Mateo Pellegrino",
+    "Wilfried Gnonto"
+   ]
+  },
+  {
+   "clock": "55'",
+   "type": "换人",
+   "teamZh": "拉齐奥",
+   "playersZh": [
+    "Adam Marusic",
+    "Oliver Provstgaard"
+   ],
+   "playersEn": [
+    "Adam Marusic",
+    "Oliver Provstgaard"
+   ]
+  },
+  {
+   "clock": "55'",
+   "type": "换人",
+   "teamZh": "拉齐奥",
+   "playersZh": [
+    "菲萨约·德勒·巴什鲁",
+    "达维德·弗拉特西"
+   ],
+   "playersEn": [
+    "Fisayo Dele-Bashiru",
+    "Davide Frattesi"
+   ]
+  },
+  {
+   "clock": "56'",
+   "type": "黄牌",
+   "teamZh": "拉齐奥",
+   "playersZh": [
+    "蒂贾尼·诺斯林"
+   ],
+   "playersEn": [
+    "Tijjani Noslin"
+   ]
+  },
+  {
+   "clock": "56'",
+   "type": "黄牌",
+   "teamZh": "拉齐奥",
+   "playersZh": [
+    "努诺·塔瓦雷斯"
+   ],
+   "playersEn": [
+    "Nuno Tavares"
+   ]
+  },
+  {
+   "clock": "64'",
+   "type": "进球",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "Cher Ndour",
+    "阿莱克斯·希门尼斯"
+   ],
+   "playersEn": [
+    "Cher Ndour",
+    "Álex Jiménez"
+   ]
+  },
+  {
+   "clock": "66'",
+   "type": "换人",
+   "teamZh": "拉齐奥",
+   "playersZh": [
+    "Matteo Cancellieri",
+    "古斯塔夫·伊萨克森"
+   ],
+   "playersEn": [
+    "Matteo Cancellieri",
+    "Gustav Isaksen"
+   ]
+  },
+  {
+   "clock": "66'",
+   "type": "换人",
+   "teamZh": "拉齐奥",
+   "playersZh": [
+    "Alfonso Pedraza",
+    "努诺·塔瓦雷斯"
+   ],
+   "playersEn": [
+    "Alfonso Pedraza",
+    "Nuno Tavares"
+   ]
+  },
+  {
+   "clock": "70'",
+   "type": "换人",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "Marin Pongracic",
+    "拉杜·德拉古辛"
+   ],
+   "playersEn": [
+    "Marin Pongracic",
+    "Radu Dragusin"
+   ]
+  },
+  {
+   "clock": "70'",
+   "type": "换人",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "佛朗哥·马斯坦托诺",
+    "Wilfried Gnonto"
+   ],
+   "playersEn": [
+    "Franco Mastantuono",
+    "Wilfried Gnonto"
+   ]
+  },
+  {
+   "clock": "71'",
+   "type": "黄牌",
+   "teamZh": "拉齐奥",
+   "playersZh": [
+    "Alfonso Pedraza"
+   ],
+   "playersEn": [
+    "Alfonso Pedraza"
+   ]
+  },
+  {
+   "clock": "79'",
+   "type": "换人",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "Beto",
+    "马特奥·佩莱格里诺"
+   ],
+   "playersEn": [
+    "Beto",
+    "Mateo Pellegrino"
+   ]
+  },
+  {
+   "clock": "80'",
+   "type": "换人",
+   "teamZh": "佛罗伦萨",
+   "playersZh": [
+    "Pedro Gonçalves",
+    "Alieu Njie"
+   ],
+   "playersEn": [
+    "Pedro Gonçalves",
+    "Alieu Njie"
+   ]
+  },
+  {
+   "clock": "84'",
+   "type": "点球进球",
+   "teamZh": "拉齐奥",
+   "playersZh": [
+    "Kenneth Taylor"
+   ],
+   "playersEn": [
+    "Kenneth Taylor"
+   ]
+  },
+  {
+   "clock": "90'+4'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "42%",
+   "away": "58%",
+   "homePct": 42
+  },
+  {
+   "label": "射门",
+   "home": "18",
+   "away": "21",
+   "homePct": 46
+  },
+  {
+   "label": "射正",
+   "home": "8",
+   "away": "5",
+   "homePct": 62
+  },
+  {
+   "label": "射正率",
+   "home": "40%",
+   "away": "20%",
+   "homePct": 67
+  },
+  {
+   "label": "被封堵射门",
+   "home": "4",
+   "away": "8",
+   "homePct": 33
+  },
+  {
+   "label": "角球",
+   "home": "11",
+   "away": "4",
+   "homePct": 73
+  },
+  {
+   "label": "越位",
+   "home": "4",
+   "away": "1",
+   "homePct": 80
+  },
+  {
+   "label": "犯规",
+   "home": "16",
+   "away": "11",
+   "homePct": 59
+  },
+  {
+   "label": "黄牌",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "点球",
+   "home": "0",
+   "away": "1",
+   "homePct": 0
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "261",
+   "away": "387",
+   "homePct": 40
+  },
+  {
+   "label": "传球总数",
+   "home": "313",
+   "away": "453",
+   "homePct": 41
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "90%",
+   "homePct": 47
+  },
+  {
+   "label": "成功传中",
+   "home": "6",
+   "away": "4",
+   "homePct": 60
+  },
+  {
+   "label": "传中总数",
+   "home": "22",
+   "away": "15",
+   "homePct": 59
+  },
+  {
+   "label": "传中成功率",
+   "home": "30%",
+   "away": "30%",
+   "homePct": 50
+  },
+  {
+   "label": "成功长传",
+   "home": "21",
+   "away": "13",
+   "homePct": 62
+  },
+  {
+   "label": "长传总数",
+   "home": "47",
+   "away": "32",
+   "homePct": 59
+  },
+  {
+   "label": "长传成功率",
+   "home": "40%",
+   "away": "40%",
+   "homePct": 50
+  },
+  {
+   "label": "成功抢断",
+   "home": "7",
+   "away": "12",
+   "homePct": 37
+  },
+  {
+   "label": "抢断总数",
+   "home": "11",
+   "away": "19",
+   "homePct": 37
+  },
+  {
+   "label": "抢断成功率",
+   "home": "60%",
+   "away": "60%",
+   "homePct": 50
+  },
+  {
+   "label": "拦截",
+   "home": "10",
+   "away": "10",
+   "homePct": 50
+  },
+  {
+   "label": "成功解围",
+   "home": "15",
+   "away": "19",
+   "homePct": 44
+  },
+  {
+   "label": "解围总数",
+   "home": "15",
+   "away": "19",
+   "homePct": 44
+  }
+ ],
  "best": [
   {
    "teamZh": "佛罗伦萨",
    "items": [
     {
-     "label": "Goals",
+     "label": "射门最多",
      "playerZh": "马特奥·佩莱格里诺",
      "playerEn": "Mateo Pellegrino",
-     "value": "Matches: 16, Goals: 7"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "阿莱克斯·希门尼斯",
-     "playerEn": "Álex Jiménez",
-     "value": "Matches: 15, Assists: 4"
-    },
-    {
-     "label": "射门最多",
-     "playerZh": "佛朗哥·马斯坦托诺",
-     "playerEn": "Franco Mastantuono",
-     "value": "55"
+     "value": "5"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "拉杜·德拉古辛",
-     "playerEn": "Radu Dragusin",
-     "value": "592"
+     "playerZh": "Nicolò Fagioli",
+     "playerEn": "Nicolò Fagioli",
+     "value": "41"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "阿莱克斯·希门尼斯",
+     "playerEn": "Álex Jiménez",
+     "value": "10"
     },
     {
      "label": "扑救最多",
      "playerZh": "大卫·德赫亚",
      "playerEn": "David de Gea",
-     "value": "49"
+     "value": "3"
     }
    ]
   },
@@ -64,39 +613,1104 @@
    "teamZh": "拉齐奥",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "蒂贾尼·诺斯林",
-     "playerEn": "Tijjani Noslin",
-     "value": "Matches: 15, Goals: 7"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "马蒂亚扎卡尼",
-     "playerEn": "Mattia Zaccagni",
-     "value": "Matches: 14, Assists: 7"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "马蒂亚扎卡尼",
-     "playerEn": "Mattia Zaccagni",
-     "value": "37"
+     "playerZh": "古斯塔夫·伊萨克森",
+     "playerEn": "Gustav Isaksen",
+     "value": "5"
     },
     {
      "label": "成功传球最多",
      "playerZh": "雷达·贝拉哈恩",
      "playerEn": "Reda Belahyane",
-     "value": "799"
+     "value": "51"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Diogo Leite",
+     "playerEn": "Diogo Leite",
+     "value": "10"
     },
     {
      "label": "扑救最多",
      "playerZh": "克里斯托·曼达斯",
      "playerEn": "Christos Mandas",
-     "value": "60"
+     "value": "3"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "佛罗伦萨",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "nameZh": "大卫·德赫亚",
+     "nameEn": "David de Gea",
+     "jersey": "43",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Viery",
+     "nameEn": "Viery",
+     "jersey": "33",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "拉杜·德拉古辛",
+     "nameEn": "Radu Dragusin",
+     "jersey": "3",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Marin Pongracic",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "阿莱克斯·希门尼斯",
+     "nameEn": "Álex Jiménez",
+     "jersey": "20",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 1,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dodô",
+     "nameEn": "Dodô",
+     "jersey": "2",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Nicolò Fagioli",
+     "nameEn": "Nicolò Fagioli",
+     "jersey": "44",
+     "position": "中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Arthur Atta",
+     "nameEn": "Arthur Atta",
+     "jersey": "14",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Marco Brescianini",
+     "nameEn": "Marco Brescianini",
+     "jersey": "4",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Cher Ndour",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马特奥·佩莱格里诺",
+     "nameEn": "Mateo Pellegrino",
+     "jersey": "32",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Beto",
+     "goals": 3,
+     "assists": 0,
+     "shots": 5,
+     "shotsOnTarget": 3,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Alieu Njie",
+     "nameEn": "Alieu Njie",
+     "jersey": "25",
+     "position": "左前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Pedro Gonçalves",
+     "goals": 0,
+     "assists": 1,
+     "shots": 3,
+     "shotsOnTarget": 2,
+     "fouls": 3,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Wilfried Gnonto",
+     "nameEn": "Wilfried Gnonto",
+     "jersey": "29",
+     "position": "右前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "佛朗哥·马斯坦托诺",
+     "goals": 1,
+     "assists": 1,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 2,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "佛朗哥·马斯坦托诺",
+     "nameEn": "Franco Mastantuono",
+     "jersey": "30",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 3,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pedro Gonçalves",
+     "nameEn": "Pedro Gonçalves",
+     "jersey": "28",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Beto",
+     "nameEn": "Beto",
+     "jersey": "23",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Brando Mazzeo",
+     "nameEn": "Brando Mazzeo",
+     "jersey": "72",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Luca Ranieri",
+     "nameEn": "Luca Ranieri",
+     "jersey": "6",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Marin Pongracic",
+     "nameEn": "Marin Pongracic",
+     "jersey": "5",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Oliver Christensen",
+     "nameEn": "Oliver Christensen",
+     "jersey": "53",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Luca Lezzerini",
+     "nameEn": "Luca Lezzerini",
+     "jersey": "19",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Cher Ndour",
+     "nameEn": "Cher Ndour",
+     "jersey": "27",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 4,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  },
+  {
+   "teamZh": "拉齐奥",
+   "formation": "4-3-3",
+   "players": [
+    {
+     "nameZh": "克里斯托·曼达斯",
+     "nameEn": "Christos Mandas",
+     "jersey": "35",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Oliver Provstgaard",
+     "nameEn": "Oliver Provstgaard",
+     "jersey": "25",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Adam Marusic",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Diogo Leite",
+     "nameEn": "Diogo Leite",
+     "jersey": "2",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 3,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "努诺·塔瓦雷斯",
+     "nameEn": "Nuno Tavares",
+     "jersey": "17",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Alfonso Pedraza",
+     "goals": 0,
+     "assists": 1,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Romano Floriani",
+     "nameEn": "Romano Floriani",
+     "jersey": "15",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "雷达·贝拉哈恩",
+     "nameEn": "Reda Belahyane",
+     "jersey": "21",
+     "position": "中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Kenneth Taylor",
+     "nameEn": "Kenneth Taylor",
+     "jersey": "24",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 1,
+     "assists": 0,
+     "shots": 4,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "达维德·弗拉特西",
+     "nameEn": "Davide Frattesi",
+     "jersey": "16",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "菲萨约·德勒·巴什鲁",
+     "goals": 1,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 3,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 4,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "蒂贾尼·诺斯林",
+     "nameEn": "Tijjani Noslin",
+     "jersey": "14",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "马蒂亚扎卡尼",
+     "nameEn": "Mattia Zaccagni",
+     "jersey": "10",
+     "position": "左前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Andrea Pinamonti",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 3,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "古斯塔夫·伊萨克森",
+     "nameEn": "Gustav Isaksen",
+     "jersey": "11",
+     "position": "右前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Matteo Cancellieri",
+     "goals": 0,
+     "assists": 0,
+     "shots": 5,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 4,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 5,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Albert Gudmundsson",
+     "nameEn": "Albert Gudmundsson",
+     "jersey": "80",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Valerio Farcomeni",
+     "nameEn": "Valerio Farcomeni",
+     "jersey": "71",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Andrea Pinamonti",
+     "nameEn": "Andrea Pinamonti",
+     "jersey": "9",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 2,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Adrian Przyborek",
+     "nameEn": "Adrian Przyborek",
+     "jersey": "28",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Manuel Lazzari",
+     "nameEn": "Manuel Lazzari",
+     "jersey": "29",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Danilo Cataldi",
+     "nameEn": "Danilo Cataldi",
+     "jersey": "32",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Edoardo Motta",
+     "nameEn": "Edoardo Motta",
+     "jersey": "40",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Luca Pellegrini",
+     "nameEn": "Luca Pellegrini",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Adam Marusic",
+     "nameEn": "Adam Marusic",
+     "jersey": "77",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Federico Serra",
+     "nameEn": "Federico Serra",
+     "jersey": "63",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Davide Renzetti",
+     "nameEn": "Davide Renzetti",
+     "jersey": "47",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Alfonso Pedraza",
+     "nameEn": "Alfonso Pedraza",
+     "jersey": "23",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Ricardo Bordon",
+     "nameEn": "Ricardo Bordon",
+     "jersey": "33",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Matteo Cancellieri",
+     "nameEn": "Matteo Cancellieri",
+     "jersey": "22",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "菲萨约·德勒·巴什鲁",
+     "nameEn": "Fisayo Dele-Bashiru",
+     "jersey": "7",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 1,
+     "ownGoals": 0,
+     "appearances": 1
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "佛罗伦萨",
@@ -216,6 +1830,567 @@
    "awayScore": "1"
   }
  ],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "2'",
+   "text": "Handball by Mateo Pellegrino (Fiorentina)."
+  },
+  {
+   "clock": "3'",
+   "text": "Attempt blocked. Gustav Isaksen (Lazio) right footed shot from the centre of the box is blocked. Assisted by Davide Frattesi."
+  },
+  {
+   "clock": "3'",
+   "text": "Attempt blocked. Reda Belahyane (Lazio) right footed shot from the centre of the box is blocked. Assisted by Tijjani Noslin."
+  },
+  {
+   "clock": "3'",
+   "text": "Attempt blocked. Kenneth Taylor (Lazio) right footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "3'",
+   "text": "Attempt missed. Gustav Isaksen (Lazio) left footed shot from the centre of the box is close, but misses to the right."
+  },
+  {
+   "clock": "5'",
+   "text": "Goal! Fiorentina 1, Lazio 0. Mateo Pellegrino (Fiorentina) header from the centre of the box to the centre of the goal. Assisted by Alieu Njie with a cross."
+  },
+  {
+   "clock": "8'",
+   "text": "Foul by Alieu Njie (Fiorentina)."
+  },
+  {
+   "clock": "8'",
+   "text": "Diogo Leite (Lazio) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "9'",
+   "text": "Foul by Mattia Zaccagni (Lazio)."
+  },
+  {
+   "clock": "9'",
+   "text": "Marco Brescianini (Fiorentina) wins a free kick on the right wing."
+  },
+  {
+   "clock": "10'",
+   "text": "Gustav Isaksen (Lazio) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "10'",
+   "text": "Foul by Wilfried Gnonto (Fiorentina)."
+  },
+  {
+   "clock": "11'",
+   "text": "Corner, Fiorentina. Conceded by Nuno Tavares."
+  },
+  {
+   "clock": "11'",
+   "text": "Corner, Fiorentina. Conceded by Christos Mandas."
+  },
+  {
+   "clock": "12'",
+   "text": "Goal! Fiorentina 2, Lazio 0. Wilfried Gnonto (Fiorentina) right footed shot from the centre of the box to the bottom right corner following a corner."
+  },
+  {
+   "clock": "14'",
+   "text": "Foul by Dodô (Fiorentina)."
+  },
+  {
+   "clock": "14'",
+   "text": "Mattia Zaccagni (Lazio) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "15'",
+   "text": "Attempt blocked. Wilfried Gnonto (Fiorentina) right footed shot from the right side of the box is blocked. Assisted by Arthur Atta."
+  },
+  {
+   "clock": "15'",
+   "text": "Corner, Fiorentina. Conceded by Diogo Leite."
+  },
+  {
+   "clock": "15'",
+   "text": "Attempt missed. Marco Brescianini (Fiorentina) left footed shot from the right side of the box is high and wide to the left. Assisted by Nicolò Fagioli following a corner."
+  },
+  {
+   "clock": "19'",
+   "text": "Attempt blocked. Gustav Isaksen (Lazio) left footed shot from the right side of the box is blocked. Assisted by Reda Belahyane."
+  },
+  {
+   "clock": "19'",
+   "text": "Foul by Diogo Leite (Lazio)."
+  },
+  {
+   "clock": "19'",
+   "text": "Arthur Atta (Fiorentina) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "20'",
+   "text": "Davide Frattesi (Lazio) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "20'",
+   "text": "Foul by Nicolò Fagioli (Fiorentina)."
+  },
+  {
+   "clock": "20'",
+   "text": "Nicolò Fagioli (Fiorentina) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "21'",
+   "text": "Attempt missed. Davide Frattesi (Lazio) left footed shot from the centre of the box misses to the left. Assisted by Mattia Zaccagni with a cross following a set piece situation."
+  },
+  {
+   "clock": "22'",
+   "text": "Álex Jiménez (Fiorentina) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "22'",
+   "text": "Foul by Davide Frattesi (Lazio)."
+  },
+  {
+   "clock": "23'",
+   "text": "Attempt blocked. Kenneth Taylor (Lazio) right footed shot from the centre of the box is blocked. Assisted by Nuno Tavares."
+  },
+  {
+   "clock": "24'",
+   "text": "Goal! Fiorentina 2, Lazio 1. Davide Frattesi (Lazio) left footed shot from the centre of the box to the top left corner. Assisted by Nuno Tavares with a cross."
+  },
+  {
+   "clock": "28'",
+   "text": "Offside, Fiorentina. Wilfried Gnonto is caught offside."
+  },
+  {
+   "clock": "29'",
+   "text": "Attempt saved. Alieu Njie (Fiorentina) left footed shot from the centre of the box is saved in the centre of the goal by Christos Mandas (Lazio). Assisted by Radu Dragusin."
+  },
+  {
+   "clock": "29'",
+   "text": "Corner, Fiorentina. Conceded by Christos Mandas."
+  },
+  {
+   "clock": "30'",
+   "text": "Corner, Fiorentina. Conceded by Tijjani Noslin."
+  },
+  {
+   "clock": "30'",
+   "text": "Attempt missed. Radu Dragusin (Fiorentina) header from the centre of the box misses to the left. Assisted by Marco Brescianini with a cross following a corner."
+  },
+  {
+   "clock": "31'",
+   "text": "Foul by Alieu Njie (Fiorentina)."
+  },
+  {
+   "clock": "31'",
+   "text": "Gustav Isaksen (Lazio) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "32'",
+   "text": "Attempt missed. Mattia Zaccagni (Lazio) right footed shot from the left side of the box is high and wide to the right. Assisted by Davide Frattesi."
+  },
+  {
+   "clock": "32'",
+   "text": "Mateo Pellegrino (Fiorentina) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "32'",
+   "text": "Foul by Diogo Leite (Lazio)."
+  },
+  {
+   "clock": "34'",
+   "text": "Corner, Fiorentina. Conceded by Nuno Tavares."
+  },
+  {
+   "clock": "34'",
+   "text": "Attempt missed. Viery (Fiorentina) left footed shot from a difficult angle on the right misses to the right following a corner."
+  },
+  {
+   "clock": "35'",
+   "text": "Nicolò Fagioli (Fiorentina) wins a free kick on the right wing."
+  },
+  {
+   "clock": "35'",
+   "text": "Foul by Davide Frattesi (Lazio)."
+  },
+  {
+   "clock": "36'",
+   "text": "Foul by Dodô (Fiorentina)."
+  },
+  {
+   "clock": "36'",
+   "text": "Mattia Zaccagni (Lazio) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "36'",
+   "text": "Dodô (Fiorentina) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "37'",
+   "text": "Delay in match because of an injury Mattia Zaccagni (Lazio)."
+  },
+  {
+   "clock": "38'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "39'",
+   "text": "Attempt blocked. Mattia Zaccagni (Lazio) right footed shot from outside the box is blocked. Assisted by Kenneth Taylor."
+  },
+  {
+   "clock": "40'",
+   "text": "Attempt blocked. Kenneth Taylor (Lazio) right footed shot from the left side of the box is blocked. Assisted by Oliver Provstgaard."
+  },
+  {
+   "clock": "40'",
+   "text": "Delay in match because of an injury Marco Brescianini (Fiorentina)."
+  },
+  {
+   "clock": "41'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "41'",
+   "text": "Substitution, Fiorentina. Cher Ndour replaces Marco Brescianini because of an injury."
+  },
+  {
+   "clock": "44'",
+   "text": "Corner, Fiorentina. Conceded by Nuno Tavares."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 2 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt saved. Alieu Njie (Fiorentina) right footed shot from the left side of the box is saved in the bottom right corner by Christos Mandas (Lazio). Assisted by Dodô."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Radu Dragusin (Fiorentina) wins a free kick on the right wing."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Foul by Mattia Zaccagni (Lazio)."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "Attempt blocked. Mateo Pellegrino (Fiorentina) header from the centre of the box is blocked. Assisted by Nicolò Fagioli with a cross."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "Foul by Viery (Fiorentina)."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "Gustav Isaksen (Lazio) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "First Half ends, Fiorentina 2, Lazio 1."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Fiorentina 2, Lazio 1."
+  },
+  {
+   "clock": "47'",
+   "text": "Arthur Atta (Fiorentina) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "47'",
+   "text": "Foul by Davide Frattesi (Lazio)."
+  },
+  {
+   "clock": "48'",
+   "text": "Corner, Fiorentina. Conceded by Davide Frattesi."
+  },
+  {
+   "clock": "49'",
+   "text": "Attempt blocked. Alieu Njie (Fiorentina) header from the centre of the box is blocked. Assisted by Wilfried Gnonto with a cross."
+  },
+  {
+   "clock": "49'",
+   "text": "Goal! Fiorentina 3, Lazio 1. Mateo Pellegrino (Fiorentina) left footed shot from the left side of the box to the bottom left corner following a corner."
+  },
+  {
+   "clock": "50'",
+   "text": "Attempt blocked. Wilfried Gnonto (Fiorentina) right footed shot from the centre of the box is blocked. Assisted by Alieu Njie."
+  },
+  {
+   "clock": "51'",
+   "text": "Wilfried Gnonto (Fiorentina) is shown the yellow card."
+  },
+  {
+   "clock": "51'",
+   "text": "Substitution, Lazio. Andrea Pinamonti replaces Mattia Zaccagni."
+  },
+  {
+   "clock": "52'",
+   "text": "Corner, Fiorentina. Conceded by Diogo Leite."
+  },
+  {
+   "clock": "53'",
+   "text": "Goal! Fiorentina 4, Lazio 1. Mateo Pellegrino (Fiorentina) left footed shot from the right side of the six yard box to the high centre of the goal. Assisted by Wilfried Gnonto with a cross following a corner."
+  },
+  {
+   "clock": "55'",
+   "text": "Substitution, Lazio. Adam Marusic replaces Oliver Provstgaard."
+  },
+  {
+   "clock": "55'",
+   "text": "Substitution, Lazio. Fisayo Dele-Bashiru replaces Davide Frattesi."
+  },
+  {
+   "clock": "56'",
+   "text": "Tijjani Noslin (Lazio) is shown the yellow card."
+  },
+  {
+   "clock": "56'",
+   "text": "Attempt missed. Cher Ndour (Fiorentina) left footed shot from the centre of the box misses to the right. Assisted by Mateo Pellegrino with a headed pass."
+  },
+  {
+   "clock": "56'",
+   "text": "Nicolò Fagioli (Fiorentina) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "56'",
+   "text": "Foul by Nuno Tavares (Lazio)."
+  },
+  {
+   "clock": "56'",
+   "text": "Nuno Tavares (Lazio) is shown the yellow card."
+  },
+  {
+   "clock": "57'",
+   "text": "Offside, Fiorentina. Wilfried Gnonto is caught offside."
+  },
+  {
+   "clock": "58'",
+   "text": "Foul by Mateo Pellegrino (Fiorentina)."
+  },
+  {
+   "clock": "58'",
+   "text": "Diogo Leite (Lazio) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "59'",
+   "text": "Attempt missed. Gustav Isaksen (Lazio) right footed shot from the centre of the box is close, but misses the top right corner. Assisted by Fisayo Dele-Bashiru."
+  },
+  {
+   "clock": "62'",
+   "text": "Foul by Cher Ndour (Fiorentina)."
+  },
+  {
+   "clock": "62'",
+   "text": "Gustav Isaksen (Lazio) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "63'",
+   "text": "Attempt saved. Nuno Tavares (Lazio) left footed shot from outside the box is saved in the top right corner by David de Gea (Fiorentina)."
+  },
+  {
+   "clock": "64'",
+   "text": "Goal! Fiorentina 5, Lazio 1. Cher Ndour (Fiorentina) left footed shot from the centre of the box to the top right corner. Assisted by Álex Jiménez with a through ball."
+  },
+  {
+   "clock": "65'",
+   "text": "Foul by Cher Ndour (Fiorentina)."
+  },
+  {
+   "clock": "65'",
+   "text": "Nuno Tavares (Lazio) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "66'",
+   "text": "Gustav Isaksen (Lazio) hits the left post with a left footed shot from the right side of the box. Assisted by Nuno Tavares following a fast break."
+  },
+  {
+   "clock": "66'",
+   "text": "Attempt missed. Tijjani Noslin (Lazio) right footed shot from the centre of the box is too high following a fast break."
+  },
+  {
+   "clock": "66'",
+   "text": "Substitution, Lazio. Matteo Cancellieri replaces Gustav Isaksen."
+  },
+  {
+   "clock": "66'",
+   "text": "Substitution, Lazio. Alfonso Pedraza replaces Nuno Tavares."
+  },
+  {
+   "clock": "67'",
+   "text": "Attempt missed. Andrea Pinamonti (Lazio) header from the centre of the box misses to the right. Assisted by Alfonso Pedraza with a cross."
+  },
+  {
+   "clock": "67'",
+   "text": "Offside, Lazio. Matteo Cancellieri is caught offside."
+  },
+  {
+   "clock": "68'",
+   "text": "Corner, Lazio. Conceded by Viery."
+  },
+  {
+   "clock": "70'",
+   "text": "Substitution, Fiorentina. Marin Pongracic replaces Radu Dragusin."
+  },
+  {
+   "clock": "70'",
+   "text": "Substitution, Fiorentina. Franco Mastantuono replaces Wilfried Gnonto."
+  },
+  {
+   "clock": "71'",
+   "text": "Franco Mastantuono (Fiorentina) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "71'",
+   "text": "Foul by Alfonso Pedraza (Lazio)."
+  },
+  {
+   "clock": "71'",
+   "text": "Alfonso Pedraza (Lazio) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "72'",
+   "text": "Corner, Fiorentina. Conceded by Christos Mandas."
+  },
+  {
+   "clock": "74'",
+   "text": "Attempt missed. Mateo Pellegrino (Fiorentina) left footed shot from the right side of the box misses to the left."
+  },
+  {
+   "clock": "75'",
+   "text": "Franco Mastantuono (Fiorentina) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "75'",
+   "text": "Foul by Diogo Leite (Lazio)."
+  },
+  {
+   "clock": "77'",
+   "text": "Franco Mastantuono (Fiorentina) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "77'",
+   "text": "Foul by Kenneth Taylor (Lazio)."
+  },
+  {
+   "clock": "77'",
+   "text": "Attempt missed. Franco Mastantuono (Fiorentina) header from the centre of the box is too high. Assisted by Alieu Njie with a cross."
+  },
+  {
+   "clock": "78'",
+   "text": "Offside, Fiorentina. Alieu Njie is caught offside."
+  },
+  {
+   "clock": "78'",
+   "text": "Foul by Alieu Njie (Fiorentina)."
+  },
+  {
+   "clock": "78'",
+   "text": "Matteo Cancellieri (Lazio) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "79'",
+   "text": "Attempt missed. Tijjani Noslin (Lazio) right footed shot from the centre of the box is close, but misses to the left."
+  },
+  {
+   "clock": "79'",
+   "text": "Substitution, Fiorentina. Beto replaces Mateo Pellegrino."
+  },
+  {
+   "clock": "80'",
+   "text": "Substitution, Fiorentina. Pote replaces Alieu Njie."
+  },
+  {
+   "clock": "80'",
+   "text": "Attempt saved. Pote (Fiorentina) right footed shot from outside the box is saved in the bottom left corner by Christos Mandas (Lazio)."
+  },
+  {
+   "clock": "80'",
+   "text": "Foul by Cher Ndour (Fiorentina)."
+  },
+  {
+   "clock": "80'",
+   "text": "Kenneth Taylor (Lazio) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "82'",
+   "text": "Attempt blocked. Tijjani Noslin (Lazio) right footed shot from outside the box is blocked. Assisted by Reda Belahyane."
+  },
+  {
+   "clock": "82'",
+   "text": "Penalty conceded by Nicolò Fagioli (Fiorentina) after a foul in the penalty area."
+  },
+  {
+   "clock": "82'",
+   "text": "Penalty Lazio. Alfonso Pedraza draws a foul in the penalty area."
+  },
+  {
+   "clock": "84'",
+   "text": "Goal! Fiorentina 5, Lazio 2. Kenneth Taylor (Lazio) converts the penalty with a left footed shot to the bottom left corner."
+  },
+  {
+   "clock": "84'",
+   "text": "Offside, Fiorentina. Franco Mastantuono is caught offside."
+  },
+  {
+   "clock": "87'",
+   "text": "Foul by Pote (Fiorentina)."
+  },
+  {
+   "clock": "87'",
+   "text": "Diogo Leite (Lazio) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "87'",
+   "text": "Foul by Cher Ndour (Fiorentina)."
+  },
+  {
+   "clock": "87'",
+   "text": "Romano Floriani Mussolini (Lazio) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "88'",
+   "text": "Corner, Lazio. Conceded by Arthur Atta."
+  },
+  {
+   "clock": "88'",
+   "text": "Attempt saved. Diogo Leite (Lazio) header from the centre of the box is saved in the centre of the goal by David de Gea (Fiorentina). Assisted by Matteo Cancellieri with a cross."
+  },
+  {
+   "clock": "89'",
+   "text": "Corner, Lazio. Conceded by Álex Jiménez."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 3 minutes of added time."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Attempt saved. Fisayo Dele-Bashiru (Lazio) right footed shot from outside the box is saved in the bottom left corner by David de Gea (Fiorentina). Assisted by Andrea Pinamonti."
+  },
+  {
+   "clock": "90'+2'",
+   "text": "Corner, Lazio. Conceded by David de Gea."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Corner, Fiorentina. Conceded by Alfonso Pedraza."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Second Half ends, Fiorentina 5, Lazio 2."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Fiorentina 5, Lazio 2."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }

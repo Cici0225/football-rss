@@ -3,60 +3,456 @@
  "leagueSlug": "la-liga",
  "eventId": "401882753",
  "kickoff": "2027-01-02T15:15Z",
- "state": "pre",
- "statusText": "1/2 - 10:15 AM EST",
+ "state": "post",
+ "statusText": "已结束",
  "venue": "Estadi Ciutat de València",
  "city": "Manises · Spain",
- "attendance": null,
+ "attendance": 0,
  "home": {
   "nameZh": "莱万特",
   "nameEn": "Levante",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-  "score": null,
-  "linescores": []
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
  },
  "away": {
   "nameZh": "瓦伦西亚",
   "nameEn": "Valencia",
   "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-  "score": null,
-  "linescores": []
+  "score": 0,
+  "linescores": [
+   0,
+   0
+  ]
  },
- "events": [],
- "teamStats": [],
+ "events": [
+  {
+   "clock": "",
+   "type": "开球",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "21'",
+   "type": "点球被扑",
+   "teamZh": "莱万特",
+   "playersZh": [
+    "阿德里安·德拉富恩特"
+   ],
+   "playersEn": [
+    "Adrián de la Fuente"
+   ]
+  },
+  {
+   "clock": "23'",
+   "type": "黄牌",
+   "teamZh": "瓦伦西亚",
+   "playersZh": [
+    "Umar Sadiq"
+   ],
+   "playersEn": [
+    "Umar Sadiq"
+   ]
+  },
+  {
+   "clock": "24'",
+   "type": "Start Delay",
+   "teamZh": "莱万特",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "24'",
+   "type": "Start Delay",
+   "teamZh": "瓦伦西亚",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "25'",
+   "type": "End Delay",
+   "teamZh": "莱万特",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "25'",
+   "type": "End Delay",
+   "teamZh": "瓦伦西亚",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "37'",
+   "type": "黄牌",
+   "teamZh": "瓦伦西亚",
+   "playersZh": [
+    "José Gayà"
+   ],
+   "playersEn": [
+    "José Gayà"
+   ]
+  },
+  {
+   "clock": "44'",
+   "type": "黄牌",
+   "teamZh": "莱万特",
+   "playersZh": [
+    "Dani Requena"
+   ],
+   "playersEn": [
+    "Dani Requena"
+   ]
+  },
+  {
+   "clock": "45'+3'",
+   "type": "半场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "45'",
+   "type": "换人",
+   "teamZh": "瓦伦西亚",
+   "playersZh": [
+    "Pablo Maffeo",
+    "Arnau Martínez"
+   ],
+   "playersEn": [
+    "Pablo Maffeo",
+    "Arnau Martínez"
+   ]
+  },
+  {
+   "clock": "45'",
+   "type": "下半场开始",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  },
+  {
+   "clock": "60'",
+   "type": "黄牌",
+   "teamZh": "瓦伦西亚",
+   "playersZh": [
+    "Pablo Maffeo"
+   ],
+   "playersEn": [
+    "Pablo Maffeo"
+   ]
+  },
+  {
+   "clock": "60'",
+   "type": "换人",
+   "teamZh": "瓦伦西亚",
+   "playersZh": [
+    "Hugo Duro",
+    "Umar Sadiq"
+   ],
+   "playersEn": [
+    "Hugo Duro",
+    "Umar Sadiq"
+   ]
+  },
+  {
+   "clock": "60'",
+   "type": "换人",
+   "teamZh": "瓦伦西亚",
+   "playersZh": [
+    "Ilias Akhomach",
+    "Dani Raba"
+   ],
+   "playersEn": [
+    "Ilias Akhomach",
+    "Dani Raba"
+   ]
+  },
+  {
+   "clock": "69'",
+   "type": "换人",
+   "teamZh": "莱万特",
+   "playersZh": [
+    "Víctor García",
+    "罗杰·布鲁格"
+   ],
+   "playersEn": [
+    "Víctor García",
+    "Roger Brugué"
+   ]
+  },
+  {
+   "clock": "69'",
+   "type": "换人",
+   "teamZh": "莱万特",
+   "playersZh": [
+    "Petar Ratkov",
+    "Etta Eyong"
+   ],
+   "playersEn": [
+    "Petar Ratkov",
+    "Etta Eyong"
+   ]
+  },
+  {
+   "clock": "72'",
+   "type": "换人",
+   "teamZh": "瓦伦西亚",
+   "playersZh": [
+    "Justin de Haas",
+    "科佩特"
+   ],
+   "playersEn": [
+    "Justin de Haas",
+    "Copete"
+   ]
+  },
+  {
+   "clock": "80'",
+   "type": "换人",
+   "teamZh": "瓦伦西亚",
+   "playersZh": [
+    "Filip Ugrinic",
+    "佩佩卢"
+   ],
+   "playersEn": [
+    "Filip Ugrinic",
+    "Pepelu"
+   ]
+  },
+  {
+   "clock": "84'",
+   "type": "黄牌",
+   "teamZh": "莱万特",
+   "playersZh": [
+    "乔恩·安德·奥拉加斯蒂"
+   ],
+   "playersEn": [
+    "Jon Ander Olasagasti"
+   ]
+  },
+  {
+   "clock": "85'",
+   "type": "换人",
+   "teamZh": "莱万特",
+   "playersZh": [
+    "Jeremy Toljan",
+    "Dominik Prpic"
+   ],
+   "playersEn": [
+    "Jeremy Toljan",
+    "Dominik Prpic"
+   ]
+  },
+  {
+   "clock": "90'+4'",
+   "type": "全场结束",
+   "teamZh": "",
+   "playersZh": [],
+   "playersEn": []
+  }
+ ],
+ "teamStats": [
+  {
+   "label": "控球率",
+   "home": "51.1%",
+   "away": "48.9%",
+   "homePct": 51
+  },
+  {
+   "label": "射门",
+   "home": "13",
+   "away": "10",
+   "homePct": 57
+  },
+  {
+   "label": "射正",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "射正率",
+   "home": "20%",
+   "away": "30%",
+   "homePct": 40
+  },
+  {
+   "label": "被封堵射门",
+   "home": "5",
+   "away": "3",
+   "homePct": 62
+  },
+  {
+   "label": "角球",
+   "home": "3",
+   "away": "2",
+   "homePct": 60
+  },
+  {
+   "label": "越位",
+   "home": "3",
+   "away": "5",
+   "homePct": 38
+  },
+  {
+   "label": "犯规",
+   "home": "18",
+   "away": "17",
+   "homePct": 51
+  },
+  {
+   "label": "黄牌",
+   "home": "2",
+   "away": "3",
+   "homePct": 40
+  },
+  {
+   "label": "红牌",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "扑救",
+   "home": "3",
+   "away": "3",
+   "homePct": 50
+  },
+  {
+   "label": "点球",
+   "home": "1",
+   "away": "0",
+   "homePct": 100
+  },
+  {
+   "label": "点球进球",
+   "home": "0",
+   "away": "0",
+   "homePct": 50
+  },
+  {
+   "label": "成功传球",
+   "home": "295",
+   "away": "276",
+   "homePct": 52
+  },
+  {
+   "label": "传球总数",
+   "home": "375",
+   "away": "369",
+   "homePct": 50
+  },
+  {
+   "label": "传球成功率",
+   "home": "80%",
+   "away": "70%",
+   "homePct": 53
+  },
+  {
+   "label": "成功传中",
+   "home": "5",
+   "away": "4",
+   "homePct": 56
+  },
+  {
+   "label": "传中总数",
+   "home": "21",
+   "away": "9",
+   "homePct": 70
+  },
+  {
+   "label": "传中成功率",
+   "home": "20%",
+   "away": "40%",
+   "homePct": 33
+  },
+  {
+   "label": "成功长传",
+   "home": "24",
+   "away": "23",
+   "homePct": 51
+  },
+  {
+   "label": "长传总数",
+   "home": "51",
+   "away": "69",
+   "homePct": 42
+  },
+  {
+   "label": "长传成功率",
+   "home": "50%",
+   "away": "30%",
+   "homePct": 62
+  },
+  {
+   "label": "成功抢断",
+   "home": "9",
+   "away": "13",
+   "homePct": 41
+  },
+  {
+   "label": "抢断总数",
+   "home": "19",
+   "away": "16",
+   "homePct": 54
+  },
+  {
+   "label": "抢断成功率",
+   "home": "50%",
+   "away": "80%",
+   "homePct": 38
+  },
+  {
+   "label": "拦截",
+   "home": "17",
+   "away": "12",
+   "homePct": 59
+  },
+  {
+   "label": "成功解围",
+   "home": "15",
+   "away": "30",
+   "homePct": 33
+  },
+  {
+   "label": "解围总数",
+   "home": "15",
+   "away": "30",
+   "homePct": 33
+  }
+ ],
  "best": [
   {
    "teamZh": "莱万特",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "罗杰·布鲁格",
-     "playerEn": "Roger Brugué",
-     "value": "Matches: 16, Goals: 5"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "乔恩·安德·奥拉加斯蒂",
-     "playerEn": "Jon Ander Olasagasti",
-     "value": "Matches: 17, Assists: 2"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "伊万·罗梅罗",
-     "playerEn": "Iván Romero",
-     "value": "35"
+     "playerZh": "Dani Requena",
+     "playerEn": "Dani Requena",
+     "value": "3"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "阿德里安·德拉富恩特",
-     "playerEn": "Adrián de la Fuente",
-     "value": "759"
+     "playerZh": "Dominik Prpic",
+     "playerEn": "Dominik Prpic",
+     "value": "43"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "Marc Santos Gavilán",
+     "playerEn": "Marc Santos Gavilán",
+     "value": "10"
     },
     {
      "label": "扑救最多",
      "playerZh": "马修·瑞安",
      "playerEn": "Mathew Ryan",
-     "value": "57"
+     "value": "3"
     }
    ]
   },
@@ -64,39 +460,1104 @@
    "teamZh": "瓦伦西亚",
    "items": [
     {
-     "label": "Goals",
-     "playerZh": "阿尔诺·丹朱玛",
-     "playerEn": "Arnaut Danjuma",
-     "value": "Matches: 16, Goals: 3"
-    },
-    {
-     "label": "Assists",
-     "playerZh": "哈维·格拉",
-     "playerEn": "Javi Guerra",
-     "value": "Matches: 17, Assists: 5"
-    },
-    {
      "label": "射门最多",
-     "playerZh": "阿尔诺·丹朱玛",
-     "playerEn": "Arnaut Danjuma",
-     "value": "28"
+     "playerZh": "Guido Rodríguez",
+     "playerEn": "Guido Rodríguez",
+     "value": "2"
     },
     {
      "label": "成功传球最多",
-     "playerZh": "佩佩卢",
-     "playerEn": "Pepelu",
-     "value": "657"
+     "playerZh": "Guido Rodríguez",
+     "playerEn": "Guido Rodríguez",
+     "value": "44"
+    },
+    {
+     "label": "防守贡献最多",
+     "playerZh": "César Tárrega",
+     "playerEn": "César Tárrega",
+     "value": "12"
     },
     {
      "label": "扑救最多",
      "playerZh": "斯托尔·迪米特里耶夫斯基",
      "playerEn": "Stole Dimitrievski",
-     "value": "64"
+     "value": "3"
     }
    ]
   }
  ],
- "rosters": [],
+ "rosters": [
+  {
+   "teamZh": "莱万特",
+   "formation": "4-2-3-1",
+   "players": [
+    {
+     "nameZh": "马修·瑞安",
+     "nameEn": "Mathew Ryan",
+     "jersey": "13",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dominik Prpic",
+     "nameEn": "Dominik Prpic",
+     "jersey": "19",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Jeremy Toljan",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Aïssa Mandi",
+     "nameEn": "Aïssa Mandi",
+     "jersey": "2",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Marc Santos Gavilán",
+     "nameEn": "Marc Santos Gavilán",
+     "jersey": "33",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 3,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "阿德里安·德拉富恩特",
+     "nameEn": "Adrián de la Fuente",
+     "jersey": "4",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dani Requena",
+     "nameEn": "Dani Requena",
+     "jersey": "6",
+     "position": "前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "乔恩·安德·奥拉加斯蒂",
+     "nameEn": "Jon Ander Olasagasti",
+     "jersey": "8",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Orio Rey",
+     "nameEn": "Orio Rey",
+     "jersey": "20",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Etta Eyong",
+     "nameEn": "Etta Eyong",
+     "jersey": "21",
+     "position": "前锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Petar Ratkov",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 5,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "伊万·罗梅罗",
+     "nameEn": "Iván Romero",
+     "jersey": "9",
+     "position": "左前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 4,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "罗杰·布鲁格",
+     "nameEn": "Roger Brugué",
+     "jersey": "7",
+     "position": "右前腰",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Víctor García",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 2,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Jeremy Toljan",
+     "nameEn": "Jeremy Toljan",
+     "jersey": "22",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Paco Cortés",
+     "nameEn": "Paco Cortés",
+     "jersey": "27",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Jorge Cabello",
+     "nameEn": "Jorge Cabello",
+     "jersey": "14",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Alejandro Primo",
+     "nameEn": "Alejandro Primo",
+     "jersey": "32",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Thiago Fernández",
+     "nameEn": "Thiago Fernández",
+     "jersey": "24",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Enzo Bardeli",
+     "nameEn": "Enzo Bardeli",
+     "jersey": "18",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Víctor García",
+     "nameEn": "Víctor García",
+     "jersey": "17",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Yanis Kasonga Musuayi",
+     "nameEn": "Yanis Kasonga Musuayi",
+     "jersey": "11",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Hugo Sotelo",
+     "nameEn": "Hugo Sotelo",
+     "jersey": "5",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Ifeanyi Ndukwe",
+     "nameEn": "Ifeanyi Ndukwe",
+     "jersey": "3",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Petar Ratkov",
+     "nameEn": "Petar Ratkov",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Pablo Cuñat",
+     "nameEn": "Pablo Cuñat",
+     "jersey": "1",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  },
+  {
+   "teamZh": "瓦伦西亚",
+   "formation": "4-4-2",
+   "players": [
+    {
+     "nameZh": "斯托尔·迪米特里耶夫斯基",
+     "nameEn": "Stole Dimitrievski",
+     "jersey": "1",
+     "position": "门将",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 3,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "科佩特",
+     "nameEn": "Copete",
+     "jersey": "3",
+     "position": "左中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Justin de Haas",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "César Tárrega",
+     "nameEn": "César Tárrega",
+     "jersey": "5",
+     "position": "右中卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 1,
+     "fouls": 0,
+     "foulsSuffered": 5,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "José Gayà",
+     "nameEn": "José Gayà",
+     "jersey": "14",
+     "position": "左后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Arnau Martínez",
+     "nameEn": "Arnau Martínez",
+     "jersey": "22",
+     "position": "右后卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Pablo Maffeo",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "佩佩卢",
+     "nameEn": "Pepelu",
+     "jersey": "18",
+     "position": "左中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Filip Ugrinic",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 3,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Guido Rodríguez",
+     "nameEn": "Guido Rodríguez",
+     "jersey": "2",
+     "position": "右中前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 1,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Luis Rioja",
+     "nameEn": "Luis Rioja",
+     "jersey": "11",
+     "position": "左前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dani Raba",
+     "nameEn": "Dani Raba",
+     "jersey": "19",
+     "position": "右前卫",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Ilias Akhomach",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 3,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Umar Sadiq",
+     "nameEn": "Umar Sadiq",
+     "jersey": "6",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": true,
+     "subForZh": "Hugo Duro",
+     "goals": 0,
+     "assists": 0,
+     "shots": 2,
+     "shotsOnTarget": 1,
+     "fouls": 5,
+     "foulsSuffered": 0,
+     "offsides": 2,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "哈维·格拉",
+     "nameEn": "Javi Guerra",
+     "jersey": "8",
+     "position": "中锋",
+     "starter": true,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 1,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 1,
+     "offsides": 2,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Aimar Blázquez",
+     "nameEn": "Aimar Blázquez",
+     "jersey": "37",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Pablo Maffeo",
+     "nameEn": "Pablo Maffeo",
+     "jersey": "24",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 2,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 1,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Dimitri Foulquier",
+     "nameEn": "Dimitri Foulquier",
+     "jersey": "20",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Ilias Akhomach",
+     "nameEn": "Ilias Akhomach",
+     "jersey": "17",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 3,
+     "shotsOnTarget": 1,
+     "fouls": 1,
+     "foulsSuffered": 2,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Filip Ugrinic",
+     "nameEn": "Filip Ugrinic",
+     "jersey": "23",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 1,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Aaron Mayol",
+     "nameEn": "Aaron Mayol",
+     "jersey": "33",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Justin de Haas",
+     "nameEn": "Justin de Haas",
+     "jersey": "12",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "Hugo Duro",
+     "nameEn": "Hugo Duro",
+     "jersey": "9",
+     "position": "",
+     "starter": false,
+     "subbedIn": true,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 1,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 1
+    },
+    {
+     "nameZh": "David Otorbi",
+     "nameEn": "David Otorbi",
+     "jersey": "27",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Iker Córdoba",
+     "nameEn": "Iker Córdoba",
+     "jersey": "36",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Kayne Van Oevelen",
+     "nameEn": "Kayne Van Oevelen",
+     "jersey": "25",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    },
+    {
+     "nameZh": "Harvey Elliott",
+     "nameEn": "Harvey Elliott",
+     "jersey": "10",
+     "position": "",
+     "starter": false,
+     "subbedIn": false,
+     "subbedOut": false,
+     "subForZh": "",
+     "goals": 0,
+     "assists": 0,
+     "shots": 0,
+     "shotsOnTarget": 0,
+     "fouls": 0,
+     "foulsSuffered": 0,
+     "offsides": 0,
+     "yellow": 0,
+     "red": 0,
+     "saves": 0,
+     "goalsConceded": 0,
+     "ownGoals": 0,
+     "appearances": 0
+    }
+   ]
+  }
+ ],
  "form": [
   {
    "teamZh": "莱万特",
@@ -216,6 +1677,519 @@
    "awayScore": "0"
   }
  ],
- "commentary": [],
- "generatedAt": "2027-01-02T16:37:41.178835+08:00"
+ "commentary": [
+  {
+   "clock": "",
+   "text": "Lineups are announced and players are warming up."
+  },
+  {
+   "clock": "",
+   "text": "First Half begins."
+  },
+  {
+   "clock": "1'",
+   "text": "Foul by Pepelu (Valencia)."
+  },
+  {
+   "clock": "1'",
+   "text": "Jon Ander Olasagasti (Levante) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "2'",
+   "text": "Offside, Levante. Roger Brugué is caught offside."
+  },
+  {
+   "clock": "5'",
+   "text": "Foul by Karl Etta Eyong (Levante)."
+  },
+  {
+   "clock": "5'",
+   "text": "César Tárrega (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "7'",
+   "text": "Attempt saved. Umar Sadiq (Valencia) right footed shot from the right side of the box is saved in the centre of the goal by Mathew Ryan (Levante)."
+  },
+  {
+   "clock": "7'",
+   "text": "Dani Requena (Levante) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "7'",
+   "text": "Foul by Pepelu (Valencia)."
+  },
+  {
+   "clock": "8'",
+   "text": "Attempt missed. Dani Requena (Levante) header from very close range misses to the right. Assisted by Marc Santos with a cross following a set piece situation."
+  },
+  {
+   "clock": "8'",
+   "text": "Attempt blocked. Javi Guerra (Valencia) right footed shot from outside the box is blocked. Assisted by Dani Raba."
+  },
+  {
+   "clock": "8'",
+   "text": "Corner, Valencia. Conceded by Oriol Rey."
+  },
+  {
+   "clock": "11'",
+   "text": "César Tárrega (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "11'",
+   "text": "Foul by Marc Santos (Levante)."
+  },
+  {
+   "clock": "12'",
+   "text": "Offside, Valencia. Umar Sadiq is caught offside."
+  },
+  {
+   "clock": "12'",
+   "text": "Attempt blocked. Luis Rioja (Valencia) left footed shot from the left side of the box is blocked. Assisted by Dani Raba."
+  },
+  {
+   "clock": "13'",
+   "text": "Attempt missed. Umar Sadiq (Valencia) right footed shot from very close range misses to the left. Assisted by Javi Guerra with a cross."
+  },
+  {
+   "clock": "13'",
+   "text": "Foul by Guido Rodríguez (Valencia)."
+  },
+  {
+   "clock": "13'",
+   "text": "Iván Romero (Levante) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "16'",
+   "text": "Offside, Valencia. Umar Sadiq is caught offside."
+  },
+  {
+   "clock": "18'",
+   "text": "Attempt blocked. Karl Etta Eyong (Levante) left footed shot from outside the box is blocked."
+  },
+  {
+   "clock": "18'",
+   "text": "Corner, Levante. Conceded by Arnau Martínez."
+  },
+  {
+   "clock": "18'",
+   "text": "Attempt blocked. Aïssa Mandi (Levante) header from the centre of the box is blocked. Assisted by Jon Ander Olasagasti with a cross."
+  },
+  {
+   "clock": "18'",
+   "text": "Penalty conceded by Arnau Martínez (Valencia) with a handball in the penalty area."
+  },
+  {
+   "clock": "21'",
+   "text": "Penalty saved. Adrián de la Fuente (Levante) right footed shot saved in the bottom left corner by Stole Dimitrievski (Valencia)."
+  },
+  {
+   "clock": "21'",
+   "text": "Corner, Levante. Conceded by César Tárrega."
+  },
+  {
+   "clock": "22'",
+   "text": "Guido Rodríguez (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "22'",
+   "text": "Foul by Karl Etta Eyong (Levante)."
+  },
+  {
+   "clock": "23'",
+   "text": "Foul by Umar Sadiq (Valencia)."
+  },
+  {
+   "clock": "23'",
+   "text": "Mathew Ryan (Levante) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "23'",
+   "text": "Umar Sadiq (Valencia) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "24'",
+   "text": "Delay in match because of an injury Mathew Ryan (Levante)."
+  },
+  {
+   "clock": "25'",
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "clock": "27'",
+   "text": "Dani Raba (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "27'",
+   "text": "Foul by Marc Santos (Levante)."
+  },
+  {
+   "clock": "27'",
+   "text": "Dominik Prpić (Levante) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "27'",
+   "text": "Foul by Umar Sadiq (Valencia)."
+  },
+  {
+   "clock": "28'",
+   "text": "Offside, Levante. Karl Etta Eyong is caught offside."
+  },
+  {
+   "clock": "29'",
+   "text": "Attempt blocked. Iván Romero (Levante) left footed shot from the centre of the box is blocked. Assisted by Roger Brugué."
+  },
+  {
+   "clock": "31'",
+   "text": "Dominik Prpić (Levante) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "31'",
+   "text": "Foul by Umar Sadiq (Valencia)."
+  },
+  {
+   "clock": "32'",
+   "text": "Dani Raba (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "32'",
+   "text": "Foul by Marc Santos (Levante)."
+  },
+  {
+   "clock": "33'",
+   "text": "Dani Requena (Levante) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "33'",
+   "text": "Foul by Guido Rodríguez (Valencia)."
+  },
+  {
+   "clock": "34'",
+   "text": "Foul by Dominik Prpić (Levante)."
+  },
+  {
+   "clock": "34'",
+   "text": "Stole Dimitrievski (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "35'",
+   "text": "Foul by Karl Etta Eyong (Levante)."
+  },
+  {
+   "clock": "35'",
+   "text": "César Tárrega (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "36'",
+   "text": "Dominik Prpić (Levante) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "36'",
+   "text": "Foul by Umar Sadiq (Valencia)."
+  },
+  {
+   "clock": "37'",
+   "text": "Roger Brugué (Levante) wins a free kick on the right wing."
+  },
+  {
+   "clock": "37'",
+   "text": "Foul by José Gayà (Valencia)."
+  },
+  {
+   "clock": "37'",
+   "text": "José Gayà (Valencia) is shown the yellow card."
+  },
+  {
+   "clock": "42'",
+   "text": "Luis Rioja (Valencia) wins a free kick on the left wing."
+  },
+  {
+   "clock": "42'",
+   "text": "Foul by Dani Requena (Levante)."
+  },
+  {
+   "clock": "44'",
+   "text": "Foul by Dani Requena (Levante)."
+  },
+  {
+   "clock": "44'",
+   "text": "Pepelu (Valencia) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "44'",
+   "text": "Dani Requena (Levante) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "45'",
+   "text": "Fourth official has announced 2 minutes of added time."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Attempt saved. César Tárrega (Valencia) header from the centre of the box is saved in the bottom left corner by Mathew Ryan (Levante). Assisted by Dani Raba with a cross."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Foul by Iván Romero (Levante)."
+  },
+  {
+   "clock": "45'+1'",
+   "text": "Dani Raba (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Foul by Roger Brugué (Levante)."
+  },
+  {
+   "clock": "45'+2'",
+   "text": "Luis Rioja (Valencia) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "45'+3'",
+   "text": "First Half ends, Levante 0, Valencia 0."
+  },
+  {
+   "clock": "45'",
+   "text": "Substitution, Valencia. Pablo Maffeo replaces Arnau Martínez."
+  },
+  {
+   "clock": "45'",
+   "text": "Second Half begins Levante 0, Valencia 0."
+  },
+  {
+   "clock": "46'",
+   "text": "Marc Santos (Levante) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "46'",
+   "text": "Foul by Pablo Maffeo (Valencia)."
+  },
+  {
+   "clock": "47'",
+   "text": "Foul by Oriol Rey (Levante)."
+  },
+  {
+   "clock": "47'",
+   "text": "Javi Guerra (Valencia) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "52'",
+   "text": "Attempt saved. Iván Romero (Levante) left footed shot from outside the box is saved in the bottom right corner by Stole Dimitrievski (Valencia). Assisted by Oriol Rey."
+  },
+  {
+   "clock": "54'",
+   "text": "Foul by Pepelu (Valencia)."
+  },
+  {
+   "clock": "54'",
+   "text": "Roger Brugué (Levante) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "55'",
+   "text": "Attempt missed. Jon Ander Olasagasti (Levante) left footed shot from outside the box is just a bit too high from a direct free kick."
+  },
+  {
+   "clock": "56'",
+   "text": "Foul by Umar Sadiq (Valencia)."
+  },
+  {
+   "clock": "56'",
+   "text": "Adrián de la Fuente (Levante) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "58'",
+   "text": "Attempt missed. Guido Rodríguez (Valencia) right footed shot from the right side of the box is high and wide to the left. Assisted by Umar Sadiq."
+  },
+  {
+   "clock": "60'",
+   "text": "Pablo Maffeo (Valencia) is shown the yellow card."
+  },
+  {
+   "clock": "60'",
+   "text": "Substitution, Valencia. Hugo Duro replaces Umar Sadiq."
+  },
+  {
+   "clock": "60'",
+   "text": "Substitution, Valencia. Ilias Akhomach replaces Dani Raba."
+  },
+  {
+   "clock": "62'",
+   "text": "Pepelu (Valencia) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "62'",
+   "text": "Foul by Karl Etta Eyong (Levante)."
+  },
+  {
+   "clock": "63'",
+   "text": "Offside, Levante. Roger Brugué is caught offside."
+  },
+  {
+   "clock": "65'",
+   "text": "Offside, Valencia. Hugo Duro is caught offside."
+  },
+  {
+   "clock": "67'",
+   "text": "Foul by Karl Etta Eyong (Levante)."
+  },
+  {
+   "clock": "67'",
+   "text": "César Tárrega (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "69'",
+   "text": "Substitution, Levante. Víctor García replaces Roger Brugué."
+  },
+  {
+   "clock": "69'",
+   "text": "Substitution, Levante. Petar Ratkov replaces Karl Etta Eyong."
+  },
+  {
+   "clock": "71'",
+   "text": "Foul by Oriol Rey (Levante)."
+  },
+  {
+   "clock": "71'",
+   "text": "Ilias Akhomach (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "71'",
+   "text": "Foul by Petar Ratkov (Levante)."
+  },
+  {
+   "clock": "71'",
+   "text": "César Tárrega (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "72'",
+   "text": "Substitution, Valencia. Justin de Haas replaces Copete."
+  },
+  {
+   "clock": "74'",
+   "text": "Iván Romero (Levante) wins a free kick in the attacking half."
+  },
+  {
+   "clock": "74'",
+   "text": "Foul by Pablo Maffeo (Valencia)."
+  },
+  {
+   "clock": "74'",
+   "text": "Attempt blocked. Petar Ratkov (Levante) right footed shot from outside the box is blocked. Assisted by Dani Requena."
+  },
+  {
+   "clock": "74'",
+   "text": "Corner, Levante. Conceded by Justin de Haas."
+  },
+  {
+   "clock": "75'",
+   "text": "Iván Romero (Levante) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "75'",
+   "text": "Foul by Luis Rioja (Valencia)."
+  },
+  {
+   "clock": "76'",
+   "text": "Attempt saved. Marc Santos (Levante) left footed shot from the left side of the box is saved in the top centre of the goal by Stole Dimitrievski (Valencia). Assisted by Jon Ander Olasagasti."
+  },
+  {
+   "clock": "76'",
+   "text": "Foul by Víctor García (Levante)."
+  },
+  {
+   "clock": "76'",
+   "text": "José Gayà (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "77'",
+   "text": "Offside, Valencia. Javi Guerra is caught offside."
+  },
+  {
+   "clock": "78'",
+   "text": "Attempt missed. Víctor García (Levante) header from the centre of the box misses to the right."
+  },
+  {
+   "clock": "79'",
+   "text": "Attempt missed. Ilias Akhomach (Valencia) left footed shot from the centre of the box misses to the right. Assisted by José Gayà."
+  },
+  {
+   "clock": "79'",
+   "text": "Corner, Valencia. Conceded by Marc Santos."
+  },
+  {
+   "clock": "80'",
+   "text": "Substitution, Valencia. Filip Ugrinic replaces Pepelu."
+  },
+  {
+   "clock": "80'",
+   "text": "Attempt missed. Guido Rodríguez (Valencia) header from the left side of the box is high and wide to the right. Assisted by Javi Guerra with a cross following a corner."
+  },
+  {
+   "clock": "83'",
+   "text": "Dani Requena (Levante) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "83'",
+   "text": "Foul by Filip Ugrinic (Valencia)."
+  },
+  {
+   "clock": "84'",
+   "text": "Ilias Akhomach (Valencia) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "84'",
+   "text": "Foul by Jon Ander Olasagasti (Levante)."
+  },
+  {
+   "clock": "84'",
+   "text": "Jon Ander Olasagasti (Levante) is shown the yellow card for a bad foul."
+  },
+  {
+   "clock": "85'",
+   "text": "Substitution, Levante. Jeremy Toljan replaces Dominik Prpić."
+  },
+  {
+   "clock": "88'",
+   "text": "Attempt saved. Ilias Akhomach (Valencia) left footed shot from outside the box is saved in the bottom left corner by Mathew Ryan (Levante)."
+  },
+  {
+   "clock": "88'",
+   "text": "Iván Romero (Levante) wins a free kick in the defensive half."
+  },
+  {
+   "clock": "88'",
+   "text": "Foul by Ilias Akhomach (Valencia)."
+  },
+  {
+   "clock": "90'",
+   "text": "Attempt blocked. Dani Requena (Levante) left footed shot from the left side of the box is blocked. Assisted by Jeremy Toljan with a cross."
+  },
+  {
+   "clock": "90'",
+   "text": "Attempt missed. Dani Requena (Levante) header from the centre of the box is close, but misses to the right. Assisted by Petar Ratkov with a headed pass."
+  },
+  {
+   "clock": "90'",
+   "text": "Attempt missed. Adrián de la Fuente (Levante) left footed shot from outside the box is high and wide to the left."
+  },
+  {
+   "clock": "90'",
+   "text": "Fourth official has announced 3 minutes of added time."
+  },
+  {
+   "clock": "90'+1'",
+   "text": "Attempt blocked. Ilias Akhomach (Valencia) right footed shot from the right side of the box is blocked. Assisted by Guido Rodríguez."
+  },
+  {
+   "clock": "90'+3'",
+   "text": "Offside, Valencia. Javi Guerra is caught offside."
+  },
+  {
+   "clock": "90'+4'",
+   "text": "Second Half ends, Levante 0, Valencia 0."
+  },
+  {
+   "clock": "",
+   "text": "Match ends, Levante 0, Valencia 0."
+  }
+ ],
+ "generatedAt": "2027-01-03T01:12:22.211880+08:00"
 }
